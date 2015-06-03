@@ -65,7 +65,7 @@ Denna konfiguration injektar en `Address.AddressService` från `svc`-projektet i
 
 ## Ramverk ##
 
-Precis som vid exponering av webservices används ramverket [http://cxf.apache.org/ Apache CXF] för konsumtion av webservices i Java. 
+Precis som vid exponering av webservices används ramverket [Apache CXF](http://cxf.apache.org/) för konsumtion av webservices i Java. 
 
 ## Exempel ## 
 
