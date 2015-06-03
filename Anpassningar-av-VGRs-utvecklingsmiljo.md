@@ -98,10 +98,10 @@ Alla följande ändringar är gjorda under menyn Windows --> Preferences inne i 
 
   * Java --> Code Style --> Code Templates
     * Comments --> Overriding methods
-	
-	\/\*\*
+
+	/\*\*
 	 *@inheritDoc
-	\*\/
+	\*/
 
 
     * Comments --> Files
