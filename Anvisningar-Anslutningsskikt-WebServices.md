@@ -1,3 +1,6 @@
+#summary Beskriver hur man utvecklar integrationstjänster och komponenttjänster i Java.
+
+
 # Innehåll # 
 
 <wiki:toc max_depth#"3" />
@@ -28,38 +31,33 @@ I maven-filen `pom.xml` finns exempel på hur man genererar upp bindningsfiler f
 
 ### intsvc ### 
 Själva implementationen av webservicen återfinns under `intsvc`. I `web.xml` under WEB-INF finns Apache CXFs servlet konfigurerad: 
-{{{
-<servlet>
-	<servlet-name>CXFServlet</servlet-name>
-	<servlet-class>
-		org.apache.cxf.transport.servlet.CXFServlet
-	</servlet-class>
-	<load-on-startup>1</load-on-startup>
-</servlet>
 
-<servlet-mapping>
-	<servlet-name>CXFServlet</servlet-name>
-	<url-pattern>/*</url-pattern>
-</servlet-mapping>
-}}}
+	<servlet>
+		<servlet-name>CXFServlet</servlet-name>
+		<servlet-class>
+			org.apache.cxf.transport.servlet.CXFServlet
+		</servlet-class>
+		<load-on-startup>1</load-on-startup>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>CXFServlet</servlet-name>
+		<url-pattern>/*</url-pattern>
+	</servlet-mapping>
 
 Apache CXF är integrerat i Spring och konfigureras mha Spring. Filen spring-cxf-config.xml (också under WEB-INF) innehåller konfiguration av webbservicen _!AddressService_: 
-{{{
-<jaxws:endpoint id#"Address.AddressEntryIntServiceSEI"
-    implementor#"#Address.AddressEntryIntService"
-    address#"/AddressServiceV1" />
-}}}
 
+	<jaxws:endpoint id#"Address.AddressEntryIntServiceSEI"
+		implementor#"#Address.AddressEntryIntService"
+		address#"/AddressServiceV1" />
 
 I denna konfiguration har vi angett att tjänsten implementeras av `#Address.AddressEntryIntService`. Konfiguration av denna service finns i den vanliga `service-config.xml`-filen under `src/main/resources`: 
-{{{
-<bean id#"Address.AddressEntryIntService"   
-     class#"se.vgr.javg.refsystems.addressbook.address.intsvc.AddressEntryIntServiceImpl">
-	<property name#"addressService"
-	    ref#"Address.AddressService" />
-</bean>
 
-}}}
+	<bean id#"Address.AddressEntryIntService"   
+		 class#"se.vgr.javg.refsystems.addressbook.address.intsvc.AddressEntryIntServiceImpl">
+		<property name#"addressService"
+			ref#"Address.AddressService" />
+	</bean>
 
 Denna konfiguration injektar en `Address.AddressService` från `svc`-projektet i `Address.AddressEntryIntService`. Denna används i implementationen av webservicen.
 
@@ -76,5 +74,3 @@ I referenssystemet `addressbook` finns en verksamhetskomponent `address-wsclient
 Kompositen `main` innehåller en stand-alone Javaapplikation (packas ihop som en körbar jar-fil i applikationen `address-wsclient`) som har som enda syfte att anropa en webservice. Detta görs i klassen `se.vgr.javg.refsystems.addressbook.addresswsclient.AddressBookIntSvcClient`. Webservicen injektas mha Spring, se `services-config.xml` under `src/main/resources` för detaljer. Notera att adressen till webservicen anges som en del av Spring-konfigurationen. 
 
 I exemplet bootstrappas Spring manuellt i klassens main-metod, detta är endast för att hålla exemplet så litet som möjligt. Ett mer typiskt användande vore i en webbapplikation där Spring's !ContextLoaderListener skulle ha konfigurerats på vanligt vis, i `web.xml`.
-
- 
