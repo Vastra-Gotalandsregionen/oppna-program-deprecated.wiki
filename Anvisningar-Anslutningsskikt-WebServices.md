@@ -1,6 +1,3 @@
-#summary Beskriver hur man utvecklar integrationstjänster och komponenttjänster i Java.
-
-
 # Innehåll # 
 
 <wiki:toc max_depth#"3" />
