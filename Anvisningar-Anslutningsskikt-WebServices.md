@@ -17,7 +17,7 @@ TODO: I dagsläget är det inte utrett var ev extra källkod för komponenttjän
 
 ## Ramverk ##
 
-För att implementera webservices i Java används ramverket [http://cxf.apache.org/ Apache CXF]. 
+För att implementera webservices i Java används ramverket [Apache CXF](http://cxf.apache.org/). 
 
 ## Exempel ## 
 
