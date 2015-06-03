@@ -98,10 +98,10 @@ Alla följande ändringar är gjorda under menyn Windows --> Preferences inne i 
 
   * Java --> Code Style --> Code Templates
     * Comments --> Overriding methods
-    
-    /**
-     *@inheritDoc
-    */
+	
+	/**
+	 *@inheritDoc
+	*/
 
 
     * Comments --> Files
@@ -111,54 +111,54 @@ Alla följande ändringar är gjorda under menyn Windows --> Preferences inne i 
 	Se till att checkboxen "Automatically add comments...." är selekterad och tryck ok
 
     * Code --> New Java files -->
-    
-    ${filecomment}
-    ${package_declaration}
-    import org.slf4j.Logger;
-    import org.slf4j.LoggerFactory;
-    
-    ${typecomment}
-    ${type_declaration}
+	
+	${filecomment}
+	${package_declaration}
+	import org.slf4j.Logger;
+	import org.slf4j.LoggerFactory;
+	
+	${typecomment}
+	${type_declaration}
 
 
     * Code --> Class body -->
-    
-    private static final Logger LOGGER # LoggerFactory.getLogger(${type_name}.class);
+	
+	private static final Logger LOGGER # LoggerFactory.getLogger(${type_name}.class);
 
     * Code --> Method body
-    
-    throw new UnsupportedOperationException("TODO: Implement this method");
+	
+	throw new UnsupportedOperationException("TODO: Implement this method");
 
     * Code --> Catch block body -->
-    
-    throw new RuntimeException("TODO: Handle this exception better", ${exception_var});
+	
+	throw new RuntimeException("TODO: Handle this exception better", ${exception_var});
 
   * Java --> Editor --> Templates
     * Skapa ny template: logger
     * Använd följande pattern:
-    
-    private static final Log LOG # LogFactory.getLog(${enclosing_type}.class);
+	
+	private static final Log LOG # LogFactory.getLog(${enclosing_type}.class);
 
     * Skapa ny template: loglevel
     * Använd följande pattern:
-    
-    ${logger:var(org.apache.commons.logging.Log)}.${level}(${});
-    
-    ${cursor}
+	
+	${logger:var(org.apache.commons.logging.Log)}.${level}(${});
+	
+	${cursor}
 
 o  Skapa ny template: test
 
 o  Använd följande pattern:
-    
-    @${testType:newType(org.junit.Test)}
-    
-    public void should${DoSomething}() throws Exception {
-    // Given
-    ${cursor}
-    
-    // When
-    // Then
-    }
+	
+	@${testType:newType(org.junit.Test)}
+	
+	public void should${DoSomething}() throws Exception {
+	// Given
+	${cursor}
+	
+	// When
+	// Then
+	}
 
 ### Pluginkonfiguration ###
 
