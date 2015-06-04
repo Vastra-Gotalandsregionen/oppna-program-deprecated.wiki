@@ -148,7 +148,7 @@ För att eclipse skall hitta alla dependencies som pekas ut i pom.xml-filerna mås
 
 Starta Eclipse mot det workspace som kommer att användas för systemet och öppna ”Window”>”Preferences”. Välj ”Java”>”Build Path”>”Classpath Variables”. Klicka på ”New…” och lägg till variabeln ”M2_REPO”. Den ska peka ut katalogen `<min hemkatalog>/.m2/repository`
 
-![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_ClasspathVariables.png "")
+[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_ClasspathVariables.png]]
  
 ## Sätta upp External Tools för att köra maven-goals inne i Eclipse ## 
 För små, korta projekt kan det vara tillräckligt att köra maven från kommandoprompten. Det är då nödvändigt att komma ihåg att vid varje ändring i en pom.xml-fil ska man köra `mvn eclipse:eclipse` samt göra en refresh i eclipse. Före incheckning skall `mvh clean install` alltid köras. Om du inte vill lägga upp något external tools kan du hoppa till avsnittet _Bygg och skapa eclipse-projektfiler för systemet_.
@@ -168,11 +168,11 @@ Klicka på ”New…” och ange följande information i fälten:
 
 *Description:* ”Maven 3 executable”
 
-![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_NewStringSubstitution.png "")
+[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_NewStringSubstitution.png]]
 
 Tryck på "Ok" för att spara.
 
-![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_StringSubstitution.png "")
+[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_StringSubstitution.png]]
 
 ### Definiera variabel för system-roten 
 Skapa en ny variabel på samma sätt som för _Definiera en variabel för Maven-programmet_, men denna gång med följande värden:
@@ -186,7 +186,7 @@ Denna variabel används också längre fram.
 ### Lägg upp ett External Tool för att bygga hela systemet 
 Välj "Run"->"External Tools"->"External Tools Configurations...". Välj "Program" och klicka på "New":
 
-![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_ExternalToolsConfigurations.png "")
+[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_ExternalToolsConfigurations.png]]
 
 Döp konfigurationen till "Build <namn på systemet> System". Ange "Location" genom att klicka på knappen "Variables..." och välja "maven_exec". Ange "Working Directory" genom att klicka på "Variables" och välja variabeln för system-roten. Ange "clean install" under "Arguments". Tryck på "Apply" för att spara. 
 
@@ -224,8 +224,8 @@ Detta åstadkommer vi genom att skapa en byggkonfiguration som anropar den defini
   1. Öppna projektets "Properties", välj "Builders". Klicka på "Import..." och välj "Generate Eclipse Artifacts for <namn på systemet>". Klicka på "Ok". 
   1. Markera den nyligen skapade buildern och flytta den överst genom att upprepade gånger klicka på "Up". Detta för att builderna ska köras före kompilering. 
   1. Markera buildern och klicka på "Edit...". Klicka på "Refresh"-fliken. Markera "Refresh resources upon completion". Kryss i "The entire workspace" samt "Recursively include subfolders". 
-  1. Klicka på "Build Options"-fliken. Markera "After a Clean", "During Manual Builds" samt "During auto builds". ![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_Builder_BuildOptions.png "")
-  1. Kryssa även i "Specify working set of relevant resources". Klicka på "Specify Resources" och välj projektets pom.xml-fil. Klicka på "Finish". ![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_Builder_Resources.png "")
+  1. Klicka på "Build Options"-fliken. Markera "After a Clean", "During Manual Builds" samt "During auto builds". [[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_Builder_BuildOptions.png]]
+  1. Kryssa även i "Specify working set of relevant resources". Klicka på "Specify Resources" och välj projektets pom.xml-fil. Klicka på "Finish". [[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_Builder_Resources.png]]
   1. Klicka på "Apply" för att spara konfigurationen av buildern. 
 
 ## Uppsättning av Tomcat (vid utveckling av web applikationer)
@@ -306,15 +306,15 @@ Skall exekveras i system-nivå katalogen för det befintliga systemet. Den nya ver
 
 Pluginen kommer att efterfråga ett base-package name:
 
-![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_BasePackagePrompt.png "")
+[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_BasePackagePrompt.png]]
 
 Sedan namnet på systemet, vilket måste anges exakt så som det befintliga systemet: 
 
-![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_SystemNamePrompt.png "")
+[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_SystemNamePrompt.png]]
 
 Till slut efterfrågas namnet på den nya verksamhetskomponenten: 
 
-![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_BCNamePrompt.png "")
+[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_BCNamePrompt.png]]
 
 
 Efter skapandet av en ny verksamhetskomponent, kontrollera att versionen på den nya komponenten (default: 1.0-SNAPSHOT) och dess pom.xml parent-relation överensstämmer med det befintliga systemet. 

@@ -19,20 +19,20 @@
 
 # Governanace Process 
 
-![](http://oppna-program.googlecode.com/svn/wiki/bilder/governance/oppna-program-governance-process.png "")
+[[http://oppna-program.googlecode.com/svn/wiki/bilder/governance/oppna-program-governance-process.png]]
 
 The picture above illustrates the flow of a Request For Change (RFC) regarding change of software, framework or architecture.
 The Governance Council consists of the following members: `Hans.Gyllensten, karl.andreas.ostberg, Susanne.e.lindqvist, Staffan Dahlin`
 
 ## Request For Change state model 
 
-![](http://oppna-program.googlecode.com/svn/wiki/bilder/governance/oppna-program-governance-process-state-model.png "")
+[[http://oppna-program.googlecode.com/svn/wiki/bilder/governance/oppna-program-governance-process-state-model.png]]
 <br>
 
 ## Create a Request For Change 
   * Create a new Issue through clicking on the "New Issue button" on the [issues page](http://code.google.com/p/oppna-program/issues/list?can#1&q#&colspec#Project+ID+Type+Status+Priority+Target+Owner+Summary&cells#tiles)
 
-![](http://oppna-program.googlecode.com/svn/wiki/bilder/governance/oppna_program_governance_request_for_change.gif "")
+[[http://oppna-program.googlecode.com/svn/wiki/bilder/governance/oppna_program_governance_request_for_change.gif]]
 The picture above displays the form how to create an Request For Change (RFC)
 <br>
 
