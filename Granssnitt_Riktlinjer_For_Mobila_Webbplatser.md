@@ -1,59 +1,60 @@
+#labels Project-RA,GrÃ¤nssnitt
 
-#Riktlinjer för mobila webbplatser
+#Riktlinjer fÃ¶r mobila webbplatser
 
 ##Sammanfattning
-_Riktlinjer för utveckling av webblösningar som är anpassade för användning på mobiltelefoner och andra enheter med liten skärm eller pekskärm._
+_Riktlinjer fÃ¶r utveckling av webblÃ¶sningar som Ã¤r anpassade fÃ¶r anvÃ¤ndning pÃ¥ mobiltelefoner och andra enheter med liten skÃ¤rm eller pekskÃ¤rm._
 
-_Dokumentets målgrupp består i första hand av utvecklare med gränssnittsinriktning som behöver råd och riktlinjer vid utveckling av webbaserade lösningar för mobila enheter._
+_Dokumentets mÃ¥lgrupp bestÃ¥r i fÃ¶rsta hand av utvecklare med grÃ¤nssnittsinriktning som behÃ¶ver rÃ¥d och riktlinjer vid utveckling av webbaserade lÃ¶sningar fÃ¶r mobila enheter._
 
 ##Inledning
-I stort gäller samma riktlinjer som vid gränssnittsutveckling för desktopdatorer, det vill säga följ webbstandarder, bygg tillgängligt och separera struktur, presentation och beteende med hjälp av progressive enhancement.
+I stort gÃ¤ller samma riktlinjer som vid grÃ¤nssnittsutveckling fÃ¶r desktopdatorer, det vill sÃ¤ga fÃ¶lj webbstandarder, bygg tillgÃ¤ngligt och separera struktur, presentation och beteende med hjÃ¤lp av progressive enhancement.
 
-Utöver detta finns några saker man behöver tänka på för att få gränssnitt som fungerar bra när användaren har en liten skärm och/eller interagerar via pekskärm i stället för mus eller tangentbord.
+UtÃ¶ver detta finns nÃ¥gra saker man behÃ¶ver tÃ¤nka pÃ¥ fÃ¶r att fÃ¥ grÃ¤nssnitt som fungerar bra nÃ¤r anvÃ¤ndaren har en liten skÃ¤rm och/eller interagerar via pekskÃ¤rm i stÃ¤llet fÃ¶r mus eller tangentbord.
 
-##Skärmstorlek
-När det gäller skärmstorlek för den typ av mobila enheter som ingår i dagens målgrupp varierar den från 320 x 480 pixlar upp till 1024 x 768 pixlar beroende på enhet och rotation.
+##SkÃ¤rmstorlek
+NÃ¤r det gÃ¤ller skÃ¤rmstorlek fÃ¶r den typ av mobila enheter som ingÃ¥r i dagens mÃ¥lgrupp varierar den frÃ¥n 320 x 480 pixlar upp till 1024 x 768 pixlar beroende pÃ¥ enhet och rotation.
 
-Det som är gemensamt är att användaren inte kan ändra fönsterstorleken på sin webbläsare, utan den tar upp hela skärmytan.
+Det som Ã¤r gemensamt Ã¤r att anvÃ¤ndaren inte kan Ã¤ndra fÃ¶nsterstorleken pÃ¥ sin webblÃ¤sare, utan den tar upp hela skÃ¤rmytan.
 
-För att så långt det går undvika att webbläsaren själv anpassar innehållet till den tillgängliga ytan genom att zooma ut kan man välja två vägar: flexibel bredd eller Media Queries.
+FÃ¶r att sÃ¥ lÃ¥ngt det gÃ¥r undvika att webblÃ¤saren sjÃ¤lv anpassar innehÃ¥llet till den tillgÃ¤ngliga ytan genom att zooma ut kan man vÃ¤lja tvÃ¥ vÃ¤gar: flexibel bredd eller Media Queries.
 
 ###Flexibel bredd
-Genom att undvika att sätta fasta bredder får man en layout som själv anpassar sig efter den tillgängliga ytan. Fördelen är att den fungerar överallt. Nackdelen är att man kan få en väldigt ihoptryckt layout på smala displayer och väldigt långa textrader på breda displayer.
+Genom att undvika att sÃ¤tta fasta bredder fÃ¥r man en layout som sjÃ¤lv anpassar sig efter den tillgÃ¤ngliga ytan. FÃ¶rdelen Ã¤r att den fungerar Ã¶verallt. Nackdelen Ã¤r att man kan fÃ¥ en vÃ¤ldigt ihoptryckt layout pÃ¥ smala displayer och vÃ¤ldigt lÃ¥nga textrader pÃ¥ breda displayer.
 
 ###Media Queries
-En teknik som ger större möjlighet till anpassning för olika bredder är CSS-modulen [Media Queries](http://www.w3.org/TR/css3-mediaqueries/), som stöds av de webbläsare som används i de flesta moderna smartphones. Med hjälp av Media Queries kan man byta layout drastiskt vid olika fönsterbredder, vilket gör att man till exempel kan byta från en enspaltslayout på en iPhone i stående läge till en trespaltslayout på en iPad i liggande läge.
+En teknik som ger stÃ¶rre mÃ¶jlighet till anpassning fÃ¶r olika bredder Ã¤r CSS-modulen [Media Queries](http://www.w3.org/TR/css3-mediaqueries/), som stÃ¶ds av de webblÃ¤sare som anvÃ¤nds i de flesta moderna smartphones. Med hjÃ¤lp av Media Queries kan man byta layout drastiskt vid olika fÃ¶nsterbredder, vilket gÃ¶r att man till exempel kan byta frÃ¥n en enspaltslayout pÃ¥ en iPhone i stÃ¥ende lÃ¤ge till en trespaltslayout pÃ¥ en iPad i liggande lÃ¤ge.
 
-Man kan också kombinera media queries med flexibel bredd för att optimera layouten för bredder som ligger mellan de fasta steg man anpassar för (vilket är vanligt med desktopwebbläsare).
+Man kan ocksÃ¥ kombinera media queries med flexibel bredd fÃ¶r att optimera layouten fÃ¶r bredder som ligger mellan de fasta steg man anpassar fÃ¶r (vilket Ã¤r vanligt med desktopwebblÃ¤sare).
 
-Lämpliga bredder att kontrollera sin layout vid när man använder Media Queries är följande:
+LÃ¤mpliga bredder att kontrollera sin layout vid nÃ¤r man anvÃ¤nder Media Queries Ã¤r fÃ¶ljande:
 
-  * 320px (iPhone, iPod Touch i stående läge)
-  * 480px (iPhone, iPod Touch i liggande läge)
-  * 768px (iPad i stående läge)
-  * 1024px (iPad i liggande läge)
+  * 320px (iPhone, iPod Touch i stÃ¥ende lÃ¤ge)
+  * 480px (iPhone, iPod Touch i liggande lÃ¤ge)
+  * 768px (iPad i stÃ¥ende lÃ¤ge)
+  * 1024px (iPad i liggande lÃ¤ge)
 
-Utöver det är det lämpligt att bygga layouten så att den fungerar bra även vid andra mått, men dessa är fasta mått som berör de aktuella målplattformarna.
+UtÃ¶ver det Ã¤r det lÃ¤mpligt att bygga layouten sÃ¥ att den fungerar bra Ã¤ven vid andra mÃ¥tt, men dessa Ã¤r fasta mÃ¥tt som berÃ¶r de aktuella mÃ¥lplattformarna.
 
-##Pekskärmar
+##PekskÃ¤rmar
 
-###Större träffytor
-När man använder enheter med pekskärm har man inte samma finkontroll av var man "klickar" eftersom det inte finns någon muspekare och en fingertopp ger en betydligt större träffyta än en muspekare. Därför är det bra att göra klick/träffytor större så de blir enklare att träffa och inte lägga dem för nära varandra för att minska risken att man trycker på fel yta.
+###StÃ¶rre trÃ¤ffytor
+NÃ¤r man anvÃ¤nder enheter med pekskÃ¤rm har man inte samma finkontroll av var man "klickar" eftersom det inte finns nÃ¥gon muspekare och en fingertopp ger en betydligt stÃ¶rre trÃ¤ffyta Ã¤n en muspekare. DÃ¤rfÃ¶r Ã¤r det bra att gÃ¶ra klick/trÃ¤ffytor stÃ¶rre sÃ¥ de blir enklare att trÃ¤ffa och inte lÃ¤gga dem fÃ¶r nÃ¤ra varandra fÃ¶r att minska risken att man trycker pÃ¥ fel yta.
 
 ###Undvik hover/mouseover
-Även om det finns visst stöd för att hantera CSS och !JavaScript som på en desktopdator aktiveras när man för muspekaren över ett element är det bra att försöka undvika den typen av interaktion, eller åtminstone inte göra sig beroende av att den fungerar. Det gäller särskilt "mystery meat"-interaktion, det vill säga innehåll som inte avslöjas förrän man för muspekaren över ett element.
+Ã„ven om det finns visst stÃ¶d fÃ¶r att hantera CSS och !JavaScript som pÃ¥ en desktopdator aktiveras nÃ¤r man fÃ¶r muspekaren Ã¶ver ett element Ã¤r det bra att fÃ¶rsÃ¶ka undvika den typen av interaktion, eller Ã¥tminstone inte gÃ¶ra sig beroende av att den fungerar. Det gÃ¤ller sÃ¤rskilt "mystery meat"-interaktion, det vill sÃ¤ga innehÃ¥ll som inte avslÃ¶jas fÃ¶rrÃ¤n man fÃ¶r muspekaren Ã¶ver ett element.
 
 ##Bandbredd
-Om användarna förväntas använda en lösning huvudsakligen via mobilanslutning, alltså inte via Wi-fi, får man tänka på att uppkopplingen kan vara betydligt långsammare. Därför är det extra viktigt att hålla nere filstorlekar och antalet HTTP-anrop för att snabba upp lösningen.
+Om anvÃ¤ndarna fÃ¶rvÃ¤ntas anvÃ¤nda en lÃ¶sning huvudsakligen via mobilanslutning, alltsÃ¥ inte via Wi-fi, fÃ¥r man tÃ¤nka pÃ¥ att uppkopplingen kan vara betydligt lÃ¥ngsammare. DÃ¤rfÃ¶r Ã¤r det extra viktigt att hÃ¥lla nere filstorlekar och antalet HTTP-anrop fÃ¶r att snabba upp lÃ¶sningen.
 
 ##Teknologier
-Webbläsarna i moderna smartphones har väl utbyggt stöd för nya webbtekniker som [HTML5](http://www.w3.org/TR/html5/) och CSS 3. Därför kan man använda dem för att tillföra funktionalitet och design på ett mer effektivt sätt. En förutsättning är att man använder HTML5 och CSS 3 på ett sätt som gör att grundfunktionaliteten ändå finns i webbläsare som inte har stöd för dem.
+WebblÃ¤sarna i moderna smartphones har vÃ¤l utbyggt stÃ¶d fÃ¶r nya webbtekniker som [HTML5](http://www.w3.org/TR/html5/) och CSS 3. DÃ¤rfÃ¶r kan man anvÃ¤nda dem fÃ¶r att tillfÃ¶ra funktionalitet och design pÃ¥ ett mer effektivt sÃ¤tt. En fÃ¶rutsÃ¤ttning Ã¤r att man anvÃ¤nder HTML5 och CSS 3 pÃ¥ ett sÃ¤tt som gÃ¶r att grundfunktionaliteten Ã¤ndÃ¥ finns i webblÃ¤sare som inte har stÃ¶d fÃ¶r dem.
 
 ###HTML5
-Även om specifikationen för HTML5 inte är helt klar ännu – den har inte uppnått W3C-statusen "Recommendation" – är den såpass mogen att det allra mesta som är implementerat av webbläsare kan användas så länge man tar höjd för vad som händer när stöd saknas.
+Ã„ven om specifikationen fÃ¶r HTML5 inte Ã¤r helt klar Ã¤nnu â€“ den har inte uppnÃ¥tt W3C-statusen "Recommendation" â€“ Ã¤r den sÃ¥pass mogen att det allra mesta som Ã¤r implementerat av webblÃ¤sare kan anvÃ¤ndas sÃ¥ lÃ¤nge man tar hÃ¶jd fÃ¶r vad som hÃ¤nder nÃ¤r stÃ¶d saknas.
 
 ###CSS 3
-CSS 3 är inte en homogen specifikation utan består av ett antal olika moduler som är olika mogna och olika väl implementerade. Exempel på moduler som redan nu har brett webbläsarstöd, särskilt när det gäller moderna smartphones, är:
+CSS 3 Ã¤r inte en homogen specifikation utan bestÃ¥r av ett antal olika moduler som Ã¤r olika mogna och olika vÃ¤l implementerade. Exempel pÃ¥ moduler som redan nu har brett webblÃ¤sarstÃ¶d, sÃ¤rskilt nÃ¤r det gÃ¤ller moderna smartphones, Ã¤r:
 
   * [Selectors Level 3](http://www.w3.org/TR/css3-selectors/)
   * [CSS Color Module Level 3](http://www.w3.org/TR/css3-color/)
@@ -61,18 +62,18 @@ CSS 3 är inte en homogen specifikation utan består av ett antal olika moduler so
   * [Media Queries](http://www.w3.org/TR/css3-mediaqueries/)
   * [CSS Text Level 3](http://www.w3.org/TR/css3-text/)
 
-##Övrigt
-CSS-egenskapen `position:fixed` stöds inte på samma sätt i iOS 4 och äldre som i desktopwebbläsare. Att implementera samma funktion där kräver JavaScript och är i dagsläget inte helt tillförlitligt. Om man använder en design som kräver fasta element bör man därför vara extra noga med att testa implementationen. Stöd för `position:fixed` finns i iOS 5.
+##Ã–vrigt
+CSS-egenskapen `position:fixed` stÃ¶ds inte pÃ¥ samma sÃ¤tt i iOS 4 och Ã¤ldre som i desktopwebblÃ¤sare. Att implementera samma funktion dÃ¤r krÃ¤ver JavaScript och Ã¤r i dagslÃ¤get inte helt tillfÃ¶rlitligt. Om man anvÃ¤nder en design som krÃ¤ver fasta element bÃ¶r man dÃ¤rfÃ¶r vara extra noga med att testa implementationen. StÃ¶d fÃ¶r `position:fixed` finns i iOS 5.
 
-##Aktuella webbläsare
-I nuläget är den huvudsakliga mobila målgruppen sådana som är baserade på 
-[WebKit](http://en.wikipedia.org/wiki/WebKit). Dit hör iPhone, iPad, iPod, Android med flera. Detta är den grupp av mobila webbläsare som kvalitetssäkring sker mot i första hand. Andra webbläsare som Opera Mini och Opera Mobile kan vara aktuella beroende på målgrupp.
+##Aktuella webblÃ¤sare
+I nulÃ¤get Ã¤r den huvudsakliga mobila mÃ¥lgruppen sÃ¥dana som Ã¤r baserade pÃ¥ 
+[WebKit](http://en.wikipedia.org/wiki/WebKit). Dit hÃ¶r iPhone, iPad, iPod, Android med flera. Detta Ã¤r den grupp av mobila webblÃ¤sare som kvalitetssÃ¤kring sker mot i fÃ¶rsta hand. Andra webblÃ¤sare som Opera Mini och Opera Mobile kan vara aktuella beroende pÃ¥ mÃ¥lgrupp.
 
-##Testmiljöer
+##TestmiljÃ¶er
 
-Under utveckling är det som ger säkrast resultat att testa i en riktig miljö, alltså på en mobil enhet. Om man inte har tillgång till sådana finns mjukvarulösningar för både iOS och Android.
+Under utveckling Ã¤r det som ger sÃ¤krast resultat att testa i en riktig miljÃ¶, alltsÃ¥ pÃ¥ en mobil enhet. Om man inte har tillgÃ¥ng till sÃ¥dana finns mjukvarulÃ¶sningar fÃ¶r bÃ¥de iOS och Android.
 
-  * [Xcode 4 för Mac OS X och iOS](http://developer.apple.com/xcode/index.php)
+  * [Xcode 4 fÃ¶r Mac OS X och iOS](http://developer.apple.com/xcode/index.php)
   * [Android Emulator](http://developer.android.com/guide/developing/tools/emulator.html)
 
 ##Referenser

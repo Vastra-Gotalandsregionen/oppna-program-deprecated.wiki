@@ -1,82 +1,84 @@
+#labels Project-RA
 
-# Innehåll # 
+# InnehÃ¥ll 
 
- * Innehåll
+ * labels Project-RA
+ * InnehÃ¥ll
  * Introduktion
- * Vision - "Ett fönster mot informationen"
+ * Vision - "Ett fÃ¶nster mot informationen"
  * Krav
-  * Återanvändning på användningsfallsnivå
-  * Stödja Vervas riktlinjer för web-applikationer
+  * Ã…teranvÃ¤ndning pÃ¥ anvÃ¤ndningsfallsnivÃ¥
+  * StÃ¶dja Vervas riktlinjer fÃ¶r web-applikationer
   * Web-designer-friendly
-  * Stödja en “agile” utvecklingsmiljö
-  * Möjliggöra kontroll över bygg -> deploy
+  * StÃ¶dja en â€œagileâ€? utvecklingsmiljÃ¶
+  * MÃ¶jliggÃ¶ra kontroll Ã¶ver bygg -> deploy
 
 
 # Introduktion 
 
-Öppna programs referensarkitektur baseras på en övergripande vision och ett antal krav. 
+Ã–ppna programs referensarkitektur baseras pÃ¥ en Ã¶vergripande vision och ett antal krav. 
 
-Visionen som ligger bakom öppna programs RA är baserad på den regionala IT-strategin för Västra Götalandsregionen (VGR) som i sin tur baseras på den nationella IT-strategin för vård och omsorg. Den regionala strategin inom VGR kan sammanfattas i ”Ett fönster mot informationen”. 
+Visionen som ligger bakom Ã¶ppna programs RA Ã¤r baserad pÃ¥ den regionala IT-strategin fÃ¶r VÃ¤stra GÃ¶talandsregionen (VGR) som i sin tur baseras pÃ¥ den nationella IT-strategin fÃ¶r vÃ¥rd och omsorg. Den regionala strategin inom VGR kan sammanfattas i â€?Ett fÃ¶nster mot informationenâ€?. 
 
-Följande krav har lett fram till öppna programs referensarkitektur: 
-  * Återanvändning på användningsfallsnivå
-  * Stödja Vervas riktlinjer för web-applikationer
-  * "Web-designer-friendly": Mallar för dynamiska HTML-sidor ska kunna skapas och underhållas av web-designers
-  * Stödja en “agile” utvecklingsmiljö
-  * Möjliggöra kontroll över bygg -> deploy
-
-
-# Vision - "Ett fönster mot informationen" # 
-
-[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Vision.png]]
-_Den tänkta ”mål-arkitekturen” visas i denna bild._ 
-
-Centralt finns ett antal verksamhetsstödjande funktioner/tjänster som alla använder en gemensam informationsmodell (”kanoniskt dataformat”). Understödjande är ett antal gemensamma, tekniska grundfunktioner som alla verksamhetsstödjande tjänster använder sig av. Plattform för tjänsteorienterad integration (PTI) är en regionövergripande ”tjänste-mäklare” som synliggör alla regionens tjänster via kanoniska gränssnitt och ansvarar för samverkan med nationella tjänster.
+FÃ¶ljande krav har lett fram till Ã¶ppna programs referensarkitektur: 
+  * Ã…teranvÃ¤ndning pÃ¥ anvÃ¤ndningsfallsnivÃ¥
+  * StÃ¶dja Vervas riktlinjer fÃ¶r web-applikationer
+  * "Web-designer-friendly": Mallar fÃ¶r dynamiska HTML-sidor ska kunna skapas och underhÃ¥llas av web-designers
+  * StÃ¶dja en â€œagileâ€? utvecklingsmiljÃ¶
+  * MÃ¶jliggÃ¶ra kontroll Ã¶ver bygg -> deploy
 
 
-# Krav # 
+# Vision - "Ett fÃ¶nster mot informationen" 
 
-## Återanvändning på användningsfallsnivå 
+[[/bilder/RA/Vision.png]]
+_Den tÃ¤nkta â€?mÃ¥l-arkitekturenâ€? visas i denna bild._ 
 
-En web-applikation skall kunna plockas samman av återanvändbara _komponenter_ där en komponent innehåller allt som behövs för en dialog (bestående av ett antal sidor). För att möjliggöra detta ska inga dialog-specifika resurser behöva finnas web-appens WEB-INF-katalog. 
+Centralt finns ett antal verksamhetsstÃ¶djande funktioner/tjÃ¤nster som alla anvÃ¤nder en gemensam informationsmodell (â€?kanoniskt dataformatâ€?). UnderstÃ¶djande Ã¤r ett antal gemensamma, tekniska grundfunktioner som alla verksamhetsstÃ¶djande tjÃ¤nster anvÃ¤nder sig av. Plattform fÃ¶r tjÃ¤nsteorienterad integration (PTI) Ã¤r en regionÃ¶vergripande â€?tjÃ¤nste-mÃ¤klareâ€? som synliggÃ¶r alla regionens tjÃ¤nster via kanoniska grÃ¤nssnitt och ansvarar fÃ¶r samverkan med nationella tjÃ¤nster.
 
 
-## Stödja Vervas riktlinjer för web-applikationer 
+# Krav 
 
-  * “Graceful degradation”
-    * Applikationer ska fungera i “alla” webläsare
-    * Användarvänligheten kommer däremot minska vartefter funktionalitet i webläsaren minskar
+## Ã…teranvÃ¤ndning pÃ¥ anvÃ¤ndningsfallsnivÃ¥ 
+
+En web-applikation skall kunna plockas samman av Ã¥teranvÃ¤ndbara _komponenter_ dÃ¤r en komponent innehÃ¥ller allt som behÃ¶vs fÃ¶r en dialog (bestÃ¥ende av ett antal sidor). FÃ¶r att mÃ¶jliggÃ¶ra detta ska inga dialog-specifika resurser behÃ¶va finnas web-appens WEB-INF-katalog. 
+
+
+## StÃ¶dja Vervas riktlinjer fÃ¶r web-applikationer 
+
+  * â€œGraceful degradationâ€?
+    * Applikationer ska fungera i â€œallaâ€? weblÃ¤sare
+    * AnvÃ¤ndarvÃ¤nligheten kommer dÃ¤remot minska vartefter funktionalitet i weblÃ¤saren minskar
   * Exempel
-    * Applikationer måste fungera även om !JavaScript är avslaget eller saknas
-    * Applikationer måste fungera även i en gammal webläsare
+    * Applikationer mÃ¥ste fungera Ã¤ven om !JavaScript Ã¤r avslaget eller saknas
+    * Applikationer mÃ¥ste fungera Ã¤ven i en gammal weblÃ¤sare
 
 
 ## Web-designer-friendly 
 
-Mallar för dynamiska HTML-sidor ska kunna skapas och underhållas av web-designers. En webbdesigner ska kunna arbeta i "sitt" verktyg, ex Dreamweaver. Samma källkodsfil ska sedan gå att editera av en javautvecklare, i en XML-editor.  
+Mallar fÃ¶r dynamiska HTML-sidor ska kunna skapas och underhÃ¥llas av web-designers. En webbdesigner ska kunna arbeta i "sitt" verktyg, ex Dreamweaver. Samma kÃ¤llkodsfil ska sedan gÃ¥ att editera av en javautvecklare, i en XML-editor.  
 
-## Stödja en “agile” utvecklingsmiljö 
+## StÃ¶dja en â€œagileâ€? utvecklingsmiljÃ¶ 
 
-  * Ingen in-låsning vid en viss utvecklingsmiljö
+  * Ingen in-lÃ¥sning vid en viss utvecklingsmiljÃ¶
     * Portabla byggen
-    * “Build file is master” - IDE-konfiguration och projekt genereras från bygg-filerna
-  * Rimliga krav på hårdvara
-    * Det skall gå att utveckla och testa på en normal laptop.
-  * Verktygen skall finnas tillgängliga utan dyra licenskostnader etc
-    * Förenklar då man använder sig av konsulter
+    * â€œBuild file is masterâ€? - IDE-konfiguration och projekt genereras frÃ¥n bygg-filerna
+  * Rimliga krav pÃ¥ hÃ¥rdvara
+    * Det skall gÃ¥ att utveckla och testa pÃ¥ en normal laptop.
+  * Verktygen skall finnas tillgÃ¤ngliga utan dyra licenskostnader etc
+    * FÃ¶renklar dÃ¥ man anvÃ¤nder sig av konsulter
   * Snabb code-test-debug-cykel
-    * Utvecklartester ska inte kräva deploy i en tung miljö, t ex !WebSphere AS eller !WebSphere Portal 
+    * Utvecklartester ska inte krÃ¤va deploy i en tung miljÃ¶, t ex !WebSphere AS eller !WebSphere Portal 
 
-## Möjliggöra kontroll över bygg -> deploy 
+## MÃ¶jliggÃ¶ra kontroll Ã¶ver bygg -> deploy 
 
   * Enkel hemtagning
     * Inget beronde till utvecklingsverktyg som inte finns i huset
-    * Allid veta att vi “har fått allt”
-  * Ändringar ska kunna göras med texteditor och incheckning
-    * Byggskript på server som körs automatiskt
+    * Allid veta att vi â€œhar fÃ¥tt alltâ€?
+  * Ã„ndringar ska kunna gÃ¶ras med texteditor och incheckning
+    * Byggskript pÃ¥ server som kÃ¶rs automatiskt
     * Ej beroende av enskild utvecklare eller PC
-  * Säker release-process
-    * Veta vilken version vi kör
-    * Veta vad som ingår
-    * Automatiskt kunna återskapa samma release
-  * Automatiserad driftsättning
+  * SÃ¤ker release-process
+    * Veta vilken version vi kÃ¶r
+    * Veta vad som ingÃ¥r
+    * Automatiskt kunna Ã¥terskapa samma release
+  * Automatiserad driftsÃ¤ttning

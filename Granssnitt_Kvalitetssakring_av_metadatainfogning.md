@@ -1,82 +1,83 @@
+#labels Project-RA,GrÃ¤nssnitt
 
-# Kvalitetssäkring av metadatainfogning
+# KvalitetssÃ¤kring av metadatainfogning
 
 ##Sammanfattning
-_Detta dokument innehåller riktlinjer för kvalitetssäkring av metadata i HTML/XHTML-dokument och nyhetsflöden. Dokumentet beskriver dels hur den uppmärkningskod som används för att infoga metadata valideras, dels hur kontrollen av att rätt metadataelement används går till._
+_Detta dokument innehÃ¥ller riktlinjer fÃ¶r kvalitetssÃ¤kring av metadata i HTML/XHTML-dokument och nyhetsflÃ¶den. Dokumentet beskriver dels hur den uppmÃ¤rkningskod som anvÃ¤nds fÃ¶r att infoga metadata valideras, dels hur kontrollen av att rÃ¤tt metadataelement anvÃ¤nds gÃ¥r till._
 
-_Dokumentets målgrupp består i första hand av beställare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratörer som vill kontrollera att det de levererar håller önskad kvalitet. Relativt goda kunskaper om gränssnittsprogrammering förutsätts._
+_Dokumentets mÃ¥lgrupp bestÃ¥r i fÃ¶rsta hand av bestÃ¤llare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratÃ¶rer som vill kontrollera att det de levererar hÃ¥ller Ã¶nskad kvalitet. Relativt goda kunskaper om grÃ¤nssnittsprogrammering fÃ¶rutsÃ¤tts._
 
 ##Inledning
-Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod som används för webblösningar är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed.
+Ett mycket viktigt led i kvalitetssÃ¤kringen av all grÃ¤nssnittsrelaterad kod som anvÃ¤nds fÃ¶r webblÃ¶sningar Ã¤r att sÃ¤kerstÃ¤lla att den Ã¤r korrekt skriven, det vill sÃ¤ga fÃ¶ljer de specifikationer som finns och Ã¤r skriven enligt god programmeringssed.
 
-Det finns olika sätt att infoga metadata i HTML/XHTML-dokument (hädanefter avses båda formaten när HTML nämns om inget annat anges). Den metod som rekommenderas i första hand är att använda meta-element i HTML-dokumentens head-element för att infoga metadata enligt [Dublin Core](http://dublincore.org/).
+Det finns olika sÃ¤tt att infoga metadata i HTML/XHTML-dokument (hÃ¤danefter avses bÃ¥da formaten nÃ¤r HTML nÃ¤mns om inget annat anges). Den metod som rekommenderas i fÃ¶rsta hand Ã¤r att anvÃ¤nda meta-element i HTML-dokumentens head-element fÃ¶r att infoga metadata enligt [Dublin Core](http://dublincore.org/).
 
-Att infoga RDF i HTML är komplicerat och det finns ingen perfekt metod för det. Om RDF är nödvändigt för att beskriva en resurs är den säkraste metoden att länka till en separat RDF-fil med hjälp av ett link-element.
+Att infoga RDF i HTML Ã¤r komplicerat och det finns ingen perfekt metod fÃ¶r det. Om RDF Ã¤r nÃ¶dvÃ¤ndigt fÃ¶r att beskriva en resurs Ã¤r den sÃ¤kraste metoden att lÃ¤nka till en separat RDF-fil med hjÃ¤lp av ett link-element.
 
-##Onlinetjänster för syntaxvalidering
-För att verifiera att den metadata som används följer syntaxregler för det aktuella uppmärkningsspråket (HTML eller XML) finns två gratistjänster på W3C:s webbplats.
+##OnlinetjÃ¤nster fÃ¶r syntaxvalidering
+FÃ¶r att verifiera att den metadata som anvÃ¤nds fÃ¶ljer syntaxregler fÃ¶r det aktuella uppmÃ¤rkningssprÃ¥ket (HTML eller XML) finns tvÃ¥ gratistjÃ¤nster pÃ¥ W3C:s webbplats.
 
-###W3C:s tjänst för validering av uppmärkningskod
-[W3C:s HTML-validerare](http://validator.w3.org/) kontrollerar att korrekt syntax används för de meta-element som innehåller metadata. Utförligare beskrivning av verktyget finns i dokumentet [http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML Riktlinjer för HTML].
+###W3C:s tjÃ¤nst fÃ¶r validering av uppmÃ¤rkningskod
+[W3C:s HTML-validerare](http://validator.w3.org/) kontrollerar att korrekt syntax anvÃ¤nds fÃ¶r de meta-element som innehÃ¥ller metadata. UtfÃ¶rligare beskrivning av verktyget finns i dokumentet [http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML Riktlinjer fÃ¶r HTML].
 
-###W3C:s tjänst för validering av nyhetsflöden
-[W3C:s nyhetsflödesvaliderare](http://validator.w3.org/feed/) kontrollerar att korrekt syntax används för att beskriva metadata i nyhetsflöden. Utförligare beskrivning av verktyget finns i dokumentet [http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflöden].
+###W3C:s tjÃ¤nst fÃ¶r validering av nyhetsflÃ¶den
+[W3C:s nyhetsflÃ¶desvaliderare](http://validator.w3.org/feed/) kontrollerar att korrekt syntax anvÃ¤nds fÃ¶r att beskriva metadata i nyhetsflÃ¶den. UtfÃ¶rligare beskrivning av verktyget finns i dokumentet [http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflÃ¶den].
 
-##Validering av använda metadataelement
-Alla webblösningar inom Öppna program ska använda sig av Dublin Cores metadataelement för att beskriva informationsresurser.
+##Validering av anvÃ¤nda metadataelement
+Alla webblÃ¶sningar inom Ã–ppna program ska anvÃ¤nda sig av Dublin Cores metadataelement fÃ¶r att beskriva informationsresurser.
 
-Följande element är obligatoriska:
+FÃ¶ljande element Ã¤r obligatoriska:
 
 <table>
 <thead>
 <tr align#"left" valign#"top"><th>Element</th><th>Delelement</th><th>Ansvarig</th></tr>
 </thead>
 <tbody>
-<tr align#"left" valign#"top"><td>title (titel)</td><td></td><td>Redaktör</td></tr>
-<tr align#"left" valign#"top"><td>creator (upphovsman)</td><td></td><td>System + redaktör</td></tr>
-<tr align#"left" valign#"top"><td>subject (ämne)</td><td></td><td>Redaktör</td></tr>
-<tr align#"left" valign#"top"><td>description (beskrivning)</td><td></td><td>Redaktör</td></tr>
+<tr align#"left" valign#"top"><td>title (titel)</td><td></td><td>RedaktÃ¶r</td></tr>
+<tr align#"left" valign#"top"><td>creator (upphovsman)</td><td></td><td>System + redaktÃ¶r</td></tr>
+<tr align#"left" valign#"top"><td>subject (Ã¤mne)</td><td></td><td>RedaktÃ¶r</td></tr>
+<tr align#"left" valign#"top"><td>description (beskrivning)</td><td></td><td>RedaktÃ¶r</td></tr>
 <tr align#"left" valign#"top"><td>publisher (utgivare)</td><td></td><td>System</td></tr>
-<tr align#"left" valign#"top"><td>contributor (medarbetare)</td><td></td><td>Redaktör</td></tr>
+<tr align#"left" valign#"top"><td>contributor (medarbetare)</td><td></td><td>RedaktÃ¶r</td></tr>
 <tr align#"left" valign#"top"><td>date (datum)</td><td>created (skapad)</td><td>System</td></tr>
 <tr align#"left" valign#"top"><td></td><td>issued (utgiven)</td><td>System</td></tr>
 <tr align#"left" valign#"top"><td></td><td>modified (modifierad)</td><td>System</td></tr>
 <tr align#"left" valign#"top"><td>type (resurstyp)</td><td></td><td>System</td></tr>
 <tr align#"left" valign#"top"><td>format (format)</td><td></td><td>System</td></tr>
 <tr align#"left" valign#"top"><td>identifier (identifikator)</td><td></td><td>System</td></tr>
-<tr align#"left" valign#"top"><td>language (språk)</td><td></td><td>System + redaktör</td></tr>
-<tr align#"left" valign#"top"><td>rights (rättigheter)</td><td></td><td>System + redaktör</td></tr>
+<tr align#"left" valign#"top"><td>language (sprÃ¥k)</td><td></td><td>System + redaktÃ¶r</td></tr>
+<tr align#"left" valign#"top"><td>rights (rÃ¤ttigheter)</td><td></td><td>System + redaktÃ¶r</td></tr>
 </tbody>
 </table>
 
-Utöver dessa kan även andra element och delelement från Dublin Core användas vid behov.
-För en mer utförlig beskrivning av vad respektive element och delelement kan innehålla, se [Dublin Core Metadata Element Set, Version 1.1](http://dublincore.org/documents/dces/).
+UtÃ¶ver dessa kan Ã¤ven andra element och delelement frÃ¥n Dublin Core anvÃ¤ndas vid behov.
+FÃ¶r en mer utfÃ¶rlig beskrivning av vad respektive element och delelement kan innehÃ¥lla, se [Dublin Core Metadata Element Set, Version 1.1](http://dublincore.org/documents/dces/).
 
 ###Online-verktyg
-Kontroll av att metadataelement används på rätt sätt måste göras manuellt. Dock finns på UKOLNs webbplats ett antal verktyg som kan underlätta vid skapande såväl som vid kontroll av metadata:
+Kontroll av att metadataelement anvÃ¤nds pÃ¥ rÃ¤tt sÃ¤tt mÃ¥ste gÃ¶ras manuellt. Dock finns pÃ¥ UKOLNs webbplats ett antal verktyg som kan underlÃ¤tta vid skapande sÃ¥vÃ¤l som vid kontroll av metadata:
 
-  * [DC-dot, Dublin Core metadata editor](http://www.ukoln.ac.uk/metadata/dcdot/) är ett verktyg som kan användas både för att skapa den XHTML som behövs för att infoga metadata och för att validera att de element som uppges vara Dublin Core verkligen ingår i DCMES
-  * [dcmeta](http://www.ukoln.ac.uk/metadata/dcmeta/) är ett mer avancerat verktyg som använder XSLT för att extrahera och validera metadata
-  * [Dublin Core Assistant](http://www.ukoln.ac.uk/metadata/dcassist/) är ett JavaScriptbaserat verktyg som tillhandahåller stöd vid inmatning av metadata enligt Dublin Core
+  * [DC-dot, Dublin Core metadata editor](http://www.ukoln.ac.uk/metadata/dcdot/) Ã¤r ett verktyg som kan anvÃ¤ndas bÃ¥de fÃ¶r att skapa den XHTML som behÃ¶vs fÃ¶r att infoga metadata och fÃ¶r att validera att de element som uppges vara Dublin Core verkligen ingÃ¥r i DCMES
+  * [dcmeta](http://www.ukoln.ac.uk/metadata/dcmeta/) Ã¤r ett mer avancerat verktyg som anvÃ¤nder XSLT fÃ¶r att extrahera och validera metadata
+  * [Dublin Core Assistant](http://www.ukoln.ac.uk/metadata/dcassist/) Ã¤r ett JavaScriptbaserat verktyg som tillhandahÃ¥ller stÃ¶d vid inmatning av metadata enligt Dublin Core
 
-###Tillägg till webbläsare
-[Mozilla Firefox Dublin Core Viewer Extension](http://www.splintered.co.uk/experiments/73/) är ett tilläggsprogram till Firefox som visar en ikon i statusraden när sidan man besöker innehåller metadata i Dublin Core-format. När man klickar på ikonen visas ett fönster med all metadata.
+###TillÃ¤gg till webblÃ¤sare
+[Mozilla Firefox Dublin Core Viewer Extension](http://www.splintered.co.uk/experiments/73/) Ã¤r ett tillÃ¤ggsprogram till Firefox som visar en ikon i statusraden nÃ¤r sidan man besÃ¶ker innehÃ¥ller metadata i Dublin Core-format. NÃ¤r man klickar pÃ¥ ikonen visas ett fÃ¶nster med all metadata.
 
 ##Tolkning av resultaten
-Om någon av W3C:s validerare rapporterar syntaxfel behöver en manuell kontroll göras för att fastställa om syntaxfelet eller felen är relaterade till infogandet av metadata.
+Om nÃ¥gon av W3C:s validerare rapporterar syntaxfel behÃ¶ver en manuell kontroll gÃ¶ras fÃ¶r att faststÃ¤lla om syntaxfelet eller felen Ã¤r relaterade till infogandet av metadata.
 
-Manuell kontroll krävs för att avgöra om något obligatoriskt element saknas.
+Manuell kontroll krÃ¤vs fÃ¶r att avgÃ¶ra om nÃ¥got obligatoriskt element saknas.
 
-##Åtgärdande av fel
+##Ã…tgÃ¤rdande av fel
 
 ###Felaktig syntax
-Syntaxfel skall åtgärdas enligt instruktioner i det dokument som berör aktuell uppmärkningskod, antingen [Riktlinjer för HTML](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML) eller [http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflöden].
+Syntaxfel skall Ã¥tgÃ¤rdas enligt instruktioner i det dokument som berÃ¶r aktuell uppmÃ¤rkningskod, antingen [Riktlinjer fÃ¶r HTML](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML) eller [http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflÃ¶den].
 
-###Frånvaro av obligatoriska element
-Alla obligatoriska metadataelement ska finnas i samtliga dokument. Om obligatoriska metadataelement saknas faller ansvaret för att åtgärda felet antingen på ansvarig redaktör, på systemförvaltaren, eller på båda. Se tabellen över obligatoriska metadataelement i detta dokument.
+###FrÃ¥nvaro av obligatoriska element
+Alla obligatoriska metadataelement ska finnas i samtliga dokument. Om obligatoriska metadataelement saknas faller ansvaret fÃ¶r att Ã¥tgÃ¤rda felet antingen pÃ¥ ansvarig redaktÃ¶r, pÃ¥ systemfÃ¶rvaltaren, eller pÃ¥ bÃ¥da. Se tabellen Ã¶ver obligatoriska metadataelement i detta dokument.
 
-###Felaktiga element eller värden
-Om felaktiga namn används för metadataelement är systemförvaltaren ansvarig för att åtgärda felet. Om felaktiga värden används faller ansvaret för att åtgärda felet antingen på ansvarig redaktör, på systemförvaltaren, eller på båda. Se tabellen över obligatoriska metadataelement i detta dokument.
+###Felaktiga element eller vÃ¤rden
+Om felaktiga namn anvÃ¤nds fÃ¶r metadataelement Ã¤r systemfÃ¶rvaltaren ansvarig fÃ¶r att Ã¥tgÃ¤rda felet. Om felaktiga vÃ¤rden anvÃ¤nds faller ansvaret fÃ¶r att Ã¥tgÃ¤rda felet antingen pÃ¥ ansvarig redaktÃ¶r, pÃ¥ systemfÃ¶rvaltaren, eller pÃ¥ bÃ¥da. Se tabellen Ã¶ver obligatoriska metadataelement i detta dokument.
 
 ##Referenser
   1. Dublin Core: http://dublincore.org/

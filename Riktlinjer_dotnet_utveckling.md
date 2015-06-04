@@ -1,47 +1,49 @@
+#labels Featured,DotNet
 
-# Anvisningar utveckling och förvaltning baserad på .Net (Under omarbetning) 
+# Anvisningar utveckling och fÃ¶rvaltning baserad pÃ¥ .Net (Under omarbetning) 
 
-Denna sida beskriver tekniker, ramverk och metodik som skall tillämpas vid utevckling och förvaltning baserad på .Net inom VGR (Västra Götalandsregionen).
+Denna sida beskriver tekniker, ramverk och metodik som skall tillÃ¤mpas vid utevckling och fÃ¶rvaltning baserad pÃ¥ .Net inom VGR (VÃ¤stra GÃ¶talandsregionen).
 
-# Innehåll 
- * Anvisningar utveckling och förvaltning baserad på .Net (Under omarbetning)
- * Innehåll
+# InnehÃ¥ll 
+ * labels Featured,DotNet
+ * Anvisningar utveckling och fÃ¶rvaltning baserad pÃ¥ .Net (Under omarbetning)
+ * InnehÃ¥ll
  * Bakgrund
- * Arbetssätt
+ * ArbetssÃ¤tt
  * Arkitektur
- * Utvecklingsmiljö
+ * UtvecklingsmiljÃ¶
  * Frameworks
  * Governance
 
 
 # Bakgrund 
-  * Likartat arbetssätt
+  * Likartat arbetssÃ¤tt
   * Minskat personberoende
   * Likartad teknik och metodik [riktlinjer vid teknikval](http://code.google.com/p/oppna-program/wiki/Governance#Guidelines)
   * Kunskapsspridning
-  * Kvalité byggs in från grunden
-  * God förvaltningsbarhet
+  * KvalitÃ© byggs in frÃ¥n grunden
+  * God fÃ¶rvaltningsbarhet
 
-# Arbetssätt 
+# ArbetssÃ¤tt 
   * Scrum
   * [TDD](http://en.wikipedia.org/wiki/Test-driven_development) (Test Driven Development)
-  * [XP](http://en.wikipedia.org/wiki/Extreme_programming) (eXtrem Programming) - arbetar fler än en person på varje uppgift via parprogrammering
+  * [XP](http://en.wikipedia.org/wiki/Extreme_programming) (eXtrem Programming) - arbetar fler Ã¤n en person pÃ¥ varje uppgift via parprogrammering
   * DI (Dependency Injection) - [Unity](http://unity.codeplex.com/)
-  * Kodstandard - (konfiguration för varningar och konventioner i Visual Studio, kontaktperson `andreas.ostberg@vgregion.se` VGR IT)
+  * Kodstandard - (konfiguration fÃ¶r varningar och konventioner i Visual Studio, kontaktperson `andreas.ostberg@vgregion.se` VGR IT)
   * [DoD](http://code.google.com/p/oppna-program/wiki/Doneness_Criterias) (Definition of Done)
-  * CI (Continuous Integration, MSBuild konfigurerad på byggserver)
+  * CI (Continuous Integration, MSBuild konfigurerad pÃ¥ byggserver)
 
 # Arkitektur 
-  * VGRs Arkitekturledning granskar, stöttar och godkänner (även vid arkitekturbeslut inom förvaltning, kontaktperson staffan.dahlin@vgregion.se)
+  * VGRs Arkitekturledning granskar, stÃ¶ttar och godkÃ¤nner (Ã¤ven vid arkitekturbeslut inom fÃ¶rvaltning, kontaktperson staffan.dahlin@vgregion.se)
   * Integrationer hanteras av ICC (Integration Competence Center, kontaktperson `lars-ake.hallberg@vgregion.se`) 
-  * [GUI-guidelines](http://code.google.com/p/oppna-program/wiki/regler_och_riktlinjer#Gränssnittsutveckling)
-  * Följa definerade [Regler Riktlinjer och Rekommendationer](http://code.google.com/p/oppna-program/wiki/regler_och_riktlinjer) 
+  * [GUI-guidelines](http://code.google.com/p/oppna-program/wiki/regler_och_riktlinjer#GrÃ¤nssnittsutveckling)
+  * FÃ¶lja definerade [Regler Riktlinjer och Rekommendationer](http://code.google.com/p/oppna-program/wiki/regler_och_riktlinjer) 
 
-# Utvecklingsmiljö 
+# UtvecklingsmiljÃ¶ 
   * Microsoft Visual Studio 2012/2013, C# 5.0
   * Microsoft Team Foundation Server 2013
-  * Microsoft SQL Express (för integrationstest på utvecklingsklient och byggserver) 
-  * [ReSharper](http://www.jetbrains.com/resharper/) (kodstandard, kodkvalitet, refaktoreringsstöd, etc)
+  * Microsoft SQL Express (fÃ¶r integrationstest pÃ¥ utvecklingsklient och byggserver) 
+  * [ReSharper](http://www.jetbrains.com/resharper/) (kodstandard, kodkvalitet, refaktoreringsstÃ¶d, etc)
 
 # Frameworks 
   * ASP.NET MVC 5
@@ -51,10 +53,10 @@ Denna sida beskriver tekniker, ramverk och metodik som skall tillämpas vid utevc
   * [Rhino Mocks](http://hibernatingrhinos.com/open-source/rhino-mocks) (mockningsramverk)
   * Visual Studio Unit Testing Framework (enhetstester)
   * [jQuery](http://jquery.com/) (javascript)
-  * [Qunit](http://qunitjs.com/) (Testramverk för javascript)
+  * [Qunit](http://qunitjs.com/) (Testramverk fÃ¶r javascript)
   
 # Governance 
   * Review VGRs Arkitekturledning
-  * Godkännande VGRs Arkitekturledning
-  * [SAD](http://oppna-program.googlecode.com/svn/wiki/dokument/Mall_SAD_VGR_1.0.docx) (System Architecture Description)
+  * GodkÃ¤nnande VGRs Arkitekturledning
+  * [SAD](/dokument/Mall_SAD_VGR_1.0.docx) (System Architecture Description)
   * [Governance](http://code.google.com/p/oppna-program/issues/list) av Referensarkitekturen

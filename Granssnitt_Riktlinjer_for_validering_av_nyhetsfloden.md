@@ -1,33 +1,34 @@
+#labels Project-RA,GrÃ¤nssnitt
 
-#Validering av nyhetsflöden
+#Validering av nyhetsflÃ¶den
 
 ##Sammanfattning
-_Detta dokument innehåller riktlinjer för validering av uppmärkningskod (XML) för nyhetsflöden som publiceras._
+_Detta dokument innehÃ¥ller riktlinjer fÃ¶r validering av uppmÃ¤rkningskod (XML) fÃ¶r nyhetsflÃ¶den som publiceras._
 
-_Dokumentets målgrupp består i första hand av beställare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratörer som vill kontrollera att det de levererar håller önskad kvalitet. Relativt goda kunskaper om gränssnittsprogrammering förutsätts._
+_Dokumentets mÃ¥lgrupp bestÃ¥r i fÃ¶rsta hand av bestÃ¤llare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratÃ¶rer som vill kontrollera att det de levererar hÃ¥ller Ã¶nskad kvalitet. Relativt goda kunskaper om grÃ¤nssnittsprogrammering fÃ¶rutsÃ¤tts._
 
 ##Inledning
-Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod som används för webblösningar är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed. För nyhetsflöden rekommenderas formatet [RSS 2.0](http://blogs.law.harvard.edu/tech/rss), men även [http://web.resource.org/rss/1.0/spec RSS 1.0] kan användas.
+Ett mycket viktigt led i kvalitetssÃ¤kringen av all grÃ¤nssnittsrelaterad kod som anvÃ¤nds fÃ¶r webblÃ¶sningar Ã¤r att sÃ¤kerstÃ¤lla att den Ã¤r korrekt skriven, det vill sÃ¤ga fÃ¶ljer de specifikationer som finns och Ã¤r skriven enligt god programmeringssed. FÃ¶r nyhetsflÃ¶den rekommenderas formatet [RSS 2.0](http://blogs.law.harvard.edu/tech/rss), men Ã¤ven [http://web.resource.org/rss/1.0/spec RSS 1.0] kan anvÃ¤ndas.
 
-För att göra det lättare för användare att prenumerera på nyhetsflöden bör länkar till sådana finnas i varje HTML-dokuments head-element och följa syntaxen för [RSS Autodiscovery](http://www.rssboard.org/rss-autodiscovery).
+FÃ¶r att gÃ¶ra det lÃ¤ttare fÃ¶r anvÃ¤ndare att prenumerera pÃ¥ nyhetsflÃ¶den bÃ¶r lÃ¤nkar till sÃ¥dana finnas i varje HTML-dokuments head-element och fÃ¶lja syntaxen fÃ¶r [RSS Autodiscovery](http://www.rssboard.org/rss-autodiscovery).
 
-##W3C:s tjänst för validering av nyhetsflöden
-Nyhetsflöden valideras med hjälp av W3C:s tjänst för validering av RSS och Atom (hädanefter kallad flödesvalideraren), en gratistjänst som finns på http://validator.w3.org/feed/.
+##W3C:s tjÃ¤nst fÃ¶r validering av nyhetsflÃ¶den
+NyhetsflÃ¶den valideras med hjÃ¤lp av W3C:s tjÃ¤nst fÃ¶r validering av RSS och Atom (hÃ¤danefter kallad flÃ¶desvalideraren), en gratistjÃ¤nst som finns pÃ¥ http://validator.w3.org/feed/.
 
-I flödesvaliderarens webbaserade gränssnitt kan man ange vilken kod som ska valideras genom att:
+I flÃ¶desvaliderarens webbaserade grÃ¤nssnitt kan man ange vilken kod som ska valideras genom att:
 
   * ange en URL
-  * klistra in kod i ett textfält
+  * klistra in kod i ett textfÃ¤lt
 
-Flödesvalideraren hanterar formaten RSS 0.90, 0.91, 0.92, 0.93, 0.94, 1.0 och 2.0 samt Atom.
+FlÃ¶desvalideraren hanterar formaten RSS 0.90, 0.91, 0.92, 0.93, 0.94, 1.0 och 2.0 samt Atom.
 
 ##Tolkning av resultaten
-För godkänt resultat krävs att inga valideringsfel rapporteras.
+FÃ¶r godkÃ¤nt resultat krÃ¤vs att inga valideringsfel rapporteras.
 
-Om fel rapporteras, se avsnittet ”Åtgärdande av fel”. Även varningar bör åtgärdas.
+Om fel rapporteras, se avsnittet â€?Ã…tgÃ¤rdande av felâ€?. Ã„ven varningar bÃ¶r Ã¥tgÃ¤rdas.
 
-##Åtgärdande av fel
-Om flödesvalideraren hittar problem i koden som valideras listas de på resultatsidan som fel och/eller varningar. För varje fel visas vilken rad det finns på samt möjliga orsaker till felet. Eftersom vissa typer av fel leder till följdfel är det mest effektiva tillvägagångssättet vid åtgärdande av valideringsfel att börja med det första rapporterade felet och därefter validera igen. Proceduren upprepas tills inga fel återstår.
+##Ã…tgÃ¤rdande av fel
+Om flÃ¶desvalideraren hittar problem i koden som valideras listas de pÃ¥ resultatsidan som fel och/eller varningar. FÃ¶r varje fel visas vilken rad det finns pÃ¥ samt mÃ¶jliga orsaker till felet. Eftersom vissa typer av fel leder till fÃ¶ljdfel Ã¤r det mest effektiva tillvÃ¤gagÃ¥ngssÃ¤ttet vid Ã¥tgÃ¤rdande av valideringsfel att bÃ¶rja med det fÃ¶rsta rapporterade felet och dÃ¤refter validera igen. Proceduren upprepas tills inga fel Ã¥terstÃ¥r.
 
 ##Referenser
   1. RSS 2.0: http://blogs.law.harvard.edu/tech/rss

@@ -1,45 +1,46 @@
+#labels Phase-Design
 
 # Introduktion 
-I och med trenden att bygga mobila appar (så kallade "native appar") med hjälp av webbteknik påbörjar vi denna rekommendation.
-Detta är att betrakta som ett utkast än så länge.
+I och med trenden att bygga mobila appar (sÃ¥ kallade "native appar") med hjÃ¤lp av webbteknik pÃ¥bÃ¶rjar vi denna rekommendation.
+Detta Ã¤r att betrakta som ett utkast Ã¤n sÃ¥ lÃ¤nge.
 
-# Rekommendation för apputveckling 
-## Utveckla appen med hjälp av Apache Cordova - inte en "native app" per plattform 
-Detta innebär att man gör en mobil webbapplikation som med relativt enkla medel kan konverteras till vanliga mobilappar för Iphone, Ipad, Android, Windows Phone mfl.
+# Rekommendation fÃ¶r apputveckling 
+## Utveckla appen med hjÃ¤lp av Apache Cordova - inte en "native app" per plattform 
+Detta innebÃ¤r att man gÃ¶r en mobil webbapplikation som med relativt enkla medel kan konverteras till vanliga mobilappar fÃ¶r Iphone, Ipad, Android, Windows Phone mfl.
 
-På detta sätt kan man även ha en välfungerande mobil webbplats som komplement för de som inte vill eller orkar ladda hem appen.
-Så länge man inte gör något avancerat ser inte användaren någon direkt skillnad, dock är det strategiskt och praktiskt att ha en gemensam grund för de 2-3 största mobilplattformarna.
+PÃ¥ detta sÃ¤tt kan man Ã¤ven ha en vÃ¤lfungerande mobil webbplats som komplement fÃ¶r de som inte vill eller orkar ladda hem appen.
+SÃ¥ lÃ¤nge man inte gÃ¶r nÃ¥got avancerat ser inte anvÃ¤ndaren nÃ¥gon direkt skillnad, dock Ã¤r det strategiskt och praktiskt att ha en gemensam grund fÃ¶r de 2-3 stÃ¶rsta mobilplattformarna.
 
 Cordova: [apache.org/cordova/](http://incubator.apache.org/cordova/)
 
-## Använd jQuery Mobile för funktionalitet, formgivning och designtema 
-[VGR:s designrekommendationer ordar för jQuery för utökad funktionalitet](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript) på webben. [http://jquerymobile.com/ jQuery Mobile] är baserat på jQuery och bidrar med ett mobil- och touchvänligt gränssnitt och funktion.
+## AnvÃ¤nd jQuery Mobile fÃ¶r funktionalitet, formgivning och designtema 
+[VGR:s designrekommendationer ordar fÃ¶r jQuery fÃ¶r utÃ¶kad funktionalitet](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript) pÃ¥ webben. [http://jquerymobile.com/ jQuery Mobile] Ã¤r baserat pÃ¥ jQuery och bidrar med ett mobil- och touchvÃ¤nligt grÃ¤nssnitt och funktion.
 
-## Lägg inte in information direkt i appen, hämta och synkronisera från extern tjänst 
-Om det med regelbundenhet tillkommer information/artiklar ska denna hämtas dynamiskt. För att man inte ska vara tvungen att ladda ner en ny version av appen är det att föredra att telefonen kollar om den har aktuell information när appen startas. Om ny information finns laddas den hem.
+## LÃ¤gg inte in information direkt i appen, hÃ¤mta och synkronisera frÃ¥n extern tjÃ¤nst 
+Om det med regelbundenhet tillkommer information/artiklar ska denna hÃ¤mtas dynamiskt. FÃ¶r att man inte ska vara tvungen att ladda ner en ny version av appen Ã¤r det att fÃ¶redra att telefonen kollar om den har aktuell information nÃ¤r appen startas. Om ny information finns laddas den hem.
 
-Denna tjänst bör inte ha en direktkoppling till något verksamhetssystem så att störningar hos oss kan ske.
-Någon form av mellanlagring är att rekommendera.
+Denna tjÃ¤nst bÃ¶r inte ha en direktkoppling till nÃ¥got verksamhetssystem sÃ¥ att stÃ¶rningar hos oss kan ske.
+NÃ¥gon form av mellanlagring Ã¤r att rekommendera.
 
-Här är det viktigt att jobba med komprimering av textbaserad information och att bilder är optimerade för den aktuella skärmstorleken, annars kan det bli onödig kostnad och väntan för användaren.
+HÃ¤r Ã¤r det viktigt att jobba med komprimering av textbaserad information och att bilder Ã¤r optimerade fÃ¶r den aktuella skÃ¤rmstorleken, annars kan det bli onÃ¶dig kostnad och vÃ¤ntan fÃ¶r anvÃ¤ndaren.
 
-[Riktlinjen för prestandaoptimering har en del tips](http://code.google.com/p/oppna-program/wiki/Riktlinjer_for_webboptimering).
+[Riktlinjen fÃ¶r prestandaoptimering har en del tips](http://code.google.com/p/oppna-program/wiki/Riktlinjer_for_webboptimering).
 
-[Se exempel på sådan tjänst](http://code.google.com/p/oppna-program-account-activation/wiki/OverviewService)
+[Se exempel pÃ¥ sÃ¥dan tjÃ¤nst](http://code.google.com/p/oppna-program-account-activation/wiki/OverviewService)
 
-## Publicera apparna via de VGR-gemensamma profilerna vi har på IT-strategiska hos Apples App Store, Android Market etc. 
-VGR har redan konto på Apples App Store och kommer skaffa på de andra. Om er app ska vara publikt tillgänglig bör ni lansera den under det gemensamma kontot så att någon mer än verksamheten självt som är medveten om att den finns.
+## Publicera apparna via de VGR-gemensamma profilerna vi har pÃ¥ IT-strategiska hos Apples App Store, Android Market etc. 
+VGR har redan konto pÃ¥ Apples App Store och kommer skaffa pÃ¥ de andra. Om er app ska vara publikt tillgÃ¤nglig bÃ¶r ni lansera den under det gemensamma kontot sÃ¥ att nÃ¥gon mer Ã¤n verksamheten sjÃ¤lvt som Ã¤r medveten om att den finns.
 
-Detta tar även bort eventuell administration och extra kostnader för egna konton. IT-strategiska enheten har en så kallad provisioning-fil till utvecklarna när det är dags för leverans.
+Detta tar Ã¤ven bort eventuell administration och extra kostnader fÃ¶r egna konton. IT-strategiska enheten har en sÃ¥ kallad provisioning-fil till utvecklarna nÃ¤r det Ã¤r dags fÃ¶r leverans.
 
-## Allt som utvecklats ska publiceras öppet på nätet 
-Då vi är skattefinansierade är det enda rätta att dela med oss av det vi använder skattepengarna till. Därför bör all källkod och annan dokumentation publiceras under så fri licens som möjligt på [Öppna Program](http://code.google.com/p/oppna-program/).
+## Allt som utvecklats ska publiceras Ã¶ppet pÃ¥ nÃ¤tet 
+DÃ¥ vi Ã¤r skattefinansierade Ã¤r det enda rÃ¤tta att dela med oss av det vi anvÃ¤nder skattepengarna till. DÃ¤rfÃ¶r bÃ¶r all kÃ¤llkod och annan dokumentation publiceras under sÃ¥ fri licens som mÃ¶jligt pÃ¥ [Ã–ppna Program](http://code.google.com/p/oppna-program/).
 
-För att få eget projekt där kan man kontakta Hans Gyllensten (073-026 52 77) på VGR IT.
+FÃ¶r att fÃ¥ eget projekt dÃ¤r kan man kontakta Hans Gyllensten (073-026 52 77) pÃ¥ VGR IT.
 
-## Övrigt 
-Se till att om möjligt bygga vidare och återanvända den kod vi redan har. Kodexempel kommer under tidiga våren 2012 att finnas exempelvis på nedan projekt:
+## Ã–vrigt 
+Se till att om mÃ¶jligt bygga vidare och Ã¥teranvÃ¤nda den kod vi redan har. Kodexempel kommer under tidiga vÃ¥ren 2012 att finnas exempelvis pÃ¥ nedan projekt:
 http://code.google.com/p/oppna-program-hsatools-html5app/
 
-## Externa källor
-  * [ReadWriteWeb om att hybrid-utveckling är kostnadseffektivare än native-appar](http://www.readwriteweb.com/mobile/2012/01/hybrid-html5-apps-are-more-les.php)
+## Externa kÃ¤llor
+  * [ReadWriteWeb om att hybrid-utveckling Ã¤r kostnadseffektivare Ã¤n native-appar](http://www.readwriteweb.com/mobile/2012/01/hybrid-html5-apps-are-more-les.php)

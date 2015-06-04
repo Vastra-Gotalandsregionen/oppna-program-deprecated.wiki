@@ -1,17 +1,18 @@
+#labels Project-RA
 
 # Introduktion 
-Här beskrivs hur WSDL (Web Services Description Language) ska designas för att uppnå interoperabilitet enligt WS-I Basic Profile samt en strategi för versionering av tjänster.
+HÃ¤r beskrivs hur WSDL (Web Services Description Language) ska designas fÃ¶r att uppnÃ¥ interoperabilitet enligt WS-I Basic Profile samt en strategi fÃ¶r versionering av tjÃ¤nster.
 
-Not: versionering av WSDL är nära förknippat med versionering av XML-scheman, vilket beskrivs [här](Anvisningar_Versionering_XMLSchema).
+Not: versionering av WSDL Ã¤r nÃ¤ra fÃ¶rknippat med versionering av XML-scheman, vilket beskrivs [hÃ¤r](Anvisningar_Versionering_XMLSchema).
 
-Här är en kort översikt över de designregler som ska följas för WSDL. Mer detaljer följer i senare stycken.
+HÃ¤r Ã¤r en kort Ã¶versikt Ã¶ver de designregler som ska fÃ¶ljas fÃ¶r WSDL. Mer detaljer fÃ¶ljer i senare stycken.
 
-  * WS-I Basic Profile ska följas för att säkra interoperabilitet. _Not 1: nuvarande version av Basic Profile: 1.1. Not 2: WSDL-mallen i Eclipse 3.4 följer BP 1.1 - dock kan egna tillägg bryta mot BP 1.1 utan att valideringen upptäcker det._
-  * Alla Web Services skall utvecklas enligt "contract-first"-principen, dvs man skall utgå ifrån en WSDL-fil och ett eller flera XML-scheman och generera kod utifrån dessa istället för tvärtom. 
-  * Meddelandetyper samt element ska deklareras i fristående XML-scheman och importeras till en WSDL i types-sektionen. 
-  * Versionering av en WSDL ska följa principen om "kompatibel evolution" vilket i korthet innebär att existerande klienter inte ska påverkas av mindre ändringar som är både bakåt- och framåtkompatibla. Icke-kompatibla ändringar resulterar i en ny WSDL och en ny service-endpoint.
+  * WS-I Basic Profile ska fÃ¶ljas fÃ¶r att sÃ¤kra interoperabilitet. _Not 1: nuvarande version av Basic Profile: 1.1. Not 2: WSDL-mallen i Eclipse 3.4 fÃ¶ljer BP 1.1 - dock kan egna tillÃ¤gg bryta mot BP 1.1 utan att valideringen upptÃ¤cker det._
+  * Alla Web Services skall utvecklas enligt "contract-first"-principen, dvs man skall utgÃ¥ ifrÃ¥n en WSDL-fil och ett eller flera XML-scheman och generera kod utifrÃ¥n dessa istÃ¤llet fÃ¶r tvÃ¤rtom. 
+  * Meddelandetyper samt element ska deklareras i fristÃ¥ende XML-scheman och importeras till en WSDL i types-sektionen. 
+  * Versionering av en WSDL ska fÃ¶lja principen om "kompatibel evolution" vilket i korthet innebÃ¤r att existerande klienter inte ska pÃ¥verkas av mindre Ã¤ndringar som Ã¤r bÃ¥de bakÃ¥t- och framÃ¥tkompatibla. Icke-kompatibla Ã¤ndringar resulterar i en ny WSDL och en ny service-endpoint.
 
-Se PoC _schema-versioning_ för konkreta exempel på hur versionshanteringen av web services och XML Scheman ser ut i praktiken. Övriga regler syns även i referensapplikationen _addressbook_.
+Se PoC _schema-versioning_ fÃ¶r konkreta exempel pÃ¥ hur versionshanteringen av web services och XML Scheman ser ut i praktiken. Ã–vriga regler syns Ã¤ven i referensapplikationen _addressbook_.
 
 # Referenser 
 ## Normativa 
@@ -31,22 +32,22 @@ Best Practices for WSDL Versioning: http://blogs.iona.com/sos/2007/04/design_for
 WSDL interoperabilitet med "document-literal-wrapped": http://pzf.fremantle.org/2007/05/handlign.html
 
 # Versionering av WSDL 
-En versionsstrategi är väsentlig för att kunna ha en effektiv evolution av Webservices. Mindre ändringar måste inte nödvändigtvis innebära att alla befintliga klienter till en webservice måste uppgraderas. Skulle ändringar innebära att klienter behöver uppgraderas behövs det ändå en strategi för att gradvis fasa över klienter till en ny versionen av en webservice. 
+En versionsstrategi Ã¤r vÃ¤sentlig fÃ¶r att kunna ha en effektiv evolution av Webservices. Mindre Ã¤ndringar mÃ¥ste inte nÃ¶dvÃ¤ndigtvis innebÃ¤ra att alla befintliga klienter till en webservice mÃ¥ste uppgraderas. Skulle Ã¤ndringar innebÃ¤ra att klienter behÃ¶ver uppgraderas behÃ¶vs det Ã¤ndÃ¥ en strategi fÃ¶r att gradvis fasa Ã¶ver klienter till en ny versionen av en webservice. 
  ## Versionsnummer 
 
-Versionsmönstret som ska användas är *major.minor*. Exempel: 1.0
+VersionsmÃ¶nstret som ska anvÃ¤ndas Ã¤r *major.minor*. Exempel: 1.0
 
-Detta versioneringsmönster gäller för både WSDL och importerade XML-scheman (se dock mer om scheman [här](Anvisningar_Versionering_XMLSchema)). Semantiken för versionssiffrorna är:
-  * Uppgradering av minor-versionen innebär kompatibla förändringar, dvs att existerande webservice-klienter inte behöver uppdateras. Det finns i praktiken endast två typer av förändringar som faller inom denna kategori: 
-    * En ny operation på WSDLen.
-    * Ett nytt, icke-obligatoriskt element någonstans i meddelandet. 
-  * Uppgradering av major-versionen innebär icke-kompatibla förändringar. Detta innebär driftsättning av en ny webservice-endpoint för nya klienter. Åtminstone under en övergångsperiod kommer detta innebära att flera versioner av samma tjänst är driftsatt. Om existerande klienter ska gå mot den nya webservice-endpointen måste de uppdateras. Ur ett konfigurationshanteringsperspektiv innebär detta att en underhållsbranch behöver skapas i källkodshanteringssystemet (exempelvis Subversion) för den tidigare major-versionen av tjänsten.
-  * Om en WSDL importerar ett XML-schema där en major-uppgradering gjorts innebär det att även WSDL:ens major-version måste stegas upp.
-  * Major-versionen ska vara del av targetNamespace för WSDL:en: `urn:AddressServices.wsdl.core.vgr.se:v1`
-  * Fullständigt versionsnumret ska anges i en documentation-tag direkt efter rot-elementet: `<wsdl:documentation>Version: 1.1</wsdl:documentation>`
-  * Importerade XML-scheman ska ha egna targetNamespace's, skilda från WSDL:ens targetNamespace (för att tillåta separat versionering).
-  * Filnamnet för en WSDL-fil ska inte innehålla någon versionssiffra. Bakgrunden är att bara en version är aktuell för en utvecklingsbranch i källkodshanteringssystemet. Detta innebär även att WSDL-filens namn inte behöver ändras i byggsystemet vid uppversionering. För XML-scheman är detta annorlunda, där måste versionssiffran ingå i filnamnet pga versionsstrategin.
-  * I adressen till web servicen skall major-versionen ingå, så att man kan deploya en ny major-version på en annan adress. Ex: 'http://localhost:8080/addressbook-address-module-intsvc/services/AddressServiceV1'
+Detta versioneringsmÃ¶nster gÃ¤ller fÃ¶r bÃ¥de WSDL och importerade XML-scheman (se dock mer om scheman [hÃ¤r](Anvisningar_Versionering_XMLSchema)). Semantiken fÃ¶r versionssiffrorna Ã¤r:
+  * Uppgradering av minor-versionen innebÃ¤r kompatibla fÃ¶rÃ¤ndringar, dvs att existerande webservice-klienter inte behÃ¶ver uppdateras. Det finns i praktiken endast tvÃ¥ typer av fÃ¶rÃ¤ndringar som faller inom denna kategori: 
+    * En ny operation pÃ¥ WSDLen.
+    * Ett nytt, icke-obligatoriskt element nÃ¥gonstans i meddelandet. 
+  * Uppgradering av major-versionen innebÃ¤r icke-kompatibla fÃ¶rÃ¤ndringar. Detta innebÃ¤r driftsÃ¤ttning av en ny webservice-endpoint fÃ¶r nya klienter. Ã…tminstone under en Ã¶vergÃ¥ngsperiod kommer detta innebÃ¤ra att flera versioner av samma tjÃ¤nst Ã¤r driftsatt. Om existerande klienter ska gÃ¥ mot den nya webservice-endpointen mÃ¥ste de uppdateras. Ur ett konfigurationshanteringsperspektiv innebÃ¤r detta att en underhÃ¥llsbranch behÃ¶ver skapas i kÃ¤llkodshanteringssystemet (exempelvis Subversion) fÃ¶r den tidigare major-versionen av tjÃ¤nsten.
+  * Om en WSDL importerar ett XML-schema dÃ¤r en major-uppgradering gjorts innebÃ¤r det att Ã¤ven WSDL:ens major-version mÃ¥ste stegas upp.
+  * Major-versionen ska vara del av targetNamespace fÃ¶r WSDL:en: `urn:AddressServices.wsdl.core.vgr.se:v1`
+  * FullstÃ¤ndigt versionsnumret ska anges i en documentation-tag direkt efter rot-elementet: `<wsdl:documentation>Version: 1.1</wsdl:documentation>`
+  * Importerade XML-scheman ska ha egna targetNamespace's, skilda frÃ¥n WSDL:ens targetNamespace (fÃ¶r att tillÃ¥ta separat versionering).
+  * Filnamnet fÃ¶r en WSDL-fil ska inte innehÃ¥lla nÃ¥gon versionssiffra. Bakgrunden Ã¤r att bara en version Ã¤r aktuell fÃ¶r en utvecklingsbranch i kÃ¤llkodshanteringssystemet. Detta innebÃ¤r Ã¤ven att WSDL-filens namn inte behÃ¶ver Ã¤ndras i byggsystemet vid uppversionering. FÃ¶r XML-scheman Ã¤r detta annorlunda, dÃ¤r mÃ¥ste versionssiffran ingÃ¥ i filnamnet pga versionsstrategin.
+  * I adressen till web servicen skall major-versionen ingÃ¥, sÃ¥ att man kan deploya en ny major-version pÃ¥ en annan adress. Ex: 'http://localhost:8080/addressbook-address-module-intsvc/services/AddressServiceV1'
 
 ## Exempel 
 Med dessa filer:
@@ -57,13 +58,13 @@ Med dessa filer:
 
 ser WSDL:en _!AddressServices_ ut som:
 
-[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_WSDL_design_WSDL.png]]
+[[/bilder/RA/Anvisningar_WSDL_design_WSDL.png]]
 
- # Anpassningar för interoperabilitet # 
-Här beskrivs mönster som ska användas för att uppfylla Basic Profile samt maximera interoperabilitet.
-Not: gäller Basic Profile 1.1
-##  Interoperabilitet för "wrapped-mode" av document-literal 
-Rot-elementet i ett operation-input-message ska ha samma namn som operationen det används i och eventuellt output-message ska namnges som operationen följt av _Response_. Varje message skall ha en enda wsdl:part som heter _parameters_.
-Rot-elementet ska definieras i ett importerat så kallat gränssnittsschema och referera en komplex-typ från samma eller ett annat schema.
+ # Anpassningar fÃ¶r interoperabilitet 
+HÃ¤r beskrivs mÃ¶nster som ska anvÃ¤ndas fÃ¶r att uppfylla Basic Profile samt maximera interoperabilitet.
+Not: gÃ¤ller Basic Profile 1.1
+##  Interoperabilitet fÃ¶r "wrapped-mode" av document-literal 
+Rot-elementet i ett operation-input-message ska ha samma namn som operationen det anvÃ¤nds i och eventuellt output-message ska namnges som operationen fÃ¶ljt av _Response_. Varje message skall ha en enda wsdl:part som heter _parameters_.
+Rot-elementet ska definieras i ett importerat sÃ¥ kallat grÃ¤nssnittsschema och referera en komplex-typ frÃ¥n samma eller ett annat schema.
 
-[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_WSDL_design_WSDL_Wrapped.png]]
+[[/bilder/RA/Anvisningar_WSDL_design_WSDL_Wrapped.png]]

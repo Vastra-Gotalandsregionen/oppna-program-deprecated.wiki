@@ -1,33 +1,34 @@
+#labels Project-RA
 
-# Innehåll 
+# InnehÃ¥ll 
 <wiki:toc/> 
 # Introduktion 
 
-Referensarkitekturen i sig innefattar främst dokument, se [Introduktion_till_RA] för en översikt. Utöver detta finns det referens-system, !PoCs, ramverkskod och kod för att generera upp skelett för system och komponenter. 
+Referensarkitekturen i sig innefattar frÃ¤mst dokument, se [Introduktion_till_RA] fÃ¶r en Ã¶versikt. UtÃ¶ver detta finns det referens-system, !PoCs, ramverkskod och kod fÃ¶r att generera upp skelett fÃ¶r system och komponenter. 
 
 # CM-struktur 
 
-Referensarkitekturen har följade CM-struktur (de flesta underkatalogerna har readme-filer som fungerar som introduktion till resp. katalogs innehåll): 
+Referensarkitekturen har fÃ¶ljade CM-struktur (de flesta underkatalogerna har readme-filer som fungerar som introduktion till resp. katalogs innehÃ¥ll): 
 
   * reference-architecture
     * trunk
-      * docs - här under ligger dokumentationen (de delar som ej ligger i wikin)
+      * docs - hÃ¤r under ligger dokumentationen (de delar som ej ligger i wikin)
       * src
-        * archived - Innehåller äldre versioner av JAVG (pre Q3 2008) som sparats som referens. Se readme-filen i subversion för mer info. 
-        * poc - Innehåller PoC-projekt, se [Teknisk_arkitektur] för mer info. 
-        * ref-systems - Innehåller referenssystemen (i dagsläget endast ett). Se [Teknisk_arkitektur] och readme.txt för mer info.
-        * runtime - Ramverkskod som stödjer referensarkitekturen. De byggda artefakterna härifrån anges som maven dependencies i de verksamhetskomponenter som bygger på referensarkitekturen. 
-        * tools - Innehåller bl a verktyg för generering av källkodsstrukturen (i form av en mavenplugin). 
+        * archived - InnehÃ¥ller Ã¤ldre versioner av JAVG (pre Q3 2008) som sparats som referens. Se readme-filen i subversion fÃ¶r mer info. 
+        * poc - InnehÃ¥ller PoC-projekt, se [Teknisk_arkitektur] fÃ¶r mer info. 
+        * ref-systems - InnehÃ¥ller referenssystemen (i dagslÃ¤get endast ett). Se [Teknisk_arkitektur] och readme.txt fÃ¶r mer info.
+        * runtime - Ramverkskod som stÃ¶djer referensarkitekturen. De byggda artefakterna hÃ¤rifrÃ¥n anges som maven dependencies i de verksamhetskomponenter som bygger pÃ¥ referensarkitekturen. 
+        * tools - InnehÃ¥ller bl a verktyg fÃ¶r generering av kÃ¤llkodsstrukturen (i form av en mavenplugin). 
 
 # Bygge 
 
-Källkoden för referensarkitekturen i sig använder Maven som byggsystem, precis som projekt som baserar sig på referensarkitekturen. Man kan därför använda samma instruktioner för att komma igång med utveckling i referensarkitekturen i sig som med projekt baserade på referensarkitekturen, se [Anvisningar_Utvecklingsmiljo]. 
+KÃ¤llkoden fÃ¶r referensarkitekturen i sig anvÃ¤nder Maven som byggsystem, precis som projekt som baserar sig pÃ¥ referensarkitekturen. Man kan dÃ¤rfÃ¶r anvÃ¤nda samma instruktioner fÃ¶r att komma igÃ¥ng med utveckling i referensarkitekturen i sig som med projekt baserade pÃ¥ referensarkitekturen, se [Anvisningar_Utvecklingsmiljo]. 
 
-# Release # 
+# Release 
 
 Att skapa en release: 
 
-  * Kopiera från trunk till tag
+  * Kopiera frÃ¥n trunk till tag
 	 
 	svn copy -m "Taging for release"  https://oppna-program.googlecode.com/svn/reference-architecture/trunk/ 
 	https://oppna-program.googlecode.com/svn/reference-architecture/tags/<release version>
@@ -36,28 +37,28 @@ Att skapa en release:
 	
 	svn co https://oppna-program.googlecode.com/svn/reference-architecture/tags/<release version>
 	
-  * Stega up versionen i trunk (ändra javg-versionen i alla pom-filer). Not: Om det är en milestone eller release candidate som releasas så behövs ej detta - då ska trunk ligga kvar på SNAPSHOT.
-    * Stega även upp versionen under taggen <javg.version> i  [template pomen](http://code.google.com/p/oppna-program/source/browse/reference-architecture/trunk/src/tools/maven-plugins/javg-template-plugin/src/main/template/__svn_repo/trunk/pom.xml) som används av maven-pluginen. Ex: `<javg.version>1.1-SNAPSHOT</javg.version>`
-  * Gör commit på trunk (om versionen har stegats upp):
+  * Stega up versionen i trunk (Ã¤ndra javg-versionen i alla pom-filer). Not: Om det Ã¤r en milestone eller release candidate som releasas sÃ¥ behÃ¶vs ej detta - dÃ¥ ska trunk ligga kvar pÃ¥ SNAPSHOT.
+    * Stega Ã¤ven upp versionen under taggen <javg.version> i  [template pomen](http://code.google.com/p/oppna-program/source/browse/reference-architecture/trunk/src/tools/maven-plugins/javg-template-plugin/src/main/template/__svn_repo/trunk/pom.xml) som anvÃ¤nds av maven-pluginen. Ex: `<javg.version>1.1-SNAPSHOT</javg.version>`
+  * GÃ¶r commit pÃ¥ trunk (om versionen har stegats upp):
 	
 	svn -m "Increasing version for new development in trunk" commit
 	
-  * Ändra versionen i alla pom-filer under tagen 
-    * Ändra även versionen under taggen <javg.version> i filen /reference-architecture/branches/<release version>/src/tools/maven-plugins/javg-template-plugin/src/main/template/__svn_repo/trunk/pom.xml till aktuellt versionsnummer. Ex: `<javg.version>1.1-RC1</javg.version>` 
-  * Gör commit på tagen:
+  * Ã„ndra versionen i alla pom-filer under tagen 
+    * Ã„ndra Ã¤ven versionen under taggen <javg.version> i filen /reference-architecture/branches/<release version>/src/tools/maven-plugins/javg-template-plugin/src/main/template/__svn_repo/trunk/pom.xml till aktuellt versionsnummer. Ex: `<javg.version>1.1-RC1</javg.version>` 
+  * GÃ¶r commit pÃ¥ tagen:
 	
 	svn -m "Setting version for release of <release version>" commit
 	
-  * Kontrollera så att googleCode-svn-serverns användarnamn och lösenord stämmer i mavenfilen $USER_HOME/.m2/settings.xml (se exempel [här](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/src/tools/maven-settings/settings.xml)). 
-  * Kör sedan maven deploy i katalogen /tags/<release version>/src/ för att deploya maven-artefakterna till [maven-repot](https://oppna-program.googlecode.com/svn/maven) (TODO: ev bör detta köras av byggservern):
+  * Kontrollera sÃ¥ att googleCode-svn-serverns anvÃ¤ndarnamn och lÃ¶senord stÃ¤mmer i mavenfilen $USER_HOME/.m2/settings.xml (se exempel [hÃ¤r](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/src/tools/maven-settings/settings.xml)). 
+  * KÃ¶r sedan maven deploy i katalogen /tags/<release version>/src/ fÃ¶r att deploya maven-artefakterna till [maven-repot](https://oppna-program.googlecode.com/svn/maven) (TODO: ev bÃ¶r detta kÃ¶ras av byggservern):
 	
 	mvn deploy
 	
   * Samla ihop alla filer, inkl dokument, och skapa en src-download: 
-    * Kör `maven clean` i src-katalogen för att ta bort alla target-folders.
-    * Ta bort alla svn-foldrar, t ex (på Linux/Mac) med `find . -type d -name '*.svn' -print0 | xargs -0 rm -rdf`. Zippa ihop src+docs och lägg upp filen under downloads. 
-  * Not: För icke-bakåtkompatibla releaser (major-versioner) av RA kan vissa wiki-sidor behöva sparas i enlighet med den tidigare versionen. Detta får bedömas från fall till fall. 
-  * Not: Om en separat branch skulle behövas, t ex för buggfixar görs detta vid behov (dvs när första buggen skall fixas) genom att kopiera från tags till branches:
+    * KÃ¶r `maven clean` i src-katalogen fÃ¶r att ta bort alla target-folders.
+    * Ta bort alla svn-foldrar, t ex (pÃ¥ Linux/Mac) med `find . -type d -name '*.svn' -print0 | xargs -0 rm -rdf`. Zippa ihop src+docs och lÃ¤gg upp filen under downloads. 
+  * Not: FÃ¶r icke-bakÃ¥tkompatibla releaser (major-versioner) av RA kan vissa wiki-sidor behÃ¶va sparas i enlighet med den tidigare versionen. Detta fÃ¥r bedÃ¶mas frÃ¥n fall till fall. 
+  * Not: Om en separat branch skulle behÃ¶vas, t ex fÃ¶r buggfixar gÃ¶rs detta vid behov (dvs nÃ¤r fÃ¶rsta buggen skall fixas) genom att kopiera frÃ¥n tags till branches:
 	 
 	svn copy -m "Branching release"  https://oppna-program.googlecode.com/svn/reference-architecture/tags/<release version> 
 	https://oppna-program.googlecode.com/svn/reference-architecture/branches/<release version>

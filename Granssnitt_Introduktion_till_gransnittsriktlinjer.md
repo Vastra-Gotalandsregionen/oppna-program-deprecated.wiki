@@ -1,53 +1,54 @@
+#labels Project-RA,GrÃ¤nssnitt
 
-#Introduktion till Gränssnittsriktlinjer
+#Introduktion till GrÃ¤nssnittsriktlinjer
 
 ##Sammanfattning
-_Detta dokument ger en Introduktion till de dokument som beskriver de krav som ställs på gränssnittskod (HTML/XHTML, CSS, !JavaScript, RSS/XML) för webblösningar._
+_Detta dokument ger en Introduktion till de dokument som beskriver de krav som stÃ¤lls pÃ¥ grÃ¤nssnittskod (HTML/XHTML, CSS, !JavaScript, RSS/XML) fÃ¶r webblÃ¶sningar._
 
-_Dokumentets målgrupp är i första hand beställare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratörer som vill kontrollera att det de levererar håller önskad kvalitet. Relativt goda kunskaper om gränssnittsprogrammering förutsätts._
+_Dokumentets mÃ¥lgrupp Ã¤r i fÃ¶rsta hand bestÃ¤llare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratÃ¶rer som vill kontrollera att det de levererar hÃ¥ller Ã¶nskad kvalitet. Relativt goda kunskaper om grÃ¤nssnittsprogrammering fÃ¶rutsÃ¤tts._
 
 ##Inledning
-Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod som används för webblösningar är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed. Därför finns ett antal dokument som beskriver vilka specifikationer som är aktuella, ger råd om hur man skriver gränssnittskod som fungerar på så många plattformar och för så många användare som möjligt, samt visar hur man kan kvalitetstesta sin kod.
+Ett mycket viktigt led i kvalitetssÃ¤kringen av all grÃ¤nssnittsrelaterad kod som anvÃ¤nds fÃ¶r webblÃ¶sningar Ã¤r att sÃ¤kerstÃ¤lla att den Ã¤r korrekt skriven, det vill sÃ¤ga fÃ¶ljer de specifikationer som finns och Ã¤r skriven enligt god programmeringssed. DÃ¤rfÃ¶r finns ett antal dokument som beskriver vilka specifikationer som Ã¤r aktuella, ger rÃ¥d om hur man skriver grÃ¤nssnittskod som fungerar pÃ¥ sÃ¥ mÃ¥nga plattformar och fÃ¶r sÃ¥ mÃ¥nga anvÃ¤ndare som mÃ¶jligt, samt visar hur man kan kvalitetstesta sin kod.
 
 ##Riktlinjernas syfte
-Riktlinjerna har följande huvudsyften:
+Riktlinjerna har fÃ¶ljande huvudsyften:
 
-  * Att säkerställa kvaliteten på den kod som når slutanvändarens webbläsare med avseende på allmän kodkvalitet, plattformsoberoende och teknisk tillgänglighet.
-  * Att underlätta underhåll och snabba upp utveckling i projekt där olika utvecklare deltar krävs att man har en gemensam grund för den kod man skriver.
+  * Att sÃ¤kerstÃ¤lla kvaliteten pÃ¥ den kod som nÃ¥r slutanvÃ¤ndarens webblÃ¤sare med avseende pÃ¥ allmÃ¤n kodkvalitet, plattformsoberoende och teknisk tillgÃ¤nglighet.
+  * Att underlÃ¤tta underhÃ¥ll och snabba upp utveckling i projekt dÃ¤r olika utvecklare deltar krÃ¤vs att man har en gemensam grund fÃ¶r den kod man skriver.
 
-##Översikt av riktlinjedokument
+##Ã–versikt av riktlinjedokument
 
-Det som tas upp av gränssnittsriktlinjer inom Öppna program berör öppna standarder, det som ofta kallas för [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform). För att nå så många som möjligt ska alla webbgränssnitt baseras på dessa standarder – HTML, CSS, !JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte användas.*
+Det som tas upp av grÃ¤nssnittsriktlinjer inom Ã–ppna program berÃ¶r Ã¶ppna standarder, det som ofta kallas fÃ¶r [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform). FÃ¶r att nÃ¥ sÃ¥ mÃ¥nga som mÃ¶jligt ska alla webbgrÃ¤nssnitt baseras pÃ¥ dessa standarder â€“ HTML, CSS, !JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte anvÃ¤ndas.*
 
 ###HTML
-[Riktlinjer för HTML](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML) innehåller riktlinjer för den uppmärkningskod (HTML eller XHTML) som används för att strukturera dokument och ge innehåll betydelse.
+[Riktlinjer fÃ¶r HTML](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML) innehÃ¥ller riktlinjer fÃ¶r den uppmÃ¤rkningskod (HTML eller XHTML) som anvÃ¤nds fÃ¶r att strukturera dokument och ge innehÃ¥ll betydelse.
 
 ###CSS
-[Riktlinjer för CSS](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS) innehåller riktlinjer för den stilmallskod (CSS) som används för att styra hur dokument presenteras.
+[Riktlinjer fÃ¶r CSS](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS) innehÃ¥ller riktlinjer fÃ¶r den stilmallskod (CSS) som anvÃ¤nds fÃ¶r att styra hur dokument presenteras.
 
 ###!JavaScript
-[Riktlinjer för JavaScript](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript) innehåller riktlinjer för den skriptkod (!JavaScript) som används för att ge webblösningar utökad funktionalitet.
+[Riktlinjer fÃ¶r JavaScript](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript) innehÃ¥ller riktlinjer fÃ¶r den skriptkod (!JavaScript) som anvÃ¤nds fÃ¶r att ge webblÃ¶sningar utÃ¶kad funktionalitet.
 
 ###RSS/XML
-[Validering av nyhetsflöden](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden) beskriver hur man validerar den kod (RSS i XML-format) som används för att tillhandahålla nyhetsflöden.
+[Validering av nyhetsflÃ¶den](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden) beskriver hur man validerar den kod (RSS i XML-format) som anvÃ¤nds fÃ¶r att tillhandahÃ¥lla nyhetsflÃ¶den.
 
 ###Metadatainfogning (HTML/XHTML samt RSS/XML)
-[Kvalitetssäkring av metadatainfogning](http://code.google.com/p/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning) innehåller riktlinjer för infogning av metadata i HTML/XHTML-dokument samt i nyhetsflöden.
+[KvalitetssÃ¤kring av metadatainfogning](http://code.google.com/p/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning) innehÃ¥ller riktlinjer fÃ¶r infogning av metadata i HTML/XHTML-dokument samt i nyhetsflÃ¶den.
 
-###Teknisk tillgänglighet
-All gränssnittskod som används i webblösningar ska följa gällande riktlinjer för tillgänglighet enligt [WCAG 2.0](http://www.w3.org/TR/WCAG20/). Se även [http://www.webbriktlinjer.se/ Vägledning för webbutveckling], för närvarande under utveckling på [http://beta.webbriktlinjer.se/ Betaversion av vägledning för webbutveckling].
+###Teknisk tillgÃ¤nglighet
+All grÃ¤nssnittskod som anvÃ¤nds i webblÃ¶sningar ska fÃ¶lja gÃ¤llande riktlinjer fÃ¶r tillgÃ¤nglighet enligt [WCAG 2.0](http://www.w3.org/TR/WCAG20/). Se Ã¤ven [http://www.webbriktlinjer.se/ VÃ¤gledning fÃ¶r webbutveckling], fÃ¶r nÃ¤rvarande under utveckling pÃ¥ [http://beta.webbriktlinjer.se/ Betaversion av vÃ¤gledning fÃ¶r webbutveckling].
 
-Hur man kan kontrollera hur väl en webblösning följer delar av dessa riktlinjer beskrivs närmare i [Utvärdering av teknisk tillgänglighet](http://code.google.com/p/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet).
+Hur man kan kontrollera hur vÃ¤l en webblÃ¶sning fÃ¶ljer delar av dessa riktlinjer beskrivs nÃ¤rmare i [UtvÃ¤rdering av teknisk tillgÃ¤nglighet](http://code.google.com/p/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet).
 
 ### Mobilwebb 
-[Riktlinjer för mobila webbplatser](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser) innehåller riktlinjer för utveckling av webblösningar som är anpassade för användning på mobiltelefoner och andra enheter med liten skärm eller pekskärm.
+[Riktlinjer fÃ¶r mobila webbplatser](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser) innehÃ¥ller riktlinjer fÃ¶r utveckling av webblÃ¶sningar som Ã¤r anpassade fÃ¶r anvÃ¤ndning pÃ¥ mobiltelefoner och andra enheter med liten skÃ¤rm eller pekskÃ¤rm.
 
-### Krav på webbläsare 
-[Krav på webbläsare](http://code.google.com/p/oppna-program/wiki/Granssnitt_Krav_pa_webblasare) beskriver vilka krav som ställs på webbläsare för att de ska erhålla full funktionalitet och presentationskvalitet, samt exempel på aktuella webbläsare som lever upp till dessa krav.
+### Krav pÃ¥ webblÃ¤sare 
+[Krav pÃ¥ webblÃ¤sare](http://code.google.com/p/oppna-program/wiki/Granssnitt_Krav_pa_webblasare) beskriver vilka krav som stÃ¤lls pÃ¥ webblÃ¤sare fÃ¶r att de ska erhÃ¥lla full funktionalitet och presentationskvalitet, samt exempel pÃ¥ aktuella webblÃ¤sare som lever upp till dessa krav.
 
 ### Prestanda 
-Riktlinjer som syftar till att optimera webblösningars gränssnittsprestanda.
+Riktlinjer som syftar till att optimera webblÃ¶sningars grÃ¤nssnittsprestanda.
 
   * [Introduktion till  webboptimering](http://code.google.com/p/oppna-program/wiki/Introduktion_till_webboptimering)
-  * [Gränssnitt Riktlinjer för webboptimering](http://code.google.com/p/oppna-program/wiki/Riktlinjer_for_webboptimering)
-  * [Gränssnitt_checklista för webboptimering](http://code.google.com/p/oppna-program/wiki/Checklista_for_webb)
+  * [GrÃ¤nssnitt Riktlinjer fÃ¶r webboptimering](http://code.google.com/p/oppna-program/wiki/Riktlinjer_for_webboptimering)
+  * [GrÃ¤nssnitt_checklista fÃ¶r webboptimering](http://code.google.com/p/oppna-program/wiki/Checklista_for_webb)

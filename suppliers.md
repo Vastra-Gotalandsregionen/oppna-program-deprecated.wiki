@@ -1,14 +1,15 @@
+#labels leverantÃ¶rsinformation,supplierinformation
 
-# Sammanfattning för Leverantörer 
-*Innehåll*
+# Sammanfattning fÃ¶r LeverantÃ¶rer 
+*InnehÃ¥ll*
 <wiki:toc max_depth#"3"/>
 
 ## Upphandlingsmall 
-  * [exempel-IT-krav-upphandling-VGR.xlsx](http://oppna-program.googlecode.com/svn/wiki/dokument/upphandling/exempel-IT-krav-upphandling-VGR.xlsx)
+  * [exempel-IT-krav-upphandling-VGR.xlsx](/dokument/upphandling/exempel-IT-krav-upphandling-VGR.xlsx)
 
 <hr>
 ## Presentationer 
-  * [Samtliga presentationer leverantörsseminarium 2014-10-10](http://oppna-program.googlecode.com/svn/wiki/dokument/presentationer/levarentorsdragningar-samlat-2014-10-10.pdf)
+  * [Samtliga presentationer leverantÃ¶rsseminarium 2014-10-10](/dokument/presentationer/levarentorsdragningar-samlat-2014-10-10.pdf)
 
 <hr>
 ## Strategier  
@@ -16,7 +17,7 @@
 
 <hr>
 ## Dokumentmallar  
-  * [SAD (Systemarkitekturbeskrivning)](http://oppna-program.googlecode.com/svn/wiki/dokument/Mall_SAD_VGR_1.0.docx)
+  * [SAD (Systemarkitekturbeskrivning)](/dokument/Mall_SAD_VGR_1.0.docx)
 
 <hr>
 ## Governance 
@@ -33,14 +34,14 @@
 <hr>
 ## Webbutveckling & Mobilitet 
 <wiki:comment>
-  * [Rekommendation för Mobil apputveckling](http://code.google.com/p/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik)
+  * [Rekommendation fÃ¶r Mobil apputveckling](http://code.google.com/p/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik)
 </wiki:comment>
-  * [Riktlinjer för utveckling baserad på SharePoint](http://code.google.com/p/oppna-program/wiki/Riktlinjer_for_sharepointutveckling)
-  * [Riktlinjer för mobila webbplatser](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser)
+  * [Riktlinjer fÃ¶r utveckling baserad pÃ¥ SharePoint](http://code.google.com/p/oppna-program/wiki/Riktlinjer_for_sharepointutveckling)
+  * [Riktlinjer fÃ¶r mobila webbplatser](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser)
   * [Introduktion till webboptimering](http://code.google.com/p/oppna-program/wiki/Introduktion_till_webboptimering)
-  * [Riktlinjer för webboptimering](http://code.google.com/p/oppna-program/wiki/Riktlinjer_for_webboptimering)
+  * [Riktlinjer fÃ¶r webboptimering](http://code.google.com/p/oppna-program/wiki/Riktlinjer_for_webboptimering)
 
 <hr>
-## Övrigt 
+## Ã–vrigt 
   * [Integration Competence Center - ICC](http://code.google.com/p/oppna-program-icc/)
-  * [Lista med Öppna Programs wiki sidor](http://code.google.com/p/oppna-program/w/list)
+  * [Lista med Ã–ppna Programs wiki sidor](http://code.google.com/p/oppna-program/w/list)

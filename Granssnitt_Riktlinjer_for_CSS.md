@@ -1,10 +1,12 @@
+#labels Project-RA,GrÃ¤nssnitt
 
-#Riktlinjer för CSS
+#Riktlinjer fÃ¶r CSS
 
-##Innehåll
+##InnehÃ¥ll
 
- * Riktlinjer för CSS
-  * Innehåll
+ * labels Project-RA,GrÃ¤nssnitt
+ * Riktlinjer fÃ¶r CSS
+  * InnehÃ¥ll
   * Sammanfattning
   * Inledning
   * CSS-versioner
@@ -12,46 +14,46 @@
    * CSS 3
   * Skrivregler
    * Selektorer
-   * Använd shorthand
+   * AnvÃ¤nd shorthand
  * my-element {
  * my-element {margin:1em 2em 3em 4em;}
    * Egenskapsordning inom CSS-regler
   * Undvik CSS-hack
-  * Lägg all kod i externa filer
-  * Inlänkning av CSS-filer
+  * LÃ¤gg all kod i externa filer
+  * InlÃ¤nkning av CSS-filer
   * Validering
-   * W3C:s tjänst för validering av stilmallskod
-   * Tillägg till webbläsare
+   * W3C:s tjÃ¤nst fÃ¶r validering av stilmallskod
+   * TillÃ¤gg till webblÃ¤sare
    * #Web Developer Extension (Firefox)
    * #Internet Explorer Developer Toolbar
    * Tolkning av resultaten
-   * Åtgärdande av fel
+   * Ã…tgÃ¤rdande av fel
   * Referenser
 
 
 ##Sammanfattning
-_Detta dokument innehåller riktlinjer för hur man skriver och kvalitetssäkrar CSS-kod som ska användas i Öppna program-lösningar._
+_Detta dokument innehÃ¥ller riktlinjer fÃ¶r hur man skriver och kvalitetssÃ¤krar CSS-kod som ska anvÃ¤ndas i Ã–ppna program-lÃ¶sningar._
 
-_Dokumentets målgrupp är dels gränssnitts- och systemutvecklare som ska leverera webblösningar, dels beställare som vill kvalitetskontrollera leveranser. Goda kunskaper om gränssnittsprogrammering förutsätts._
+_Dokumentets mÃ¥lgrupp Ã¤r dels grÃ¤nssnitts- och systemutvecklare som ska leverera webblÃ¶sningar, dels bestÃ¤llare som vill kvalitetskontrollera leveranser. Goda kunskaper om grÃ¤nssnittsprogrammering fÃ¶rutsÃ¤tts._
 
 ##Inledning
-Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod som används för webblösningar är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed.
+Ett mycket viktigt led i kvalitetssÃ¤kringen av all grÃ¤nssnittsrelaterad kod som anvÃ¤nds fÃ¶r webblÃ¶sningar Ã¤r att sÃ¤kerstÃ¤lla att den Ã¤r korrekt skriven, det vill sÃ¤ga fÃ¶ljer de specifikationer som finns och Ã¤r skriven enligt god programmeringssed.
 
-Förutom att använda korrekt syntax finns andra hänsyn att ta för att den CSS man skriver ska vara lätt att underhålla. I detta dokument finns därför, utöver riktlinjer för validering av CSS och rekommendationer om aktuella CSS-versioner, förslag på skrivregler för CSS och rekommendationer för hur man länkar in CSS-filer.
+FÃ¶rutom att anvÃ¤nda korrekt syntax finns andra hÃ¤nsyn att ta fÃ¶r att den CSS man skriver ska vara lÃ¤tt att underhÃ¥lla. I detta dokument finns dÃ¤rfÃ¶r, utÃ¶ver riktlinjer fÃ¶r validering av CSS och rekommendationer om aktuella CSS-versioner, fÃ¶rslag pÃ¥ skrivregler fÃ¶r CSS och rekommendationer fÃ¶r hur man lÃ¤nkar in CSS-filer.
 
 ## CSS-versioner 
-För att styra presentationen av webblösningar ska [CSS 2.1](http://www.w3.org/TR/CSS21/) plus vid behov de delar av CSS 3 som har implementerats av webbläsare i tillräckligt hög grad användas. Vad ”i tillräckligt hög grad” innebär beror på hur viktigt det är att den visuella presentationen blir lika bra i äldre webbläsare som i moderna sådana.
+FÃ¶r att styra presentationen av webblÃ¶sningar ska [CSS 2.1](http://www.w3.org/TR/CSS21/) plus vid behov de delar av CSS 3 som har implementerats av webblÃ¤sare i tillrÃ¤ckligt hÃ¶g grad anvÃ¤ndas. Vad â€?i tillrÃ¤ckligt hÃ¶g gradâ€? innebÃ¤r beror pÃ¥ hur viktigt det Ã¤r att den visuella presentationen blir lika bra i Ã¤ldre webblÃ¤sare som i moderna sÃ¥dana.
 
-Observera att det mycket väl går att använda CSS som inte stöds av alla aktuella webbläsare så länge det inte medför att innehåll eller funktionalitet blir lidande i de webbläsare som har ofullständigt stöd.
+Observera att det mycket vÃ¤l gÃ¥r att anvÃ¤nda CSS som inte stÃ¶ds av alla aktuella webblÃ¤sare sÃ¥ lÃ¤nge det inte medfÃ¶r att innehÃ¥ll eller funktionalitet blir lidande i de webblÃ¤sare som har ofullstÃ¤ndigt stÃ¶d.
 
 ### CSS 2.1 
 
-[CSS 2.1](http://www.w3.org/TR/CSS21/) är en stabil specifikation (dess status är ”Recommendation”) och det mesta i den stöds av alla nyare webbläsare (för Internet Explorer från version 8 och framåt).
+[CSS 2.1](http://www.w3.org/TR/CSS21/) Ã¤r en stabil specifikation (dess status Ã¤r â€?Recommendationâ€?) och det mesta i den stÃ¶ds av alla nyare webblÃ¤sare (fÃ¶r Internet Explorer frÃ¥n version 8 och framÃ¥t).
 
 ### CSS 3 
-Utöver CSS 2.1 har de flesta webbläsare stöd för delar av CSS 3. Detta stöd förbättras snabbt i takt med att nya versioner av webbläsare släpps. Egenskaper som definieras av CSS 3 kan därmed användas så länge det inte medför försämrad användbarhet eller tillgänglighet i de webbläsare som ännu inte har implementerat dem.
+UtÃ¶ver CSS 2.1 har de flesta webblÃ¤sare stÃ¶d fÃ¶r delar av CSS 3. Detta stÃ¶d fÃ¶rbÃ¤ttras snabbt i takt med att nya versioner av webblÃ¤sare slÃ¤pps. Egenskaper som definieras av CSS 3 kan dÃ¤rmed anvÃ¤ndas sÃ¥ lÃ¤nge det inte medfÃ¶r fÃ¶rsÃ¤mrad anvÃ¤ndbarhet eller tillgÃ¤nglighet i de webblÃ¤sare som Ã¤nnu inte har implementerat dem.
 
-CSS 3 är inte en homogen specifikation utan består av ett (ganska stort) antal olika moduler som är olika mogna och olika väl implementerade. Exempel på moduler som i dagsläget har brett webbläsarstöd är:
+CSS 3 Ã¤r inte en homogen specifikation utan bestÃ¥r av ett (ganska stort) antal olika moduler som Ã¤r olika mogna och olika vÃ¤l implementerade. Exempel pÃ¥ moduler som i dagslÃ¤get har brett webblÃ¤sarstÃ¶d Ã¤r:
 
   * [Selectors Level 3](http://www.w3.org/TR/css3-selectors/)
   * [CSS Color Module Level 3](http://www.w3.org/TR/css3-color/)
@@ -59,9 +61,9 @@ CSS 3 är inte en homogen specifikation utan består av ett (ganska stort) antal o
   * [Media Queries](http://www.w3.org/TR/css3-mediaqueries/)
   * [CSS Text Level 3](http://www.w3.org/TR/css3-text/)
 
-När man använder CSS 3 måste man i de flesta fall använda [vendor-prefix](http://www.w3.org/TR/CSS21/syndata.html#vendor-keywords), det vill säga webbläsarspecifika syntaxtillägg, för att kunna applicera egenskaper som inte är fullt standardiserade ännu. Så länge man är medveten om att det finns en risk att specifikationen ändras utgör inte detta något hinder för att använda egenskaper definierade i CSS 3.
+NÃ¤r man anvÃ¤nder CSS 3 mÃ¥ste man i de flesta fall anvÃ¤nda [vendor-prefix](http://www.w3.org/TR/CSS21/syndata.html#vendor-keywords), det vill sÃ¤ga webblÃ¤sarspecifika syntaxtillÃ¤gg, fÃ¶r att kunna applicera egenskaper som inte Ã¤r fullt standardiserade Ã¤nnu. SÃ¥ lÃ¤nge man Ã¤r medveten om att det finns en risk att specifikationen Ã¤ndras utgÃ¶r inte detta nÃ¥got hinder fÃ¶r att anvÃ¤nda egenskaper definierade i CSS 3.
 
-En viktig sak att tänka på när man använder vendor-prefix är att även inkludera den standardiserade syntaxen och lägga den sist. Här är ett exempel på hur det kan se ut när man skapar rundade hörn med egenskapen `border-radius`:
+En viktig sak att tÃ¤nka pÃ¥ nÃ¤r man anvÃ¤nder vendor-prefix Ã¤r att Ã¤ven inkludera den standardiserade syntaxen och lÃ¤gga den sist. HÃ¤r Ã¤r ett exempel pÃ¥ hur det kan se ut nÃ¤r man skapar rundade hÃ¶rn med egenskapen `border-radius`:
 
 	
 	.module {
@@ -72,11 +74,11 @@ En viktig sak att tänka på när man använder vendor-prefix är att även inkludera 
 	
 
 ##Skrivregler
-För att underlätta samarbete mellan olika utvecklare såväl som framtida underhåll är det bra om man alltid använder samma format när man skriver CSS-regler. Här följer några sådana skrivregler.
+FÃ¶r att underlÃ¤tta samarbete mellan olika utvecklare sÃ¥vÃ¤l som framtida underhÃ¥ll Ã¤r det bra om man alltid anvÃ¤nder samma format nÃ¤r man skriver CSS-regler. HÃ¤r fÃ¶ljer nÃ¥gra sÃ¥dana skrivregler.
 
 ### Selektorer 
 
-CSS-regler med flera egenskaper – en egenskap per rad:
+CSS-regler med flera egenskaper â€“ en egenskap per rad:
 
 	
 	h1 {
@@ -85,13 +87,13 @@ CSS-regler med flera egenskaper – en egenskap per rad:
 	}
 	
 
-Regler med en egenskap – en enda rad:
+Regler med en egenskap â€“ en enda rad:
 
 	
 	h1 {font-size:2em;}
 	
 
-Regler med multipla selektorer – varje selektor på egen rad:
+Regler med multipla selektorer â€“ varje selektor pÃ¥ egen rad:
 
 	
 	h1,
@@ -102,10 +104,10 @@ Regler med multipla selektorer – varje selektor på egen rad:
 	}
 	
 
-Gemensamt för dessa är att egenskaper skrivs utan mellanslag mellan kolon och egenskapens värde.
+Gemensamt fÃ¶r dessa Ã¤r att egenskaper skrivs utan mellanslag mellan kolon och egenskapens vÃ¤rde.
 
-### Använd shorthand 
-I CSS finns många sätt att skriva regler i kortare format, _shorthand_, för att på så sätt göra koden mer kompakt och överskådlig. Anta att ett element ska ha olika marginal åt alla fyra håll. Då kan man skriva på följande sätt:
+### AnvÃ¤nd shorthand 
+I CSS finns mÃ¥nga sÃ¤tt att skriva regler i kortare format, _shorthand_, fÃ¶r att pÃ¥ sÃ¥ sÃ¤tt gÃ¶ra koden mer kompakt och Ã¶verskÃ¥dlig. Anta att ett element ska ha olika marginal Ã¥t alla fyra hÃ¥ll. DÃ¥ kan man skriva pÃ¥ fÃ¶ljande sÃ¤tt:
 
 	
 	#my-element {
@@ -116,17 +118,17 @@ I CSS finns många sätt att skriva regler i kortare format, _shorthand_, för att 
 	}
 	
 
-Det fungerar och är inte felaktigt. Det är däremot ineffektivt och leder i längden till onödigt stora och svåröverskådliga CSS-filer. Ett mer kompakt sätt att ange marginalerna på är detta:
+Det fungerar och Ã¤r inte felaktigt. Det Ã¤r dÃ¤remot ineffektivt och leder i lÃ¤ngden till onÃ¶digt stora och svÃ¥rÃ¶verskÃ¥dliga CSS-filer. Ett mer kompakt sÃ¤tt att ange marginalerna pÃ¥ Ã¤r detta:
 
 	
 	#my-element {margin:1em 2em 3em 4em;}
 	
 
-I detta sätt att skriva anges värdena i ordningen top, right, bottom, left.
+I detta sÃ¤tt att skriva anges vÃ¤rdena i ordningen top, right, bottom, left.
 
-Samma metod kan användas för egenskaperna `padding` och `border`.
+Samma metod kan anvÃ¤ndas fÃ¶r egenskaperna `padding` och `border`.
 
-På liknande sätt kan även egenskaper som berör text skrivas ihop. Följande regel:
+PÃ¥ liknande sÃ¤tt kan Ã¤ven egenskaper som berÃ¶r text skrivas ihop. FÃ¶ljande regel:
 
 	
 	h1 {
@@ -137,18 +139,18 @@ På liknande sätt kan även egenskaper som berör text skrivas ihop. Följande regel
 	}
 	
 
-Kan i stället skrivas så här:
+Kan i stÃ¤llet skrivas sÃ¥ hÃ¤r:
 
 	
 	h1 {font:bold 1.7em/1.0 Arial, Helvetica, sans-serif;}
 	
 
-Det finns som tidigare fler sätt att skriva shorthand-CSS. För en fullständig beskrivning av dessa, se W3C:s [CSS 2.1-specifikation](http://www.w3.org/TR/CSS21/).
+Det finns som tidigare fler sÃ¤tt att skriva shorthand-CSS. FÃ¶r en fullstÃ¤ndig beskrivning av dessa, se W3C:s [CSS 2.1-specifikation](http://www.w3.org/TR/CSS21/).
 
 ### Egenskapsordning inom CSS-regler 
-För att underlätta samarbete mellan olika utvecklare såväl som framtida underhåll är det bra om man alltid skriver enskilda egenskaper i CSS-regler i samma ordning. Ordningen har i de flesta fall ingen praktisk betydelse för slutresultatet i webbläsaren, men om man som utvecklare vet att ordningen alltid är densamma går det snabbare att sätta sig in i och göra ändringar i andra utvecklares kod.
+FÃ¶r att underlÃ¤tta samarbete mellan olika utvecklare sÃ¥vÃ¤l som framtida underhÃ¥ll Ã¤r det bra om man alltid skriver enskilda egenskaper i CSS-regler i samma ordning. Ordningen har i de flesta fall ingen praktisk betydelse fÃ¶r slutresultatet i webblÃ¤saren, men om man som utvecklare vet att ordningen alltid Ã¤r densamma gÃ¥r det snabbare att sÃ¤tta sig in i och gÃ¶ra Ã¤ndringar i andra utvecklares kod.
 
-Följande ordning bör användas som tumregel:
+FÃ¶ljande ordning bÃ¶r anvÃ¤ndas som tumregel:
 
 	
 	display
@@ -191,49 +193,49 @@ Följande ordning bör användas som tumregel:
 	white-space
 	
 
-Ordningen baseras på hur mycket strukturell påverkan en egenskap har. Först kommer `display`, som avgör om elementet över huvud taget ritas upp och på slutet kommer egenskaper som påverkar hur elementets textinnehåll ser ut.
+Ordningen baseras pÃ¥ hur mycket strukturell pÃ¥verkan en egenskap har. FÃ¶rst kommer `display`, som avgÃ¶r om elementet Ã¶ver huvud taget ritas upp och pÃ¥ slutet kommer egenskaper som pÃ¥verkar hur elementets textinnehÃ¥ll ser ut.
 
-När nya egenskaper tillkommer bör de placeras där de strukturellt passar in bäst.
+NÃ¤r nya egenskaper tillkommer bÃ¶r de placeras dÃ¤r de strukturellt passar in bÃ¤st.
 
-Det finns andra varianter av denna ordning. En del föredrar att lägga egenskaperna i alfabetisk ordning. Haken med det är att en del egenskaper som hör tätt ihop kan komma att ligga långt ifrån varandra (`width` och `height` samt `right` och `bottom` är exempel).
+Det finns andra varianter av denna ordning. En del fÃ¶redrar att lÃ¤gga egenskaperna i alfabetisk ordning. Haken med det Ã¤r att en del egenskaper som hÃ¶r tÃ¤tt ihop kan komma att ligga lÃ¥ngt ifrÃ¥n varandra (`width` och `height` samt `right` och `bottom` Ã¤r exempel).
 
 ##Undvik CSS-hack
-I de fall där skillnader i implementering mellan webbläsare gör det nödvändigt att förse olika webbläsare med olika CSS för att uppnå samma resultat är det önskvärt att undvika så kallade [CSS-hack](http://css-discuss.incutio.com/?page#CssHack).
+I de fall dÃ¤r skillnader i implementering mellan webblÃ¤sare gÃ¶r det nÃ¶dvÃ¤ndigt att fÃ¶rse olika webblÃ¤sare med olika CSS fÃ¶r att uppnÃ¥ samma resultat Ã¤r det Ã¶nskvÃ¤rt att undvika sÃ¥ kallade [CSS-hack](http://css-discuss.incutio.com/?page#CssHack).
 
-CSS-hack innebär att man utnyttjar webbläsarbuggar och skillnader i CSS-implementationer för att gömma enskilda CSS-regler från vissa webbläsare eller att ge webbläsare med bristande CSS-stöd anpassade regler. Eftersom CSS-hack i de flesta fall bygger på inofficiella buggar anses de av många vara osäkra att använda. Best practice är att undvika dem så långt det är möjligt.
+CSS-hack innebÃ¤r att man utnyttjar webblÃ¤sarbuggar och skillnader i CSS-implementationer fÃ¶r att gÃ¶mma enskilda CSS-regler frÃ¥n vissa webblÃ¤sare eller att ge webblÃ¤sare med bristande CSS-stÃ¶d anpassade regler. Eftersom CSS-hack i de flesta fall bygger pÃ¥ inofficiella buggar anses de av mÃ¥nga vara osÃ¤kra att anvÃ¤nda. Best practice Ã¤r att undvika dem sÃ¥ lÃ¥ngt det Ã¤r mÃ¶jligt.
 
-I praktiken är det endast Internet Explorer som behöver få anpassad CSS, eftersom övriga webbläsare som är aktuella har mycket gott stöd för CSS. För Internet Explorer för Windows finns Conditional Comments som ett säkrare alternativ till CSS-hack. Conditional Comments beskrivs närmare i avsnittet "Inlänkning av CSS-filer".
+I praktiken Ã¤r det endast Internet Explorer som behÃ¶ver fÃ¥ anpassad CSS, eftersom Ã¶vriga webblÃ¤sare som Ã¤r aktuella har mycket gott stÃ¶d fÃ¶r CSS. FÃ¶r Internet Explorer fÃ¶r Windows finns Conditional Comments som ett sÃ¤krare alternativ till CSS-hack. Conditional Comments beskrivs nÃ¤rmare i avsnittet "InlÃ¤nkning av CSS-filer".
 
-I den IE-specifika CSS-filen, som i allmänhet bör laddas endast i IE 8 och äldre, kan dock CSS-hack användas för att skilja olika versioner av IE åt. Det finns tre beprövade hack som man kan använda för att påverka endast IE 6, både IE 6 och IE 7, eller IE 7 och nyare:
+I den IE-specifika CSS-filen, som i allmÃ¤nhet bÃ¶r laddas endast i IE 8 och Ã¤ldre, kan dock CSS-hack anvÃ¤ndas fÃ¶r att skilja olika versioner av IE Ã¥t. Det finns tre beprÃ¶vade hack som man kan anvÃ¤nda fÃ¶r att pÃ¥verka endast IE 6, bÃ¥de IE 6 och IE 7, eller IE 7 och nyare:
 
   * [Star html-hacket](http://en.wikipedia.org/wiki/CSS_filter#Star_HTML_hack) fungerar endast i IE 6 och tidigare
   * [Star-hacket](http://en.wikipedia.org/wiki/CSS_filter#Star_hack) fungerar endast i IE 7 och tidigare
   * [Child selector-hacket](http://en.wikipedia.org/wiki/CSS_filter#Child_selector_hack) fungerar endast i IE 7 och senare
 
-Några exempel:
+NÃ¥gra exempel:
 
 	
-	/* Påverkar endast IE 6 och tidigare */
+	/* PÃ¥verkar endast IE 6 och tidigare */
 	* html {color:#000;}
 	
-	/* Påverkar både IE 6 och IE 7 */
+	/* PÃ¥verkar bÃ¥de IE 6 och IE 7 */
 	* html {*color:#000;}
 	
-	/* Påverkar IE 7 och senare */
+	/* PÃ¥verkar IE 7 och senare */
 	html > body {color:#000;}
 	
 
-Genom att kombinera dessa hack i en fil som enbart laddas i Internet Explorer kan man träffa rätt med eventuella anpassningar för olika versioner.
+Genom att kombinera dessa hack i en fil som enbart laddas i Internet Explorer kan man trÃ¤ffa rÃ¤tt med eventuella anpassningar fÃ¶r olika versioner.
 
-## Lägg all kod i externa filer 
-Undvik att ange CSS med hjälp av `style`-attribut. Det försvårar underhåll, saknar stöd för media-specifik CSS och gör att webbläsare inte kan cacha CSS-koden. All CSS bör i första hand specificeras i externa filer och endast i undantagsfall i `style`-element i `head`-elementet eller i sista hand i `style`-attribut.
+## LÃ¤gg all kod i externa filer 
+Undvik att ange CSS med hjÃ¤lp av `style`-attribut. Det fÃ¶rsvÃ¥rar underhÃ¥ll, saknar stÃ¶d fÃ¶r media-specifik CSS och gÃ¶r att webblÃ¤sare inte kan cacha CSS-koden. All CSS bÃ¶r i fÃ¶rsta hand specificeras i externa filer och endast i undantagsfall i `style`-element i `head`-elementet eller i sista hand i `style`-attribut.
 
-##Inlänkning av CSS-filer
-När man länkar in CSS-filer bör man göra det på ett sätt som gör att äldre webbläsare (som har obefintligt eller dåligt stöd för CSS) inte applicerar de regler de innehåller. Man bör också ange vilket eller vilka medier respektive CSS-fil är avsedd för.
+##InlÃ¤nkning av CSS-filer
+NÃ¤r man lÃ¤nkar in CSS-filer bÃ¶r man gÃ¶ra det pÃ¥ ett sÃ¤tt som gÃ¶r att Ã¤ldre webblÃ¤sare (som har obefintligt eller dÃ¥ligt stÃ¶d fÃ¶r CSS) inte applicerar de regler de innehÃ¥ller. Man bÃ¶r ocksÃ¥ ange vilket eller vilka medier respektive CSS-fil Ã¤r avsedd fÃ¶r.
 
-Om behovet finns, vilket det ofta gör, kan man också ladda en fil som innehåller fixar för äldre versioner Internet Explorer för Windows, som har betydligt buggigare och sämre stöd för CSS än övriga webbläsare. Detta gäller särskilt IE 7 och äldre. I IE 8 är stödet för CSS 2.1 jämförbart med modernare webbläsare, men även den versionen saknar stöd för CSS 3.
+Om behovet finns, vilket det ofta gÃ¶r, kan man ocksÃ¥ ladda en fil som innehÃ¥ller fixar fÃ¶r Ã¤ldre versioner Internet Explorer fÃ¶r Windows, som har betydligt buggigare och sÃ¤mre stÃ¶d fÃ¶r CSS Ã¤n Ã¶vriga webblÃ¤sare. Detta gÃ¤ller sÃ¤rskilt IE 7 och Ã¤ldre. I IE 8 Ã¤r stÃ¶det fÃ¶r CSS 2.1 jÃ¤mfÃ¶rbart med modernare webblÃ¤sare, men Ã¤ven den versionen saknar stÃ¶d fÃ¶r CSS 3.
 
-Här är ett exempel på hur CSS-filer kan laddas in för att gömma dem från en del äldre webbläsare samt hur man skickar en IE-specifik CSS-fil till enbart Internet Explorer 8 och äldre:
+HÃ¤r Ã¤r ett exempel pÃ¥ hur CSS-filer kan laddas in fÃ¶r att gÃ¶mma dem frÃ¥n en del Ã¤ldre webblÃ¤sare samt hur man skickar en IE-specifik CSS-fil till enbart Internet Explorer 8 och Ã¤ldre:
 
 	
 	<style media#"screen">
@@ -245,54 +247,54 @@ Här är ett exempel på hur CSS-filer kan laddas in för att gömma dem från en del 
 	<link rel#"stylesheet" href#"/css/print.css" type#"text/css" media#"print" />
 	
 
-Med "äldre webbläsare" avses här i första hand Netscape 4 och äldre, Internet Explorer för Mac samt Internet Explorer 4 och äldre för Windows. De laddar i detta fall inte in CSS-filen som anges med `@import`.
+Med "Ã¤ldre webblÃ¤sare" avses hÃ¤r i fÃ¶rsta hand Netscape 4 och Ã¤ldre, Internet Explorer fÃ¶r Mac samt Internet Explorer 4 och Ã¤ldre fÃ¶r Windows. De laddar i detta fall inte in CSS-filen som anges med `@import`.
 
-`media`-attributet används för att styra vilket eller vilka media de olika CSS-filerna används till. Genom att ange `media#"screen"` på `style`-elementet kommer filerna som laddas med `@import` att endast användas för visning på skärm, och inte vid utskrift. Omvänt kommer filen som laddas med `link`-elementet att enbart användas vid utskrift eftersom `link`-elementet innehåller `media#"print"`. Det gör att man enkelt kan göra så att till exempel layout, typsnitt och textstorlek automatisk anpassas för utskrift när användaren skriver ut ett dokument från sin webbläsare, utan att utvecklaren behöver skapa en särskild sida för utskrift.
+`media`-attributet anvÃ¤nds fÃ¶r att styra vilket eller vilka media de olika CSS-filerna anvÃ¤nds till. Genom att ange `media#"screen"` pÃ¥ `style`-elementet kommer filerna som laddas med `@import` att endast anvÃ¤ndas fÃ¶r visning pÃ¥ skÃ¤rm, och inte vid utskrift. OmvÃ¤nt kommer filen som laddas med `link`-elementet att enbart anvÃ¤ndas vid utskrift eftersom `link`-elementet innehÃ¥ller `media#"print"`. Det gÃ¶r att man enkelt kan gÃ¶ra sÃ¥ att till exempel layout, typsnitt och textstorlek automatisk anpassas fÃ¶r utskrift nÃ¤r anvÃ¤ndaren skriver ut ett dokument frÃ¥n sin webblÃ¤sare, utan att utvecklaren behÃ¶ver skapa en sÃ¤rskild sida fÃ¶r utskrift.
 
-Avsnittet som laddar in en CSS-fil enbart för Internet Explorer för Windows använder en teknik som Microsoft kallar för [Conditional Comments](http://msdn2.microsoft.com/en-us/library/ms537512(VS.85).aspx). Den stöds av Internet Explorer 5-9 (kommer inte att stödjas av IE10). Övriga webbläsare behandlar denna typ av kommentar som en vanlig HTML-kommentar, bortser från innehållet och laddar följaktligen inte in CSS-filen som anges där.
+Avsnittet som laddar in en CSS-fil enbart fÃ¶r Internet Explorer fÃ¶r Windows anvÃ¤nder en teknik som Microsoft kallar fÃ¶r [Conditional Comments](http://msdn2.microsoft.com/en-us/library/ms537512(VS.85).aspx). Den stÃ¶ds av Internet Explorer 5-9 (kommer inte att stÃ¶djas av IE10). Ã–vriga webblÃ¤sare behandlar denna typ av kommentar som en vanlig HTML-kommentar, bortser frÃ¥n innehÃ¥llet och laddar fÃ¶ljaktligen inte in CSS-filen som anges dÃ¤r.
 
 ##Validering
-Ta för vana att validera all CSS regelbundet, och särskilt före leverans. Även om fel i CSS i många fall inte är lika kritiska som felaktigheter i HTML kan man ofta hitta svaret till konstigheter eller webbläsarskillnader i presentationen i felaktig CSS. Det kan vara så enkelt som ett glömt semikolon i en regel.
+Ta fÃ¶r vana att validera all CSS regelbundet, och sÃ¤rskilt fÃ¶re leverans. Ã„ven om fel i CSS i mÃ¥nga fall inte Ã¤r lika kritiska som felaktigheter i HTML kan man ofta hitta svaret till konstigheter eller webblÃ¤sarskillnader i presentationen i felaktig CSS. Det kan vara sÃ¥ enkelt som ett glÃ¶mt semikolon i en regel.
 
-###W3C:s tjänst för validering av stilmallskod
-CSS valideras med hjälp av W3C:s tjänst för validering av stilmallskod (hädanefter kallad CSS-valideraren), en gratistjänst som finns på http://jigsaw.w3.org/css-validator/.
+###W3C:s tjÃ¤nst fÃ¶r validering av stilmallskod
+CSS valideras med hjÃ¤lp av W3C:s tjÃ¤nst fÃ¶r validering av stilmallskod (hÃ¤danefter kallad CSS-valideraren), en gratistjÃ¤nst som finns pÃ¥ http://jigsaw.w3.org/css-validator/.
 
-I CSS-validerarens webbaserade gränssnitt kan man ange den kod som ska valideras genom att:
+I CSS-validerarens webbaserade grÃ¤nssnitt kan man ange den kod som ska valideras genom att:
 
   * ange en URL
   * ladda upp en fil
-  * klistra in kod i ett textfält
+  * klistra in kod i ett textfÃ¤lt
 
-Avancerade inställningar kan göras vid behov. Observera att CSS-valideraren i nuläget är förinställd på att validera mot CSS 2.1-specifikationen. Om stilmallarna använder selektorer eller egenskaper som definieras i en senare version av CSS måste man manuellt ange vilken version valideraren ska använda. Val för detta finns i validerarens utökade gränssnitt.
+Avancerade instÃ¤llningar kan gÃ¶ras vid behov. Observera att CSS-valideraren i nulÃ¤get Ã¤r fÃ¶rinstÃ¤lld pÃ¥ att validera mot CSS 2.1-specifikationen. Om stilmallarna anvÃ¤nder selektorer eller egenskaper som definieras i en senare version av CSS mÃ¥ste man manuellt ange vilken version valideraren ska anvÃ¤nda. Val fÃ¶r detta finns i validerarens utÃ¶kade grÃ¤nssnitt.
 
-Var medveten om att CSS-egenskaper som använder så kallade [vendor-prefix](http://www.w3.org/TR/CSS21/syndata.html#vendor-keywords) (till exempel `-moz-`, `-webkit-` och `-o-`) normalt ger valideringsfel, vilket kan göra att man får mängder med fel som visserligen syntaxmässigt är fel men ändå är avsiktliga. Det kan göra det svårt att se fel som man verkligen vill hitta. Genom att i CSS-validerarens utökade gränssnitt ändra inställningen för ”Vendor Extensions” till ”Warnings” ger de i stället varningar, vilket minskar risken att man missar ”riktiga” syntaxfel.
+Var medveten om att CSS-egenskaper som anvÃ¤nder sÃ¥ kallade [vendor-prefix](http://www.w3.org/TR/CSS21/syndata.html#vendor-keywords) (till exempel `-moz-`, `-webkit-` och `-o-`) normalt ger valideringsfel, vilket kan gÃ¶ra att man fÃ¥r mÃ¤ngder med fel som visserligen syntaxmÃ¤ssigt Ã¤r fel men Ã¤ndÃ¥ Ã¤r avsiktliga. Det kan gÃ¶ra det svÃ¥rt att se fel som man verkligen vill hitta. Genom att i CSS-validerarens utÃ¶kade grÃ¤nssnitt Ã¤ndra instÃ¤llningen fÃ¶r â€?Vendor Extensionsâ€? till â€?Warningsâ€? ger de i stÃ¤llet varningar, vilket minskar risken att man missar â€?riktigaâ€? syntaxfel.
 
-###Tillägg till webbläsare
-För att underlätta valideringsarbetet kan man använda diverse tillägg till webbläsare för att slippa mata in stilmallens kod eller URL manuellt.
+###TillÃ¤gg till webblÃ¤sare
+FÃ¶r att underlÃ¤tta valideringsarbetet kan man anvÃ¤nda diverse tillÃ¤gg till webblÃ¤sare fÃ¶r att slippa mata in stilmallens kod eller URL manuellt.
 
 ####Web Developer Extension (Firefox)
-För [Firefox](http://www.mozilla.com/firefox/) finns tillägget [http://chrispederick.com/work/webdeveloper/ Web Developer Extension] som har funktioner för att automatiskt ladda upp kod till CSS-valideraren. För att validera ett dokument laddar man det i webbläsaren och väljer ”Tools/Validate CSS”. Detta förutsätter att dokumentet finns publikt åtkomligt, det vill säga att det inte är skyddat av till exempel inloggning.
+FÃ¶r [Firefox](http://www.mozilla.com/firefox/) finns tillÃ¤gget [http://chrispederick.com/work/webdeveloper/ Web Developer Extension] som har funktioner fÃ¶r att automatiskt ladda upp kod till CSS-valideraren. FÃ¶r att validera ett dokument laddar man det i webblÃ¤saren och vÃ¤ljer â€?Tools/Validate CSSâ€?. Detta fÃ¶rutsÃ¤tter att dokumentet finns publikt Ã¥tkomligt, det vill sÃ¤ga att det inte Ã¤r skyddat av till exempel inloggning.
 
-För att validera dokument som inte är publikt åtkomliga kan man i stället välja ”Tools/Validate Local CSS”, varvid koden, inte sidans URL, skickas till CSS-valideraren.
+FÃ¶r att validera dokument som inte Ã¤r publikt Ã¥tkomliga kan man i stÃ¤llet vÃ¤lja â€?Tools/Validate Local CSSâ€?, varvid koden, inte sidans URL, skickas till CSS-valideraren.
 
-Notera att detta validerar mot CSS 2.1 om man inte ändrar inställningarna i Web Developer Extension.
+Notera att detta validerar mot CSS 2.1 om man inte Ã¤ndrar instÃ¤llningarna i Web Developer Extension.
 
 ####Internet Explorer Developer Toolbar
 I Internet Explorer 8 och senare finns ett inbyggt utvecklingsverktyg som precis som Web Developer Extension automatiskt laddar upp den aktuella sidans kod till CSS-valideraren.
 
 ###Tolkning av resultaten
-Om det finns fel i koden som valideras listas de på resultatsidan som skapas av CSS-valideraren. För varje fel visas vilken rad det finns på samt möjliga orsaker till felet.
+Om det finns fel i koden som valideras listas de pÃ¥ resultatsidan som skapas av CSS-valideraren. FÃ¶r varje fel visas vilken rad det finns pÃ¥ samt mÃ¶jliga orsaker till felet.
 
-Helst vill man slippa valideringsfel i sin CSS-kod. Det kan dock vara svårt att nå dit när man använder CSS 3 eftersom CSS-valideraren inte har stöd för alla CSS 3-moduler. Valideringsfel orsakade av egenskaper som beskrivs i de olika CSS 3-modulerna får man därför acceptera. I dessa fall är det upp till utvecklaren att manuellt kontrollera att man har använt korrekt syntax.
+Helst vill man slippa valideringsfel i sin CSS-kod. Det kan dock vara svÃ¥rt att nÃ¥ dit nÃ¤r man anvÃ¤nder CSS 3 eftersom CSS-valideraren inte har stÃ¶d fÃ¶r alla CSS 3-moduler. Valideringsfel orsakade av egenskaper som beskrivs i de olika CSS 3-modulerna fÃ¥r man dÃ¤rfÃ¶r acceptera. I dessa fall Ã¤r det upp till utvecklaren att manuellt kontrollera att man har anvÃ¤nt korrekt syntax.
 
-Andra undantag gäller när valideringsfelen är isolerade till en webbläsarspecifik CSS-fil för Internet Explorer. I vissa fall behöver man använda felaktig, webbläsarspecifik CSS för att komma tillrätta med ofullkomligheter i Internet Explorer, främst i version 7 och äldre. Se avsnittet ”Inlänkning av CSS-filer” för mer information om hur man gör för att en CSS-fil enbart ska läsas in av Internet Explorer.
+Andra undantag gÃ¤ller nÃ¤r valideringsfelen Ã¤r isolerade till en webblÃ¤sarspecifik CSS-fil fÃ¶r Internet Explorer. I vissa fall behÃ¶ver man anvÃ¤nda felaktig, webblÃ¤sarspecifik CSS fÃ¶r att komma tillrÃ¤tta med ofullkomligheter i Internet Explorer, frÃ¤mst i version 7 och Ã¤ldre. Se avsnittet â€?InlÃ¤nkning av CSS-filerâ€? fÃ¶r mer information om hur man gÃ¶r fÃ¶r att en CSS-fil enbart ska lÃ¤sas in av Internet Explorer.
 
-En CSS-validering genererar ofta ett flertal varningar om att endast förgrunds- eller bakgrundsfärg är specificerat i en deklaration. Detta är endast varningar som är till för att göra utvecklaren uppmärksam på att det kan orsaka problem i kombination med användarens inställningar. I praktiken innebär det dock sällan något problem.
+En CSS-validering genererar ofta ett flertal varningar om att endast fÃ¶rgrunds- eller bakgrundsfÃ¤rg Ã¤r specificerat i en deklaration. Detta Ã¤r endast varningar som Ã¤r till fÃ¶r att gÃ¶ra utvecklaren uppmÃ¤rksam pÃ¥ att det kan orsaka problem i kombination med anvÃ¤ndarens instÃ¤llningar. I praktiken innebÃ¤r det dock sÃ¤llan nÃ¥got problem.
 
-Mer utförlig information om denna typ av varning finns i artikeln [CSS Validator colour warnings are not errors](http://www.456bereastreet.com/archive/200610/css_validator_colour_warnings_are_not_errors/).
+Mer utfÃ¶rlig information om denna typ av varning finns i artikeln [CSS Validator colour warnings are not errors](http://www.456bereastreet.com/archive/200610/css_validator_colour_warnings_are_not_errors/).
 
-###Åtgärdande av fel
-Valideringsfel som är faktiska och oavsiktliga fel ska korrigeras. Fel som inte kan åtgärdas och inte beror på användning av CSS 3-moduler som CSS-valideraren saknar stöd för ska dokumenteras.
+###Ã…tgÃ¤rdande av fel
+Valideringsfel som Ã¤r faktiska och oavsiktliga fel ska korrigeras. Fel som inte kan Ã¥tgÃ¤rdas och inte beror pÃ¥ anvÃ¤ndning av CSS 3-moduler som CSS-valideraren saknar stÃ¶d fÃ¶r ska dokumenteras.
 
 ##Referenser
   1. CSS 2.1: http://www.w3.org/TR/CSS21/

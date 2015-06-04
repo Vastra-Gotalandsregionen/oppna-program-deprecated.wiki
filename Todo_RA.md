@@ -1,44 +1,45 @@
+#labels Project-RA
 
-# Utestående punkter 
+# UtestÃ¥ende punkter 
 
-Not: Punkterna i denna lista bör flyttas över till _issues_.
+Not: Punkterna i denna lista bÃ¶r flyttas Ã¶ver till _issues_.
  
-|| *Datum* || *Område* || *Ämne/krav* ||
-|| || *Anvisningar* || || 
-||9/24/08||!Anvisningar_Anslutningsskikt_Webb.doc||Dokumentet behöver fyllas på rejält.||
-||9/26/08 ||!Anvisningar_Kontinuerlig_Integration.doc||Vi har bytt KI-servern Continuum mot Hudson -> uppdatera dokumentet. Efter open sourceningen kommer detta dessutom igen att bytas ut mot en SaaS-lösning från atlassian.||
-||10/28/08||Alla anvisningar/dokument||Inför open sourcening: Ta alla dokument till en generell version/nivå. ||
-||10/28/08||[Logisk_arkitektur]||Utöka/förenkla dokumentationen av den logiska metamodellen med exempel och definition av termer.||
-||10/28/08||Generella krav-dokument (att användas vid upphandlingar).||Se över dessa dokument. ||
-||02/20/09||!Anvisningar_Anslutningsskikt_Webb.doc|| Förbättra felhanteringen i applikationen när t.ex. en session får time-out. ||
-||02/20/09||Teknisk arkitektur|| Se över principerna. Ta fram principer för den inre arkitekturen. ||
-||02/20/09||Grundläggande krav på refarken|| Se över kravbilden, ffa kravet på åtaranvändbara användningsfall. Nya krav från projekten: Bättre stödja små, snabba projekt, bättre stöd för sökverktyg a la google som "spindlar" applikationerna. Utifrån detta bör sedan den tekniska arkitekturen gås igenom (inkl teknikstacken). ||
-||02/25/09||Teknisk arkitektur|| Se över vilka ramverk och tekniker som ska vara tillåtna för (distribuerad) kommunikation inom ett system eller en verksamhetskomponent (dvs när komponenttjänster anropas). Dels behöver vi ha regler för att minska floran av tekniker och dels behöver de tekniker som används verifieras mot bl a säkerhetsmässiga krav (med BIF och vårdtjänster kommer krav på SAML etc).||
-||02/25/09||Teknisk arkitektur|| I dagsläget är det inte utrett var källkoden för sk komponenttjänster som behöver exponeras över en distribuerad milö skall ligga. Själva implementationen ligger ju i svc men, t ex i webservicefallet behövs även ett web-projekt. Nuvarande förslag är att skapa ett nytt projekt under modules där implementationen får ligga (i webservicefallet (ev) wsdl-fil, XML schema och Apache CXF-konfig av tjänsten som sedan återfinns under svc). Not: Dessa webservices behöver inte följa samma strikta regler som integrationstjänsterna, detta bör dock också utredas närmare då vissa av reglerna kan vara applicerbara även här. Se även punkten ovan. ||
-||02/25/09||!Anvisningar_Anslutningsskikt_Portlet.doc||Dokumentet behöver fyllas på rejält, se punkterna nedan om portlets under Teknik/Implementation.||
-||3/06/09||!Anvisningar_Anslutningsskikt_Portlet.doc||Ändra bilden som visar att en portlet accessar en integrationstjänst - det bör vara en komponenttjänst istället.||
-||3/06/09	||[Anvisningar_Resursskikt]|| Skriva anvisningar för resursskiktet, inkl JPA. Hänger ihop med punkten om att införa JPA-exemplet nedan.||
-||3/06/09	||[Anvisningar_Verksamhetsskikt]|| Skriva anvisningar för verksamhetsskiktet.||
-||3/06/09	||[Logisk_arkitektur]|| Hänvisa till nationella arkitekturen för den yttre arkitekturen - istället för att ha en "egen". Den nationella är en vidareutveckling av 3rs referensarkitektur (Se T-boken på http://www.carelink.se/utvecklingsarbete/sakerhet/nationell_arkitektur/vit-bokens_tekniska_arkit/).||
-||3/9/09	||Teknisk arkitektur|| Dokumentera vilka delar av RA som är utbytbara.	Det är svårt för en potentiell användare att se vilka delar av RA som är utbytbara och vilka som inte är det. Går det t ex att byta versionshanteringssystem eller något webbramverk och fortfarande dra nytta av RA? Dokumentera på vilka sätt den tekniska implementationen av RA är ”konfigurerbar”.||
-||3/9/09	||Teknisk arkitektur|| Dokumentera testade miljöer (not: info finns i den introducerande powerpointen men skulle kunna förtydligas på en egen wiki-sida t ex).||
-||3/9/09	|| - || Ta fram en introduktion på engelska.||
-||3/9/09	|| - || Överför alla word-dokument till wiki-form.||
+|| *Datum* || *OmrÃ¥de* || *Ã„mne/krav* ||
+|| ||Â *Anvisningar* || || 
+||9/24/08||!Anvisningar_Anslutningsskikt_Webb.doc||Dokumentet behÃ¶ver fyllas pÃ¥ rejÃ¤lt.||
+||9/26/08 ||!Anvisningar_Kontinuerlig_Integration.doc||Vi har bytt KI-servern Continuum mot Hudson -> uppdatera dokumentet. Efter open sourceningen kommer detta dessutom igen att bytas ut mot en SaaS-lÃ¶sning frÃ¥n atlassian.||
+||10/28/08||Alla anvisningar/dokument||InfÃ¶r open sourcening: Ta alla dokument till en generell version/nivÃ¥. ||
+||10/28/08||[Logisk_arkitektur]||UtÃ¶ka/fÃ¶renkla dokumentationen av den logiska metamodellen med exempel och definition av termer.||
+||10/28/08||Generella krav-dokument (att anvÃ¤ndas vid upphandlingar).||Se Ã¶ver dessa dokument. ||
+||02/20/09||!Anvisningar_Anslutningsskikt_Webb.doc|| FÃ¶rbÃ¤ttra felhanteringen i applikationen nÃ¤r t.ex. en session fÃ¥r time-out. ||
+||02/20/09||Teknisk arkitektur|| Se Ã¶ver principerna. Ta fram principer fÃ¶r den inre arkitekturen. ||
+||02/20/09||GrundlÃ¤ggande krav pÃ¥ refarken|| Se Ã¶ver kravbilden, ffa kravet pÃ¥ Ã¥taranvÃ¤ndbara anvÃ¤ndningsfall. Nya krav frÃ¥n projekten: BÃ¤ttre stÃ¶dja smÃ¥, snabba projekt, bÃ¤ttre stÃ¶d fÃ¶r sÃ¶kverktyg a la google som "spindlar" applikationerna. UtifrÃ¥n detta bÃ¶r sedan den tekniska arkitekturen gÃ¥s igenom (inkl teknikstacken). ||
+||02/25/09||Teknisk arkitektur|| Se Ã¶ver vilka ramverk och tekniker som ska vara tillÃ¥tna fÃ¶r (distribuerad) kommunikation inom ett system eller en verksamhetskomponent (dvs nÃ¤r komponenttjÃ¤nster anropas). Dels behÃ¶ver vi ha regler fÃ¶r att minska floran av tekniker och dels behÃ¶ver de tekniker som anvÃ¤nds verifieras mot bl a sÃ¤kerhetsmÃ¤ssiga krav (med BIF och vÃ¥rdtjÃ¤nster kommer krav pÃ¥ SAML etc).||
+||02/25/09||Teknisk arkitektur|| I dagslÃ¤get Ã¤r det inte utrett var kÃ¤llkoden fÃ¶r sk komponenttjÃ¤nster som behÃ¶ver exponeras Ã¶ver en distribuerad milÃ¶ skall ligga. SjÃ¤lva implementationen ligger ju i svc men, t ex i webservicefallet behÃ¶vs Ã¤ven ett web-projekt. Nuvarande fÃ¶rslag Ã¤r att skapa ett nytt projekt under modules dÃ¤r implementationen fÃ¥r ligga (i webservicefallet (ev) wsdl-fil, XML schema och Apache CXF-konfig av tjÃ¤nsten som sedan Ã¥terfinns under svc). Not: Dessa webservices behÃ¶ver inte fÃ¶lja samma strikta regler som integrationstjÃ¤nsterna, detta bÃ¶r dock ocksÃ¥ utredas nÃ¤rmare dÃ¥ vissa av reglerna kan vara applicerbara Ã¤ven hÃ¤r. Se Ã¤ven punkten ovan. ||
+||02/25/09||!Anvisningar_Anslutningsskikt_Portlet.doc||Dokumentet behÃ¶ver fyllas pÃ¥ rejÃ¤lt, se punkterna nedan om portlets under Teknik/Implementation.||
+||3/06/09||!Anvisningar_Anslutningsskikt_Portlet.doc||Ã„ndra bilden som visar att en portlet accessar en integrationstjÃ¤nst - det bÃ¶r vara en komponenttjÃ¤nst istÃ¤llet.||
+||3/06/09	||[Anvisningar_Resursskikt]|| Skriva anvisningar fÃ¶r resursskiktet, inkl JPA. HÃ¤nger ihop med punkten om att infÃ¶ra JPA-exemplet nedan.||
+||3/06/09	||[Anvisningar_Verksamhetsskikt]|| Skriva anvisningar fÃ¶r verksamhetsskiktet.||
+||3/06/09	||[Logisk_arkitektur]|| HÃ¤nvisa till nationella arkitekturen fÃ¶r den yttre arkitekturen - istÃ¤llet fÃ¶r att ha en "egen". Den nationella Ã¤r en vidareutveckling av 3rs referensarkitektur (Se T-boken pÃ¥ http://www.carelink.se/utvecklingsarbete/sakerhet/nationell_arkitektur/vit-bokens_tekniska_arkit/).||
+||3/9/09	||Teknisk arkitektur|| Dokumentera vilka delar av RA som Ã¤r utbytbara.	Det Ã¤r svÃ¥rt fÃ¶r en potentiell anvÃ¤ndare att se vilka delar av RA som Ã¤r utbytbara och vilka som inte Ã¤r det. GÃ¥r det t ex att byta versionshanteringssystem eller nÃ¥got webbramverk och fortfarande dra nytta av RA? Dokumentera pÃ¥ vilka sÃ¤tt den tekniska implementationen av RA Ã¤r â€?konfigurerbarâ€?.||
+||3/9/09	||Teknisk arkitektur|| Dokumentera testade miljÃ¶er (not: info finns i den introducerande powerpointen men skulle kunna fÃ¶rtydligas pÃ¥ en egen wiki-sida t ex).||
+||3/9/09	|| - || Ta fram en introduktion pÃ¥ engelska.||
+||3/9/09	|| - || Ã–verfÃ¶r alla word-dokument till wiki-form.||
 ||3/9/09	|| Teknisk arkitektur || Ta fram/peka ut coding conventions som en del av RA-dokumentationen.||
-||3/9/09	|| Notices || Inför open sourcening: Skapa en notices-fil.||
-||3/9/09	|| Kommande || Utöka RA med en explicit ansats för enhetstest. Ansatsen  bör t ex innehålla vilka ramverk som skall användas för test, mockning etc.||
-||3/9/09	|| Kommande || Utöka RA med en explicit ansats för integrationstest. Ansatsen bör t ex innehålla vilka ramverk som skall användas för integrationstest, t ex dbUnit etc.||
-||3/9/09	|| - || Skriv om xml versioneringsdokumentet så det blir fristående från Vervas riktlinjer (finns inte längre tillgängligt).||
+||3/9/09	|| Notices || InfÃ¶r open sourcening: Skapa en notices-fil.||
+||3/9/09	|| Kommande || UtÃ¶ka RA med en explicit ansats fÃ¶r enhetstest. Ansatsen  bÃ¶r t ex innehÃ¥lla vilka ramverk som skall anvÃ¤ndas fÃ¶r test, mockning etc.||
+||3/9/09	|| Kommande || UtÃ¶ka RA med en explicit ansats fÃ¶r integrationstest. Ansatsen bÃ¶r t ex innehÃ¥lla vilka ramverk som skall anvÃ¤ndas fÃ¶r integrationstest, t ex dbUnit etc.||
+||3/9/09	|| - || Skriv om xml versioneringsdokumentet sÃ¥ det blir fristÃ¥ende frÃ¥n Vervas riktlinjer (finns inte lÃ¤ngre tillgÃ¤ngligt).||
 || || *Teknik/Implementation* || ||
-||9/12/08	||Web-UI||Spring Webflow: uppgradera till version 2.x (större ändring, ej bakåtkompatibel)||
-||9/24/08	||Databasaccess|| Införa JPA-exemplet (kräver viss omstrukturering av exempelapplikationen)||
-||20/02/09	||Portlet||Reda ut vilka ramverk/teknikstack som skall användas vid portletutveckling. Refarkens ramverk fungerar ej rakt av i Websphere Portal 6.1. Uppdatera anvisningarna härefter.||
-||20/02/09      ||Portlet||Reda ut hur web services skall anropas ifrån en portlet (Apache CXF fungerar ej rakt av i Websphere Portal 6.1.). Uppdatera anvisningarna härefter.||
-||03/03/09	||Felhantering|| Dokumentera hur felhantering i allmänhet ska implementeras och specifikt hur man ska hantera när ett flöde timear ut.||
-||3/9/09	|| Test || Utöka referens-systemen med exempel på enhetstester enligt den kommande enhetstestansatsen (se punkt ovan).||
-||3/9/09	|| Test || Utöka referens-systemen med exempel på integrationstester enligt den kommande integrationstestansatsen (se punkt ovan).||
-||3/9/09	|| Test  || Skriv enhetstester för ramverkskoden.||
-||3/9/09	|| Koddokumentation  || Utöka koddokumenatationen för ref-systemet och poc-projekten med mer utförlig javadoc etc.||
-||	27/3/09|| WSDL/Xml-schema guidelines och refappen addressbook || Namngivingen av XML Scheman stämmer ej med anvisningarna (xml scheman är namngivna med major_minor men ska bara ha major enligt anvisningen). URLen till web servicen stämmer ej heller i refappen kontra anvisningen (ska innehålla major-versionsnummer). Vi behöver även gå igenom anvisningarna map namngivningskonventioner för namespaces, de innehåller nu ett element "core" som är lite oklart? ||
+||9/12/08	||Web-UI||Spring Webflow: uppgradera till version 2.x (stÃ¶rre Ã¤ndring, ej bakÃ¥tkompatibel)||
+||9/24/08	||Databasaccess|| InfÃ¶ra JPA-exemplet (krÃ¤ver viss omstrukturering av exempelapplikationen)||
+||20/02/09	||Portlet||Reda ut vilka ramverk/teknikstack som skall anvÃ¤ndas vid portletutveckling. Refarkens ramverk fungerar ej rakt av i Websphere Portal 6.1. Uppdatera anvisningarna hÃ¤refter.||
+||20/02/09      ||Portlet||Reda ut hur web services skall anropas ifrÃ¥n en portlet (Apache CXF fungerar ej rakt av i Websphere Portal 6.1.). Uppdatera anvisningarna hÃ¤refter.||
+||03/03/09	||Felhantering|| Dokumentera hur felhantering i allmÃ¤nhet ska implementeras och specifikt hur man ska hantera nÃ¤r ett flÃ¶de timear ut.||
+||3/9/09	|| Test || UtÃ¶ka referens-systemen med exempel pÃ¥ enhetstester enligt den kommande enhetstestansatsen (se punkt ovan).||
+||3/9/09	|| Test || UtÃ¶ka referens-systemen med exempel pÃ¥ integrationstester enligt den kommande integrationstestansatsen (se punkt ovan).||
+||3/9/09	|| Test  || Skriv enhetstester fÃ¶r ramverkskoden.||
+||3/9/09	|| Koddokumentation  || UtÃ¶ka koddokumenatationen fÃ¶r ref-systemet och poc-projekten med mer utfÃ¶rlig javadoc etc.||
+||	27/3/09|| WSDL/Xml-schema guidelines och refappen addressbook || Namngivingen av XML Scheman stÃ¤mmer ej med anvisningarna (xml scheman Ã¤r namngivna med major_minor men ska bara ha major enligt anvisningen). URLen till web servicen stÃ¤mmer ej heller i refappen kontra anvisningen (ska innehÃ¥lla major-versionsnummer). Vi behÃ¶ver Ã¤ven gÃ¥ igenom anvisningarna map namngivningskonventioner fÃ¶r namespaces, de innehÃ¥ller nu ett element "core" som Ã¤r lite oklart? ||
 || || *Verktyg* || ||	
-||9/15/08||Maven2 + Eclipse||Introduce the m2eclipse-plugin instead of the current way of integrating Maven2 with Eclipse. Requires change in scaffolding-plugin (javg-template) where project-files should be generated and checked into Subversion (remove ignores). Uppdatera anvisning för Maven2.||
+||9/15/08||Maven2 + Eclipse||Introduce the m2eclipse-plugin instead of the current way of integrating Maven2 with Eclipse. Requires change in scaffolding-plugin (javg-template) where project-files should be generated and checked into Subversion (remove ignores). Uppdatera anvisning fÃ¶r Maven2.||

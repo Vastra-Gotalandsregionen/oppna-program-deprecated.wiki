@@ -1,16 +1,17 @@
+#labels Phase-Implementation,Featured
 
 #Doneness-kriterier, (DoD Definition of Done)
   1. Dokumentation av projekt/user story:
-    * Fullst‰ndig dokumentation av det publika gr‰nssnittet (Kommentarer s‰ger [varfˆr](http://jsolutions.se/?p#929). Koden s‰ger hur.)
-    * ÷vergripande systemdokumentation i wiki-form pÂ ÷ppna program. 
-  1. Implementationen skall fˆlja dessa riktlinjer:
+    * Fullst√§ndig dokumentation av det publika gr√§nssnittet (Kommentarer s√§ger [varf√∂r](http://jsolutions.se/?p#929). Koden s√§ger hur.)
+    * √ñvergripande systemdokumentation i wiki-form p√• √ñppna program. 
+  1. Implementationen skall f√∂lja dessa riktlinjer:
     * Parprogrammerad och/eller kodgranskad av annan part.
     * Implementera [RA](Introduktion_till_RA)
-    * Koden skall fˆlja g‰llande kodstandard som verifieras av bl.a. [checkstyle-mallen](http://code.google.com/p/oppna-program/source/browse/dev-environment/checkstyle/sun_checks_vgr.xml) och [http://findbugs.sourceforge.net/ findbugs].
-    * Gr‰nssnittet skall uppfylla de [Riktlinjer fˆr gr‰nssnittsprogrammering](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_granssnittsprogrammering). Ta g‰rna hj‰lp av [http://code.google.com/p/oppna-program/wiki/Granssnitt_Checklista_for_kvalitetskontroll_av_granssnittskod checklistan].
+    * Koden skall f√∂lja g√§llande kodstandard som verifieras av bl.a. [checkstyle-mallen](http://code.google.com/p/oppna-program/source/browse/dev-environment/checkstyle/sun_checks_vgr.xml) och [http://findbugs.sourceforge.net/ findbugs].
+    * Gr√§nssnittet skall uppfylla de [Riktlinjer f√∂r gr√§nssnittsprogrammering](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_granssnittsprogrammering). Ta g√§rna hj√§lp av [http://code.google.com/p/oppna-program/wiki/Granssnitt_Checklista_for_kvalitetskontroll_av_granssnittskod checklistan].
   1. Tester
-    * Enhetstester skall finnas och riktm‰rket ‰r att 75% av koden skall t‰ckas.
-    * [Systemtester](http://en.wikipedia.org/wiki/System_testing) med hj‰lp av [http://seleniumhq.org/ Selenium] eller liknande programvara d‰r det ‰r till‰mpligt.
-    * Integrationstester om till‰mpligt
-  1. Om till‰mpbart - gˆr en release av projektet.
-  1. Uppdatera status pÂ user story. T.ex. Pivotaltracker.
+    * Enhetstester skall finnas och riktm√§rket √§r att 75% av koden skall t√§ckas.
+    * [Systemtester](http://en.wikipedia.org/wiki/System_testing) med hj√§lp av [http://seleniumhq.org/ Selenium] eller liknande programvara d√§r det √§r till√§mpligt.
+    * Integrationstester om till√§mpligt
+  1. Om till√§mpbart - g√∂r en release av projektet.
+  1. Uppdatera status p√• user story. T.ex. Pivotaltracker.

@@ -1,11 +1,11 @@
- #summary Beskriver RA-systems och komponenters källkodstruktur samt packetering.
+#labels Project-RA
 
-# Innehåll # 
+# InnehÃ¥ll 
 
- * summary Beskriver RA-systems och komponenters källkodstruktur samt packetering.
- * Innehåll
+ * labels Project-RA
+ * InnehÃ¥ll
  * Introduktion
- * Källkodstruktur i system och verksamhetskomponenter
+ * KÃ¤llkodstruktur i system och verksamhetskomponenter
   * Strukturen inom ett system
   * Strukturen inom en verksamhetskomponent
    * applications
@@ -27,112 +27,112 @@
 
 # Introduktion 
 
-Alla system som bygger på referensarkitekturen (RA) har en liknande källkodsstruktur i filsystemet och CM-systemet (subversion). Strukturen är direkt kopplad till RA och utgör grunden för en implementation av den. Vissa av kraven på referensarkitekturen, bland annat kravet på återanvändbara användningsfall, har en direkt koppling till strukturen. Den maven-plugin som följer med RA är beroende av att strukturen ser ut så som här beskrivs och nämnda plugin används också för att skapa den specifika strukturen. 
+Alla system som bygger pÃ¥ referensarkitekturen (RA) har en liknande kÃ¤llkodsstruktur i filsystemet och CM-systemet (subversion). Strukturen Ã¤r direkt kopplad till RA och utgÃ¶r grunden fÃ¶r en implementation av den. Vissa av kraven pÃ¥ referensarkitekturen, bland annat kravet pÃ¥ Ã¥teranvÃ¤ndbara anvÃ¤ndningsfall, har en direkt koppling till strukturen. Den maven-plugin som fÃ¶ljer med RA Ã¤r beroende av att strukturen ser ut sÃ¥ som hÃ¤r beskrivs och nÃ¤mnda plugin anvÃ¤nds ocksÃ¥ fÃ¶r att skapa den specifika strukturen. 
 
-Här beskrivs på detaljnivå:
-  * de ingående delarna i källkodsstrukturen
+HÃ¤r beskrivs pÃ¥ detaljnivÃ¥:
+  * de ingÃ¥ende delarna i kÃ¤llkodsstrukturen
   * packeteringen av komponenter (jar, war och ear-filer)
 
-För detaljer kring hur byggsystemet, baserat på Maven, förhåller sig till källkodstrukturen, se [Anvisningar_Beroenden_Mellan_Komponenter]. För konkreta exampel på hur Maven-pluginen används för att generera  RA-system och komponenter, se [Anvisningar_Utvecklingsmiljo].
+FÃ¶r detaljer kring hur byggsystemet, baserat pÃ¥ Maven, fÃ¶rhÃ¥ller sig till kÃ¤llkodstrukturen, se [Anvisningar_Beroenden_Mellan_Komponenter]. FÃ¶r konkreta exampel pÃ¥ hur Maven-pluginen anvÃ¤nds fÃ¶r att generera  RA-system och komponenter, se [Anvisningar_Utvecklingsmiljo].
 
-# Källkodstruktur i system och verksamhetskomponenter 
+# KÃ¤llkodstruktur i system och verksamhetskomponenter 
 
-Innehåll och användning av de olika delarna i strukturen beskrivs här.
+InnehÃ¥ll och anvÃ¤ndning av de olika delarna i strukturen beskrivs hÃ¤r.
 
 ## Strukturen inom ett system 
-Varje system innehåller en eller flera verksamhetskomponenter. När man skapar ett system med maven-pluginen skapas en struktur anpassad till subversion upp. Under systemet finns katalogerna branches, tags och trunk: 
+Varje system innehÃ¥ller en eller flera verksamhetskomponenter. NÃ¤r man skapar ett system med maven-pluginen skapas en struktur anpassad till subversion upp. Under systemet finns katalogerna branches, tags och trunk: 
 
-[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Kallkodstruktur_SystemFilstruktur.png]]
+[[/bilder/RA/Anvisningar_Kallkodstruktur_SystemFilstruktur.png]]
 
-Under trunk ligger byggfilen `pom.xml` för hela systemet samt kataloger för respektive verksamhetskomponent. I exemplet ovan innehåller `MyTestBC` den enda verksamhetskomponenten. 
+Under trunk ligger byggfilen `pom.xml` fÃ¶r hela systemet samt kataloger fÃ¶r respektive verksamhetskomponent. I exemplet ovan innehÃ¥ller `MyTestBC` den enda verksamhetskomponenten. 
 
 ## Strukturen inom en verksamhetskomponent 
-Direkt under `<SystemNamn>/trunk` ligger alltså alla verksamhetskomponenter för ett system. Varje verksamhetskomponent har i sin tur följade struktur: 
+Direkt under `<SystemNamn>/trunk` ligger alltsÃ¥ alla verksamhetskomponenter fÃ¶r ett system. Varje verksamhetskomponent har i sin tur fÃ¶ljade struktur: 
 
-[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Kallkodstruktur_BCCMStructure.png]]
+[[/bilder/RA/Anvisningar_Kallkodstruktur_BCCMStructure.png]]
 
-I filsystemet ser det ut såhär: 
+I filsystemet ser det ut sÃ¥hÃ¤r: 
 
-[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Kallkodstruktur_BCFilstruktur.png]] 
+[[/bilder/RA/Anvisningar_Kallkodstruktur_BCFilstruktur.png]] 
 
-Byggfilen `pom.xml` används för att bygga hela verksamhetskomponenten. Not: Katalogen `sql` syns inte i illustrationen ovan.
+Byggfilen `pom.xml` anvÃ¤nds fÃ¶r att bygga hela verksamhetskomponenten. Not: Katalogen `sql` syns inte i illustrationen ovan.
  
 ### applications 
  
-Innehållet i `applications` beror på vilken typ av enhet som ska driftsättas. En del verksamhetskomponenter bidrar inte med någon applikation utan bara med kompositer, i det fallet finns heller inga moduler. Det är inte meningen att en applikation ska innehålla källkod (ska finnas i moduler och kompositer) förutom den extra kod som kan krävas för att producera till exempel en exekverbar JAR-fil (typiskt en klass med en main-metod).
-Typiskt innehåll i en applikation är artefakter för att bygga:
+InnehÃ¥llet i `applications` beror pÃ¥ vilken typ av enhet som ska driftsÃ¤ttas. En del verksamhetskomponenter bidrar inte med nÃ¥gon applikation utan bara med kompositer, i det fallet finns heller inga moduler. Det Ã¤r inte meningen att en applikation ska innehÃ¥lla kÃ¤llkod (ska finnas i moduler och kompositer) fÃ¶rutom den extra kod som kan krÃ¤vas fÃ¶r att producera till exempel en exekverbar JAR-fil (typiskt en klass med en main-metod).
+Typiskt innehÃ¥ll i en applikation Ã¤r artefakter fÃ¶r att bygga:
   * EAR-filer
   * Java Webstart arkiv
   * Exekverbara JAR-filer 
 
 ### modules 
-Innehåller källkod för integrationstjänster, som återfinns under `intsvc`, web-applikationer som återfinns i `web` och portlets, som finns under `portlets`. Strukturen inuti dessa följer den standardiserade Maven-projektstrukturen (se [Maven](http://maven.apache.org)). 
+InnehÃ¥ller kÃ¤llkod fÃ¶r integrationstjÃ¤nster, som Ã¥terfinns under `intsvc`, web-applikationer som Ã¥terfinns i `web` och portlets, som finns under `portlets`. Strukturen inuti dessa fÃ¶ljer den standardiserade Maven-projektstrukturen (se [Maven](http://maven.apache.org)). 
 
-Not: I fallet av en web-applikation ska modulen i stort sett inte innehålla någon källkod, istället ska varje web-applikation plockas samman av återanvändbara web-komponenter, se mer nedan.
+Not: I fallet av en web-applikation ska modulen i stort sett inte innehÃ¥lla nÃ¥gon kÃ¤llkod, istÃ¤llet ska varje web-applikation plockas samman av Ã¥teranvÃ¤ndbara web-komponenter, se mer nedan.
  
 #### intsvc 
-Innehåller integrationstjänster i form av Webservices, JMS eller Connector för ingående trafik.
+InnehÃ¥ller integrationstjÃ¤nster i form av Webservices, JMS eller Connector fÃ¶r ingÃ¥ende trafik.
 
-I fallet av Webservice finns Apache CXF-konfigurationen här medan WSDL-fil, XML scheman och tillhörande bindningsklasser finns under _schema_. 
+I fallet av Webservice finns Apache CXF-konfigurationen hÃ¤r medan WSDL-fil, XML scheman och tillhÃ¶rande bindningsklasser finns under _schema_. 
 
 #### web 
-Innehåller en Webapplikation. Under `web` ligger endast den källkod som behövs för att packetera ihop ett antal kompositer till en webbapplikation, bland annat deployment deskriptorn `web.xml`. Alla vyfiler och övriga resurser skall finnas som återanvändbara kompositer under `composites`. 
+InnehÃ¥ller en Webapplikation. Under `web` ligger endast den kÃ¤llkod som behÃ¶vs fÃ¶r att packetera ihop ett antal kompositer till en webbapplikation, bland annat deployment deskriptorn `web.xml`. Alla vyfiler och Ã¶vriga resurser skall finnas som Ã¥teranvÃ¤ndbara kompositer under `composites`. 
 
-Se dokument [Anvisningar_Anslutningsskikt_Webb.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc) för mer information.
+Se dokument [Anvisningar_Anslutningsskikt_Webb.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc) fÃ¶r mer information.
 
 #### portlet 
-Denna katalog genereras ej av mavenpluginen i dagsläget då portlet-delen av RA är under uppbyggnad. I dagsläget får man skapa denna manuellt. 
+Denna katalog genereras ej av mavenpluginen i dagslÃ¤get dÃ¥ portlet-delen av RA Ã¤r under uppbyggnad. I dagslÃ¤get fÃ¥r man skapa denna manuellt. 
 
-Innehållet i denna katalog skall vara en Portlet. 
+InnehÃ¥llet i denna katalog skall vara en Portlet. 
 
-Portlets deployas vanligtvis självständigt direkt i en portalserver, dvs den packas inte ihop i en applikation. Portleten kan sedan kommunicera med de komponenttjänster som finns under svc - se [Anvisningar_Anslutningsskikt_Portlet.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Portlet.doc) för mer information om detta och om en portlets uppbyggnad i allmänhet.
+Portlets deployas vanligtvis sjÃ¤lvstÃ¤ndigt direkt i en portalserver, dvs den packas inte ihop i en applikation. Portleten kan sedan kommunicera med de komponenttjÃ¤nster som finns under svc - se [Anvisningar_Anslutningsskikt_Portlet.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Portlet.doc) fÃ¶r mer information om detta och om en portlets uppbyggnad i allmÃ¤nhet.
 
 ### composites 
 
-En komposit är en återanvändbar byggsten, till exempel en komponenttjänst (som får anropas inom systemet, till skillnad från integrationstjänster, se avsnittet [intsvc](http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur#intsvc) ovan) eller ett antal sidor som tillsammans bildar en "dialog". Uppdelningen i kompositer härstammar bland annat från kravet på återanvändbara användningsfall. En verksamhetskomponent kan vara av typen att den bara bidrar med kompositer, ingen applikation (och då heller inga moduler). 
+En komposit Ã¤r en Ã¥teranvÃ¤ndbar byggsten, till exempel en komponenttjÃ¤nst (som fÃ¥r anropas inom systemet, till skillnad frÃ¥n integrationstjÃ¤nster, se avsnittet [intsvc](http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur#intsvc) ovan) eller ett antal sidor som tillsammans bildar en "dialog". Uppdelningen i kompositer hÃ¤rstammar bland annat frÃ¥n kravet pÃ¥ Ã¥teranvÃ¤ndbara anvÃ¤ndningsfall. En verksamhetskomponent kan vara av typen att den bara bidrar med kompositer, ingen applikation (och dÃ¥ heller inga moduler). 
 
-Respektive underkatalog innehåller den källkod som behövs för respektive komposit. Strukturen inuti komposit-delarna följer den standardiserade Maven-projektstrukturen (se [Maven](http://maven.apache.org)).
+Respektive underkatalog innehÃ¥ller den kÃ¤llkod som behÃ¶vs fÃ¶r respektive komposit. Strukturen inuti komposit-delarna fÃ¶ljer den standardiserade Maven-projektstrukturen (se [Maven](http://maven.apache.org)).
 #### svc 
-Komponenttjänster för verksamhetskomponenten. Dessa tjänster exponeras bara inom systemet (och givetvis inom verksamhetskomponenten). För att exponera en tjänst utanför systemgränsen behöver den exponeras som en integrationstjänst, se avsnitt [intsvc](http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur#intsvc) ovan.
+KomponenttjÃ¤nster fÃ¶r verksamhetskomponenten. Dessa tjÃ¤nster exponeras bara inom systemet (och givetvis inom verksamhetskomponenten). FÃ¶r att exponera en tjÃ¤nst utanfÃ¶r systemgrÃ¤nsen behÃ¶ver den exponeras som en integrationstjÃ¤nst, se avsnitt [intsvc](http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur#intsvc) ovan.
 #### types 
-Gemensamma typer som kan användas inom verksamhetskomponenten eller systemet. Exempel: 
+Gemensamma typer som kan anvÃ¤ndas inom verksamhetskomponenten eller systemet. Exempel: 
 
-  * klasser som exponeras som parametrar i komponenttjänsternas interface, inklusive exception-klasser (både "checked" och "unchecked") och JPA-entiteter (förutsatt att de exponeras i komponenttjänsternas interface).
-  * hjälpklasser som underlättar tolkandet av parameterklasserna, till exempel en klass med statiska konstanter som definerar de värden som ett fält i en parameter-klass (DTO) tillåts ha. 
+  * klasser som exponeras som parametrar i komponenttjÃ¤nsternas interface, inklusive exception-klasser (bÃ¥de "checked" och "unchecked") och JPA-entiteter (fÃ¶rutsatt att de exponeras i komponenttjÃ¤nsternas interface).
+  * hjÃ¤lpklasser som underlÃ¤ttar tolkandet av parameterklasserna, till exempel en klass med statiska konstanter som definerar de vÃ¤rden som ett fÃ¤lt i en parameter-klass (DTO) tillÃ¥ts ha. 
 #### webcomp 
-Här återfinns återanvändbara webkomponenter som bidrar till en webapplikation. Dessa packas i form av JAR-filer. 
+HÃ¤r Ã¥terfinns Ã¥teranvÃ¤ndbara webkomponenter som bidrar till en webapplikation. Dessa packas i form av JAR-filer. 
 
 Se sektion _web_ ovan samt dokument [Anvisningar_Anslutningsskikt_Webb.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc).
 
 #### schema 
-Innehåller WSDL-filer och XML-scheman som används för integration via tjänster som beskrivs i _intsvc_ ovan.
+InnehÃ¥ller WSDL-filer och XML-scheman som anvÃ¤nds fÃ¶r integration via tjÃ¤nster som beskrivs i _intsvc_ ovan.
 
-Scheman och WSDL-filer används här för att generera JAXB-bindningsklasser (bindning mellan Java och XML) som används inom verksamhetskomponenten och systemet (vi arbetar uteslutande enligt principen "contract-first", dvs bindningsklasserna genereras från WSDL-filen). 
+Scheman och WSDL-filer anvÃ¤nds hÃ¤r fÃ¶r att generera JAXB-bindningsklasser (bindning mellan Java och XML) som anvÃ¤nds inom verksamhetskomponenten och systemet (vi arbetar uteslutande enligt principen "contract-first", dvs bindningsklasserna genereras frÃ¥n WSDL-filen). 
 
-Notera att själva kontraktet, i form av WSDL-fil och XML-scheman, i enlighet med _principen om kanoniska tjänstegränssnitt_ och _principen för löst kopplade tjänster_ inte ägs av verksamhetskomponenten utan centralt (t ex finnas tillgängliga via en HTTP-server). Vid behov av WSDL-fil och schema i en verksamhetskomponent kopieras alla nödvändiga scheman (även inkluderade/importerade scheman) in i schema-biblioteket under verksamhetskomponenten.
+Notera att sjÃ¤lva kontraktet, i form av WSDL-fil och XML-scheman, i enlighet med _principen om kanoniska tjÃ¤nstegrÃ¤nssnitt_ och _principen fÃ¶r lÃ¶st kopplade tjÃ¤nster_ inte Ã¤gs av verksamhetskomponenten utan centralt (t ex finnas tillgÃ¤ngliga via en HTTP-server). Vid behov av WSDL-fil och schema i en verksamhetskomponent kopieras alla nÃ¶dvÃ¤ndiga scheman (Ã¤ven inkluderade/importerade scheman) in i schema-biblioteket under verksamhetskomponenten.
 
 ### sql 
-Förutom strukturen ovan skapas även en katalog `sql`, där eventuella sql-skript kan placeras. Denna syns inte i illustrationen ovan. 
+FÃ¶rutom strukturen ovan skapas Ã¤ven en katalog `sql`, dÃ¤r eventuella sql-skript kan placeras. Denna syns inte i illustrationen ovan. 
 
-## Paketering av en verksamhetskomponent ## 
-Inför deploy packeteras en verksamhetskomponent vanligtvis enligt följande:
+## Paketering av en verksamhetskomponent 
+InfÃ¶r deploy packeteras en verksamhetskomponent vanligtvis enligt fÃ¶ljande:
 
-[[http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Anvisningar_Kallkodstruktur_BCHierarkin.png]]
+[[/bilder/RA/Anvisningar_Kallkodstruktur_BCHierarkin.png]]
 
-En _applikation_ (vanligtvis i form av en ear-fil) innehåller ett antal _moduler_ (war-filer) som i sin tur innehåller _kompositer_ (jar-filer). 
+En _applikation_ (vanligtvis i form av en ear-fil) innehÃ¥ller ett antal _moduler_ (war-filer) som i sin tur innehÃ¥ller _kompositer_ (jar-filer). 
 
-Begreppet _applikation_ inom den tekniska arkitekturen innebär alltså en _paketering_ av den underliggande funktionaliteten i en verksamhetskompontent - att jämföra med begreppet _system_ som, inom den logiska arkitekturen, betecknar ett antal, hierarkiskt ordnade verksamhetskomponenter. 
+Begreppet _applikation_ inom den tekniska arkitekturen innebÃ¤r alltsÃ¥ en _paketering_ av den underliggande funktionaliteten i en verksamhetskompontent - att jÃ¤mfÃ¶ra med begreppet _system_ som, inom den logiska arkitekturen, betecknar ett antal, hierarkiskt ordnade verksamhetskomponenter. 
 
-Även moduler är främst att betrakta som _paketeringar_ av funktionalitet (även om de kan innehålla en del källkod - se ovan). 
+Ã„ven moduler Ã¤r frÃ¤mst att betrakta som _paketeringar_ av funktionalitet (Ã¤ven om de kan innehÃ¥lla en del kÃ¤llkod - se ovan). 
 
-Not: Portlets deployas vanligtvis självständigt direkt i en portalserver, dvs den packas inte ihop i en applikation (ear-fil) utan deployas som en fristående modul/war-fil. 
+Not: Portlets deployas vanligtvis sjÃ¤lvstÃ¤ndigt direkt i en portalserver, dvs den packas inte ihop i en applikation (ear-fil) utan deployas som en fristÃ¥ende modul/war-fil. 
 
 ## Namngivning 
 ### Namngivning av system 
-Varje systems namn måste vara globalt unikt för att undvika namnkollisioner vid driftsättning.
+Varje systems namn mÃ¥ste vara globalt unikt fÃ¶r att undvika namnkollisioner vid driftsÃ¤ttning.
 ### Namngivning av verksamhetskomponenter 
 Namngivning av komponenter:
-TODO: namnkonvention, t ex i form av prefix för verksamhetskomponenter (”e” för entitet osv) – stäm av mot övriga referensarkitekturen. 
+TODO: namnkonvention, t ex i form av prefix fÃ¶r verksamhetskomponenter (â€?eâ€? fÃ¶r entitet osv) â€“ stÃ¤m av mot Ã¶vriga referensarkitekturen. 
 
 
 

@@ -1,14 +1,15 @@
+#labels Project-RA,GrÃ¤nssnitt
 
-#Checklista för kvalitetskontroll av gränssnittskod
+#Checklista fÃ¶r kvalitetskontroll av grÃ¤nssnittskod
 
-Använd denna lista som ett stöd vid granskning av gränssnittskod. I de fall en kontrollpunkt inte är godkänd ska en kommentar som förklarar varför finnas. Observera att det finns betydligt fler kvalitetsaspekter än det som finns med i denna _enkla_ checklista.
+AnvÃ¤nd denna lista som ett stÃ¶d vid granskning av grÃ¤nssnittskod. I de fall en kontrollpunkt inte Ã¤r godkÃ¤nd ska en kommentar som fÃ¶rklarar varfÃ¶r finnas. Observera att det finns betydligt fler kvalitetsaspekter Ã¤n det som finns med i denna _enkla_ checklista.
 
-Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedokument.
+UtfÃ¶rligare beskrivning av varje kontrollpunkt finns i tillhÃ¶rande riktlinjedokument.
 
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[Uppmärkningskod (HTML/XHTML)](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML)</th>
+			<th colspan#"3">[UppmÃ¤rkningskod (HTML/XHTML)](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML)</th>
 		</tr>
 	</thead>
 	<tbody valign#"top">
@@ -68,7 +69,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedoku
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Funktionstest i webbläsare</td>
+			<td>Funktionstest i webblÃ¤sare</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
@@ -83,7 +84,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedoku
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[Nyhetsflöden (RSS/XML)](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden)</th>
+			<th colspan#"3">[NyhetsflÃ¶den (RSS/XML)](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden)</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -113,7 +114,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedoku
 			<th>Kommentar</th>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Validering av använda metadataelement</td>
+			<td>Validering av anvÃ¤nda metadataelement</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
@@ -123,7 +124,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedoku
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[Teknisk tillgänglighet](http://code.google.com/p/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet)</th>
+			<th colspan#"3">[Teknisk tillgÃ¤nglighet](http://code.google.com/p/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet)</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -133,72 +134,72 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedoku
 			<th>Kommentar</th>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Inga ramar används</td>
+			<td>Inga ramar anvÃ¤nds</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Alternativtext används på rätt sätt</td>
+			<td>Alternativtext anvÃ¤nds pÃ¥ rÃ¤tt sÃ¤tt</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Titletext används på rätt sätt</td>
+			<td>Titletext anvÃ¤nds pÃ¥ rÃ¤tt sÃ¤tt</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Webbplatsen eller webbapplikationen är inte beroende av !JavaScript</td>
+			<td>Webbplatsen eller webbapplikationen Ã¤r inte beroende av !JavaScript</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Tabeller används inte för layout</td>
+			<td>Tabeller anvÃ¤nds inte fÃ¶r layout</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Text går att förstora i alla webbläsare</td>
+			<td>Text gÃ¥r att fÃ¶rstora i alla webblÃ¤sare</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Text går att förstora till 200% utan att innehåll försvinner eller blir oläsligt</td>
+			<td>Text gÃ¥r att fÃ¶rstora till 200% utan att innehÃ¥ll fÃ¶rsvinner eller blir olÃ¤sligt</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Rubriker används och används på rätt sätt</td>
+			<td>Rubriker anvÃ¤nds och anvÃ¤nds pÃ¥ rÃ¤tt sÃ¤tt</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Lösningen går att använda även utan CSS</td>
+			<td>LÃ¶sningen gÃ¥r att anvÃ¤nda Ã¤ven utan CSS</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Kontrasten mellan text och bakgrund är tillräcklig enligt WCAG 2.0 Level AA</td>
+			<td>Kontrasten mellan text och bakgrund Ã¤r tillrÃ¤cklig enligt WCAG 2.0 Level AA</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Lösningen går att använda utan mus</td>
+			<td>LÃ¶sningen gÃ¥r att anvÃ¤nda utan mus</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Tabeller används för att strukturera tabulär data på korrekt sätt</td>
+			<td>Tabeller anvÃ¤nds fÃ¶r att strukturera tabulÃ¤r data pÃ¥ korrekt sÃ¤tt</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Formulär är korrekt uppbyggda</td>
+			<td>FormulÃ¤r Ã¤r korrekt uppbyggda</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign#"top">
-			<td>Inga insticksprogram krävs</td>
+			<td>Inga insticksprogram krÃ¤vs</td>
 			<td>[]()</td>
 			<td></td>
 		</tr>
