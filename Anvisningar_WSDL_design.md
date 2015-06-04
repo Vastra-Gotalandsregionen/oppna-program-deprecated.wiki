@@ -37,7 +37,7 @@ En versionsstrategi är väsentlig för att kunna ha en effektiv evolution av We
 
 Versionsmönstret som ska användas är *major.minor*. Exempel: 1.0
 
-Detta versioneringsmönster gäller för både WSDL och importerade XML-scheman (se dock mer om scheman [här](Anvisningar_Versionering_XMLSchema)). Semantiken för versionssiffrorna är:
+Detta versioneringsmönster gäller för både WSDL och importerade XML-scheman (se dock mer om scheman [här](Anvisningar_Versionering_XMLSchema.md)). Semantiken för versionssiffrorna är:
   * Uppgradering av minor-versionen innebär kompatibla förändringar, dvs att existerande webservice-klienter inte behöver uppdateras. Det finns i praktiken endast två typer av förändringar som faller inom denna kategori: 
     * En ny operation på WSDLen.
     * Ett nytt, icke-obligatoriskt element någonstans i meddelandet. 
