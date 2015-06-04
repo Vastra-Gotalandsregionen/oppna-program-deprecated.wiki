@@ -1,4 +1,4 @@
-#Att införa corporate-pommen - dvs viss gemensam byggkonfiguration#
+#Att införa corporate-pommen - dvs viss gemensam byggkonfiguration
 
 Förutom att lägga till corporate-pommen (enligt nedan) är det även klokt att ta bort onödig konfiguration som redan finns i common-pommen.
 
@@ -39,10 +39,10 @@ interna projekt:
 	</repositories>
 	
 
-##Mer om corporate-pommen##
+##Mer om corporate-pommen
 Ligger [här](http://oppna-program.googlecode.com/svn/maven/se/vgregion/common/profile/1.4/profile-1.4.pom) (med viss reservation för versions-delen av URL:en). "Källkoden" för denna pom finns [http://code.google.com/p/oppna-program-commons/source/browse/corporate-pom/trunk/pom.xml här].
 
-##Mer om system-pommen##
+##Mer om system-pommen
 System-pommen skapas av javg-pluginet direkt under "trunk" och vid generering av nya projekt läggs common-pommen till automatiskt. För mer information om system-pommen, se referensarkitekturens wiki (lämplig startpunkt kan vara exempelvis http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur)
 För att redigera den system-pom som javg-pluginet genererar, checka ut oppna-program och redigera/commita:
 reference-architecture/trunk/src/tools/maven-plugins/javg-template-plugin/src/main/template/__svn_repo/trunk/pom.xml

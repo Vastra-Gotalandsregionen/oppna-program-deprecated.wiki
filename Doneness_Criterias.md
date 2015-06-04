@@ -1,5 +1,5 @@
 
-#Doneness-kriterier, (DoD Definition of Done)#
+#Doneness-kriterier, (DoD Definition of Done)
   1. Dokumentation av projekt/user story:
     * Fullständig dokumentation av det publika gränssnittet (Kommentarer säger [varför](http://jsolutions.se/?p#929). Koden säger hur.)
     * Övergripande systemdokumentation i wiki-form på Öppna program. 

@@ -1,5 +1,5 @@
 
-#Riktlinjer för `SharePoint`utveckling#
+#Riktlinjer för `SharePoint`utveckling
 Oavsett om en `SharePoint`installation skall vare "`SharePoint` on premise" eller "`SharePoint` online" så skall nedanstående riktlinjer följas för att på bästa sätt 
 följa Micosofts strategi för `SharePoint` som är väldigt tydlig: "Cloud First".<br> All utveckling för VGR som är baserad på `SharePoint` skall utföras på ett sådant sätt att 
 den är "Cloud Ready". Detta betyder bland annat att all utveckling på och anpassning av `Sharepoint` skall ske på ett sådant sätt att installationen enkelt skall kunna flyttas till en `SharePoint` Online hosting om så önskas.

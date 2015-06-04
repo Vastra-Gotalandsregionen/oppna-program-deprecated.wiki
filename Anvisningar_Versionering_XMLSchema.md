@@ -16,8 +16,8 @@ Följande riktlinjer gällande versionshatering skall gälla:
   * xsd:any för att uppnå framåtkompatibilitet: Använd xsd:any-element som "placeholder" för framtida, icke-obligatoriska element: `<xsd:any processContents#"lax" minOccurs#"0" maxOccurs#"unbounded" namespace#"##other"/>`
 
 # Rekommendationer # 
-## Generella rekommendationer ##
-### Namngivningskonventioner ###
+## Generella rekommendationer 
+### Namngivningskonventioner 
 
 Att ha en generell strategi för namngivning underlättar läsning av schman. Rekommendationen är !UpperCamelCase för typer, som även skall suffixas med 'Type'. För element och attribut rekommenderas lowerCamelCase. Exempel:
 	
@@ -51,11 +51,11 @@ Döp schema-filen till `<typ>_v<major>.xsd`, ex `AddressEntry_v1.xsd`.
 
 Se mer om versionshantering nedan.
 
-### Element eller attribut? ###
+### Element eller attribut? 
 
 Använd alltid element för information och attribut för att annotera informationen med metadata. Detta innbär i praktiken att all information som en människa skulle kunna tänkas vara intresserad av ska hamna i element medan metadata som behövs då XMLen skall processas i kod skall "döljas" i attribut.
 
-### XML-schema design pattern ###
+### XML-schema design pattern 
 
 Det design pattern som rekommenderas för XML scheman är det som kallas "Venetian Blind".
 
@@ -104,14 +104,14 @@ Exempel:
 
 I ovanstående exempel blir typerna !ContactType, !ContactIdType, !CategoryType samt !AddressType återanvändbara.
 
-### XML-schema fil-struktur ###
+### XML-schema fil-struktur 
 
 Använd en fil per schema, dvs används ett och samma targetNamespace endast i en schema-fil. Deklarera globala typer först och globala element på slutet. Gruppera typer/element som hör ihop i samma schema, ungefär som javaklasser grupperas i paket. 
 
 Använd minst två scheman för varje 'tjänst', ett för återanvändbara typer (och vid behov tillhörande element) samt ett gränssnittsschema, som är kopplat till en specifik tjänst och innehåller dess request och response-element och, vid behov, typer. Vid en ny minor-version måste alla utökningar definieras i egna scheman som importeras, se mer om versionshantering nedan.
 
-## Versionshantering ##
-### Framåt- och bakåtkompatibilitet ###
+## Versionshantering 
+### Framåt- och bakåtkompatibilitet 
 
 Begreppen bakåt- och framåtkompatibilitet beskriver vilka förändringar som är möjliga att introducera utan att alla klienter behöver ändras:
 
@@ -121,7 +121,7 @@ Begreppen bakåt- och framåtkompatibilitet beskriver vilka förändringar som är mö
 I normalfallet medför alla ändringar en förändring i implementationen av tjänsten på serversidan (vi tar här inte upp fallet då klienten uppdateras men inte servern, detta scenario kan förekomma i integrationssammanhang men bör vara mindre vanligt), vilket innebär att bakåtkompatibilitet generellt sett är enklare att uppnå än framåtkompatibilitet.
 
 I praktiken finns det bara en typ av förändring som uppfyller ovanstående: tillägg av nya, icke-obligatoriska element.
-### Versioneringsstandard ###
+### Versioneringsstandard 
 
 För att få enhetlighet är det viktigt att samma principer för versionering används i alla XML Scheman. Versionsnumreringen skall vara uppdelad i två delar; majorversion och minorversion.
 
@@ -134,7 +134,7 @@ Om en "major" version räknas upp, så "nollställs" minor-versionen, exempel:
 
   * "1.5" -> "2.0"
 
-### Versionsdeklaration ###
+### Versionsdeklaration 
 
 Endast major-versionen skall återspeglas i schemats targetNamespace. I versions-attributet skall schemats hela versionnummer återfinnas.
 
@@ -152,7 +152,7 @@ Ex för ett schema med version 1.2:
 
 Schemat sparas i en fil som suffixas `_v<major>`: !AddressEntry_v1.xsd
 
-### Namespaces i instansdokument ###
+### Namespaces i instansdokument 
 
 För att versioneringsstrategin skall fungera fullt ut är det viktigt att alla element i instans-dokument är namespace-qualified. Detta uppnår vi genom att sätta elementFormDefault till 'qualified' på alla scheman.
 
@@ -165,7 +165,7 @@ Exempel:
 
 Läs mer här: http://www.xfront.com/HideVersusExpose.html
 
-### xsd:any för att uppnå framåtkompatibilitet ###
+### xsd:any för att uppnå framåtkompatibilitet 
 
 För att uppnå framåtkompatibilitet måste man "förbereda" sina XML scheman för detta redan i ursprungsversionen (det vill säga den version som de äldre klienterna har genererats med). Det man kan åstadkomma på detta vis är möjligheten att kunna lägga på ytterligare icke-obligatoriska element utan att de som validerar med en äldre version av schemat för den sakens skull stöter på problem.
 
@@ -239,10 +239,10 @@ Så här ser det nya schemat, där det refererade address-elementet definieras, ut:
 Notera att !AddressEntryType här i sin tur har en placesholder för nya utökningar. Detta gör det möjligt att i nästa minor version utöka även denna typ.
 
 Se PoC schema-versioning för ett konkret exempel på hur versionshanteringen ser ut i praktiken.
-### Städning vid ny majorversion ###
+### Städning vid ny majorversion 
 
 När en ny major-version släpps är det lämpligt att "städa" lite i floran av scheman, som kan ha uppstått om ett antal minor-versioner har släppts. Där det är lämpligt går det bra att flytta in typer som tidigare definierats i egna scheman till huvudschemat, i exemplet ovan skulle t ex !AddressEntryType kunna flyttas in i person-schemat. Notera att den genererade java-klassen då hamnar i ett annat java-paket (per default), så vid migrering behöver man göra motsvarande "organize imports" i Eclipse för att lösa upp detta problem (dock innebär en ny major-version troligen större/andra förändringar än så).
-### Fördelar och nackdelar med versioneringsstrategin ###
+### Fördelar och nackdelar med versioneringsstrategin 
 
 Fördelar:
 
@@ -255,7 +255,7 @@ Nackdelar:
   * Alla typer som skall versioneras separat hamnar i egna schema-filer vilket gör det krångligt att läsa/underhålla schema-filerna.
   * Alla typer som skall versioneras separat hamnar i separata namespaces vilket default genererar bindningsklasser i skilda paket i java.
 
-### Alternativa strategier ###
+### Alternativa strategier 
 
 Det finns några alternativa strategier för att versionshantera XML Scheman och Web Services, i Designing and versioning compatible Web services beskrivs tre grundläggande strategier, som kan implementeras på lite olika sätt:
 

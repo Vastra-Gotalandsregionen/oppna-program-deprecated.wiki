@@ -1,18 +1,18 @@
 
 # Innehåll # 
 
- *Innehåll
- *Introduktion
- *Vision - "Ett fönster mot informationen"
- *Krav
-  *Återanvändning på användningsfallsnivå
-  *Stödja Vervas riktlinjer för web-applikationer
-  *Web-designer-friendly
-  *Stödja en “agile” utvecklingsmiljö
-  *Möjliggöra kontroll över bygg -> deploy
+ * Innehåll
+ * Introduktion
+ * Vision - "Ett fönster mot informationen"
+ * Krav
+  * Återanvändning på användningsfallsnivå
+  * Stödja Vervas riktlinjer för web-applikationer
+  * Web-designer-friendly
+  * Stödja en “agile” utvecklingsmiljö
+  * Möjliggöra kontroll över bygg -> deploy
 
 
-# Introduktion #
+# Introduktion 
 
 Öppna programs referensarkitektur baseras på en övergripande vision och ett antal krav. 
 
@@ -36,12 +36,12 @@ Centralt finns ett antal verksamhetsstödjande funktioner/tjänster som alla använ
 
 # Krav # 
 
-## Återanvändning på användningsfallsnivå ##
+## Återanvändning på användningsfallsnivå 
 
 En web-applikation skall kunna plockas samman av återanvändbara _komponenter_ där en komponent innehåller allt som behövs för en dialog (bestående av ett antal sidor). För att möjliggöra detta ska inga dialog-specifika resurser behöva finnas web-appens WEB-INF-katalog. 
 
 
-## Stödja Vervas riktlinjer för web-applikationer ##
+## Stödja Vervas riktlinjer för web-applikationer 
 
   * “Graceful degradation”
     * Applikationer ska fungera i “alla” webläsare
@@ -51,11 +51,11 @@ En web-applikation skall kunna plockas samman av återanvändbara _komponenter_ dä
     * Applikationer måste fungera även i en gammal webläsare
 
 
-## Web-designer-friendly ##
+## Web-designer-friendly 
 
 Mallar för dynamiska HTML-sidor ska kunna skapas och underhållas av web-designers. En webbdesigner ska kunna arbeta i "sitt" verktyg, ex Dreamweaver. Samma källkodsfil ska sedan gå att editera av en javautvecklare, i en XML-editor.  
 
-## Stödja en “agile” utvecklingsmiljö ##
+## Stödja en “agile” utvecklingsmiljö 
 
   * Ingen in-låsning vid en viss utvecklingsmiljö
     * Portabla byggen
@@ -67,7 +67,7 @@ Mallar för dynamiska HTML-sidor ska kunna skapas och underhållas av web-designer
   * Snabb code-test-debug-cykel
     * Utvecklartester ska inte kräva deploy i en tung miljö, t ex !WebSphere AS eller !WebSphere Portal 
 
-## Möjliggöra kontroll över bygg -> deploy ##
+## Möjliggöra kontroll över bygg -> deploy 
 
   * Enkel hemtagning
     * Inget beronde till utvecklingsverktyg som inte finns i huset

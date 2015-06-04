@@ -1,26 +1,26 @@
 
 # Innehåll # 
 
- *Innehåll
- *Introduktion
- *Styrande principer
-  *Principen om kanoniska tjänstegränssnitt
-  *Principen för organisationsoberoende
-  *Principen för löst kopplade tjänster
-  *Skiktprincipen
-  *Grundfunktionsprincipen
-  *Principen "En funktion en lösning"
-  *Samverkansprincipen
-  *Ägarskapsprincipen
- *Detaljerade anvisningar
- *Exempelapplikationer och Proofs of Concept
-  *Exempelapplikationer
-   *Addressbook
-  *Proofs of Concept
-   *Schema-versioning
+ * Innehåll
+ * Introduktion
+ * Styrande principer
+  * Principen om kanoniska tjänstegränssnitt
+  * Principen för organisationsoberoende
+  * Principen för löst kopplade tjänster
+  * Skiktprincipen
+  * Grundfunktionsprincipen
+  * Principen "En funktion en lösning"
+  * Samverkansprincipen
+  * Ägarskapsprincipen
+ * Detaljerade anvisningar
+ * Exempelapplikationer och Proofs of Concept
+  * Exempelapplikationer
+   * Addressbook
+  * Proofs of Concept
+   * Schema-versioning
 
 
-# Introduktion #
+# Introduktion 
 
 Den tekniska arkitekturen innehåller principer och detaljerade riktlinjer för hur de logiska referensmodellerna konkret skall implementeras:
 
@@ -66,11 +66,11 @@ Systems presentationsskikt ska kunna kompletteras eller ersättas utan ingrepp i 
 
 System ska baseras på gemensamma grundfunktioner - inte inkludera interna motsvarigheter.
 
-## Principen "En funktion en lösning" ##
+## Principen "En funktion en lösning" 
 
 Vi eftersträvar en lösning för varje funktion. Systemstöd ska upphandlas, utvecklas och driftsättas med detta i åtanke. Denna princip relaterar till Grundfunktionsprincipen.
 
-## Samverkansprincipen ##
+## Samverkansprincipen 
 
 System ska vara anslutna till regionala och nationella standards för samverkan, där så är tillämpbart. Vid upphandling tas hänsyn till standards under utveckling.
 
@@ -78,7 +78,7 @@ Standards som i en framtid förväntas bli tillämpbara:
   * Teknisk samverkan: BIF, Teknisk RIV, Siths etc
   * Semantisk samverkan: HL7, … 
 
-## Ägarskapsprincipen ##
+## Ägarskapsprincipen 
 
 Referensarkitekturens instansiering ska ske i harmoni med organisationens ansvarsstrukturer. Detta kan leda till kompromisser mellan ideal arkitektur och krav på livscykelhantering.
 
@@ -120,7 +120,7 @@ Den tekniska arkitekturen definierar detaljerade anvisningar inom en rad områden
 
 
 
-# Exempelapplikationer och Proofs of Concept #
+# Exempelapplikationer och Proofs of Concept 
 ## Exempelapplikationer ## 
 
 Exempelapplikationernas syfte är att visa olika aspekter av referensarkitekturen. I dagsläget finns en exempelapplikation, _addressbook_.  

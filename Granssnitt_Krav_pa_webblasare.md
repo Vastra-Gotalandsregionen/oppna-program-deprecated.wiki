@@ -1,12 +1,12 @@
 
-#Krav på webbläsare#
+#Krav på webbläsare
 
-##Sammanfattning##
+##Sammanfattning
 _Detta dokument innehåller riktlinjer för vilka krav som ställs på webbläsare för att de ska erhålla full funktionalitet och presentationskvalitet när de används med webblösningar inom Öppna program. Dokumentet innehåller även exempel på aktuella webbläsare som lever upp till dessa krav och som man därför ska basera funktionstest i webbläsare på._
 
 _Dokumentets målgrupp består i första hand av beställare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratörer som vill kontrollera att det de levererar håller önskad kvalitet. Relativt goda kunskaper om gränssnittsprogrammering förutsätts._
 
-##Inledning##
+##Inledning
 Utvecklingen av webbläsare går allt mer mot bättre stöd för de öppna standarder som ingår i [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform), även kallade webbstandarder. Därför ska även all gränssnittsrelaterad kod använda sig av webbstandarder och undvika proprietära eller icke standardiserade element, attribut eller egenskaper.
 
 Genom att separera all gränssnittskod i tre lager – struktur och innehåll, presentation samt beteende – blir det möjligt att bibehålla en användbar och tillgänglig grundfunktionalitet även utan presentations- och/eller beteendelagren.
@@ -23,7 +23,7 @@ Ingen befintlig webbläsare har hundraprocentigt och helt felfritt stöd för någon
 
 *Det är viktigt att förstå och acceptera att webblösningar inte nödvändigtvis ser exakt likadana ut i olika webbläsare. Vissa skillnader i presentation är ofrånkomliga och helt i linje med webbens heterogenitet.*
 
-##Aktuella webbläsare##
+##Aktuella webbläsare
 Att namnge specifika webbläsare och versioner av dem är vanskligt eftersom utvecklingen går snabbt. De allmänna kraven på vad webbläsare ska stödja samt en professionell bedömning kommer att behöva användas från fall till fall.
 
 Det som kan sägas är vilka webbläsare som i nuläget (vid detta dokuments senaste uppdatering) anses ha tillräckligt bra stöd för webbstandarder för att uppnå full funktionalitet och fullgod presentation.
@@ -45,7 +45,7 @@ I dagsläget gäller följande "basversioner" av olika webbläsare som ingår i dessa
 
 I dessa versioner och senare bör såväl presentation som funktionalitet vara fullgod, med undantag för Internet Explorer (se nedan). Nyare versioner, eller helt nya webbläsare som inte nämns här, bör inte framkalla problem såvida inte deras stöd för webbstandarder försämras, vilket får anses som mindre troligt.
 
-## Internet Explorer-versioner ##
+## Internet Explorer-versioner 
 Det är inte förrän i version 9 som IE har fått acceptabelt stöd för [HTML5](http://www.w3.org/TR/html5/) och [http://www.w3.org/Style/CSS/current-work CSS 3]. Uppgraderingstakten för IE är dessutom betydligt långsammare än för övriga webbläsare, vilket gör att äldre versioner fortfarande används av relativt många, beroende på vilken målgrupp man har. Det innebär att äldre versioner av IE blir specialfall som man kan hantera på olika sätt.
 
   1. Godta skönhetsfel och avsaknad av visuella "finesser" som rundade hörn, fallskuggor, toningar med mera
@@ -54,7 +54,7 @@ Det är inte förrän i version 9 som IE har fått acceptabelt stöd för [HTML5](http
 
 Vilken strategi man väljer beror på målgrupp och hur viktigt det är att den visuella formen bibehålls. En generell rekommendation är ändå att så långt det är möjligt acceptera att webblösningar inte kommer att se lika bra ut i äldre webbläsare. Det sparar tid vid utvecklingen och snabbar upp webblösningen för besökaren eftersom man inte behöver implementera hack och skriptberoende lösningar som tar tid att ladda ned och rendera.
 
-## Äldre webbläsare ##
+## Äldre webbläsare 
 För äldre webbläsare gäller generellt att de antingen visar gränssnittet med vissa skönhetsfel eller att de visar gränssnittet helt utan extern form, det vill säga enbart baserat på sina egna fördefinierade stilmallar. Äldre versioner av Firefox, Chrome, Safari och Opera än de som anges som basversioner ger i många fall acceptabel funktionalitet och presentation.
 
 Nedlagda webbläsare som Netscape 4 och Internet Explorer för Mac OS når inte upp till den nivå som krävs för full funktionalitet och fullgod presentation. Därför blir deras funktionalitet begränsad till den som uppnås med enbart HTML-lagret.
@@ -65,24 +65,24 @@ Mer information om denna typ av strategi för webbläsarstöd finns i [Graded Brows
 
 Inga versioner av någon webbläsare ska medvetet utestängas.
 
-##Tolkning av resultaten##
+##Tolkning av resultaten
 Eventuella problem som uppstår vid testning i webbläsare kan delas in i två grupper – skönhetsfel och funktionsfel – där funktionsfel är betydligt allvarligare än skönhetsfel.
 
-###Funktionsfel###
+###Funktionsfel
 Med funktionsfel avses problem som leder till att den som använder den aktuella webbläsaren inte på ett tillfredsställande sätt kan ta del av den information eller utföra de uppgifter som webblösningen tillhandahåller.
 
-###Skönhetsfel###
+###Skönhetsfel
 Med skönhetsfel avses problem som leder till att webblösningens visuella presentation i den aktuella webbläsaren inte är optimal. Observera att smärre skillnader i presentation, särskilt när det gäller textuppritning, är oundvikliga när man jämför olika webbläsare på olika plattformar.
 
-##Åtgärdande av fel##
+##Åtgärdande av fel
 
-###Funktionsfel###
+###Funktionsfel
 Funktionsfel skall åtgärdas.
 
-###Skönhetsfel###
+###Skönhetsfel
 Skönhetsfel som innebär försämrad läsbarhet eller tillgänglighet *skall* åtgärdas. Övriga skönhetsfel _bör_ åtgärdas.
 
-##Referenser##
+##Referenser
   1. HTML 4.01: http://www.w3.org/TR/html4/
   1. HTML5: http://www.w3.org/TR/html5/
   1. XHTML 1.0: http://www.w3.org/TR/xhtml1/

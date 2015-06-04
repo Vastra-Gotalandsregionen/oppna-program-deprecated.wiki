@@ -1,6 +1,6 @@
-# Databas konfiguration med JNDI i Liferay-Tomcat #
+# Databas konfiguration med JNDI i Liferay-Tomcat 
 
-# Inledning #
+# Inledning 
 *OBS:* Nedanstående beskrivning är endast tillämplig om man har portlets som behöver en databaskoppling. Annars kan man hoppa över denna beskrivning.
 
 Liferay använder sig av två poolade kopplingar till databasen. Dessa konfigureras i portal-ext.properties och skapas internt vid uppstart av servern.
@@ -14,7 +14,7 @@ Portlets som skapats med Liferays servicebuilder kommer automatiskt att kopplas 
 I RegionPortalen har vi valt att lägga in en gemensam databas pool för egna portlet separerad från Liferays pooler för att på ett tydligt sätt kunna separera ansvar och konfiguration.
 
 
-# Uppsättning av databas pool för Portlets #
+# Uppsättning av databas pool för Portlets 
 
 Steg 1 - 3 utförs av Portal administratören.
 

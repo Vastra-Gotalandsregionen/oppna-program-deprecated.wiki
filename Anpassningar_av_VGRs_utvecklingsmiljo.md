@@ -1,13 +1,13 @@
 
-# Anpassningar Eclipse för VGRs utvecklingsmiljö #
+# Anpassningar Eclipse för VGRs utvecklingsmiljö 
 
-## Anpassningar av eclipse.ini ##
+## Anpassningar av eclipse.ini 
 
   * -showLocation - Används för att visa namnet på ditt workspace i headern på eclipse
   * -Duser.name#<Change to your name in eclipse.ini> - Används för att kunna bestämma utvecklarens namn i @author i javadoc
   * -Xms128m och -Xmx512m - Används för att öka eclipse tillgänliga minne.
 
-## Installerade pluginer i eclipse ##
+## Installerade pluginer i eclipse 
 
   * Subclipse (SVN klient) - http://subclipse.tigris.org/update_1.6.x
   * Spring IDE - http://www.springsource.com/update/e3.5
@@ -15,11 +15,11 @@
   * Findbugs - http://findbugs.cs.umd.edu/eclipse
   * ECLEmma (Code Coverage) - http://update.eclemma.org
 
-## Anpassningar i workspacet ##
+## Anpassningar i workspacet 
 
 Alla följande ändringar är gjorda under menyn Windows --> Preferences inne i Eclipse.
 
-### Kodformatering ###
+### Kodformatering 
 
   * General --> Appearance --> Colors and Fonts
     * Java --> Java Editor Text Font --> Consolas 14
@@ -94,7 +94,7 @@ Alla följande ändringar är gjorda under menyn Windows --> Preferences inne i Ecl
   * Usage Data Collector
     * Enable Capture --> off
 
-### Templates ###
+### Templates 
 
   * Java --> Code Style --> Code Templates
     * Comments --> Overriding methods
@@ -160,7 +160,7 @@ o  Använd följande pattern:
 	// Then
 	}
 	
-### Pluginkonfiguration ###
+### Pluginkonfiguration 
 
   * Checkstyle
     * General Settings --> Include rule names in violation message --> on
@@ -177,7 +177,7 @@ o  Använd följande pattern:
   * FindBugs
     * Java --> Findbugs --> analysis effort --> Maximal 
 
-## Referenser ##
+## Referenser 
 
   * http://andypalmer.com/2009/03/eclipse-workspace-template/
   * http://ivan.truemesh.com/archives/cat_programming_in_the_small.html

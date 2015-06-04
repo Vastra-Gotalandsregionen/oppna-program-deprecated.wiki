@@ -2,19 +2,19 @@
 
 # Innehåll # 
 
- *Innehåll
- *Introduktion
- *Implementation av webservices
-  *Ramverk
-  *Exempel
-   *schema
-   *intsvc
- *Konsumtion av webservices
-  *Ramverk
-  *Exempel
+ * Innehåll
+ * Introduktion
+ * Implementation av webservices
+  * Ramverk
+  * Exempel
+   * schema
+   * intsvc
+ * Konsumtion av webservices
+  * Ramverk
+  * Exempel
 
 
-# Introduktion #
+# Introduktion 
 
 Här beskrivs hur man implementerar integrationstjänster och komponenttjänster i form av webservices i Java enligt de mer generella riktlinjer som återfinns i [Anvisningar_WSDL_design] och [Anvisningar_Versionering_XMLSchema].
 
@@ -24,7 +24,7 @@ TODO: I dagsläget är det inte utrett var ev extra källkod för komponenttjänster 
 
 # Implementation av webservices # 
 
-## Ramverk ##
+## Ramverk 
 
 För att implementera webservices i Java används ramverket [Apache CXF](http://cxf.apache.org/). 
 
@@ -32,7 +32,7 @@ För att implementera webservices i Java används ramverket [Apache CXF](http://cx
 
 I referensapplikationen _addressbook_ finns ett exempel på en implementation av en integrationstjänst mha Apache CXF. De projekt som är av intresse är främst _schema_ och _intsvc_. 
 
-### schema ###
+### schema 
 
 WSDL-fil och XML scheman för webservicen finns under `src/main/wsdl` i schema-projektet (i ett verkligt scenario har de kopierats hit från ett centralt repository som ägs av PTI). 
 
@@ -77,7 +77,7 @@ Denna konfiguration injektar en `Address.AddressService` från `svc`-projektet i 
 
 # Konsumtion av webservices # 
 
-## Ramverk ##
+## Ramverk 
 
 Precis som vid exponering av webservices används ramverket [Apache CXF](http://cxf.apache.org/) för konsumtion av webservices i Java. 
 

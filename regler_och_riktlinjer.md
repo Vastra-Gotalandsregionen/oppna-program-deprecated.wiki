@@ -1,50 +1,50 @@
-# Oppna-Program Rules, Recomendations and Guidelines #
+# Oppna-Program Rules, Recomendations and Guidelines 
 
 *Content*
 <wiki:toc max_depth#"3"/>
 
-## Introduction ##
+## Introduction 
 This pages serves as a "list of contents" for the oppna program wikis. 
 It´s focus is to outline which rules, recomendations and guidelines to follow when running projects on this site and within VGR. Most of the documents are in Swedish.
 
-## Guidelines for introducing new frameworks or technologies ##
+## Guidelines for introducing new frameworks or technologies 
   * [Technology Guidelines](http://code.google.com/p/oppna-program/wiki/Governance#Guidelines)
 
 
-## Document Templates ##
+## Document Templates 
 These teamplates are used during a project lifecycle
   * [Mall_SAD_VGR_1.0.docx (System Architecture Description)](http://oppna-program.googlecode.com/svn/wiki/dokument/Mall_SAD_VGR_1.0.docx)
   * [Mall_Arkitekturella_beslut_VGR_1.0.docx](http://oppna-program.googlecode.com/svn/wiki/dokument/Mall_Arkitekturella_beslut_VGR_1.0.docx)
 
 
-## Gränssnittsutveckling ##
+## Gränssnittsutveckling 
 För att säkerställa att den gränssnittskod som används är plattformsoberoende, framtidssäker och tillgänglig, samt för att underlätta underhåll och utveckling i projekt där olika utvecklare deltar, har alla projekt inom Öppna program ett antal riktlinjer att förhålla sig till.
 
-### Generellt ###
+### Generellt 
   * [Introduktion till gränsnittsriktlinjer](http://code.google.com/p/oppna-program/wiki/Granssnitt_Introduktion_till_gransnittsriktlinjer)
   * [Krav på webbläsare](http://code.google.com/p/oppna-program/wiki/Granssnitt_Krav_pa_webblasare)
   * [Mall för rapport av webboptimering](http://code.google.com/p/oppna-program/wiki/RapportWebboptimering) *nytt!*
 
-### HTML, CSS och !JavaScript ###
+### HTML, CSS och !JavaScript 
   * [Riktlinjer för HTML](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML)
   * [Riktlinjer för CSS](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS)
   * [Riktlinjer för JavaScript](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript)
   * [Checklista för kvalitetskontroll av gränssnittskod](http://code.google.com/p/oppna-program/wiki/Granssnitt_Checklista_for_kvalitetskontroll_av_granssnittskod)
 
-### Tillgänglighet ###
+### Tillgänglighet 
   * [Utvärdering av teknisk tillgänglighet](http://code.google.com/p/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet)
 
-### Metadata ###
+### Metadata 
   * [Kvalitetssakring av metadatainfogning](http://code.google.com/p/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning)
 
-### RSS/XML ###
+### RSS/XML 
   * [Riktlinjer för validering av nyhetsflöden](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden)  
 
-### Mobilwebb och mobila applikationer ###
+### Mobilwebb och mobila applikationer 
   * [Riktlinjer för mobila webbplatser](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser)
   * [Rekommendation för apputveckling via webbteknik](http://code.google.com/p/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik) (utkast) *nytt!*
 
-### Prestanda ###
+### Prestanda 
   * [Bakgrundsmaterial för webboptimeringen](http://code.google.com/p/oppna-program/wiki/Introduktion_till_webboptimering) *nytt!*
   * [Riktlinjer och vägledning för webboptimering](http://code.google.com/p/oppna-program/wiki/Riktlinjer_for_webboptimering) *nytt!*
   * [Checklista för att verifiera webboptimeringen av utdata](http://code.google.com/p/oppna-program/wiki/Checklista_for_webb) *nytt!*
@@ -98,5 +98,5 @@ För att säkerställa att den gränssnittskod som används är plattformsoberoende, f
   * [Todo_RA](http://code.google.com/p/oppna-program/wiki/Todo_RA)
 
 
-# XForms #
+# XForms 
   * [Anvisningar_Anslutningsskikt_formularhantering_XForms](http://code.google.com/p/oppna-program/wiki/Anvisningar_Anslutningsskikt_formularhantering_XForms) (hör denna hemma under gränssnitt eller passar den bättre någon annanstans?)

@@ -1,20 +1,20 @@
-# Innehåll #
- *Innehåll
- *Introduktion
- *Referensarkitekturens syfte
- *Vad är en referensarkitektur?
- *Referensarkitekturens indelning
- *Läsanvisning
-  *Logisk arkitektur
-  *Teknisk arkitektur
-  *För utvecklare av referensarkitekturen
- *Fullständig dokumentlista
+# Innehåll 
+ * Innehåll
+ * Introduktion
+ * Referensarkitekturens syfte
+ * Vad är en referensarkitektur?
+ * Referensarkitekturens indelning
+ * Läsanvisning
+  * Logisk arkitektur
+  * Teknisk arkitektur
+  * För utvecklare av referensarkitekturen
+ * Fullständig dokumentlista
 
-# Introduktion #
+# Introduktion 
 	
 Denna sida ska ge en snabb introduktion till referensarkitekturen (förkortad RA) och den dokumentation och exempel som finns.
 Främst görs det i form av läsanvisningar och hänvisning till kodexempel.
-# Referensarkitekturens syfte #
+# Referensarkitekturens syfte 
 Det övergripande syftet med att ha en referensarkitektur är att styra alla projekt mot en gemensam arkitektur. Fördelarna med detta är många:
 
   * Projektekonomi
@@ -31,7 +31,7 @@ Det övergripande syftet med att ha en referensarkitektur är att styra alla proje
   * Nå tydlighet i arkitekturarbetet
     * Kraven på arkitektur är kända för projekten
 
-# Vad är en referensarkitektur? #
+# Vad är en referensarkitektur? 
 
 En referensarkitektur är en abstrakt arkitektur som används som en mall för att skapa konkreta arkitekturer. Referensarkitekturen innehåller principer och guidelines som bestämmer hur system skall designas.
 
@@ -48,28 +48,28 @@ Motivet för referensarkitekturen är vanligtvis en övergripande vision och ett an
     * Ramverkskod, verktyg för kodgenerering etc
 
 
-# Referensarkitekturens indelning #
+# Referensarkitekturens indelning 
 Referensarktekturen består av den överordnade logiska modellen (_referensmodellen_) samt den implementationsnära _tekniska arkitekturen_, som beskriver hur referensarkitekturen skall realiseras.
 
 Till den tekniska arkitekturen hör även dokumentation för systemutvecklingsstöd som inte direkt har med arkitektur att göra men som stödjer den. I den tekniska arkitekturen ingår även referensapplikationer och andra kodexempel.
 
-# Läsanvisning #
+# Läsanvisning 
 
 Presentationen [Referensarkitektur_översikt.ppt](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Introduktion/Referensarkitektur_oversikt.ppt) ger en bra överblick över hela referensarkitekturen och kan därmed vara lämplig att börja med.
 
 Sedan rekommenderas att först läsa igenom de delar som beskriver den logiska arkitekturen inkl referens-modellerna för att få en konceptuell förståelse.
 
-## Logisk arkitektur ##
+## Logisk arkitektur 
 Den logiska arkitekturen inklusive referensmodellerna beskrivs på sidan [Logisk_arkitektur].
 
-## Teknisk arkitektur ##
+## Teknisk arkitektur 
 En inledande introduktion finns på sidan [Teknisk_arkitektur]. Detaljerade anvisningar finns sedan inom ett antal områden, se nedan eller [Teknisk_arkitektur] för en länklista. För kodexempel hänvisas till referensapplikation(erna) samt övriga kodexempel (PoC) för specifika aspekter (t ex versionering av webservices). En översikt över vilka kodexempel som finns ges på introduktionssidan.
 
-## För utvecklare av referensarkitekturen ##
+## För utvecklare av referensarkitekturen 
 
 Nya utvecklare i referensarkitekturprojektet (eller de som är intresserade av själva referensarkitekturens källkod, i form av ramverkskod etc) hänvisar vi till sidan [Introduktion_for_RA_committers].
 
-# Fullständig dokumentlista #
+# Fullständig dokumentlista 
 
 Följande wikisidor och dokument finns inom referensarkitekturen:
 

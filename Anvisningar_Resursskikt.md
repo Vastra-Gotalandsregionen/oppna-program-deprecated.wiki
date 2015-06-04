@@ -1,10 +1,10 @@
 
 # Innehåll # 
 
- *Innehåll
- *Introduktion
+ * Innehåll
+ * Introduktion
 
 
-# Introduktion #
+# Introduktion 
 
 TODO: denna anvisning behöver tas fram. 

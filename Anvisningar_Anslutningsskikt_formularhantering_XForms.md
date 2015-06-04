@@ -1,24 +1,24 @@
 
 # Innehåll # 
 
- *Innehåll
- *Introduktion
- *Vald XForms implementation
-  *Orbeon
-   *Features
+ * Innehåll
+ * Introduktion
+ * Vald XForms implementation
+  * Orbeon
+   * Features
 
 
-# Introduktion #
+# Introduktion 
 
 Standarden [XForms](http://www.w3.org/TR/xforms/) kan användas för formulärhantering. Denna anvisning beskriver hur XForms skall användas, vilka implementationer som är tillåtna etc. 
 
 # Vald XForms implementation # 
 
-## Orbeon ##
+## Orbeon 
 
 Open Sourceprodukten [Orbeon](http://www.orbeon.com) används idag som implementation/XForms-engine. Orbeon är en ajax-baserad, serverside XForms-implementation. Detta innebär att stöd i browsern för XForms är inte nödvändigt.
 
-### Features ###
+### Features 
  
   * Har ett noscript-läge (med begränsad funktionalitet). 
   * Open Source 

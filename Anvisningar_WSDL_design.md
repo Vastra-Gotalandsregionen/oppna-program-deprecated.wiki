@@ -1,5 +1,5 @@
 
-# Introduktion #
+# Introduktion 
 Här beskrivs hur WSDL (Web Services Description Language) ska designas för att uppnå interoperabilitet enligt WS-I Basic Profile samt en strategi för versionering av tjänster.
 
 Not: versionering av WSDL är nära förknippat med versionering av XML-scheman, vilket beskrivs [här](Anvisningar_Versionering_XMLSchema).
@@ -13,8 +13,8 @@ Här är en kort översikt över de designregler som ska följas för WSDL. Mer detalj
 
 Se PoC _schema-versioning_ för konkreta exempel på hur versionshanteringen av web services och XML Scheman ser ut i praktiken. Övriga regler syns även i referensapplikationen _addressbook_.
 
-# Referenser #
-## Normativa ##
+# Referenser 
+## Normativa 
 WSDL: http://www.w3.org/TR/wsdl
 
 WS-I Basic Profile: http://www.ws-i.org/deliverables/workinggroup.aspx?wg#basicprofile
@@ -23,16 +23,16 @@ XML Namespaces: http://www.w3.org/TR/xml-names/
 
 XML Schema: http://www.w3.org/XML/Schema
 
-## Bakgrundsinformation ##
+## Bakgrundsinformation 
 Designing and versioning compatible Web services: http://www.ibm.com/developerworks/websphere/library/techarticles/0705_narayan/0705_narayan.html
 
 Best Practices for WSDL Versioning: http://blogs.iona.com/sos/2007/04/design_for_success_best_practi.html
 
 WSDL interoperabilitet med "document-literal-wrapped": http://pzf.fremantle.org/2007/05/handlign.html
 
-# Versionering av WSDL #
+# Versionering av WSDL 
 En versionsstrategi är väsentlig för att kunna ha en effektiv evolution av Webservices. Mindre ändringar måste inte nödvändigtvis innebära att alla befintliga klienter till en webservice måste uppgraderas. Skulle ändringar innebära att klienter behöver uppgraderas behövs det ändå en strategi för att gradvis fasa över klienter till en ny versionen av en webservice. 
- ## Versionsnummer ##
+ ## Versionsnummer 
 
 Versionsmönstret som ska användas är *major.minor*. Exempel: 1.0
 
@@ -48,7 +48,7 @@ Detta versioneringsmönster gäller för både WSDL och importerade XML-scheman (se 
   * Filnamnet för en WSDL-fil ska inte innehålla någon versionssiffra. Bakgrunden är att bara en version är aktuell för en utvecklingsbranch i källkodshanteringssystemet. Detta innebär även att WSDL-filens namn inte behöver ändras i byggsystemet vid uppversionering. För XML-scheman är detta annorlunda, där måste versionssiffran ingå i filnamnet pga versionsstrategin.
   * I adressen till web servicen skall major-versionen ingå, så att man kan deploya en ny major-version på en annan adress. Ex: 'http://localhost:8080/addressbook-address-module-intsvc/services/AddressServiceV1'
 
-## Exempel ##
+## Exempel 
 Med dessa filer:
 
   * !AddressServices.wsdl
@@ -62,7 +62,7 @@ ser WSDL:en _!AddressServices_ ut som:
  # Anpassningar för interoperabilitet # 
 Här beskrivs mönster som ska användas för att uppfylla Basic Profile samt maximera interoperabilitet.
 Not: gäller Basic Profile 1.1
-##  Interoperabilitet för "wrapped-mode" av document-literal ##
+##  Interoperabilitet för "wrapped-mode" av document-literal 
 Rot-elementet i ett operation-input-message ska ha samma namn som operationen det används i och eventuellt output-message ska namnges som operationen följt av _Response_. Varje message skall ha en enda wsdl:part som heter _parameters_.
 Rot-elementet ska definieras i ett importerat så kallat gränssnittsschema och referera en komplex-typ från samma eller ett annat schema.
 

@@ -1,42 +1,42 @@
-#Innehåll#
- *Innehåll
- *Förutsättningar
- *Profiler
-  *open
-  *internal
-  *prod
-  *itest
- *Att göra en release till maven-repot
-  *Om corporate pom 2.0+:
-  *Om corporate pom < 2.0:
- *Paketering för produktion
+#Innehåll
+ * Innehåll
+ * Förutsättningar
+ * Profiler
+  * open
+  * internal
+  * prod
+  * itest
+ * Att göra en release till maven-repot
+  * Om corporate pom 2.0+:
+  * Om corporate pom < 2.0:
+ * Paketering för produktion
 
-#Förutsättningar#
+#Förutsättningar
   * Använd Maven enligt [anvisningar](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter).
   * Använd [corporate-pommen](http://code.google.com/p/oppna-program/wiki/CorporatePom).
 
-#Profiler#
+#Profiler
 Det finns i dagsläget två profiler:
 
-##open##
+##open
 OBS! Gäller enbart 1.X-releaser av corporate pom.
 
 Används som standard för alla projekt skapade med [javg-pluginet](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter). Standard-konfigurationen förutsätter att projektet finns tillängligt via Google code (oppna-program-`<`projektnamn`>`). Open-profilen använder ett maven-plugin för att lägga till licenstext i början på alla källkodsfiler.
 
 När open-profilen används exkluderas alla filer som heter `security.properties`, vilka förväntas innehålla användaruppgifter eller andra hemligheter, i byggda war-filer.
 
-##internal##
+##internal
 OBS! Gäller enbart 1.X-releaser av corporate pom.
 
 Används för interna projekt, dvs ej öppen källkod. Corporate-pommen stipulerar att dessa huserar hos VGR.
 
-##prod##
+##prod
 Används vid bygge för produktion och innebär viss optimering.
 
-##itest##
+##itest
 Används för integrationstest som ligger i ett källkodspaket som heter `integrationtest` under `src/test/java/`.
 
-# Att göra en release till maven-repot #
+# Att göra en release till maven-repot 
 
  * Säkerställ att ditt lokala SVN repository är uppdaterat och att alla filer är incheckade.
  * Innan en release görs *måste* Öppna programs ["doneness"-kriterier](Doneness_Criterias) vara uppfyllda.
@@ -64,7 +64,7 @@ Det är några få skillnader i handhavandet beroende på vilken version av corporat
  * [Om corporate pom < 2.0:](http://code.google.com/p/oppna-program/wiki/Bygganvisningar_Oppna_Program#Om_corporate_pom_<_2.0:)<br>
 
 Kör enligt följande: 
-##Om corporate pom 2.0+:##
+##Om corporate pom 2.0+:
 
 
   1. *`mvn release:prepare -DdryRun#true`* [läs mer om dry run här](http://maven.apache.org/plugins/maven-release-plugin/prepare-mojo.html1.dryRun)
@@ -109,7 +109,7 @@ Kör enligt följande:
      Staging är inte aktiverat på det interna repositoriet. Man kan dock validera att allt ser riktigt ut.
      Gå till `http://portalutv.vgregion.se/nexus` och leta upp releasen i Releases.
 
-##Om corporate pom < 2.0:##
+##Om corporate pom < 2.0:
   1. `mvn release:prepare -DdryRun#true -Darguments#"-Pinternal"` (skippa -Darguments om open-profilen ska användas, lägg på argumentet -B för att automatiskt stega till nästa version). 
   1. verifiera att maven bygget lyckas (skall visa BUILD SUCCESSFUL)
   1. `mvn release:clean`
@@ -132,7 +132,7 @@ Kör enligt följande:
 
 Om releasandet ovan gick bra och du har använt corporate pom 2.0+ eller senare så att artefakterna har skickats till staging-arean på Sonatypes Nexus-repository är nästa steg att validera och submitta för överflyttning till release-repositoryt. Logga in på [Öppna programs staging-area](http://oss.sonatype.org/index.html#staging) och välj Close följt av Promote om valideringen lyckades.
 
-# Paketering för produktion #
+# Paketering för produktion 
 Driftsättningsbara artefakter sparas inte i maven-repot. För att bygga för produktionssättning ska följande göras:
 
   1. Checka ut önskad tag (som har skapats av release-pluginet) med lämplig subversion-klient (t.ex.: `svn co http://oppna-program-tyck-till.googlecode.com/svn/tags/tyck-till-system-1.2 oppna-program-read-only`).

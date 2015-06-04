@@ -1,6 +1,6 @@
  #summary Checklista för att verifiera webboptimeringen av utdata på de viktigaste sidorna, och olika sidmallar, på en webbplats.
 
-#Checklista#
+#Checklista
 Använd denna checklista för att verifiera webboptimeringen av utdata på de viktigaste sidorna, och olika sidmallar, på en webbplats.
 Hänsyn till den enskilda sidans typ av innehåll måste tas. Exempelvis för bildgallerier, landningssidor och startsidor är punkterna 1,13 och 15 inte lika noggranna med sitt referensvärde. 
 	

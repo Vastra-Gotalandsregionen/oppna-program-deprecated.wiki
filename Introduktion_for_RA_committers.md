@@ -1,11 +1,11 @@
 
-# Innehåll #
+# Innehåll 
 <wiki:toc/> 
-# Introduktion #
+# Introduktion 
 
 Referensarkitekturen i sig innefattar främst dokument, se [Introduktion_till_RA] för en översikt. Utöver detta finns det referens-system, !PoCs, ramverkskod och kod för att generera upp skelett för system och komponenter. 
 
-# CM-struktur #
+# CM-struktur 
 
 Referensarkitekturen har följade CM-struktur (de flesta underkatalogerna har readme-filer som fungerar som introduktion till resp. katalogs innehåll): 
 
@@ -19,7 +19,7 @@ Referensarkitekturen har följade CM-struktur (de flesta underkatalogerna har rea
         * runtime - Ramverkskod som stödjer referensarkitekturen. De byggda artefakterna härifrån anges som maven dependencies i de verksamhetskomponenter som bygger på referensarkitekturen. 
         * tools - Innehåller bl a verktyg för generering av källkodsstrukturen (i form av en mavenplugin). 
 
-# Bygge #
+# Bygge 
 
 Källkoden för referensarkitekturen i sig använder Maven som byggsystem, precis som projekt som baserar sig på referensarkitekturen. Man kan därför använda samma instruktioner för att komma igång med utveckling i referensarkitekturen i sig som med projekt baserade på referensarkitekturen, se [Anvisningar_Utvecklingsmiljo]. 
 

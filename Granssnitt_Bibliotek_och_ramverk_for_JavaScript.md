@@ -1,10 +1,10 @@
 
-#Bibliotek och ramverk för !JavaScript#
+#Bibliotek och ramverk för !JavaScript
 
-##Sammanfattning##
+##Sammanfattning
 _Detta dokument innehåller riktlinjer för användning av bibliotek eller ramverk för !JavaScript. Dokumentets målgrupp är i första hand utvecklare som har behov av att använda !JavaScript för att förfina en webblösnings gränssnitt. Goda kunskaper om gränssnittsprogrammering förutsätts._
 
-##Inledning##
+##Inledning
 För att underlätta och snabba upp mer avancerad !JavaScriptprogrammering har de senaste åren ett stort antal bibliotek och ramverk för !JavaScript kommit ut. De allra flesta är open source och kostnadsfria för vem som helst att använda.
 
 !JavaScriptbibliotek har både för- och nackdelar som det är viktigt att vara medveten om.
@@ -23,7 +23,7 @@ Nackdelar:
 
 Trots de nackdelar som finns väger fördelarna över, så !JavaScriptbibliotek bör användas där det är befogat, det vill säga där det snabbar upp och förenklar utvecklingen av webblösningar som kan göras mer användbara med hjälp av !JavaScript.
 
-##jQuery##
+##jQuery
 Efter att ha utvärderat ett antal av de !JavaScriptbibliotek som finns att välja på är rekommendationen att i första hand använda [jQuery](http://jquery.com/). Anledningarna är flera:
 
   * Det är ett omfattande bibliotek som täcker de flesta behov som kan tänkas uppstå
@@ -32,7 +32,7 @@ Efter att ha utvärderat ett antal av de !JavaScriptbibliotek som finns att välja
 
 På jQuerys webbplats finns biblioteket att ladda ner i en rad olika konfigurationer. Där finns även API-dokumentation, demos, blogginlägg och länkar till exempel på hur andra utvecklare har använt jQuery.
 
-###Plugins###
+###Plugins
 En sak som lockar många till jQuery är den uppsjö av plugins som finns för utökad funktionalitet. Det är naturligtvis bra att det finns färdig kod som man kan använda, men tyvärr håller många plugins en låg kvalitetsnivå, framförallt när det gäller tillgänglighet. Därför måste man innan man använder en plugin noga undersöka att den uppfyller följande grundläggande krav:
 
   * Funktionaliteten ska vara användbar och begriplig även för personer som inte använder mus
@@ -42,15 +42,15 @@ En sak som lockar många till jQuery är den uppsjö av plugins som finns för utöka
 
 Om speciella fall uppstår som kräver funktionalitet som inte finns i jQuery kan det vara relevant att välja ett annat bibliotek. I sådana fall bör dock det valet motiveras sakligt och inte vara baserat på personligt godtycke.
 
-##YUI Library##
+##YUI Library
 Tidigare rekommenderades [Yahoo! YUI](http://developer.yahoo.com/yui/) som förstahandsval av Javascriptbibliotek för alla typer av webblösningar. Nu är det i första hand aktuellt för funktioner (portlets eller applikationer) som ska köras på Liferay eftersom det använder Alloy, ett ramverk byggt på YUI 3. För sådana lösningar ska Alloy användas.
 
 För andra typer av lösningar kan YUI användas om behovet finns, men jQuery är förstahandsval.
 
-##Progressive enhancement##
+##Progressive enhancement
 Precis som i all gränssnittsutveckling gäller det att !JavaScriptbibliotek ska användas enligt principen för progressive enhancement, det vill säga att man först bygger en stabil grund som fungerar utan !JavaScript, för att sedan använda !JavaScript för att förfina gränssnittet och göra det enklare och snabbare att använda.
 
-##Referenser##
+##Referenser
   1. jQuery-dokumentation http://docs.jquery.com/Main_Page
   1. YUI: http://developer.yahoo.com/yui/
   1. Alloy: http://alloy.liferay.com/

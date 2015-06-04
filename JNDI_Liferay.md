@@ -2,7 +2,7 @@
 
 _-- OBS - enbart information, ej rekomenderat förfaringssätt -- _
 
-# Inledning #
+# Inledning 
 
 Det går även att konfigurera Liferays databas pooler som en JNDI resurs i Tomcat. 
 
@@ -10,7 +10,7 @@ Detta kan göras på två sätt, antingen som en lokal resurs direkt i ROOT.xml elle
 
 Det är det andra fallet med en global jndi resurs som beskrivs nedan.
 
-# Steg för steg instruktion #
+# Steg för steg instruktion 
 
 *1. Skapa en global JNDI resurs i Tomcat.*
 
@@ -55,9 +55,9 @@ Det är det andra fallet med en global jndi resurs som beskrivs nedan.
 	
 	<LIFERAY_HOME>/portal-ext.properties
 	
-	#
+	
 	1. Database setup
-	#
+	
 	jdbc.default.jndi.name#jdbc/LiferayPool
 	
 

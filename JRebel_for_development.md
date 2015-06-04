@@ -1,10 +1,10 @@
 
-# Introduction #
+# Introduction 
 
 JRebel är ett verktyg som förbättrar möjligheten att hotswappa kod och Jsp filer utan att behöva starta om servern.
 JRebel är ett propreritärt verktyg, men när man jobbar med öppenkällkods projekt går det att ansöka om en tidsbegränsad license. 
 
-# Liferay-Tomcat #
+# Liferay-Tomcat 
 
 Starta en instans av Liferay med debug port konfigurerad och jrebels javaagent utpekad.
 
@@ -12,7 +12,7 @@ WINDOWS:
   * SET JPDA_OPTS#-javaagent:C:\path\to\local\jrebel\jrebel.jar -Xdebug -Xrunjdwp:transport#dt_socket,address#8001,suspend#n,server#y
   * catalina jpda start
 
-# Maven #
+# Maven 
 
 Lägg till JRebel's maven plugin i de projekt som skall hotswap'as, tex. portlet och webapp -modulerna
 	
@@ -40,12 +40,12 @@ Lägg till JRebel's maven plugin i de projekt som skall hotswap'as, tex. portlet 
 	
 Zeroturnarounds repo behöver anges också så att Maven hittar plugin'en.
 
-# JRebel #
+# JRebel 
 
   * Ladda ner och installera JRebel och följ konfigurations instruktionerna.
   * Det finns plugin's till både IntelliJ och Eclipse - det är bara att följa instruktionerna för hur miljön skall modifieras (det är inte mycket som behöver ändras)
 
-# IntelliJ #
+# IntelliJ 
 
 Skapa en remote server konfiguration som kopplar mot Lifray-Tomcat servern:
   * Tomcat Server/Remote
@@ -53,11 +53,11 @@ Skapa en remote server konfiguration som kopplar mot Lifray-Tomcat servern:
   * Under Startup/Connection pekas jrebel.jar ut (detta görs automatiskt av JRebel-IntelliJ plugin'en) 
   * och peka ut samma debugport som Liferay servern startas med.
 
-# Eclipse #
+# Eclipse 
 
 TBD. (Nån som kör Eclipse får skriva detta)
 
-# Köra #
+# Köra 
 
   * Nu är Liferay konfigurerad att köra i debug läge och lyssnar på en port.
   * Maven bygget skapar en konfigurationsfil som hjälper JRebel med vad som skall hotswapas.

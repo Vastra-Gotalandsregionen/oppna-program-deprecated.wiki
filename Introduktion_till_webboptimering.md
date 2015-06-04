@@ -1,9 +1,9 @@
 
-#Introduktion till webboptimering#
+#Introduktion till webboptimering
 Detta dokument vägleder informatörer och utvecklare för hur webbplatser, vanliga och mobila, ska prestera och utvärderas för att hålla en acceptabel teknisk kvalitet gentemot besökaren.
 
-##Anledningar att optimera en webbplats##
-###Allt fler ansluter via mobil uppkoppling###
+##Anledningar att optimera en webbplats
+###Allt fler ansluter via mobil uppkoppling
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/analytics-anslutningshastighet.png "")
  
 I och med mobilt bredband, smarta telefoner och surfplattor har den mobila trafiken till webbplatser ökat. Ovan ser du utvecklingen för mobila användare på [vard.vgregion.se](http://vard.vgregion.se) från 1:a januari 2010 till 31:a juli 2011.
@@ -29,35 +29,35 @@ På bilden ovan finns en tidslinje till höger som visar i vilken ordning filer la
 Med andra ord behöver webbplatsägare se till att de allt fler mobila besökarna får en snabb upplevelse av webbplatser de besöker, ett arbete som även gynnar de med snabb uppkoppling. 
 Detta gäller förstås även för intranät så medarbetarna får ett effektivt stöd.
 
-##Snabbare sidladdning ger nöjdare besökare##
+##Snabbare sidladdning ger nöjdare besökare
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/vgregion.se-smushit.png "")
 
 Att webbsidan laddas in så snabbt som möjligt är viktigt även om man inte upplever några problem i dagsläget. Servermiljön kan stöta på prestandaproblem, det kan uppstå en krissituation som ger långsam anslutning i hela landet och om då en besökare ansluter via en mobiltelefon kommer det garanterat inte bli en snabb upplevelse.
 Optimerar man på förhand kan det bli lindrigare när olyckan väl är framme.
-###Bilder###
+###Bilder
 Bilden ovan visar optimeringspotentialen för bilderna som visas på [www.vgregion.se](http://www.vgregion.se), nästan 34 % kan skäras bort utan att bilderna får nämnvärt sämre bildkvalitet.
 
-###Stilmallar och javascript###
+###Stilmallar och javascript
 Ofta kan trafik sparas på stilmallar och javascript genom så kallad minifiering. Minifiering innebär att alla onödiga mellanrum, tomma rader med mera tas bort från filer som ska skickas till besökarna.
 Dessutom så används många javascript- och CSS-filer vilket skapar en onödig trafikstockning på väg till besökaren. Oftast räcker det med en stilmall och ett fåtal javascript-filer.
 
-###Slå samman bilder till CSS sprites###
+###Slå samman bilder till CSS sprites
 En annan sak att överväga är att slå samman flera bildfiler till en genom en teknik kallad CSS sprites. Att skicka en större fil går oftast fortare än att skicka massor med små. Sprites används frekvent för formgivningsbilder som knappar, små ikoner och bakgrundsbilder.
 En webbläsare har begränsat med samtidiga nerladdningar av filer och då är det att föredra att det inte blir en lång kö med designbilder när de gemensamt kan laddas ner parallellt med annat material.
 
-##Sparad bandbredd är sparade pengar##
+##Sparad bandbredd är sparade pengar
 De flesta filerna på en webbplats uppdateras inte speciellt ofta, om ens någonsin, efter att de väl publicerats. Exempelvis bilder, stilmallar och javascript uppdateras väldigt sällan.
 Genom att låta webbplatsen instruera webbläsaren om dessa filers bäst före-datum behöver inte alla filer skickas med vid varje ny anslutning till webbplatsen – detta har potential att spara mycket trafik för servern och ge snabbare sidladdning för besökaren.
 Om webbservern dessutom komprimerar filerna innan de skickas över till besökaren så sparas ännu mer tid och bandbredd. Ofta kan stilmallarna och javascripten på en webbplats komprimeras med tiotals procent och i vissa fall med 95%. 
 
-##Snabba webbplatser är en fördel inom sökmotoroptimering##
+##Snabba webbplatser är en fördel inom sökmotoroptimering
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/analytics-anslutningshastighet.png "")
  
 Google har sedan 2009 fokuserat på prestanda genom en vy över prestanda i Googles Verktyg för Webbansvariga. I nya versionen av Google Analytics finns ett ännu bättre stöd (se bild ovan) för att utvärdera webbplatsers prestanda sett från faktiska besökares upplevelse.
 Utöver detta jobbar de på att webbutvecklare ska optimera webbplatser genom att kontrollera webbplatser via Google Page Speed så inga onödiga misstag drabbar besökarna.
 Google har för vana att inte säga speciellt mycket om vad som gör att en sida kommer högt i sökresultatsidorna, mer än att det ska löna sig att ha en hög kvalitet. Det är ingen vild gissning att en högpresterande webbplats har en klar fördel.
 
-##Beskriv informationen korrekt och hjälp besökaren mer##
+##Beskriv informationen korrekt och hjälp besökaren mer
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/microformat.png "")
 
 Det finns många nyttor med att semantiskt beskriva informationen på en webbplats. Ett exempel finns i bilden ovan där besökaren vid en Google-sökning får utökad vägledning från sidorna som listas bland sökträffarna.
@@ -71,16 +71,16 @@ Det finns ett flertal typer av information som kan beskrivas, exempelvis:
 
 Flertalet av de största sökmotorerna har gått samman om [www.schema.org](http://www.schema.org) som en standard för att beskriva den data som publiceras och hjälpa webbplatsägare att göra rätt.
  
-##Verktyg för utvärdering##
+##Verktyg för utvärdering
 Nedan finner du exempel på verktyg för att få en bild över förbättringspotential under utvecklingsfasen eller optimering av en befintlig webbplats.
-###Google Webmaster Tools###
+###Google Webmaster Tools
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/webmaster-tools-prestanda.png "")
  
  Önskvärt referensvärde: 1,5 sekunder eller mindre.
 
 Google Webmaster Tools har en vy för en webbplats prestanda och en översikt för utvecklingen över tid av tiden det tar att ladda in sidor. I somliga fall kompletteras grafen med en lista med sidor och hur lång tid de tar att ladda in.
 
-###Google Analytics###
+###Google Analytics
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/google-page-speed.png "")
 
  Önskvärt referensvärde: 1,5 sekunder eller mindre.
@@ -88,7 +88,7 @@ Google Webmaster Tools har en vy för en webbplats prestanda och en översikt för 
 Den nya versionen av Google Analytics har en vy för anslutningshastighet. Där kan man dels se utveckling över tid och även sortera fram en lista med de långsammaste sidorna. Värt att tänka på är att sidor kan av naturlig anledning ha olika tyngd och därmed ta olika tid att ladda hem.
 Som alltid med Google Analytics är det främst trenden som är intressant och till viss del att få fram en lista på sidor som i detta fallet kanske kan optimeras.
 
-###Google Page Speed###
+###Google Page Speed
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/google-page-speed.png "")
 
 Körs lämpligen i Google Chrome men finns även som webbläsartillägg för Firefox.
@@ -97,7 +97,7 @@ Körs lämpligen i Google Chrome men finns även som webbläsartillägg för Firefox.
 
 Detta tillägg tittar på ett flertal faktorer för att snabba upp en webbsida. Klickar man på respektive rubrik får man listor på problem och vad som föreslås som lösning.
 
-###YSlow från Yahoo!###
+###YSlow från Yahoo!
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/yslow.png "")
 
 Tillägg för Firefox.
@@ -106,7 +106,7 @@ Tillägg för Firefox.
 
 YSlow ger betyg mellan A till F på ett flertal olika bedömningsgrunder och ett övergripande betyg. Förutom att lista vilka resurser som används, statistik om cache-hantering så finns också en del verktyg för att utvärdera om bilder kan optimeras eller om det går att minifiera stilmallar och javascript. 
 
-###Slowcop.com###
+###Slowcop.com
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop.png "")
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop-timeline.png "")
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop-issues.png "")
@@ -121,7 +121,7 @@ Denna kö ska förstås vara så kort som möjligt.
 Det är även värt att kontrollera andelen av lila färg stapeln då det kan indikera servertekniska problem att få iväg informationen till besökaren.
 Därefter kommer en lista med problem upp sorterat efter hur allvarligt problemet är. Respektive rubrik kan man klicka på för mer detaljer om önskvärda åtgärder.
  
-###lori (Life-of-request info)###
+###lori (Life-of-request info)
 ![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/lori.png "")
 
 Lori är ett tillägg för Firefox för att se laddningstid på en webbplats. Den lämpar sig både för utvecklare och när beställaren verifierar en levererad webbapplikation. 
