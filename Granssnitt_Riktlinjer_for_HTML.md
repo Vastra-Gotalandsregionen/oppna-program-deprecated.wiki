@@ -3,7 +3,27 @@
 
 ##Innehåll##
 
- Riktlinjer för hur man skriver och kvalitetssäkrar HTML-kod.
+ *Riktlinjer för HTML
+  *Innehåll
+  *Sammanfattning
+  *Inledning
+  *HTML-versioner
+  *Allmänna riktlinjer
+   *Ange dokumentets språk
+   *Överspecificera inte
+   *#Använd enhetlig namngivning för klasser och id#
+   *Undvik inline-CSS
+   *Undvik event handlers i HTML-kod
+  *Validering
+   *W3C:s tjänst för validering av uppmärkningskod
+   *Tillägg till webbläsare
+   *#Web Developer Extension (Firefox)#
+   *#HTML Validator Extension (Firefox)#
+   *#Internet Explorer Developer Toolbar#
+   *Tolkning av resultaten
+   *Åtgärdande av fel
+  *Referenser
+
 
 ##Sammanfattning##
 _Detta dokument innehåller riktlinjer för hur man skriver och kvalitetssäkrar HTML-kod som ska användas i Öppna program-lösningar. Med HTML avses här både HTML 4.01, HTML5 och XHTML._

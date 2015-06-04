@@ -1,7 +1,24 @@
 
 # Innehåll # 
 
- Introduktion till den tekniska arkitekturen.
+ *Innehåll
+ *Introduktion
+ *Styrande principer
+  *Principen om kanoniska tjänstegränssnitt
+  *Principen för organisationsoberoende
+  *Principen för löst kopplade tjänster
+  *Skiktprincipen
+  *Grundfunktionsprincipen
+  *Principen "En funktion en lösning"
+  *Samverkansprincipen
+  *Ägarskapsprincipen
+ *Detaljerade anvisningar
+ *Exempelapplikationer och Proofs of Concept
+  *Exempelapplikationer
+   *Addressbook
+  *Proofs of Concept
+   *Schema-versioning
+
 
 # Introduktion #
 

@@ -107,7 +107,7 @@ För att utföra detta kan man antingen manuellt skapa bilderna i bildbehandlingsp
  ####Krav:####
  En bildfil ska inte vara onödigt stor. Leverantören av en webbapplikation ansvarar för att optimering görs på bilder som följer med designen.
 
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/vgregion.se-smushit.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/vgregion.se-smushit.png "")
 
 Nästan alla webbplatser har bilder som kan göras mindre utan en kvalitetsförlust som går att se med blotta ögat. Särskilt bilder som har med formgivningen att göra behöver testas för sin filstorlek då de återkommer på de flesta undersidorna på en webbplats.
 Ett bra verktyg för detta är Yahoos Smush.it som lämpligen körs via Firefox-tillägget YSlow – där kollar den alla bilder som används på en undersida.
@@ -133,20 +133,20 @@ GZip är en populär komprimeringslösning för både öppna och proprietära webbservr
  
 ##Verktyg för att utvärdera optimering##
 ###YSlow###
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/yslow.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/yslow.png "")
 
 [YSlow](https://addons.mozilla.org/en-US/firefox/addon/yslow/) är ett tillägg till webbläsaren Firefox. Med YSlow får man en översikt för merparten av de tekniska aspekterna på en webbplats genom ett betyg på A – F per problemområde.
 Ett övergripande betyg och ett nummer för jämförelse - Grade D och 69/100 i exemplet ovan.
 Under fliken Tools finns verktyg för att minifiera javascript och CSS, Smush.it för optimering av bilder och annat nyttigt.
 
 ###Google Page Speed### 
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/page-speed-goteborg-se.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/page-speed-goteborg-se.png "")
 
 [Google Page Speed](http://code.google.com/speed/page-speed/download.html) finns som tillägg till Firefox och Google Chrome, dock rekommenderas man köra den i Chrome för bästa tillförlitlighet.
 Detta verktyg ger ett page speed score och listar eventuella problemområden på detaljnivå.
 
 ###lori (Life-of-request info)###
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/lori.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/lori.png "")
 
 [Lori](https://addons.mozilla.org/en-US/firefox/addon/lori-life-of-request-info/) är ett tillägg för Firefox för att se laddningstid på en webbplats. Den lämpar sig både för utvecklare och när beställaren verifierar en levererad webbapplikation. 
 För varje sidvisning visar den informationen markerad med orange i ovan bild, nämligen från vänster:
@@ -156,6 +156,6 @@ För varje sidvisning visar den informationen markerad med orange i ovan bild, nä
  * Antalet förfrågningar till filer. Detta värde får gärna vara lågt, men har dock visat sig lite otillförlitligt och inte längre särskilt relevant.
 
 ###Slowcop.com###
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop.png "")
 
 [Slowcop](http://www.slowcop.com) försöker ge en sammanställning och kombinerar faktorer från Google Page Speed med en tidslinje över filer som laddas ner. Mycket bra verktyg även för de som inte är speciellt tekniskt lagda eller om man gärna undviker tillägg i webbläsaren.

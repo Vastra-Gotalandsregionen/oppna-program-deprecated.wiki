@@ -1,5 +1,16 @@
 #Innehåll#
- Bygganvisningar för projekt på Öppna program
+ *Innehåll
+ *Förutsättningar
+ *Profiler
+  *open
+  *internal
+  *prod
+  *itest
+ *Att göra en release till maven-repot
+  *Om corporate pom 2.0+:
+  *Om corporate pom < 2.0:
+ *Paketering för produktion
+
 #Förutsättningar#
   * Använd Maven enligt [anvisningar](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter).
   * Använd [corporate-pommen](http://code.google.com/p/oppna-program/wiki/CorporatePom).

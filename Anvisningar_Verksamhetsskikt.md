@@ -2,7 +2,10 @@
 
 # Innehåll # 
 
-<wiki:toc max_depth#"3" />
+ *summary Beskriver hur man utvecklar sitt verksamhetsskikt inkl servicelager i Java.
+ *Innehåll
+ *Introduktion
+
 
 # Introduktion #
 

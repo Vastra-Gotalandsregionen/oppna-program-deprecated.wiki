@@ -4,7 +4,7 @@ Detta dokument vägleder informatörer och utvecklare för hur webbplatser, vanliga
 
 ##Anledningar att optimera en webbplats##
 ###Allt fler ansluter via mobil uppkoppling###
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/analytics-anslutningshastighet.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/analytics-anslutningshastighet.png "")
  
 I och med mobilt bredband, smarta telefoner och surfplattor har den mobila trafiken till webbplatser ökat. Ovan ser du utvecklingen för mobila användare på [vard.vgregion.se](http://vard.vgregion.se) från 1:a januari 2010 till 31:a juli 2011.
 *1 900* mobila besökare i januari 2010 växte till *12 500* mobila besökare på ett och ett halvt år. Vissa av dessa ansluter troligen via Wifi som ofta är snabbare än en vanlig mobil uppkoppling. Dock har Google Analytics även en vy de kallar för mobile carriers.
@@ -23,14 +23,14 @@ Säg att man då slår ihop stilmallarna till en enda, lyckas sammanfoga några bild
 Förutom väntetiden måste man lägga till tiden det tar att föra över filerna.
 Som skräckexempel kan Telenors äldre 3G-abonnemangs prestanda under augusti nämnas. För dessa kunder är det 7 sekunder i väntetid utan överförda filer. Samma kunder skulle ha 3,3 sekunder i väntetid om [www.vgregion.se](http://www.vgregion.se) kunde optimera startsidan till att bara skicka 15 filer totalt.
 
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop-timeline.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop-timeline.png "")
 
 På bilden ovan finns en tidslinje till höger som visar i vilken ordning filer laddas ner från en webbplats. Kan man optimera en webbplats till att använda färre filer kommer kön med filer bli kortare och man sparar in tid för att visa webbplatsen i sin helhet för en besökare.
 Med andra ord behöver webbplatsägare se till att de allt fler mobila besökarna får en snabb upplevelse av webbplatser de besöker, ett arbete som även gynnar de med snabb uppkoppling. 
 Detta gäller förstås även för intranät så medarbetarna får ett effektivt stöd.
 
 ##Snabbare sidladdning ger nöjdare besökare##
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/vgregion.se-smushit.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/vgregion.se-smushit.png "")
 
 Att webbsidan laddas in så snabbt som möjligt är viktigt även om man inte upplever några problem i dagsläget. Servermiljön kan stöta på prestandaproblem, det kan uppstå en krissituation som ger långsam anslutning i hela landet och om då en besökare ansluter via en mobiltelefon kommer det garanterat inte bli en snabb upplevelse.
 Optimerar man på förhand kan det bli lindrigare när olyckan väl är framme.
@@ -51,14 +51,14 @@ Genom att låta webbplatsen instruera webbläsaren om dessa filers bäst före-datum
 Om webbservern dessutom komprimerar filerna innan de skickas över till besökaren så sparas ännu mer tid och bandbredd. Ofta kan stilmallarna och javascripten på en webbplats komprimeras med tiotals procent och i vissa fall med 95%. 
 
 ##Snabba webbplatser är en fördel inom sökmotoroptimering##
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/analytics-anslutningshastighet.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/analytics-anslutningshastighet.png "")
  
 Google har sedan 2009 fokuserat på prestanda genom en vy över prestanda i Googles Verktyg för Webbansvariga. I nya versionen av Google Analytics finns ett ännu bättre stöd (se bild ovan) för att utvärdera webbplatsers prestanda sett från faktiska besökares upplevelse.
 Utöver detta jobbar de på att webbutvecklare ska optimera webbplatser genom att kontrollera webbplatser via Google Page Speed så inga onödiga misstag drabbar besökarna.
 Google har för vana att inte säga speciellt mycket om vad som gör att en sida kommer högt i sökresultatsidorna, mer än att det ska löna sig att ha en hög kvalitet. Det är ingen vild gissning att en högpresterande webbplats har en klar fördel.
 
 ##Beskriv informationen korrekt och hjälp besökaren mer##
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/microformat.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/microformat.png "")
 
 Det finns många nyttor med att semantiskt beskriva informationen på en webbplats. Ett exempel finns i bilden ovan där besökaren vid en Google-sökning får utökad vägledning från sidorna som listas bland sökträffarna.
 En annan nytta med samma lösning är att besökaren väl inne på någon av dessa sidor kan importera respektive evenemang till sin egen kalender i datorn.
@@ -74,14 +74,14 @@ Flertalet av de största sökmotorerna har gått samman om [www.schema.org](http://
 ##Verktyg för utvärdering##
 Nedan finner du exempel på verktyg för att få en bild över förbättringspotential under utvecklingsfasen eller optimering av en befintlig webbplats.
 ###Google Webmaster Tools###
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/webmaster-tools-prestanda.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/webmaster-tools-prestanda.png "")
  
  Önskvärt referensvärde: 1,5 sekunder eller mindre.
 
 Google Webmaster Tools har en vy för en webbplats prestanda och en översikt för utvecklingen över tid av tiden det tar att ladda in sidor. I somliga fall kompletteras grafen med en lista med sidor och hur lång tid de tar att ladda in.
 
 ###Google Analytics###
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/google-page-speed.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/google-page-speed.png "")
 
  Önskvärt referensvärde: 1,5 sekunder eller mindre.
 
@@ -89,7 +89,7 @@ Den nya versionen av Google Analytics har en vy för anslutningshastighet. Där ka
 Som alltid med Google Analytics är det främst trenden som är intressant och till viss del att få fram en lista på sidor som i detta fallet kanske kan optimeras.
 
 ###Google Page Speed###
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/google-page-speed.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/google-page-speed.png "")
 
 Körs lämpligen i Google Chrome men finns även som webbläsartillägg för Firefox.
 
@@ -98,7 +98,7 @@ Körs lämpligen i Google Chrome men finns även som webbläsartillägg för Firefox.
 Detta tillägg tittar på ett flertal faktorer för att snabba upp en webbsida. Klickar man på respektive rubrik får man listor på problem och vad som föreslås som lösning.
 
 ###YSlow från Yahoo!###
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/yslow.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/yslow.png "")
 
 Tillägg för Firefox.
 
@@ -107,9 +107,9 @@ Tillägg för Firefox.
 YSlow ger betyg mellan A till F på ett flertal olika bedömningsgrunder och ett övergripande betyg. Förutom att lista vilka resurser som används, statistik om cache-hantering så finns också en del verktyg för att utvärdera om bilder kan optimeras eller om det går att minifiera stilmallar och javascript. 
 
 ###Slowcop.com###
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop.png
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop-timeline.png
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop-issues.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop.png "")
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop-timeline.png "")
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/slowcop-issues.png "")
 
 Slowcop ger en sammanställning över potentiella prestandaproblem och ett betyg, 78/100 i exemplet till höger.
 
@@ -122,7 +122,7 @@ Det är även värt att kontrollera andelen av lila färg stapeln då det kan indiker
 Därefter kommer en lista med problem upp sorterat efter hur allvarligt problemet är. Respektive rubrik kan man klicka på för mer detaljer om önskvärda åtgärder.
  
 ###lori (Life-of-request info)###
-http://oppna-program.googlecode.com/svn/wiki/bilder/UI/lori.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/UI/lori.png "")
 
 Lori är ett tillägg för Firefox för att se laddningstid på en webbplats. Den lämpar sig både för utvecklare och när beställaren verifierar en levererad webbapplikation. 
 

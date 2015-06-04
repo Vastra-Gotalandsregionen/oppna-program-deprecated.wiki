@@ -1,6 +1,31 @@
 # Innehåll #
 
- Beskriver den logiska referensarkitekturen inkl referensmodellerna.
+ *Innehåll
+ *Introduktion
+  *Förkortningar och termer
+  *Bakgrund
+  *Syfte
+  *Referenser
+   *Allmänt
+   *Yttre arkitektur
+   *Inre arkitektur
+ *Sammanfattning
+ *Den yttre arkitekturen
+  *Orkestrerande integrationstjänster
+  *Atomära integrationstjänster
+   *Synkrona, atomära tjänster
+   *Asynkrona, atomära tjänster
+  *Exempel
+ *Den inre arkitekturen
+  *Verksamhetskomponenter
+   *Processkomponent
+   *Entitetskomponent
+   *Adapterkomponent
+   *Plattformskomponent
+  *Exempel
+ *Samverkan yttre och inre arkitektur
+ *Exempel profil
+
 
 # Introduktion #
 
@@ -66,7 +91,7 @@ Referensarkitekturen är framtagen gemensamt för ”3R” (tre regioner: VGR, Region 
 
 # Den yttre arkitekturen #
 
-http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Yttre_ark_Refmodell.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Yttre_ark_Refmodell.png "")
 
 _Bilden visar referensmodellen för den yttre arkitekturen._ 
 
@@ -103,7 +128,7 @@ Asynkrona tvåvägstjänster är till för att möjliggöra asynkron orkestrering från 
 Som vi såg ovan är ägarskap av gränssnitt olika för orkestrerande och för atomära integrationstjänster. Atomära integrationstjänster äger såväl det producerande som eventuella konsumerande gränssnitt (dvs svarsgränssnitten). Av detta följer att orkestrerande integrationstjänster endast äger det primära gränssnittet. Syftet med dessa ägasrskapsregler är att behålla de atomära integrationstjänsternas obereonde till sin omgivning.
 
 ## Exempel ##
-http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Yttre_ark_exempel.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Yttre_ark_exempel.png "")
 
 Bilden illustrerar tre tjänstedomäner, varav en (tjänstedomän B) är en process-nära tjänstedomän bestående av en orkestrerande integrationstjänst. Tjänstedomän A och C består av ett antal atomära integrationstjänster. Illustrationen visar inte att tjänstedomänerna i sin tur kan delas in i verksamhetsdomäner.
 
@@ -116,7 +141,7 @@ Aktivering av funktionalitet kräver inte integration eller integrationstjänster.
 
 Vi behöver därför en inre arkitektur, som definierar principer för varje systems interna arkitektur. Den inre arkitekturen måste innefatta ett angreppssätt för modularisering, som är tillräckligt lättviktigt och tillräckligt väl integrerat i vald realiseringsplattform för att inte vara i konflikt med dessa mål.
 
-http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Inre_ark_Refmodell.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Inre_ark_Refmodell.png "")
 
 _Referensmodell för den inre arkitekturen._
 
@@ -128,7 +153,7 @@ En verksamhetskomponent är en relativt stor enhet som representerar ett väl avgr
 
 En verksamhetskomponent klassificeras efter den typ av funktionalitet den representerar: processorienterad, informationsorienterad (entitetskomponent), adapter eller generell / stödjande karaktär (plattformskomponent). 
 
-http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Inre_ark_Verksamhetskomponent.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Inre_ark_Verksamhetskomponent.png "")
 
 _En verksamhetskomponent och dess skikt._
 
@@ -157,7 +182,7 @@ Adapterkomponenter används för att anropa funktioner som inte har interoperabili
 
 ### Plattformskomponent ### 
 
-http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Plattformstjanster.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Plattformstjanster.png "")
 
 _Exempel plattoformskomponenter_
 
@@ -167,7 +192,7 @@ Plattformskomponenter som bedöms vara av allmänt värde – även utanför det system
 
 ## Exempel ## 
 
-http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Inre_ark.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Inre_ark.png "")
 
 _Bilden illustrerar ett system och dess verksamhetskomponenter_
 
@@ -177,7 +202,7 @@ Två av processkomponenterna i bilden realiserar inte någon integrationstjänst, m
 
 # Samverkan yttre och inre arkitektur #
 
-http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Samverkan.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Logisk_arkitektur_Samverkan.png "")
 
 _Bilden illustrerar samverkan mellan yttre och inre arkitektur._
 

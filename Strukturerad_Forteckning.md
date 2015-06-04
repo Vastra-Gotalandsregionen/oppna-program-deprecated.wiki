@@ -3,7 +3,30 @@
 
 # Innehåll #
 
- Strukturerad förteckning över de komponenter/ramverk som används inom referensarkitekturen.
+ *Innehåll
+ *Syfte
+ *Undantag
+ *Format / Förklaring
+ *Gruppering av mjukvara
+  *Konfigureringshantering
+  *Kontinuerlig integration
+  *Runtimemiljö
+  *Utvecklingsmiljö
+  *Ramverk för Kommunikation/webservices/rest/xml/RSS
+   *SOAP-baserad Web Service ([JAX-WS](http://jcp.org/en/jsr/summary?id#224))
+   *REST-baserad Web Service ([JAX-RS](http://jcp.org/en/jsr/summary?id#311))
+   *RSS / ATOM [ATOM (Syndicate Format)](http://www.ietf.org/rfc/rfc4287.txt) [http://www.ietf.org/rfc/rfc5023.txt ATOM (Publishing Format)]
+   *XML-binding ([JAXB](http://jcp.org/en/jsr/detail?id#222))
+   *JSon-binding
+   *HTTP-client
+  *Ramverk för Javautveckling
+   *Serverutveckling
+   *Javascript & Gränssnittsutveckling (se även [Riktlinjer för Javascript](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript) samt [http://code.google.com/p/oppna-program/issues/detail?id#37 beslut RFC 37])
+   *Ramverk för webbsäkerhet
+  *Ramverk för Test
+  *Övriga Ramverk
+ *TODO's
+
 
 # Syfte # 
 

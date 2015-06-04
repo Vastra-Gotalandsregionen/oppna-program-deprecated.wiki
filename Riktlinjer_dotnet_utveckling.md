@@ -4,7 +4,15 @@
 Denna sida beskriver tekniker, ramverk och metodik som skall tillämpas vid utevckling och förvaltning baserad på .Net inom VGR (Västra Götalandsregionen).
 
 # Innehåll #
- Anvisningar för utveckling och förvaltning baserad på .Net
+ *Anvisningar utveckling och förvaltning baserad på .Net (Under omarbetning)
+ *Innehåll
+ *Bakgrund
+ *Arbetssätt
+ *Arkitektur
+ *Utvecklingsmiljö
+ *Frameworks
+ *Governance
+
 
 # Bakgrund #
   * Likartat arbetssätt

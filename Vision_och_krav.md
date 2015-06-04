@@ -1,7 +1,16 @@
 
 # Innehåll # 
 
- Denna sida beskriver den vision och de krav som ligger bakom RA.
+ *Innehåll
+ *Introduktion
+ *Vision - "Ett fönster mot informationen"
+ *Krav
+  *Återanvändning på användningsfallsnivå
+  *Stödja Vervas riktlinjer för web-applikationer
+  *Web-designer-friendly
+  *Stödja en “agile” utvecklingsmiljö
+  *Möjliggöra kontroll över bygg -> deploy
+
 
 # Introduktion #
 
@@ -19,7 +28,7 @@ Följande krav har lett fram till öppna programs referensarkitektur:
 
 # Vision - "Ett fönster mot informationen" # 
 
-http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Vision.png
+![](http://oppna-program.googlecode.com/svn/wiki/bilder/RA/Vision.png "")
 _Den tänkta ”mål-arkitekturen” visas i denna bild._ 
 
 Centralt finns ett antal verksamhetsstödjande funktioner/tjänster som alla använder en gemensam informationsmodell (”kanoniskt dataformat”). Understödjande är ett antal gemensamma, tekniska grundfunktioner som alla verksamhetsstödjande tjänster använder sig av. Plattform för tjänsteorienterad integration (PTI) är en regionövergripande ”tjänste-mäklare” som synliggör alla regionens tjänster via kanoniska gränssnitt och ansvarar för samverkan med nationella tjänster.

@@ -3,7 +3,52 @@
 
 ##Innehåll##
 
- Riktlinjer för hur gränssnittskod ska skrivas.
+ *Riktlinjer för gränssnittsprogrammering
+  *Innehåll
+  *Sammanfattning
+  *Introduktion
+  *Inga insticksprogram ska användas
+  *HTML
+   *Validering
+   *#W3C:s tjänst för validering av uppmärkningskod#
+   *#HTML Validator Extension för Firefox#
+   *Ramverk
+   *#Doctype#
+   *#Språk#
+   *#Teckenkodning#
+   *#Metadata#
+   *#Inlänkning av CSS-filer#
+   *#Inlänkning av !JavaScript-filer#
+   *#`body`-elementet#
+   *#Portlets/moduler#
+   *Allmänna riktlinjer
+   *#Överspecificera inte#
+ *news-list .news-list-item .news-list-link { }
+ *news-list a { }
+   *#Undvik inline-CSS#
+   *#Undvik event handlers i HTML-kod#
+  *CSS
+   *Validering
+   *Ramverk
+   *Allmänna riktlinjer
+   *#Skrivregler#
+   *#Använd shorthand#
+ *my-element {
+ *my-element {margin:1em 2em 3em 4em;}
+   *#Ange egenskaper i en konsekvent ordning#
+   *#Undvik CSS-hack#
+   *#Använd enhetlig namngivning för klasser och id#
+ *login-status { }
+  *!JavaScript
+   *Validering
+   *Ramverk
+   *Kommentarer
+   *Skrivregler
+   *Allmänna riktlinjer
+   *#Gör ingen interaktion beroende av mus#
+   *#Gör inga antaganden#
+  *Referenser
+
 
 ##Sammanfattning##
 _Detta dokument innehåller riktlinjer för hur gränssnittskod för webblösningar ska skrivas. De gränssnittsspråk som omfattas av dokumentet är HTML/XHTML, CSS och !JavaScript._
