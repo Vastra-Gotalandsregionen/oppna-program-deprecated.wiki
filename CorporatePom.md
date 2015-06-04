@@ -41,7 +41,7 @@ interna projekt:
 	
 
 ##Mer om corporate-pommen
-Ligger [här](http://oppna-program.googlecode.com/svn/maven/se/vgregion/common/profile/1.4/profile-1.4.pom) (med viss reservation för versions-delen av URL:en). "Källkoden" för denna pom finns [http://code.google.com/p/oppna-program-commons/source/browse/corporate-pom/trunk/pom.xml här].
+Ligger [hä](http://oppna-program.googlecode.com/svn/maven/se/vgregion/common/profile/1.4/profile-1.4.pom) (med viss reservation för versions-delen av URL:en). "Källkoden" för denna pom finns [http://code.google.com/p/oppna-program-commons/source/browse/corporate-pom/trunk/pom.xml här.md]
 
 ##Mer om system-pommen
 System-pommen skapas av javg-pluginet direkt under "trunk" och vid generering av nya projekt läggs common-pommen till automatiskt. För mer information om system-pommen, se referensarkitekturens wiki (lämplig startpunkt kan vara exempelvis http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur)

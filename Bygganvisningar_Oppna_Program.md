@@ -14,8 +14,8 @@
  * Paketering för produktion
 
 #Förutsättningar
-  * Använd Maven enligt [anvisningar](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter).
-  * Använd [corporate-pommen](http://code.google.com/p/oppna-program/wiki/CorporatePom).
+  * Använd Maven enligt [anvisninga](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter).
+  * Använd [corporate-pomme](http://code.google.com/p/oppna-program/wiki/CorporatePom).
 
 #Profiler
 Det finns i dagsläget två profiler:
@@ -23,7 +23,7 @@ Det finns i dagsläget två profiler:
 ##open
 OBS! Gäller enbart 1.X-releaser av corporate pom.
 
-Används som standard för alla projekt skapade med [javg-pluginet](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter). Standard-konfigurationen förutsätter att projektet finns tillängligt via Google code (oppna-program-`<`projektnamn`>`). Open-profilen använder ett maven-plugin för att lägga till licenstext i början på alla källkodsfiler.
+Används som standard för alla projekt skapade med [javg-plugine](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter). Standard-konfigurationen förutsätter att projektet finns tillängligt via Google code (oppna-program-`<`projektnamn`>`). Open-profilen använder ett maven-plugin för att lägga till licenstext i början på alla källkodsfiler.
 
 När open-profilen används exkluderas alla filer som heter `security.properties`, vilka förväntas innehålla användaruppgifter eller andra hemligheter, i byggda war-filer.
 
@@ -41,15 +41,15 @@ Används för integrationstest som ligger i ett källkodspaket som heter `integr
 # Att göra en release till maven-repot 
 
  * Säkerställ att ditt lokala SVN repository är uppdaterat och att alla filer är incheckade.
- * Innan en release görs *måste* Öppna programs ["doneness"-kriterier](Doneness_Criterias) vara uppfyllda.
- * Se till att eventuell [brancher mergas](Merge_branch_to_trunk) in i trunk innan release 
- * Använd mavens [release-plugin](http://maven.apache.org/plugins/maven-release-plugin/) och förstå vad det gör innan du gör nedanstående.
- * Lösenord till svn-repot konfigureras så [här](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Konfiguration).
+ * Innan en release görs *måste* Öppna programs ["doneness"-kriterie](Doneness_Criterias) vara uppfyllda.
+ * Se till att eventuell [brancher merga](Merge_branch_to_trunk) in i trunk innan release 
+ * Använd mavens [release-plugi](http://maven.apache.org/plugins/maven-release-plugin/) och förstå vad det gör innan du gör nedanstående.
+ * Lösenord till svn-repot konfigureras så [hä](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Konfiguration).
 
-Från och med version 2.0 av corporate pom publiceras artefakterna hos [Sonatypes Maven-repository för öppna projekt](http://nexus.sonatype.org/oss-repository-hosting.html). För att detta ska fungera bör server-definitionen för denna repository läggas in i din settings.xml (hemkatalog/.m2/settings.xml):
+Från och med version 2.0 av corporate pom publiceras artefakterna hos [Sonatypes Maven-repository för öppna projek](http://nexus.sonatype.org/oss-repository-hosting.html). För att detta ska fungera bör server-definitionen för denna repository läggas in i din settings.xml (hemkatalog/.m2/settings.xml):
 
-Utgå från filen [settings.xml](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/src/tools/maven-settings/settings.xml) 
-(Se vidare i instruktionerna för att sätta upp [utvecklings miljön](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Konfiguration))
+Utgå från filen [settings.xm](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/src/tools/maven-settings/settings.xml) 
+(Se vidare i instruktionerna för att sätta upp [utvecklings miljö](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Konfiguration))
 
 	
 	<server>
@@ -59,17 +59,17 @@ Utgå från filen [settings.xml](http://oppna-program.googlecode.com/svn/referen
 	</server>
 	
 
-Kommandon som måste vara tillgängliga lokalt: svn, mvn och [gpg](http://www.sonatype.com/people/2010/01/how-to-generate-pgp-signatures-with-maven/). GPG-nyckeln finns tillgänglig i VGRs interna subversion-repository på svn://svn.vgregion.se/vgr/secrets/oppna-program-gpg-key/oppna-program-private.key. Denna måste sedan importeras i gpg (gpg --import oppna-program-private.key).
+Kommandon som måste vara tillgängliga lokalt: svn, mvn och [gp](http://www.sonatype.com/people/2010/01/how-to-generate-pgp-signatures-with-maven/). GPG-nyckeln finns tillgänglig i VGRs interna subversion-repository på svn://svn.vgregion.se/vgr/secrets/oppna-program-gpg-key/oppna-program-private.key. Denna måste sedan importeras i gpg (gpg --import oppna-program-private.key).
 
 Det är några få skillnader i handhavandet beroende på vilken version av corporate pom som projektet använder:<br>
- * [Om corporate pom 2.0+:](http://code.google.com/p/oppna-program/wiki/Bygganvisningar_Oppna_Program#Om_corporate_pom_2.0+:)<br>
- * [Om corporate pom < 2.0:](http://code.google.com/p/oppna-program/wiki/Bygganvisningar_Oppna_Program#Om_corporate_pom_<_2.0:)<br>
+ * [Om corporate pom 2.0+](http://code.google.com/p/oppna-program/wiki/Bygganvisningar_Oppna_Program#Om_corporate_pom_2.0+:)<br>
+ * [Om corporate pom < 2.0](http://code.google.com/p/oppna-program/wiki/Bygganvisningar_Oppna_Program#Om_corporate_pom_<_2.0:)<br>
 
 Kör enligt följande: 
 ##Om corporate pom 2.0+:
 
 
-  1. *`mvn release:prepare -DdryRun#true`* [läs mer om dry run här](http://maven.apache.org/plugins/maven-release-plugin/prepare-mojo.html1.dryRun)
+  1. *`mvn release:prepare -DdryRun#true`* [läs mer om dry run hä](http://maven.apache.org/plugins/maven-release-plugin/prepare-mojo.html1.dryRun)
      (man kan lägga på kommando flaggan *-B* för att öka versionsnumreringen med ett steg automatiskt) 
   1. verifiera att maven bygget lyckas (skall visa BUILD SUCCESSFUL)
   1. *`mvn release:clean`*
@@ -84,7 +84,7 @@ Kör enligt följande:
         svn: Commit failed (details follow):<br>
         svn: File '/svn/tags/commons-util-system-1.2/core-bc/composites/schema/pom.xml' already exists<br>
    kör `svn update` följt av `mvn release:prepare` igen
-   ([se vidare för en utförlig förklaring](http://weblogs.java.net/blog/2008/12/18/subversion-maven-and-release-plugin))
+   ([se vidare för en utförlig förklarin](http://weblogs.java.net/blog/2008/12/18/subversion-maven-and-release-plugin))
    * Om något går fel:*` mvn release:rollback  release:clean`* (Det är inte alltid möjligt att köra release:rollback beronede på vilket fel som inträffat. Vid dryRun körningar räcker det dock med release:clean.)
    * Om man får problem med authorization i release:prepare:
      INFO ------------------------------------------------------------------------<br>
@@ -99,14 +99,14 @@ Kör enligt följande:
      <br>
     kör:*` mvn release:prepare -Dusername#name -Dpassword#pw`* </br>
       (ovanstående username och password är de svn kontouppgifter som du checkade ut projektet med)
-    [beskrivning av felet finner du här](http://www.rosshuggett.com/2010/06/solution-to-svn-authorization-failed.html)
+    [beskrivning av felet finner du hä](http://www.rosshuggett.com/2010/06/solution-to-svn-authorization-failed.html)
 
   1. Om release:prepare gick bra: 
     *`*mvn release:perform -Darguments#"-Dgpg.passphrase#lösenord"* </br>
        (ovanstående password är password till maven repot där releasen skall lagras)
   1. Sonartype Nexus sumbit till release-repository:
     * Öppna-projekt:
-     Om releasandet ovan gick bra och du har använt corporate pom 2.0+ eller senare så att artefakterna har skickats till staging-arean på Sonatypes Nexus-repository är nästa steg att validera och submitta för överflyttning till release-repositoryt. Logga in på [Öppna programs staging-area](http://oss.sonatype.org/index.html#staging) och välj Close följt av Release om valideringen lyckades.
+     Om releasandet ovan gick bra och du har använt corporate pom 2.0+ eller senare så att artefakterna har skickats till staging-arean på Sonatypes Nexus-repository är nästa steg att validera och submitta för överflyttning till release-repositoryt. Logga in på [Öppna programs staging-are](http://oss.sonatype.org/index.html#staging) och välj Close följt av Release om valideringen lyckades.
     * Interna projekt:
      Staging är inte aktiverat på det interna repositoriet. Man kan dock validera att allt ser riktigt ut.
      Gå till `http://portalutv.vgregion.se/nexus` och leta upp releasen i Releases.
@@ -126,19 +126,19 @@ Kör enligt följande:
         svn: Commit failed (details follow):<br>
         svn: File '/svn/tags/commons-util-system-1.2/core-bc/composites/schema/pom.xml' already exists<br>
    kör `svn update` följt av `mvn release:prepare ...` igen
-   ([se vidare för en utförlig förklaring](http://weblogs.java.net/blog/2008/12/18/subversion-maven-and-release-plugin))
+   ([se vidare för en utförlig förklarin](http://weblogs.java.net/blog/2008/12/18/subversion-maven-and-release-plugin))
    * Om något går fel: `mvn release:rollback  release:clean` (Det är inte alltid möjligt att köra release:rollback beronede på vilket fel som inträffat. Vid dryRun körningar räcker det dock med release:clean.)
   1. Om release:prepare gick bra: `mvn release:perform -Darguments#"-Pinternal" -Darguments#"-Dgpg.passphrase#lösenord"` </br>
 (skippa -Darguments#"-Pinternal" om open-profilen ska användas, ovanstående lösenord är lösenordet till det Maven repo där den byggda artifakten skall lagras.)
 
 
-Om releasandet ovan gick bra och du har använt corporate pom 2.0+ eller senare så att artefakterna har skickats till staging-arean på Sonatypes Nexus-repository är nästa steg att validera och submitta för överflyttning till release-repositoryt. Logga in på [Öppna programs staging-area](http://oss.sonatype.org/index.html#staging) och välj Close följt av Promote om valideringen lyckades.
+Om releasandet ovan gick bra och du har använt corporate pom 2.0+ eller senare så att artefakterna har skickats till staging-arean på Sonatypes Nexus-repository är nästa steg att validera och submitta för överflyttning till release-repositoryt. Logga in på [Öppna programs staging-are](http://oss.sonatype.org/index.html#staging) och välj Close följt av Promote om valideringen lyckades.
 
 # Paketering för produktion 
 Driftsättningsbara artefakter sparas inte i maven-repot. För att bygga för produktionssättning ska följande göras:
 
   1. Checka ut önskad tag (som har skapats av release-pluginet) med lämplig subversion-klient (t.ex.: `svn co http://oppna-program-tyck-till.googlecode.com/svn/tags/tyck-till-system-1.2 oppna-program-read-only`).
-  1. Om projektet innehåller hemligheter, skapa och lägg till `security.properties` i src/main/resources/ under lämplig [modul](http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur1.modules). Viss ledning bör finnas i form av en `security.properties.template` som hittas på samma ställe.
+  1. Om projektet innehåller hemligheter, skapa och lägg till `security.properties` i src/main/resources/ under lämplig [modu](http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur1.modules). Viss ledning bör finnas i form av en `security.properties.template` som hittas på samma ställe.
   1. Bygg med maven: `mvn package -Pprod` (OBS! Enbart prod-profilen.)
   1. Artefakten hittas i `target` i modulens katalog.
   1. Verifiera att den war fil du tänker deploya har samma namn som existerande portlet (portleten hittas: liferay../tomcat../webapps/), annars döp om war filen.

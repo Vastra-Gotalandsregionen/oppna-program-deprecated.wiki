@@ -18,17 +18,17 @@
 
 # Introduktion 
 
-Här beskrivs hur man implementerar integrationstjänster och komponenttjänster i form av webservices i Java enligt de mer generella riktlinjer som återfinns i [Anvisningar_WSDL_design] och [Anvisningar_Versionering_XMLSchema].
+Här beskrivs hur man implementerar integrationstjänster och komponenttjänster i form av webservices i Java enligt de mer generella riktlinjer som återfinns i [Anvisningar_WSDL_design.md]och [Anvisningar_Versionering_XMLSchema.md]
 
-För integrationstjänster gäller att XML-scheman källkodsmässigt skall placeras i projektet _schema_ och själva webservice-implementationen inkl wsdl-fil etc placeras i _intsvc_ - se [Anvisningar_Kallkodstruktur] för ytterligare information. 
+För integrationstjänster gäller att XML-scheman källkodsmässigt skall placeras i projektet _schema_ och själva webservice-implementationen inkl wsdl-fil etc placeras i _intsvc_ - se [Anvisningar_Kallkodstruktur.md]för ytterligare information. 
 
-TODO: I dagsläget är det inte utrett var ev extra källkod för komponenttjänster skall ligga (utöver implementationen under _svc_), se [RA_Todo]. Nuvarande förslag är att, i de fall en komponenttjänst skall exponeras som en webservice (t ex för att göras tillgänglig från en portlet, en annan verksamhetskomponent eller en rik klient) skapa ett nytt projekt under modules där wsdl-fil, XML schema, (ev) källkod och Apache CXF-konfiguration får ligga. Not: Till skillnad från integrationstjänsterna så ägs en komponenttjänsts wsdl-fil och XML schema lokalt, inte av PTI. 
+TODO: I dagsläget är det inte utrett var ev extra källkod för komponenttjänster skall ligga (utöver implementationen under _svc_), se [RA_Todo.md] Nuvarande förslag är att, i de fall en komponenttjänst skall exponeras som en webservice (t ex för att göras tillgänglig från en portlet, en annan verksamhetskomponent eller en rik klient) skapa ett nytt projekt under modules där wsdl-fil, XML schema, (ev) källkod och Apache CXF-konfiguration får ligga. Not: Till skillnad från integrationstjänsterna så ägs en komponenttjänsts wsdl-fil och XML schema lokalt, inte av PTI. 
 
 # Implementation av webservices 
 
 ## Ramverk 
 
-För att implementera webservices i Java används ramverket [Apache CXF](http://cxf.apache.org/). 
+För att implementera webservices i Java används ramverket [Apache CX](http://cxf.apache.org/). 
 
 ## Exempel 
 
@@ -81,7 +81,7 @@ Denna konfiguration injektar en `Address.AddressService` från `svc`-projektet i
 
 ## Ramverk 
 
-Precis som vid exponering av webservices används ramverket [Apache CXF](http://cxf.apache.org/) för konsumtion av webservices i Java. 
+Precis som vid exponering av webservices används ramverket [Apache CX](http://cxf.apache.org/) för konsumtion av webservices i Java. 
 
 ## Exempel 
 

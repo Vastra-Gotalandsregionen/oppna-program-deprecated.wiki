@@ -6,7 +6,7 @@ den är "Cloud Ready". Detta betyder bland annat att all utveckling på och anpa
 
 * Avsteg från nedanstående riktlinjer skall godkännas av VGR arkitekturledning* (kontaktpersoner: `staffan.dahlin@vgregion.se, hans.gyllensten@vgregion.se`)
 
-  #	Använd: Utveckling skall ske i enlighet med [App Model for SharePoint](http://msdn.microsoft.com/en-us/library/office/fp179930(v#office.15).aspx) och CSOM (Client Side Object Model) 
+  #	Använd: Utveckling skall ske i enlighet med [App Model for SharePoin](http://msdn.microsoft.com/en-us/library/office/fp179930(v#office.15).aspx) och CSOM (Client Side Object Model) 
   #	Undvik: Custom Master Pages 
     * Använd teman och custom CSS för anpassning och branding 
   #	Använd inte: Full Trust Code (FTC aka Farm Solutions) 
@@ -27,7 +27,7 @@ den är "Cloud Ready". Detta betyder bland annat att all utveckling på och anpa
     * Dessa är granskade och godkända av produktgruppen inom Microsoft
 	
 <br>Relaterade länkar:
-    * [TechEd 2014 Transforming your `SharePoint` Full Trust Code to the `SharePoint` App Model](https://channel9.msdn.com/Events/TechEd/Europe/2014/DEV-B308)
+    * [TechEd 2014 Transforming your `SharePoint` Full Trust Code to the `SharePoint` App Mode](https://channel9.msdn.com/Events/TechEd/Europe/2014/DEV-B308)
 	
 	
 

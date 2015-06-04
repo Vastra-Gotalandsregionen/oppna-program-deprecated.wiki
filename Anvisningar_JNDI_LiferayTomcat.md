@@ -103,4 +103,4 @@ eller i någon fil som läses upp under Springs context initialisering.
 
 ----
 
-[Konfiguration av Liferay’s databas pool i Tomcat](JNDI_Liferay)
+[Konfiguration av Liferay’s databas pool i Tomca](JNDI_Liferay)

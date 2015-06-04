@@ -9,7 +9,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[Uppmärkningskod (HTML/XHTML)](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML)</th>
+			<th colspan#"3">[Uppmärkningskod (HTML/XHTML](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML)</th>
 		</tr>
 	</thead>
 	<tbody valign#"top">
@@ -29,7 +29,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[CSS](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS)</th>
+			<th colspan#"3">[CS](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS)</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -54,7 +54,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left">
-			<th colspan#"3">[JavaScript](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript)</th>
+			<th colspan#"3">[JavaScrip](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript)</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -84,7 +84,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[Nyhetsflöden (RSS/XML)](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden)</th>
+			<th colspan#"3">[Nyhetsflöden (RSS/XML](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden)</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -104,7 +104,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[Metadatainfogning (HTML/XHTML samt RSS/XML)](http://code.google.com/p/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning)</th>
+			<th colspan#"3">[Metadatainfogning (HTML/XHTML samt RSS/XML](http://code.google.com/p/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning)</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -124,7 +124,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[Teknisk tillgänglighet](http://code.google.com/p/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet)</th>
+			<th colspan#"3">[Teknisk tillgänglighe](http://code.google.com/p/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet)</th>
 		</tr>
 	</thead>
 	<tbody>

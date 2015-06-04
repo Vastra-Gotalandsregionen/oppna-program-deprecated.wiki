@@ -8,17 +8,17 @@ _Detta dokument innehåller riktlinjer för vilka krav som ställs på webbläsa
 _Dokumentets målgrupp består i första hand av beställare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratörer som vill kontrollera att det de levererar håller önskad kvalitet. Relativt goda kunskaper om gränssnittsprogrammering förutsätts._
 
 ##Inledning
-Utvecklingen av webbläsare går allt mer mot bättre stöd för de öppna standarder som ingår i [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform), även kallade webbstandarder. Därför ska även all gränssnittsrelaterad kod använda sig av webbstandarder och undvika proprietära eller icke standardiserade element, attribut eller egenskaper.
+Utvecklingen av webbläsare går allt mer mot bättre stöd för de öppna standarder som ingår i [Open Web Platfor](http://en.wikipedia.org/wiki/Open_Web_Platform), även kallade webbstandarder. Därför ska även all gränssnittsrelaterad kod använda sig av webbstandarder och undvika proprietära eller icke standardiserade element, attribut eller egenskaper.
 
 Genom att separera all gränssnittskod i tre lager – struktur och innehåll, presentation samt beteende – blir det möjligt att bibehålla en användbar och tillgänglig grundfunktionalitet även utan presentations- och/eller beteendelagren.
 
 För att uppnå full funktionalitet behöver en webbläsare ha fullgott stöd för följande:
 
-  * *Struktur och innehåll:* [HTML 4.01](http://www.w3.org/TR/html4/) eller senare
-  * *Presentation:* [CSS 2.1](http://www.w3.org/TR/CSS21/) eller senare
-  * *Beteende:* [DOM Level 2](http://www.w3.org/DOM/DOMTR#dom2) eller senare
+  * *Struktur och innehåll:* [HTML 4.0](http://www.w3.org/TR/html4/) eller senare
+  * *Presentation:* [CSS 2.](http://www.w3.org/TR/CSS21/) eller senare
+  * *Beteende:* [DOM Level ](http://www.w3.org/DOM/DOMTR#dom2) eller senare
 
-Dock ska stöd för HTML 4.01 (vilket i praktiken även innebär även [XHTML 1.0](http://www.w3.org/TR/xhtml1/)) vara tillräckligt för att kunna ta del av informationen och använda webblösningar på en _grundläggande_ nivå. Det finns alltså i det fallet inga krav på bibehållen presentation (CSS) eller kompletterande gränssnittsfunktionalitet (!JavaScript) – det behöver inte se likadant ut eller fungera på precis samma sätt.
+Dock ska stöd för HTML 4.01 (vilket i praktiken även innebär även [XHTML 1.](http://www.w3.org/TR/xhtml1/)) vara tillräckligt för att kunna ta del av informationen och använda webblösningar på en _grundläggande_ nivå. Det finns alltså i det fallet inga krav på bibehållen presentation (CSS) eller kompletterande gränssnittsfunktionalitet (!JavaScript) – det behöver inte se likadant ut eller fungera på precis samma sätt.
 
 Ingen befintlig webbläsare har hundraprocentigt och helt felfritt stöd för någon av de angivna rekommendationerna. Därför måste vissa avvikelser accepteras och hanteras. Exempel på sådana avvikelser är det ofullständiga stödet för CSS 2.1 i Internet Explorer 7 och äldre samt avsaknad av stöd för HTML5 och CSS 3 i Internet Explorer 8 och äldre.
 
@@ -31,10 +31,10 @@ Det som kan sägas är vilka webbläsare som i nuläget (vid detta dokuments sen
 
 Man kan dela in webbläsare i olika familjer beroende på vilken renderingsmotor de använder. Följande familjer, med exempel på webbläsare, är tillräckligt spridda och moderna för att de ska vara relevanta att testa i:
 
-  * [Gecko](http://en.wikipedia.org/wiki/Gecko_%28layout_engine%29) (Firefox)
-  * [WebKit](http://en.wikipedia.org/wiki/WebKit) (Chrome, Safari)
-  * [Presto](http://en.wikipedia.org/wiki/Presto_%28layout_engine%29) (Opera)
-  * [Trident](http://en.wikipedia.org/wiki/Trident_%28layout_engine%29) (Internet Explorer för Windows)
+  * [Geck](http://en.wikipedia.org/wiki/Gecko_%28layout_engine%29) (Firefox)
+  * [WebKi](http://en.wikipedia.org/wiki/WebKit) (Chrome, Safari)
+  * [Prest](http://en.wikipedia.org/wiki/Presto_%28layout_engine%29) (Opera)
+  * [Triden](http://en.wikipedia.org/wiki/Trident_%28layout_engine%29) (Internet Explorer för Windows)
 
 I dagsläget gäller följande "basversioner" av olika webbläsare som ingår i dessa familjer:
 
@@ -47,10 +47,10 @@ I dagsläget gäller följande "basversioner" av olika webbläsare som ingår i 
 I dessa versioner och senare bör såväl presentation som funktionalitet vara fullgod, med undantag för Internet Explorer (se nedan). Nyare versioner, eller helt nya webbläsare som inte nämns här, bör inte framkalla problem såvida inte deras stöd för webbstandarder försämras, vilket får anses som mindre troligt.
 
 ## Internet Explorer-versioner 
-Det är inte förrän i version 9 som IE har fått acceptabelt stöd för [HTML5](http://www.w3.org/TR/html5/) och [http://www.w3.org/Style/CSS/current-work CSS 3]. Uppgraderingstakten för IE är dessutom betydligt långsammare än för övriga webbläsare, vilket gör att äldre versioner fortfarande används av relativt många, beroende på vilken målgrupp man har. Det innebär att äldre versioner av IE blir specialfall som man kan hantera på olika sätt.
+Det är inte förrän i version 9 som IE har fått acceptabelt stöd för [HTML](http://www.w3.org/TR/html5/) och [http://www.w3.org/Style/CSS/current-work CSS 3.md] Uppgraderingstakten för IE är dessutom betydligt långsammare än för övriga webbläsare, vilket gör att äldre versioner fortfarande används av relativt många, beroende på vilken målgrupp man har. Det innebär att äldre versioner av IE blir specialfall som man kan hantera på olika sätt.
 
   1. Godta skönhetsfel och avsaknad av visuella "finesser" som rundade hörn, fallskuggor, toningar med mera
-  1. Använd lösningar som [CSS3 PIE](http://css3pie.com/) för att emulera vissa delar av CSS 3
+  1. Använd lösningar som [CSS3 PI](http://css3pie.com/) för att emulera vissa delar av CSS 3
   1. Implementera rundade hörn och andra visuella effekter som bygger på CSS 3 på gammaldags sätt med extra HTML-element och bilder
 
 Vilken strategi man väljer beror på målgrupp och hur viktigt det är att den visuella formen bibehålls. En generell rekommendation är ändå att så långt det är möjligt acceptera att webblösningar inte kommer att se lika bra ut i äldre webbläsare. Det sparar tid vid utvecklingen och snabbar upp webblösningen för besökaren eftersom man inte behöver implementera hack och skriptberoende lösningar som tar tid att ladda ned och rendera.
@@ -62,7 +62,7 @@ Nedlagda webbläsare som Netscape 4 och Internet Explorer för Mac OS når inte 
 
 Internet Explorer 6 har inte heller det stöd för webbstandarder som krävs av en modern webbläsare, men den används av tillräckligt många får att det är värt att kontrollera att gränssnittet åtminstone fungerar hjälpligt i den. Skönhetsfel är godtagbara.
 
-Mer information om denna typ av strategi för webbläsarstöd finns i [Graded Browser Support](http://yuilibrary.com/yui/docs/tutorials/gbs/) på Yahoo! Developer Network.
+Mer information om denna typ av strategi för webbläsarstöd finns i [Graded Browser Suppor](http://yuilibrary.com/yui/docs/tutorials/gbs/) på Yahoo! Developer Network.
 
 Inga versioner av någon webbläsare ska medvetet utestängas.
 

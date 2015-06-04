@@ -1,6 +1,6 @@
 #labels usability
 
-[Word-mall för rapport finns här](/dokument/Mall_utvardering_av_webbplats.doc) och [http://code.google.com/p/oppna-program/wiki/Webboptimering_vgregionse exempel på rapport med vgregion.se som testobjekt finns här]
+[Word-mall för rapport finns hä](/dokument/Mall_utvardering_av_webbplats.doc) och [http://code.google.com/p/oppna-program/wiki/Webboptimering_vgregionse exempel på rapport med vgregion.se som testobjekt finns hä.md]
 
 # Utvärdering av exempelsajt.se 
 Denna utvärdering utgår från webbplatsens startsida. Stickprov tas på 

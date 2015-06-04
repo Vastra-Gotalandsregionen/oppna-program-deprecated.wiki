@@ -3,7 +3,7 @@
 # Introduktion 
 Här beskrivs hur WSDL (Web Services Description Language) ska designas för att uppnå interoperabilitet enligt WS-I Basic Profile samt en strategi för versionering av tjänster.
 
-Not: versionering av WSDL är nära förknippat med versionering av XML-scheman, vilket beskrivs [här](Anvisningar_Versionering_XMLSchema).
+Not: versionering av WSDL är nära förknippat med versionering av XML-scheman, vilket beskrivs [hä](Anvisningar_Versionering_XMLSchema).
 
 Här är en kort översikt över de designregler som ska följas för WSDL. Mer detaljer följer i senare stycken.
 
@@ -37,7 +37,7 @@ En versionsstrategi är väsentlig för att kunna ha en effektiv evolution av We
 
 Versionsmönstret som ska användas är *major.minor*. Exempel: 1.0
 
-Detta versioneringsmönster gäller för både WSDL och importerade XML-scheman (se dock mer om scheman [här](Anvisningar_Versionering_XMLSchema.md)). Semantiken för versionssiffrorna är:
+Detta versioneringsmönster gäller för både WSDL och importerade XML-scheman (se dock mer om scheman [hä](Anvisningar_Versionering_XMLSchema)). Semantiken för versionssiffrorna är:
   * Uppgradering av minor-versionen innebär kompatibla förändringar, dvs att existerande webservice-klienter inte behöver uppdateras. Det finns i praktiken endast två typer av förändringar som faller inom denna kategori: 
     * En ny operation på WSDLen.
     * Ett nytt, icke-obligatoriskt element någonstans i meddelandet. 
@@ -58,7 +58,7 @@ Med dessa filer:
 
 ser WSDL:en _!AddressServices_ ut som:
 
-[[/bilder/RA/Anvisningar_WSDL_design_WSDL.png]]
+[[/bilder/RA/Anvisningar_WSDL_design_WSDL.png.md]
 
  # Anpassningar för interoperabilitet 
 Här beskrivs mönster som ska användas för att uppfylla Basic Profile samt maximera interoperabilitet.
@@ -67,4 +67,4 @@ Not: gäller Basic Profile 1.1
 Rot-elementet i ett operation-input-message ska ha samma namn som operationen det används i och eventuellt output-message ska namnges som operationen följt av _Response_. Varje message skall ha en enda wsdl:part som heter _parameters_.
 Rot-elementet ska definieras i ett importerat så kallat gränssnittsschema och referera en komplex-typ från samma eller ett annat schema.
 
-[[/bilder/RA/Anvisningar_WSDL_design_WSDL_Wrapped.png]]
+[[/bilder/RA/Anvisningar_WSDL_design_WSDL_Wrapped.png.md]
