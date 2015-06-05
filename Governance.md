@@ -14,26 +14,26 @@
 # Featuring 
   * Which techniques & frameworks are allowed to be used
   * How to request changes of the selected frameworks and corresponding versions
-  * Visualizing an official list of software [list of softwar](/Strukturerad_Forteckning)
+  * Visualizing an official list of software [list of software](Strukturerad_Forteckning.md)
 
 <br>
 
 # Governanace Process 
 
-[[/bilder/governance/oppna-program-governance-process.png.md]
+[[bilder/governance/oppna-program-governance-process.png]]
 
 The picture above illustrates the flow of a Request For Change (RFC) regarding change of software, framework or architecture.
 The Governance Council consists of the following members: `Hans.Gyllensten, karl.andreas.ostberg, Susanne.e.lindqvist, Staffan Dahlin`
 
 ## Request For Change state model 
 
-[[/bilder/governance/oppna-program-governance-process-state-model.png.md]
+[[bilder/governance/oppna-program-governance-process-state-model.png]]
 <br>
 
 ## Create a Request For Change 
-  * Create a new Issue through clicking on the "New Issue button" on the [issues pag](http://code.google.com/p/oppna-program/issues/list?can#1&q#&colspec#Project+ID+Type+Status+Priority+Target+Owner+Summary&cells#tiles)
+  * Create a new Issue through clicking on the "New Issue button" on the [issues page](http://code.google.com/p/oppna-program/issues/list?can#1&q#&colspec#Project+ID+Type+Status+Priority+Target+Owner+Summary&cells#tiles)
 
-[[/bilder/governance/oppna_program_governance_request_for_change.gif.md]
+[[bilder/governance/oppna_program_governance_request_for_change.gif]]
 The picture above displays the form how to create an Request For Change (RFC)
 <br>
 
@@ -53,4 +53,4 @@ When approving changes to selected frameworks and technologies (new or upgrades)
 <br>
 
 # List of technologies and frameworks 
-  * [Software list (in swedish](/Strukturerad_Forteckning)  - *WORK IN PROGRESS*
+  * [Software list (in swedish)](Strukturerad_Forteckning.md)  - *WORK IN PROGRESS*

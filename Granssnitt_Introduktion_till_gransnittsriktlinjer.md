@@ -18,37 +18,37 @@ Riktlinjerna har följande huvudsyften:
 
 ##Översikt av riktlinjedokument
 
-Det som tas upp av gränssnittsriktlinjer inom Öppna program berör öppna standarder, det som ofta kallas för [Open Web Platfor](http://en.wikipedia.org/wiki/Open_Web_Platform). För att nå så många som möjligt ska alla webbgränssnitt baseras på dessa standarder – HTML, CSS, !JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte användas.*
+Det som tas upp av gränssnittsriktlinjer inom Öppna program berör öppna standarder, det som ofta kallas för [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform). För att nå så många som möjligt ska alla webbgränssnitt baseras på dessa standarder – HTML, CSS, !JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte användas.*
 
 ###HTML
-[Riktlinjer för HTM](/Granssnitt_Riktlinjer_for_HTML) innehåller riktlinjer för den uppmärkningskod (HTML eller XHTML) som används för att strukturera dokument och ge innehåll betydelse.
+[Riktlinjer för HTML](Granssnitt_Riktlinjer_for_HTML.md) innehåller riktlinjer för den uppmärkningskod (HTML eller XHTML) som används för att strukturera dokument och ge innehåll betydelse.
 
 ###CSS
-[Riktlinjer för CS](/Granssnitt_Riktlinjer_for_CSS) innehåller riktlinjer för den stilmallskod (CSS) som används för att styra hur dokument presenteras.
+[Riktlinjer för CSS](Granssnitt_Riktlinjer_for_CSS.md) innehåller riktlinjer för den stilmallskod (CSS) som används för att styra hur dokument presenteras.
 
 ###!JavaScript
-[Riktlinjer för JavaScrip](/Granssnitt_Riktlinjer_for_JavaScript) innehåller riktlinjer för den skriptkod (!JavaScript) som används för att ge webblösningar utökad funktionalitet.
+[Riktlinjer för JavaScript](Granssnitt_Riktlinjer_for_JavaScript.md) innehåller riktlinjer för den skriptkod (!JavaScript) som används för att ge webblösningar utökad funktionalitet.
 
 ###RSS/XML
-[Validering av nyhetsflöde](/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden) beskriver hur man validerar den kod (RSS i XML-format) som används för att tillhandahålla nyhetsflöden.
+[Validering av nyhetsflöden](Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden.md) beskriver hur man validerar den kod (RSS i XML-format) som används för att tillhandahålla nyhetsflöden.
 
 ###Metadatainfogning (HTML/XHTML samt RSS/XML)
-[Kvalitetssäkring av metadatainfognin](/Granssnitt_Kvalitetssakring_av_metadatainfogning) innehåller riktlinjer för infogning av metadata i HTML/XHTML-dokument samt i nyhetsflöden.
+[Kvalitetssäkring av metadatainfogning](Granssnitt_Kvalitetssakring_av_metadatainfogning.md) innehåller riktlinjer för infogning av metadata i HTML/XHTML-dokument samt i nyhetsflöden.
 
 ###Teknisk tillgänglighet
-All gränssnittskod som används i webblösningar ska följa gällande riktlinjer för tillgänglighet enligt [WCAG 2.](http://www.w3.org/TR/WCAG20/). Se även [http://www.webbriktlinjer.se/ Vägledning för webbutveckling.md] för närvarande under utveckling på [http://beta.webbriktlinjer.se/ Betaversion av vägledning för webbutveckling.md]
+All gränssnittskod som används i webblösningar ska följa gällande riktlinjer för tillgänglighet enligt [WCAG 2.0](http://www.w3.org/TR/WCAG20/). Se även [http://www.webbriktlinjer.se/ Vägledning för webbutveckling], för närvarande under utveckling på [http://beta.webbriktlinjer.se/ Betaversion av vägledning för webbutveckling].
 
-Hur man kan kontrollera hur väl en webblösning följer delar av dessa riktlinjer beskrivs närmare i [Utvärdering av teknisk tillgänglighe](/Granssnitt_Utvardering_av_teknisk_tillganglighet).
+Hur man kan kontrollera hur väl en webblösning följer delar av dessa riktlinjer beskrivs närmare i [Utvärdering av teknisk tillgänglighet](Granssnitt_Utvardering_av_teknisk_tillganglighet.md).
 
 ### Mobilwebb 
-[Riktlinjer för mobila webbplatse](/Granssnitt_Riktlinjer_For_Mobila_Webbplatser) innehåller riktlinjer för utveckling av webblösningar som är anpassade för användning på mobiltelefoner och andra enheter med liten skärm eller pekskärm.
+[Riktlinjer för mobila webbplatser](Granssnitt_Riktlinjer_For_Mobila_Webbplatser.md) innehåller riktlinjer för utveckling av webblösningar som är anpassade för användning på mobiltelefoner och andra enheter med liten skärm eller pekskärm.
 
 ### Krav på webbläsare 
-[Krav på webbläsar](/Granssnitt_Krav_pa_webblasare) beskriver vilka krav som ställs på webbläsare för att de ska erhålla full funktionalitet och presentationskvalitet, samt exempel på aktuella webbläsare som lever upp till dessa krav.
+[Krav på webbläsare](Granssnitt_Krav_pa_webblasare.md) beskriver vilka krav som ställs på webbläsare för att de ska erhålla full funktionalitet och presentationskvalitet, samt exempel på aktuella webbläsare som lever upp till dessa krav.
 
 ### Prestanda 
 Riktlinjer som syftar till att optimera webblösningars gränssnittsprestanda.
 
-  * [Introduktion till  webboptimerin](/Introduktion_till_webboptimering)
-  * [Gränssnitt Riktlinjer för webboptimerin](/Riktlinjer_for_webboptimering)
-  * [Gränssnitt_checklista för webboptimerin](/Checklista_for_webb)
+  * [Introduktion till  webboptimering](Introduktion_till_webboptimering.md)
+  * [Gränssnitt Riktlinjer för webboptimering](Riktlinjer_for_webboptimering.md)
+  * [Gränssnitt_checklista för webboptimering](Checklista_for_webb.md)

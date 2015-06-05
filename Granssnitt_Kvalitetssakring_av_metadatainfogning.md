@@ -10,7 +10,7 @@ _Dokumentets målgrupp består i första hand av beställare som vill kvalitetsk
 ##Inledning
 Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod som används för webblösningar är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed.
 
-Det finns olika sätt att infoga metadata i HTML/XHTML-dokument (hädanefter avses båda formaten när HTML nämns om inget annat anges). Den metod som rekommenderas i första hand är att använda meta-element i HTML-dokumentens head-element för att infoga metadata enligt [Dublin Cor](http://dublincore.org/).
+Det finns olika sätt att infoga metadata i HTML/XHTML-dokument (hädanefter avses båda formaten när HTML nämns om inget annat anges). Den metod som rekommenderas i första hand är att använda meta-element i HTML-dokumentens head-element för att infoga metadata enligt [Dublin Core](http://dublincore.org/).
 
 Att infoga RDF i HTML är komplicerat och det finns ingen perfekt metod för det. Om RDF är nödvändigt för att beskriva en resurs är den säkraste metoden att länka till en separat RDF-fil med hjälp av ett link-element.
 
@@ -18,10 +18,10 @@ Att infoga RDF i HTML är komplicerat och det finns ingen perfekt metod för det
 För att verifiera att den metadata som används följer syntaxregler för det aktuella uppmärkningsspråket (HTML eller XML) finns två gratistjänster på W3C:s webbplats.
 
 ###W3C:s tjänst för validering av uppmärkningskod
-[W3C:s HTML-validerar](http://validator.w3.org/) kontrollerar att korrekt syntax används för de meta-element som innehåller metadata. Utförligare beskrivning av verktyget finns i dokumentet [/Granssnitt_Riktlinjer_for_HTML Riktlinjer för HTML.md]
+[W3C:s HTML-validerare](http://validator.w3.org/) kontrollerar att korrekt syntax används för de meta-element som innehåller metadata. Utförligare beskrivning av verktyget finns i dokumentet [Granssnitt_Riktlinjer_for_HTML Riktlinjer för HTML].
 
 ###W3C:s tjänst för validering av nyhetsflöden
-[W3C:s nyhetsflödesvaliderar](http://validator.w3.org/feed/) kontrollerar att korrekt syntax används för att beskriva metadata i nyhetsflöden. Utförligare beskrivning av verktyget finns i dokumentet [/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflöden.md]
+[W3C:s nyhetsflödesvaliderare](http://validator.w3.org/feed/) kontrollerar att korrekt syntax används för att beskriva metadata i nyhetsflöden. Utförligare beskrivning av verktyget finns i dokumentet [Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflöden].
 
 ##Validering av använda metadataelement
 Alla webblösningar inom Öppna program ska använda sig av Dublin Cores metadataelement för att beskriva informationsresurser.
@@ -51,17 +51,17 @@ Följande element är obligatoriska:
 </table>
 
 Utöver dessa kan även andra element och delelement från Dublin Core användas vid behov.
-För en mer utförlig beskrivning av vad respektive element och delelement kan innehålla, se [Dublin Core Metadata Element Set, Version 1.](http://dublincore.org/documents/dces/).
+För en mer utförlig beskrivning av vad respektive element och delelement kan innehålla, se [Dublin Core Metadata Element Set, Version 1.1](http://dublincore.org/documents/dces/).
 
 ###Online-verktyg
 Kontroll av att metadataelement används på rätt sätt måste göras manuellt. Dock finns på UKOLNs webbplats ett antal verktyg som kan underlätta vid skapande såväl som vid kontroll av metadata:
 
-  * [DC-dot, Dublin Core metadata edito](http://www.ukoln.ac.uk/metadata/dcdot/) är ett verktyg som kan användas både för att skapa den XHTML som behövs för att infoga metadata och för att validera att de element som uppges vara Dublin Core verkligen ingår i DCMES
-  * [dcmet](http://www.ukoln.ac.uk/metadata/dcmeta/) är ett mer avancerat verktyg som använder XSLT för att extrahera och validera metadata
-  * [Dublin Core Assistan](http://www.ukoln.ac.uk/metadata/dcassist/) är ett JavaScriptbaserat verktyg som tillhandahåller stöd vid inmatning av metadata enligt Dublin Core
+  * [DC-dot, Dublin Core metadata editor](http://www.ukoln.ac.uk/metadata/dcdot/) är ett verktyg som kan användas både för att skapa den XHTML som behövs för att infoga metadata och för att validera att de element som uppges vara Dublin Core verkligen ingår i DCMES
+  * [dcmeta](http://www.ukoln.ac.uk/metadata/dcmeta/) är ett mer avancerat verktyg som använder XSLT för att extrahera och validera metadata
+  * [Dublin Core Assistant](http://www.ukoln.ac.uk/metadata/dcassist/) är ett JavaScriptbaserat verktyg som tillhandahåller stöd vid inmatning av metadata enligt Dublin Core
 
 ###Tillägg till webbläsare
-[Mozilla Firefox Dublin Core Viewer Extensio](http://www.splintered.co.uk/experiments/73/) är ett tilläggsprogram till Firefox som visar en ikon i statusraden när sidan man besöker innehåller metadata i Dublin Core-format. När man klickar på ikonen visas ett fönster med all metadata.
+[Mozilla Firefox Dublin Core Viewer Extension](http://www.splintered.co.uk/experiments/73/) är ett tilläggsprogram till Firefox som visar en ikon i statusraden när sidan man besöker innehåller metadata i Dublin Core-format. När man klickar på ikonen visas ett fönster med all metadata.
 
 ##Tolkning av resultaten
 Om någon av W3C:s validerare rapporterar syntaxfel behöver en manuell kontroll göras för att fastställa om syntaxfelet eller felen är relaterade till infogandet av metadata.
@@ -71,7 +71,7 @@ Manuell kontroll krävs för att avgöra om något obligatoriskt element saknas.
 ##Åtgärdande av fel
 
 ###Felaktig syntax
-Syntaxfel skall åtgärdas enligt instruktioner i det dokument som berör aktuell uppmärkningskod, antingen [Riktlinjer för HTM](/Granssnitt_Riktlinjer_for_HTML) eller [/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflöden.md]
+Syntaxfel skall åtgärdas enligt instruktioner i det dokument som berör aktuell uppmärkningskod, antingen [Riktlinjer för HTML](Granssnitt_Riktlinjer_for_HTML.md) eller [Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflöden].
 
 ###Frånvaro av obligatoriska element
 Alla obligatoriska metadataelement ska finnas i samtliga dokument. Om obligatoriska metadataelement saknas faller ansvaret för att åtgärda felet antingen på ansvarig redaktör, på systemförvaltaren, eller på båda. Se tabellen över obligatoriska metadataelement i detta dokument.

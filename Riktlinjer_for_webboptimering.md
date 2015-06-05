@@ -35,7 +35,7 @@ Exempel på material som inte ska finnas i HTML-koden är taggar med kommentarer
  Strukturerad information ska märkas upp i enlighet med gällande semantisk praxis, exempelvis med hjälp av Microformats eller Schema.org
 
 Finns det exempelvis kalenderhändelser, kontaktinformation eller recensioner lagrad på lämpligt sätt i webbplatsens system så ska dessa märkas upp enligt en semantisk standard.
-Semantiska standarder som rekommenderas finns att läsa på [www.schema.or](http://www.schema.org) och [http://www.microformats.org www.microformats.org.md]
+Semantiska standarder som rekommenderas finns att läsa på [www.schema.org](http://www.schema.org) och [http://www.microformats.org www.microformats.org] 
 ##CSS
 ###Antal stilmallar
  ####Krav:
@@ -52,7 +52,7 @@ Förutom att det underlättar att skilja på form och innehåll genom att separe
  CSS-filer ska inte innehålla onödiga mellanrum, radbrytningar, kommentarer etc.
 
 Om en CSS-fil fungerar utan onödiga mellanrum, kommentarer och radbrytningar kan man spara en hel del data som måste skickas till besökaren av webbplatsen.
-Många använder YUI Compressor eller Firefix-tillägget YSlow för detta – se [YUI compresso](http://developer.yahoo.com/yui/compressor/) för mer information.
+Många använder YUI Compressor eller Firefix-tillägget YSlow för detta – se [YUI compressor](http://developer.yahoo.com/yui/compressor/) för mer information.
 
 ##Javascript
 ###Använd CDN
@@ -84,7 +84,7 @@ Förutom att det underlättar att skilja på funktion och innehåll genom att se
  Javascript-filer ska inte innehålla onödiga mellanrum, radbrytningar, kommentarer etc.
 
 Om en javascript-fil fungerar utan onödiga mellanrum, kommentarer och radbrytningar kan man spara en hel del data som måste skickas till besökaren av webbplatsen.
-YUI Compressor eller Firefix-tillägget YSlow kan hjälpa till med att skapa en sådan fil – se [YUI compresso](http://developer.yahoo.com/yui/compressor/) för mer information.
+YUI Compressor eller Firefix-tillägget YSlow kan hjälpa till med att skapa en sådan fil – se [YUI compressor](http://developer.yahoo.com/yui/compressor/) för mer information.
 
 ##Bilder
 ###Inte dynamisk omskalning av storlek
@@ -103,12 +103,12 @@ Dock är det ok med _overflow: hidden;_ och att sätta en övre gräns för bild
 
 Många moderna webbplatser är rikligt formgivna med ikoner, egendesignade knappar och andra bilder.
 Ofta går det att åtminstone halvera antalet bilder på sidan genom att slå ihop flera filer till en större. Vinsten är att en större fil så gott som alltid går snabbare att ladda hem än flera filer som tillsammans är lika stora.
-För att utföra detta kan man antingen manuellt skapa bilderna i bildbehandlingsprogram eller ge tjänster som [Spriteme.or](http://www.spriteme.org) en chans att skapa bild/CSS åt en.
+För att utföra detta kan man antingen manuellt skapa bilderna i bildbehandlingsprogram eller ge tjänster som [Spriteme.org](http://www.spriteme.org) en chans att skapa bild/CSS åt en.
 ###Bilder ska optimeras
  ####Krav:
  En bildfil ska inte vara onödigt stor. Leverantören av en webbapplikation ansvarar för att optimering görs på bilder som följer med designen.
 
-[[/bilder/UI/vgregion.se-smushit.png.md]
+[[bilder/UI/vgregion.se-smushit.png]]
 
 Nästan alla webbplatser har bilder som kan göras mindre utan en kvalitetsförlust som går att se med blotta ögat. Särskilt bilder som har med formgivningen att göra behöver testas för sin filstorlek då de återkommer på de flesta undersidorna på en webbplats.
 Ett bra verktyg för detta är Yahoos Smush.it som lämpligen körs via Firefox-tillägget YSlow – där kollar den alla bilder som används på en undersida.
@@ -134,22 +134,22 @@ GZip är en populär komprimeringslösning för både öppna och proprietära we
  
 ##Verktyg för att utvärdera optimering
 ###YSlow
-[[/bilder/UI/yslow.png.md]
+[[bilder/UI/yslow.png]]
 
-[YSlo](https://addons.mozilla.org/en-US/firefox/addon/yslow/) är ett tillägg till webbläsaren Firefox. Med YSlow får man en översikt för merparten av de tekniska aspekterna på en webbplats genom ett betyg på A – F per problemområde.
+[YSlow](https://addons.mozilla.org/en-US/firefox/addon/yslow/) är ett tillägg till webbläsaren Firefox. Med YSlow får man en översikt för merparten av de tekniska aspekterna på en webbplats genom ett betyg på A – F per problemområde.
 Ett övergripande betyg och ett nummer för jämförelse - Grade D och 69/100 i exemplet ovan.
 Under fliken Tools finns verktyg för att minifiera javascript och CSS, Smush.it för optimering av bilder och annat nyttigt.
 
 ###Google Page Speed
-[[/bilder/UI/page-speed-goteborg-se.png.md]
+[[bilder/UI/page-speed-goteborg-se.png]]
 
-[Google Page Spee](http://code.google.com/speed/page-speed/download.html) finns som tillägg till Firefox och Google Chrome, dock rekommenderas man köra den i Chrome för bästa tillförlitlighet.
+[Google Page Speed](http://code.google.com/speed/page-speed/download.html) finns som tillägg till Firefox och Google Chrome, dock rekommenderas man köra den i Chrome för bästa tillförlitlighet.
 Detta verktyg ger ett page speed score och listar eventuella problemområden på detaljnivå.
 
 ###lori (Life-of-request info)
-[[/bilder/UI/lori.png.md]
+[[bilder/UI/lori.png]]
 
-[Lor](https://addons.mozilla.org/en-US/firefox/addon/lori-life-of-request-info/) är ett tillägg för Firefox för att se laddningstid på en webbplats. Den lämpar sig både för utvecklare och när beställaren verifierar en levererad webbapplikation. 
+[Lori](https://addons.mozilla.org/en-US/firefox/addon/lori-life-of-request-info/) är ett tillägg för Firefox för att se laddningstid på en webbplats. Den lämpar sig både för utvecklare och när beställaren verifierar en levererad webbapplikation. 
 För varje sidvisning visar den informationen markerad med orange i ovan bild, nämligen från vänster:
  * Tiden innan den första datan tas emot från webbservern. Det indikerar tiden för när webbläsaren ges chansen att börja presentera något för besökaren.
  * Tid det tog innan sidan var presenterad fullständigt, alltså sidladdningstid.
@@ -157,6 +157,6 @@ För varje sidvisning visar den informationen markerad med orange i ovan bild, n
  * Antalet förfrågningar till filer. Detta värde får gärna vara lågt, men har dock visat sig lite otillförlitligt och inte längre särskilt relevant.
 
 ###Slowcop.com
-[[/bilder/UI/slowcop.png.md]
+[[bilder/UI/slowcop.png]]
 
-[Slowco](http://www.slowcop.com) försöker ge en sammanställning och kombinerar faktorer från Google Page Speed med en tidslinje över filer som laddas ner. Mycket bra verktyg även för de som inte är speciellt tekniskt lagda eller om man gärna undviker tillägg i webbläsaren.
+[Slowcop](http://www.slowcop.com) försöker ge en sammanställning och kombinerar faktorer från Google Page Speed med en tidslinje över filer som laddas ner. Mycket bra verktyg även för de som inte är speciellt tekniskt lagda eller om man gärna undviker tillägg i webbläsaren.

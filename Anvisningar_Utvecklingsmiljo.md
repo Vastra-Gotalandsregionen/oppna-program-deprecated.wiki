@@ -48,25 +48,25 @@
 # Introduktion 
 Här beskrivs hur man praktiskt kommer igång med referensarkitekturen, inklusive hur man sätter upp sin utvecklingsmiljö för att kunna utveckla och bygga ett system baserat på referensarkitekturen (RA) med en eller flera verksamhetskomponenter samt hur den RA-specifika maven-pluginen kan användas för att generera nya system och verksamhetskomponenter.
 
-Denna beskrivning innehåller främst sådant som är specifikt för referensarkitekturen och dess källkodsstruktur. Det är inte en generell introduktion till [Mave](http://maven.apache.org) eller [http://www.eclipse.org Eclipse.md]
+Denna beskrivning innehåller främst sådant som är specifikt för referensarkitekturen och dess källkodsstruktur. Det är inte en generell introduktion till [Maven](http://maven.apache.org) eller [http://www.eclipse.org Eclipse].
 
 ## Referenser 
-  * [Mave](http://maven.apache.org)
-  * [Anvisningar_Kallkodstruktu.md]
-  * [Anvisningar_Beroenden_Mellan_Komponente.md]
-  * [  Anvisningar_Kontinuerlig_Integration.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Kontinuerlig_Integration.doc)
-  * [ Anvisningar_Konfigurationshantering.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Konfigurationshantering.doc)
-  * [  Anvisningar_Verktyg_Subversion.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc)
-  * [Eclips](http://www.eclipse.org)
-  * [Maven Eclipse-plug-i](http://maven.apache.org/plugins/maven-eclipse-plugin/)
+  * [Maven](http://maven.apache.org)
+  * [Anvisningar_Kallkodstruktur]
+  * [Anvisningar_Beroenden_Mellan_Komponenter]
+  * [  Anvisningar_Kontinuerlig_Integration.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Kontinuerlig_Integration.doc)
+  * [ Anvisningar_Konfigurationshantering.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Konfigurationshantering.doc)
+  * [  Anvisningar_Verktyg_Subversion.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc)
+  * [Eclipse](http://www.eclipse.org)
+  * [Maven Eclipse-plug-in](http://maven.apache.org/plugins/maven-eclipse-plugin/)
 
 # Installation och uppsättning av Maven 
 
 Som byggsystem för RA-system används Maven (maven-3.0.3 eller senare). Följande sektion beskriver kort hur man installerar och kommer igång med Maven. Har du redan Maven installerat kan du hoppa till stycket, _Konfiguration_. 
 
 ## Installation av Maven 
-Gör en standardinstallation enligt [Maven dokumentatione](http://maven.apache.org). I korthet innebär det:
-  #	ladda ned en distribution från [Mave](http://maven.apache.org) (t.ex. maven-3.0.3-bin.zip)
+Gör en standardinstallation enligt [Maven dokumentationen](http://maven.apache.org). I korthet innebär det:
+  #	ladda ned en distribution från [Maven](http://maven.apache.org) (t.ex. maven-3.0.3-bin.zip)
   #	packa upp den (i t ex �?C:\program�?, packa inte upp den i en sökväg som innehåller mellanslag som t ex �?C:\Program Files�?)
   #	lägg till bin-biblioteket till operativsystemets path-variabel
   #	verifiera att variabeln JAVA_HOME är satt (Maven kräver ett installerat JDK)  t ex C:\program\jdk1.5.0_08 eller senare.
@@ -78,7 +78,7 @@ Om allt gått väl, blir resultatet blir en utskriven lista med versionsnummer f
 
 ## Konfiguration 
 
-Börja med att placera filen [settings.xm](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/src/tools/maven-settings/settings.xml) i:
+Börja med att placera filen [settings.xml](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/src/tools/maven-settings/settings.xml) i:
 `$USER_HOME/.m2/`
 vilket under WindowsXP blir:
 `C:\Documents and Settings\<USERNAME>\.m2`
@@ -119,12 +119,12 @@ Not: Vi utgår här från att det finns en existerande maven-baserad projektstru
 # Installation och initial konfiguration av Eclipse för utveckling inom VGR 
 
 För utveckling inom VGR används Eclipse 3.6 tillsammans med ett antal plugins för att underlätta utvecklingen
-(För den intresserade finns de olika plugintyperna och dess konfigurering beskrivna i [Anpassningar Eclipse för VGRs utvecklingsmilj�](/Anpassningar_av_VGRs_utvecklingsmiljo))
-  #: Ladda ner Eclipse 3.6 från dess [nedladdningssid](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/heliosr). 
-  #: Följ [instruktionern](/Anpassningar_av_VGRs_utvecklingsmiljo) för hur eclipse skall konfigureras.
+(För den intresserade finns de olika plugintyperna och dess konfigurering beskrivna i [Anpassningar Eclipse för VGRs utvecklingsmiljö](Anpassningar_av_VGRs_utvecklingsmiljo.md))
+  #: Ladda ner Eclipse 3.6 från dess [nedladdningssida](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/heliosr). 
+  #: Följ [instruktionerna](Anpassningar_av_VGRs_utvecklingsmiljo.md) för hur eclipse skall konfigureras.
 
 # Sätta upp systemet i Eclipse 
-Målet är att etablera en Eclipse-integration så att Mavens pom-xml-filer kan vara �?master�? för alla beroenden, men att vi ändå kan använda Eclipse fullt ut, med de handgrepp vi är vana vid. Det finns en [maven-plugi](http://maven.apache.org/plugins/maven-eclipse-plugin/) för att generera projektfiler för Eclipse, som används för att integrera maven med Eclipse enligt nedan (i avvaktan på att Eclipse-pluginen [http://m2eclipse.codehaus.org/ m2eclipse.md]skall bli tillräckligt stabil för att kunna användas). Detta innebär att det bara är källkoden plus mavens pom.xml-filer som behöver checkas in i versionshanteringssystemet. 
+Målet är att etablera en Eclipse-integration så att Mavens pom-xml-filer kan vara �?master�? för alla beroenden, men att vi ändå kan använda Eclipse fullt ut, med de handgrepp vi är vana vid. Det finns en [maven-plugin](http://maven.apache.org/plugins/maven-eclipse-plugin/) för att generera projektfiler för Eclipse, som används för att integrera maven med Eclipse enligt nedan (i avvaktan på att Eclipse-pluginen [http://m2eclipse.codehaus.org/ m2eclipse] skall bli tillräckligt stabil för att kunna användas). Detta innebär att det bara är källkoden plus mavens pom.xml-filer som behöver checkas in i versionshanteringssystemet. 
 
 Efter att integrationen för ett system är genomförd, gäller dock några regler:
 
@@ -150,7 +150,7 @@ För att eclipse skall hitta alla dependencies som pekas ut i pom.xml-filerna m�
 
 Starta Eclipse mot det workspace som kommer att användas för systemet och öppna �?Window�?>�?Preferences�?. Välj �?Java�?>�?Build Path�?>�?Classpath Variables�?. Klicka på �?New…�? och lägg till variabeln �?M2_REPO�?. Den ska peka ut katalogen `<min hemkatalog>/.m2/repository`
 
-[[/bilder/RA/Anvisningar_Utvecklingsmiljo_ClasspathVariables.png.md]
+[[bilder/RA/Anvisningar_Utvecklingsmiljo_ClasspathVariables.png]]
  
 ## Sätta upp External Tools för att köra maven-goals inne i Eclipse 
 För små, korta projekt kan det vara tillräckligt att köra maven från kommandoprompten. Det är då nödvändigt att komma ihåg att vid varje ändring i en pom.xml-fil ska man köra `mvn eclipse:eclipse` samt göra en refresh i eclipse. Före incheckning skall `mvh clean install` alltid köras. Om du inte vill lägga upp något external tools kan du hoppa till avsnittet _Bygg och skapa eclipse-projektfiler för systemet_.
@@ -170,11 +170,11 @@ Klicka på �?New…�? och ange följande information i fälten:
 
 *Description:* �?Maven 3 executable�?
 
-[[/bilder/RA/Anvisningar_Utvecklingsmiljo_NewStringSubstitution.png.md]
+[[bilder/RA/Anvisningar_Utvecklingsmiljo_NewStringSubstitution.png]]
 
 Tryck på "Ok" för att spara.
 
-[[/bilder/RA/Anvisningar_Utvecklingsmiljo_StringSubstitution.png.md]
+[[bilder/RA/Anvisningar_Utvecklingsmiljo_StringSubstitution.png]]
 
 ### Definiera variabel för system-roten 
 Skapa en ny variabel på samma sätt som för _Definiera en variabel för Maven-programmet_, men denna gång med följande värden:
@@ -188,7 +188,7 @@ Denna variabel används också längre fram.
 ### Lägg upp ett External Tool för att bygga hela systemet 
 Välj "Run"->"External Tools"->"External Tools Configurations...". Välj "Program" och klicka på "New":
 
-[[/bilder/RA/Anvisningar_Utvecklingsmiljo_ExternalToolsConfigurations.png.md]
+[[bilder/RA/Anvisningar_Utvecklingsmiljo_ExternalToolsConfigurations.png]]
 
 Döp konfigurationen till "Build <namn på systemet> System". Ange "Location" genom att klicka på knappen "Variables..." och välja "maven_exec". Ange "Working Directory" genom att klicka på "Variables" och välja variabeln för system-roten. Ange "clean install" under "Arguments". Tryck på "Apply" för att spara. 
 
@@ -226,8 +226,8 @@ Detta åstadkommer vi genom att skapa en byggkonfiguration som anropar den defin
   1. Öppna projektets "Properties", välj "Builders". Klicka på "Import..." och välj "Generate Eclipse Artifacts for <namn på systemet>". Klicka på "Ok". 
   1. Markera den nyligen skapade buildern och flytta den överst genom att upprepade gånger klicka på "Up". Detta för att builderna ska köras före kompilering. 
   1. Markera buildern och klicka på "Edit...". Klicka på "Refresh"-fliken. Markera "Refresh resources upon completion". Kryss i "The entire workspace" samt "Recursively include subfolders". 
-  1. Klicka på "Build Options"-fliken. Markera "After a Clean", "During Manual Builds" samt "During auto builds". [[/bilder/RA/Anvisningar_Utvecklingsmiljo_Builder_BuildOptions.png.md]
-  1. Kryssa även i "Specify working set of relevant resources". Klicka på "Specify Resources" och välj projektets pom.xml-fil. Klicka på "Finish". [[/bilder/RA/Anvisningar_Utvecklingsmiljo_Builder_Resources.png.md]
+  1. Klicka på "Build Options"-fliken. Markera "After a Clean", "During Manual Builds" samt "During auto builds". [[bilder/RA/Anvisningar_Utvecklingsmiljo_Builder_BuildOptions.png]]
+  1. Kryssa även i "Specify working set of relevant resources". Klicka på "Specify Resources" och välj projektets pom.xml-fil. Klicka på "Finish". [[bilder/RA/Anvisningar_Utvecklingsmiljo_Builder_Resources.png]]
   1. Klicka på "Apply" för att spara konfigurationen av buildern. 
 
 ## Uppsättning av Tomcat (vid utveckling av web applikationer)
@@ -235,10 +235,10 @@ Om du inte definierat en Tomcat-server för ditt workspace än, gör det genom a
 Verifiera att det fungerar genom att högerklicka på <namn på Verksamhetskomponenten>-module-web och välj Run As -> Run on Server. Välj Tomcat-servern och kryssa i "Always use this server when running the project". Klicka på "Finish".
 
 ## Uppsättning av Liferay (vid utveckling av portlets)
-Instruktioner för att konfigurera Eclipse så att Liferay (portal server) kan användas för portalutveckling klicka på denna länk [Anvisningar_Utvecklingsmilo_Portle](/Anvisningar_Utvecklingsmilo_Portlet).
+Instruktioner för att konfigurera Eclipse så att Liferay (portal server) kan användas för portalutveckling klicka på denna länk [Anvisningar_Utvecklingsmilo_Portlet](Anvisningar_Utvecklingsmilo_Portlet.md).
 
 ## Koppla till Subversion 
-Se [  Anvisningar_Verktyg_Subversion.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc) för information om subversion och dess Eclipse-plugin. 
+Se [  Anvisningar_Verktyg_Subversion.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc) för information om subversion och dess Eclipse-plugin. 
 
 För att koppla alla projekt till subversion: Markera samtliga projekt och högerklicka, välj Team->Share Projects och anslut. Nu får varje projekt som listas under project explorer en repository-ikon på sig. 
 
@@ -251,25 +251,25 @@ Not: javg-template-plugin är speciellt framtagen för referensarkitekturen och 
 
 ## Förutsättningar 
 
-Se till att motsvarande inställningar som i [denna mal](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/src/tools/maven-settings/settings.xml) finns tillgängliga i din settings.xml.
+Se till att motsvarande inställningar som i [denna mall](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/src/tools/maven-settings/settings.xml) finns tillgängliga i din settings.xml.
 
 ## Skapa ett nytt system 
 
-Följande maven-kommando genererar den översta nivån (system-nivån) i strukturen samt en verksamhetskomponent. Även Subversion-kataloger (trunk etc) skapas. OBS! Kommandot kräver att du gjort [ova](/Anvisningar_Utvecklingsmiljo#Enklare_hantering_av_javg-pluginet) nämnda ändringar i settings.xml.
+Följande maven-kommando genererar den översta nivån (system-nivån) i strukturen samt en verksamhetskomponent. Även Subversion-kataloger (trunk etc) skapas. OBS! Kommandot kräver att du gjort [ovan](Anvisningar_Utvecklingsmiljo#Enklare_hantering_av_javg-pluginet) nämnda ändringar i settings.xml.
 
 
 	
 	mvn javg-template:svn
 	
 
-Först kommer en fråga om projektet är internt eller öppet (open source). Standardvalet är "internt" varför Enter fungerar bra i detta fall. Om ett öppet projekt önskas anges open som val. Som standard hamnar interna projekt i det interna Subversion-repositoryt och på det interna Maven-repositoryt. Öppna projekt versionshanteras som standard på Google Code och Maven-artefakter skickas till Sonatypes Maven-repository-tjänst för öppna projekt. Därifrån kan sedan synkning göras till [Maven Central Repositor](http://repo1.maven.org/maven2/se/vgregion).
+Först kommer en fråga om projektet är internt eller öppet (open source). Standardvalet är "internt" varför Enter fungerar bra i detta fall. Om ett öppet projekt önskas anges open som val. Som standard hamnar interna projekt i det interna Subversion-repositoryt och på det interna Maven-repositoryt. Öppna projekt versionshanteras som standard på Google Code och Maven-artefakter skickas till Sonatypes Maven-repository-tjänst för öppna projekt. Därifrån kan sedan synkning göras till [Maven Central Repository](http://repo1.maven.org/maven2/se/vgregion).
 	
-	[input.md]Please choose if your project should be hosted internally on VGR or as an open source project at http://oppna-program.googlecode.com [INTERNAL/open.md]
+	[input] Please choose if your project should be hosted internally on VGR or as an open source project at http://oppna-program.googlecode.com [INTERNAL/open]:
 	
 
 Sedan frågar pluginet efter ett base-package name:
 	
-	[input.md]Please enter base package name for system [se.vgregion.md]
+	[input] Please enter base package name for system [se.vgregion]:
 	
 
 Ange ett base-package name t ex `se.vgregion`.
@@ -277,14 +277,14 @@ Not: systemnamnet läggs automatiskt till i de genererade pom filerna (`<groupId
 
 Sedan efterfrågas ett namn på det nya systemet (t.ex. webbisar): 
 	
-	[input.md]Please enter system name:
+	[input] Please enter system name:
 	
 
-T ex `webbisar` (se [Anvisningar_Kallkodstruktu](/Anvisningar_Kallkodstruktur#Namngivning) för namngivningsregler).
+T ex `webbisar` (se [Anvisningar_Kallkodstruktur](Anvisningar_Kallkodstruktur#Namngivning) för namngivningsregler).
 
 Till slut efterfrågas namnet på den verksamhetskomponent som per default skapas som en del av strukturen: 
 	
-	[input.md]Please enter business component name:
+	[input] Please enter business component name:
 	
 
 T ex `core-bc`.
@@ -300,7 +300,7 @@ Om hemligheter ska anges; skapa en fil som heter `security.properties`. Denna sk
 ## Skapa en verksamhetskomponent i ett befintligt system 
 
 Följande maven-kommando skapar en ny verksamhetskomponent för ett befintligt system.
-Skall exekveras i system-nivå katalogen för det befintliga systemet. Den nya verksamhetskomponenten införlivas i byggfilen för det befintliga systemet. OBS! Kommandot kräver att du gjort [ova](/Anvisningar_Utvecklingsmiljo#Enklare_hantering_av_javg-pluginet) nämnda ändringar i settings.xml.
+Skall exekveras i system-nivå katalogen för det befintliga systemet. Den nya verksamhetskomponenten införlivas i byggfilen för det befintliga systemet. OBS! Kommandot kräver att du gjort [ovan](Anvisningar_Utvecklingsmiljo#Enklare_hantering_av_javg-pluginet) nämnda ändringar i settings.xml.
 
 	
 	mvn javg-template:bc
@@ -308,15 +308,15 @@ Skall exekveras i system-nivå katalogen för det befintliga systemet. Den nya v
 
 Pluginen kommer att efterfråga ett base-package name:
 
-[[/bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_BasePackagePrompt.png.md]
+[[bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_BasePackagePrompt.png]]
 
 Sedan namnet på systemet, vilket måste anges exakt så som det befintliga systemet: 
 
-[[/bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_SystemNamePrompt.png.md]
+[[bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_SystemNamePrompt.png]]
 
 Till slut efterfrågas namnet på den nya verksamhetskomponenten: 
 
-[[/bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_BCNamePrompt.png.md]
+[[bilder/RA/Anvisningar_Utvecklingsmiljo_Plugin_BCNamePrompt.png]]
 
 
 Efter skapandet av en ny verksamhetskomponent, kontrollera att versionen på den nya komponenten (default: 1.0-SNAPSHOT) och dess pom.xml parent-relation överensstämmer med det befintliga systemet. 
@@ -327,8 +327,8 @@ Se ovan för hur en ny komponent importeras i Eclipse.
 
 #Vidare läsning
 ## Versionshantering av artefakter 
-Beskrivs i [ Anvisningar_Konfigurationshantering.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Konfigurationshantering.doc).
+Beskrivs i [ Anvisningar_Konfigurationshantering.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Konfigurationshantering.doc).
 ## Generering av SNAPSHOT-artefakter 
-Beskrivs i [Anvisningar_Beroenden_Mellan_Komponenter.md]och [http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Kontinuerlig_Integration.doc   Anvisningar_Kontinuerlig_Integration.doc.md]
+Beskrivs i [Anvisningar_Beroenden_Mellan_Komponenter] och [http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Kontinuerlig_Integration.doc   Anvisningar_Kontinuerlig_Integration.doc].
 ## Bygg- och Releasehantering av artefakter 
-Beskrivs [hä](Bygganvisningar_Oppna_Program).
+Beskrivs [här](Bygganvisningar_Oppna_Program.md).

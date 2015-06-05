@@ -21,9 +21,9 @@ Hjälpmedel för funktionshindrade kan vara skärmläsarprogram eller brailleter
 I detta dokument beskrivs hur kontroll av teknisk tillgänglighet går till. Kontrollen berör endast i begränsad omfattning hur tillgängligt skrivet eller presenterat själva innehållet är. Det är i huvudsak en fråga för interaktionsdesigners, grafiska formgivare och redaktörer.
 
 ## Riktlinjer 
-Generellt gäller att de riktlinjer som beskrivs i W3C:s [WCAG 2.](http://www.w3.org/TR/WCAG20/) är de som ska följas. Om inga särskilda skäl finns bör webblösningar uppnå [http://www.w3.org/TR/WCAG20/#conformance-reqs nivå AA.md]samt applicerbara nivå AAA-riktlinjer.
+Generellt gäller att de riktlinjer som beskrivs i W3C:s [WCAG 2.0](http://www.w3.org/TR/WCAG20/) är de som ska följas. Om inga särskilda skäl finns bör webblösningar uppnå [http://www.w3.org/TR/WCAG20/#conformance-reqs nivå AA] samt applicerbara nivå AAA-riktlinjer.
 
-Se även den svenska motsvarigheten på [Vägledning för webbutvecklin](http://www.webbriktlinjer.se/) (för närvarande under utveckling på [http://beta.webbriktlinjer.se/ Betaversion av vägledning för webbutveckling.md].
+Se även den svenska motsvarigheten på [Vägledning för webbutveckling](http://www.webbriktlinjer.se/) (för närvarande under utveckling på [http://beta.webbriktlinjer.se/ Betaversion av vägledning för webbutveckling]).
 
 ##Begränsningar med automatisk kontroll av tillgänglighet
 Det är mycket viktigt att vara medveten om att det inte går att göra någon fullständig kontroll av tillgänglighet med hjälp av automatiserade verktyg. Anledningen är att tillgänglighet handlar om hur användbart ett dokument eller en webbplats är för människor. I dagsläget (och inom överskådlig framtid) är det inte möjligt att på ett tillfredsställande sätt utföra sådana kontroller utan medverkan av mänsklig expertis.
@@ -33,9 +33,9 @@ Dock finns tjänster som kan fungera som stöd vid utvärderingen. Vissa kontrol
 ##Onlinetjänster för utvärdering av tillgänglighet
 Förutom de tjänster som beskrivs i kravdokumenten för validering av uppmärkningskod och stilmallar finns ett antal onlinetjänster som kan användas som ett stöd vid utvärderingen av ett dokuments tekniska tillgänglighet. 
 
-  * [NetRelations Inspecto](http://inspector.netrelations.se/)
-  * [WAV](http://wave.webaim.org/)
-  * [TA](http://www.tawdis.net/taw3/cms/en)
+  * [NetRelations Inspector](http://inspector.netrelations.se/)
+  * [WAVE](http://wave.webaim.org/)
+  * [TAW](http://www.tawdis.net/taw3/cms/en)
 
 Att använda dessa verktyg kräver inga avancerade förkunskaper, men för att utvärdera resultaten på ett korrekt sätt krävs expertkunskaper inom tillgänglighet.
 
@@ -44,14 +44,14 @@ Vissa verktyg finns också som tillägg till webbläsare. Här följer några ex
 
 ###Firefox
 
-  * [WAVE Toolba](http://wave.webaim.org/toolbar)
-  * [Web Developer Extensio](http://chrispederick.com/work/webdeveloper/)
-  * [WCAG Contrast checke](https://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/)
+  * [WAVE Toolbar](http://wave.webaim.org/toolbar)
+  * [Web Developer Extension](http://chrispederick.com/work/webdeveloper/)
+  * [WCAG Contrast checker](https://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/)
 
 ###Internet Explorer
 
   * Internet Explorer 8 och senare har ett utmärkt utvecklarverktyg inbyggt, så för den som vill använda Internet Explorer är en mycket stark rekommendation att uppgradera till version 8 eller senare.
-  * [Web Accessibility Toolba](http://www.paciellogroup.com/resources/wat-ie-about.html)
+  * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat-ie-about.html)
 
 ##Granskningsförfarande
 Här följer en steg-för-steg-beskrivning av hur kontrollen av teknisk tillgänglighet ska utföras. Granskningen omfattar såväl manuella som automatiska kontroller.
@@ -67,7 +67,7 @@ Här följer en steg-för-steg-beskrivning av hur kontrollen av teknisk tillgän
   1. *Öka textstorleken* i webbläsaren. Dels ska textstorleken faktiskt gå att ändra (gäller Internet Explorer för Windows), dels ska inget innehåll försvinna eller bli oläsligt när textstorleken har ökats inom rimliga gränser (200% enligt WCAG 2.0). Observera att denna punkt handlar om enbart ökad textstorlek, inte den funktion som ökar storleken på allt innehåll.
   1. Kontrollera att *rubriker används* och används på rätt sätt. Detta görs enklast genom att använda Web Developer Extension och välja �?Information/View Document Outline�?.
   1. *Stäng av CSS* och kontrollera att webbplatsen eller funktionen fortfarande går att använda. Detta görs enklast genom att använda Web Developer Extension och välja �?CSS/Disable Styles/All Styles�?.
-  1. *Kontrollera färgkontraster* för text. Bra verktyg för detta är [Contrast Analyse](http://www.paciellogroup.com/resources/contrast-analyser.html) och [https://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/ WCAG Contrast checker.md]
+  1. *Kontrollera färgkontraster* för text. Bra verktyg för detta är [Contrast Analyser](http://www.paciellogroup.com/resources/contrast-analyser.html) och [https://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/ WCAG Contrast checker].
   1. *Lägg undan musen* och kontrollera att det går att navigera på webblösningen samt använda den eller de funktioner som tillhandahålls enbart med hjälp av tangentbordet. 
   1. *Formulär* ska vara uppbyggda på rätt sätt. Till exempel ska alla inmatningsfält ha en förklarande fältetikett, och den ska vara explicit ihopkopplad med fältet. �?Forms/View Form Information�? i Web Developer Extension underlättar vid denna kontroll. I tabellen �?Elements�? listas de inmatningsfält som finns i respektive formulär, och i kolumnen �?Label�? visas respektive fälts etikett.
   1. *Inga insticksprogram* ska krävas. Exempel på insticksprogram är Silverlight och Flash. Lösningar ska i stället förlita sig på och anpassa sig efter webbläsarnas stöd för webbstandarder.

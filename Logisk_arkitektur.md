@@ -48,7 +48,7 @@
 ## Bakgrund 
 Här beskrivs den logiska delen av den referensarkitektur som har tagits fram gemensamt inom 3R och släppts som öppen källkod av VGR här under öppna program. 
 
-Referensarkitekturen innefattar även en mer konkret och implementationsnära teknisk arkitektur, se [Teknisk_arkitektur.md]
+Referensarkitekturen innefattar även en mer konkret och implementationsnära teknisk arkitektur, se [Teknisk_arkitektur].
 
 ## Syfte 
 
@@ -56,24 +56,24 @@ Den logiska referensarkitekturens viktigaste innehåll är dess metamodeller, s�
 
 Alla IT-lösningar som upphandlas och utvecklas skall baseras på dessa referensmodeller. Syftet med den logiska arkitekturen och referensmodellerna är alltså att definiera den taxonomi som tillämpas både internt och i kommunikationen med leverantörer samt den struktur som förväntas av de lösningar som byggs eller upphandlas.
 
-Se även [Introduktion_till_RA.md]för övergripande syfte med att ha en referensarkitektur. 
+Se även [Introduktion_till_RA] för övergripande syfte med att ha en referensarkitektur. 
 
 ## Referenser 
 ### Allmänt 
 || *Organisation* || *Dokument* || *Beskrivning* ||
-|| 3R || [Modell_Referensarkitektur_oppna_program.EA](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Logisk_arkitektur/Modell_Referensarkitektur_oppna_program.EAP) || Modell för referensarkitektur. Formatet är specifikt för produkten Enterprise Architect. Produktsida: http://www.sparxsystems.com.au/products/. Gratis "Viewer" kan laddas ner här: http://www.sparxsystems.com.au/bin/EALite.exe ||
+|| 3R || [Modell_Referensarkitektur_oppna_program.EAP](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Logisk_arkitektur/Modell_Referensarkitektur_oppna_program.EAP) || Modell för referensarkitektur. Formatet är specifikt för produkten Enterprise Architect. Produktsida: http://www.sparxsystems.com.au/products/. Gratis "Viewer" kan laddas ner här: http://www.sparxsystems.com.au/bin/EALite.exe ||
 
 ### Yttre arkitektur 
 
 || *Organisation* || *Dokument* || *Beskrivning* ||
-|| Carelink || [ VIT-bokens tekniska arkitektu](http://www.carelink.se/utvecklingsarbete/sakerhet/nationell_arkitektur/vit-bokens_tekniska_arkit/) || VIT-bokens tekniska arkitektur (T-boken) är en övergripande teknisk anvisning framtagen av sjukvårdsrådgivningen/Carelink på uppdrag av SKLs arkitekturledning. T-boken är i sin tur en del i en övergripande arkitektur som täcker perspektiven Verksamhet, Information och Teknik - den s.k. VIT-boken. T-boken innehåller bl a en referensarkitektur som den yttre arkitekturen är baserad på. ||
+|| Carelink || [ VIT-bokens tekniska arkitektur](http://www.carelink.se/utvecklingsarbete/sakerhet/nationell_arkitektur/vit-bokens_tekniska_arkit/) || VIT-bokens tekniska arkitektur (T-boken) är en övergripande teknisk anvisning framtagen av sjukvårdsrådgivningen/Carelink på uppdrag av SKLs arkitekturledning. T-boken är i sin tur en del i en övergripande arkitektur som täcker perspektiven Verksamhet, Information och Teknik - den s.k. VIT-boken. T-boken innehåller bl a en referensarkitektur som den yttre arkitekturen är baserad på. ||
 
 ### Inre arkitektur 
 
 || *Organisation* || *Dokument* || *Beskrivning* ||
-|| OSOA || [SC](http://www.osoa.org/display/Main/Service+Component+Architecture+Home) || Innehåller ett antal specifikationer kring SCA. ||
+|| OSOA || [SCA](http://www.osoa.org/display/Main/Service+Component+Architecture+Home) || Innehåller ett antal specifikationer kring SCA. ||
 
-Se [Introduktion_till_RA.md]för länkar till övriga dokument inom referensarktekturen.
+Se [Introduktion_till_RA] för länkar till övriga dokument inom referensarktekturen.
 
 # Sammanfattning 
 Den logiska referensarkitekturen är uppdelad i en inre och en yttre arkitektur. Arkitekturen är formaliserad med hjälp av referensmodeller, ett slags metamodeller som beskriver termer/entiteter samt hur dessa relaterar till varandra. 
@@ -93,7 +93,7 @@ Referensarkitekturen är framtagen gemensamt för �?3R�? (tre regioner: VGR, R
 
 # Den yttre arkitekturen 
 
-[[/bilder/RA/Logisk_arkitektur_Yttre_ark_Refmodell.png.md]
+[[bilder/RA/Logisk_arkitektur_Yttre_ark_Refmodell.png]]
 
 _Bilden visar referensmodellen för den yttre arkitekturen._ 
 
@@ -130,7 +130,7 @@ Asynkrona tvåvägstjänster är till för att möjliggöra asynkron orkestrerin
 Som vi såg ovan är ägarskap av gränssnitt olika för orkestrerande och för atomära integrationstjänster. Atomära integrationstjänster äger såväl det producerande som eventuella konsumerande gränssnitt (dvs svarsgränssnitten). Av detta följer att orkestrerande integrationstjänster endast äger det primära gränssnittet. Syftet med dessa ägasrskapsregler är att behålla de atomära integrationstjänsternas obereonde till sin omgivning.
 
 ## Exempel 
-[[/bilder/RA/Logisk_arkitektur_Yttre_ark_exempel.png.md]
+[[bilder/RA/Logisk_arkitektur_Yttre_ark_exempel.png]]
 
 Bilden illustrerar tre tjänstedomäner, varav en (tjänstedomän B) är en process-nära tjänstedomän bestående av en orkestrerande integrationstjänst. Tjänstedomän A och C består av ett antal atomära integrationstjänster. Illustrationen visar inte att tjänstedomänerna i sin tur kan delas in i verksamhetsdomäner.
 
@@ -143,7 +143,7 @@ Aktivering av funktionalitet kräver inte integration eller integrationstjänste
 
 Vi behöver därför en inre arkitektur, som definierar principer för varje systems interna arkitektur. Den inre arkitekturen måste innefatta ett angreppssätt för modularisering, som är tillräckligt lättviktigt och tillräckligt väl integrerat i vald realiseringsplattform för att inte vara i konflikt med dessa mål.
 
-[[/bilder/RA/Logisk_arkitektur_Inre_ark_Refmodell.png.md]
+[[bilder/RA/Logisk_arkitektur_Inre_ark_Refmodell.png]]
 
 _Referensmodell för den inre arkitekturen._
 
@@ -155,7 +155,7 @@ En verksamhetskomponent är en relativt stor enhet som representerar ett väl av
 
 En verksamhetskomponent klassificeras efter den typ av funktionalitet den representerar: processorienterad, informationsorienterad (entitetskomponent), adapter eller generell / stödjande karaktär (plattformskomponent). 
 
-[[/bilder/RA/Logisk_arkitektur_Inre_ark_Verksamhetskomponent.png.md]
+[[bilder/RA/Logisk_arkitektur_Inre_ark_Verksamhetskomponent.png]]
 
 _En verksamhetskomponent och dess skikt._
 
@@ -184,7 +184,7 @@ Adapterkomponenter används för att anropa funktioner som inte har interoperabi
 
 ### Plattformskomponent 
 
-[[/bilder/RA/Logisk_arkitektur_Plattformstjanster.png.md]
+[[bilder/RA/Logisk_arkitektur_Plattformstjanster.png]]
 
 _Exempel plattoformskomponenter_
 
@@ -194,7 +194,7 @@ Plattformskomponenter som bedöms vara av allmänt värde – även utanför det
 
 ## Exempel 
 
-[[/bilder/RA/Logisk_arkitektur_Inre_ark.png.md]
+[[bilder/RA/Logisk_arkitektur_Inre_ark.png]]
 
 _Bilden illustrerar ett system och dess verksamhetskomponenter_
 
@@ -204,7 +204,7 @@ Två av processkomponenterna i bilden realiserar inte någon integrationstjänst
 
 # Samverkan yttre och inre arkitektur 
 
-[[/bilder/RA/Logisk_arkitektur_Samverkan.png.md]
+[[bilder/RA/Logisk_arkitektur_Samverkan.png]]
 
 _Bilden illustrerar samverkan mellan yttre och inre arkitektur._
 

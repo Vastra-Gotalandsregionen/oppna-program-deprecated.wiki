@@ -9,7 +9,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[Uppmärkningskod (HTML/XHTML](/Granssnitt_Riktlinjer_for_HTML)</th>
+			<th colspan#"3">[Uppmärkningskod (HTML/XHTML)](Granssnitt_Riktlinjer_for_HTML.md)</th>
 		</tr>
 	</thead>
 	<tbody valign#"top">
@@ -29,7 +29,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[CS](/Granssnitt_Riktlinjer_for_CSS)</th>
+			<th colspan#"3">[CSS](Granssnitt_Riktlinjer_for_CSS.md)</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -54,7 +54,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left">
-			<th colspan#"3">[JavaScrip](/Granssnitt_Riktlinjer_for_JavaScript)</th>
+			<th colspan#"3">[JavaScript](Granssnitt_Riktlinjer_for_JavaScript.md)</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -84,7 +84,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[Nyhetsflöden (RSS/XML](/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden)</th>
+			<th colspan#"3">[Nyhetsflöden (RSS/XML)](Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden.md)</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -104,7 +104,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[Metadatainfogning (HTML/XHTML samt RSS/XML](/Granssnitt_Kvalitetssakring_av_metadatainfogning)</th>
+			<th colspan#"3">[Metadatainfogning (HTML/XHTML samt RSS/XML)](Granssnitt_Kvalitetssakring_av_metadatainfogning.md)</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -124,7 +124,7 @@ Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedo
 <table width#"100%">
 	<thead>
 		<tr align#"left" valign#"top">
-			<th colspan#"3">[Teknisk tillgänglighe](/Granssnitt_Utvardering_av_teknisk_tillganglighet)</th>
+			<th colspan#"3">[Teknisk tillgänglighet](Granssnitt_Utvardering_av_teknisk_tillganglighet.md)</th>
 		</tr>
 	</thead>
 	<tbody>

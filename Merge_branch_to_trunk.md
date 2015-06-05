@@ -1,7 +1,7 @@
 Hur mergar jag förändringar i en branch in i trunken
 
 # Introduktion 
-När man har gjort utveckling i en branch av ett projekt som man även vill ha över till trunken behöver man merga dessa två. Nedan följer en kort beskrivning av hur man går till väga. Utförligare beskrivning [hittas hä](http://svnbook.red-bean.com/nightly/en/svn.branchmerge.basicmerging.html#svn.branchemerge.basicmerging.reintegrate).
+När man har gjort utveckling i en branch av ett projekt som man även vill ha över till trunken behöver man merga dessa två. Nedan följer en kort beskrivning av hur man går till väga. Utförligare beskrivning [hittas här](http://svnbook.red-bean.com/nightly/en/svn.branchmerge.basicmerging.html#svn.branchemerge.basicmerging.reintegrate).
 
 # Beskrivning 
 

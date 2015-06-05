@@ -25,11 +25,11 @@ Nackdelar:
 Trots de nackdelar som finns väger fördelarna över, så !JavaScriptbibliotek bör användas där det är befogat, det vill säga där det snabbar upp och förenklar utvecklingen av webblösningar som kan göras mer användbara med hjälp av !JavaScript.
 
 ##jQuery
-Efter att ha utvärderat ett antal av de !JavaScriptbibliotek som finns att välja på är rekommendationen att i första hand använda [jQuer](http://jquery.com/). Anledningarna är flera:
+Efter att ha utvärderat ett antal av de !JavaScriptbibliotek som finns att välja på är rekommendationen att i första hand använda [jQuery](http://jquery.com/). Anledningarna är flera:
 
   * Det är ett omfattande bibliotek som täcker de flesta behov som kan tänkas uppstå
   * Det har ett brett stöd bland utvecklare
-  * jQuery har ett bra webbläsarstöd som finns beskrivet i [Browser Compatibilit](http://docs.jquery.com/Browser_Compatibility)
+  * jQuery har ett bra webbläsarstöd som finns beskrivet i [Browser Compatibility](http://docs.jquery.com/Browser_Compatibility)
 
 På jQuerys webbplats finns biblioteket att ladda ner i en rad olika konfigurationer. Där finns även API-dokumentation, demos, blogginlägg och länkar till exempel på hur andra utvecklare har använt jQuery.
 
@@ -44,7 +44,7 @@ En sak som lockar många till jQuery är den uppsjö av plugins som finns för u
 Om speciella fall uppstår som kräver funktionalitet som inte finns i jQuery kan det vara relevant att välja ett annat bibliotek. I sådana fall bör dock det valet motiveras sakligt och inte vara baserat på personligt godtycke.
 
 ##YUI Library
-Tidigare rekommenderades [Yahoo! YU](http://developer.yahoo.com/yui/) som förstahandsval av Javascriptbibliotek för alla typer av webblösningar. Nu är det i första hand aktuellt för funktioner (portlets eller applikationer) som ska köras på Liferay eftersom det använder Alloy, ett ramverk byggt på YUI 3. För sådana lösningar ska Alloy användas.
+Tidigare rekommenderades [Yahoo! YUI](http://developer.yahoo.com/yui/) som förstahandsval av Javascriptbibliotek för alla typer av webblösningar. Nu är det i första hand aktuellt för funktioner (portlets eller applikationer) som ska köras på Liferay eftersom det använder Alloy, ett ramverk byggt på YUI 3. För sådana lösningar ska Alloy användas.
 
 För andra typer av lösningar kan YUI användas om behovet finns, men jQuery är förstahandsval.
 

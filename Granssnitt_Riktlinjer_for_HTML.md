@@ -38,7 +38,7 @@ Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod so
 Men att skriva bra HTML-kod handlar om mer än att se till att den validerar. Det finns en mängd andra saker man behöver ta hänsyn till för att slutresultatet ska bli tillgängligt, interoperabelt och enkelt att underhålla. Här beskrivs en del av de mest grundläggande sakerna man bör tänka på.
 
 ## HTML-versioner 
-För uppmärkning av webbdokument finns flera olika varianter av HTML och XHTML som kan användas. Tidigare har [XHTML 1.0 Stric](http://www.w3.org/TR/xhtml1/) rekommenderats som förstahandsval. Nu (i slutet av 2011) har dock [http://www.w3.org/TR/html5/ HTML5.md]blivit såpass stabilt och webbläsarstödet blivit så bra att så länge det inte finns några speciella skäl att välja HTML 4.01 eller XHTML 1.0 bör nystartade projekt använda sig av HTML5.
+För uppmärkning av webbdokument finns flera olika varianter av HTML och XHTML som kan användas. Tidigare har [XHTML 1.0 Strict](http://www.w3.org/TR/xhtml1/) rekommenderats som förstahandsval. Nu (i slutet av 2011) har dock [http://www.w3.org/TR/html5/ HTML5] blivit såpass stabilt och webbläsarstödet blivit så bra att så länge det inte finns några speciella skäl att välja HTML 4.01 eller XHTML 1.0 bör nystartade projekt använda sig av HTML5.
 
 HTML5 har mindre strikta syntaxkrav än XHTML, men för att underlätta samarbete mellan utvecklare och göra HTML-kod enklare att läsa bör XHTML-lik syntax användas.
 
@@ -49,7 +49,7 @@ Det vill säga:
   * Avsluta alla icke-tomma element explicit (HTML5 tillåter att man utelämnar vissa avslutande taggar, som `</p>` och `</li>`, men det försämrar kodens läsbarhet och är inte kompatibelt med XHTML)
   * Avsluta tomma element explicit (`<br />` i stället för `<br>`)
 
-När man använder HTML5 måste man också göra det på ett sätt som inte ställer till med problem i äldre webbläsare. Dit hör i första hand Internet Explorer 8 och tidigare, som inte kan applicera CSS på de nya elementen i HTML5. Som vid all gränssnittutveckling gäller det att ha [Progressive Enhancemen](http://en.wikipedia.org/wiki/Progressive_enhancement) som en ledstjärna och hela tiden vara medveten om hur äldre webbläsare hanterar nya element och attribut.
+När man använder HTML5 måste man också göra det på ett sätt som inte ställer till med problem i äldre webbläsare. Dit hör i första hand Internet Explorer 8 och tidigare, som inte kan applicera CSS på de nya elementen i HTML5. Som vid all gränssnittutveckling gäller det att ha [Progressive Enhancement](http://en.wikipedia.org/wiki/Progressive_enhancement) som en ledstjärna och hela tiden vara medveten om hur äldre webbläsare hanterar nya element och attribut.
 
 ##Allmänna riktlinjer
 Här följer ett antal allmänna riktlinjer för HTML som dels underlättar underhåll, dels gör det enklare att uppnå ett fullgott resultat.
@@ -61,7 +61,7 @@ För att program, främst talsynteser och sökmotorer, ska kunna vara säkra på
 	<html lang#"sv">
 	
 
-Språket anges med en kod enligt rekommendationerna i W3C:s dokument [Language tags in HTML and XM](http://www.w3.org/International/articles/language-tags/).
+Språket anges med en kod enligt rekommendationerna i W3C:s dokument [Language tags in HTML and XML](http://www.w3.org/International/articles/language-tags/).
 
 ###Överspecificera inte
 Ett vanligt misstag är att använda onödigt många klasser i HTML-koden. När till exempel en lista ska märkas upp är det nästan aldrig nödvändigt att ge varje listelement ett `class`-attribut. Både CSS och !JavaScript kan komma åt de enskilda listelementen ändå genom att utgå från själva listelementet.
@@ -145,12 +145,12 @@ Avancerade inställningar kan göras vid behov.
 För att underlätta valideringsarbetet kan man använda diverse tillägg till webbläsare för att slippa mata in sidans URL manuellt. Vissa webbläsare har sådana verktyg inbyggda.
 
 ####Web Developer Extension (Firefox)
-För [Firefo](http://www.mozilla.com/firefox/) finns tillägget [http://chrispederick.com/work/webdeveloper/ Web Developer Extension.md]som har funktioner för att automatiskt ladda upp kod till HTML-valideraren. För att validera ett dokument laddar man det i webbläsaren och väljer �?Tools/Validate HTML�?. Detta förutsätter att dokumentet finns publikt åtkomligt, det vill säga att det inte är skyddat av till exempel inloggning.
+För [Firefox](http://www.mozilla.com/firefox/) finns tillägget [http://chrispederick.com/work/webdeveloper/ Web Developer Extension] som har funktioner för att automatiskt ladda upp kod till HTML-valideraren. För att validera ett dokument laddar man det i webbläsaren och väljer �?Tools/Validate HTML�?. Detta förutsätter att dokumentet finns publikt åtkomligt, det vill säga att det inte är skyddat av till exempel inloggning.
 
 För att validera dokument som inte är publikt åtkomliga kan man i stället välja �?Tools/Validate Local HTML�?, varvid koden, inte sidans URL, skickas till HTML-valideraren.
 
 ####HTML Validator Extension (Firefox)
-Ett annat tillägg för Firefox är [HTML Validator Extensio](http://users.skynet.be/mgueury/mozilla/). Tillägget kan ställas in så att det använder samma algoritm som W3C:s HTML-validerare, vilket gör det mycket pålitligt. Det kompletterar dessutom kodvalideringen med Tidy, ett verktyg som förutom kodsyntax kan varna för möjliga tillgänglighetsproblem.
+Ett annat tillägg för Firefox är [HTML Validator Extension](http://users.skynet.be/mgueury/mozilla/). Tillägget kan ställas in så att det använder samma algoritm som W3C:s HTML-validerare, vilket gör det mycket pålitligt. Det kompletterar dessutom kodvalideringen med Tidy, ett verktyg som förutom kodsyntax kan varna för möjliga tillgänglighetsproblem.
 
 Den rekommenderade inställningen för HTML Validator Extension är "Serial", vilket innebär att koden först kontrolleras med SGML-algoritmen (den som HTML-valideraren använder) och sedan med Tidy. Denna kombination hjälper till att hitta många fel och potentiella orsaker till kompatibilitetsproblem.
 
@@ -162,7 +162,7 @@ Notera dock att HTML Validator Extension tyvärr inte har inbyggt stöd för HTM
 I Internet Explorer 8 och senare finns ett inbyggt utvecklingsverktyg som precis som Web Developer Extension automatiskt laddar upp den aktuella sidans kod till W3C:s valideringstjänst.
 
 ###Tolkning av resultaten
-För godkänt resultat krävs att inga valideringsfel rapporteras. Undantag kan göras om felen beror på element eller attribut som är avsedda att förbättra webblösningens tillgänglighet. Ett exempel på det är de fel som genereras av `role`-attribut och andra [WAI-ARI](http://www.w3.org/TR/wai-aria/)-relaterade attribut om man använder dem med HTML 4.01 eller XHTML 1.0.
+För godkänt resultat krävs att inga valideringsfel rapporteras. Undantag kan göras om felen beror på element eller attribut som är avsedda att förbättra webblösningens tillgänglighet. Ett exempel på det är de fel som genereras av `role`-attribut och andra [WAI-ARIA](http://www.w3.org/TR/wai-aria/)-relaterade attribut om man använder dem med HTML 4.01 eller XHTML 1.0.
 
 Om fel upptäcks, se avsnittet �?Åtgärdande av fel�?. Även varningar bör åtgärdas (förutom varningar om att man använder HTML5-validering).
 

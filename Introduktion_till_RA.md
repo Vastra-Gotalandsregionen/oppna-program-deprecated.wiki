@@ -37,7 +37,7 @@ Det övergripande syftet med att ha en referensarkitektur är att styra alla pro
 
 En referensarkitektur är en abstrakt arkitektur som används som en mall för att skapa konkreta arkitekturer. Referensarkitekturen innehåller principer och guidelines som bestämmer hur system skall designas.
 
-Motivet för referensarkitekturen är vanligtvis en övergripande vision och ett antal krav. Se [Vision_och_krav.md]för en genomgång av den vision och de konkreta krav som ligger bakom öppna programs referensarkitektur.
+Motivet för referensarkitekturen är vanligtvis en övergripande vision och ett antal krav. Se [Vision_och_krav] för en genomgång av den vision och de konkreta krav som ligger bakom öppna programs referensarkitektur.
 
 Öppna programs referensarkitektur består av följande delar:
 
@@ -57,59 +57,59 @@ Till den tekniska arkitekturen hör även dokumentation för systemutvecklingsst
 
 # Läsanvisning 
 
-Presentationen [Referensarkitektur_översikt.pp](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Introduktion/Referensarkitektur_oversikt.ppt) ger en bra överblick över hela referensarkitekturen och kan därmed vara lämplig att börja med.
+Presentationen [Referensarkitektur_översikt.ppt](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Introduktion/Referensarkitektur_oversikt.ppt) ger en bra överblick över hela referensarkitekturen och kan därmed vara lämplig att börja med.
 
 Sedan rekommenderas att först läsa igenom de delar som beskriver den logiska arkitekturen inkl referens-modellerna för att få en konceptuell förståelse.
 
 ## Logisk arkitektur 
-Den logiska arkitekturen inklusive referensmodellerna beskrivs på sidan [Logisk_arkitektur.md]
+Den logiska arkitekturen inklusive referensmodellerna beskrivs på sidan [Logisk_arkitektur].
 
 ## Teknisk arkitektur 
-En inledande introduktion finns på sidan [Teknisk_arkitektur.md] Detaljerade anvisningar finns sedan inom ett antal områden, se nedan eller [Teknisk_arkitektur.md]för en länklista. För kodexempel hänvisas till referensapplikation(erna) samt övriga kodexempel (PoC) för specifika aspekter (t ex versionering av webservices). En översikt över vilka kodexempel som finns ges på introduktionssidan.
+En inledande introduktion finns på sidan [Teknisk_arkitektur]. Detaljerade anvisningar finns sedan inom ett antal områden, se nedan eller [Teknisk_arkitektur] för en länklista. För kodexempel hänvisas till referensapplikation(erna) samt övriga kodexempel (PoC) för specifika aspekter (t ex versionering av webservices). En översikt över vilka kodexempel som finns ges på introduktionssidan.
 
 ## För utvecklare av referensarkitekturen 
 
-Nya utvecklare i referensarkitekturprojektet (eller de som är intresserade av själva referensarkitekturens källkod, i form av ramverkskod etc) hänvisar vi till sidan [Introduktion_for_RA_committers.md]
+Nya utvecklare i referensarkitekturprojektet (eller de som är intresserade av själva referensarkitekturens källkod, i form av ramverkskod etc) hänvisar vi till sidan [Introduktion_for_RA_committers].
 
 # Fullständig dokumentlista 
 
 Följande wikisidor och dokument finns inom referensarkitekturen:
 
-  * [Todo-lista för Referensarkitekturprojekte](Todo_RA) - Utestående punkter och förbättringar.
-  * [Introduktion för committers i Referensarkitekturprojekte](Introduktion_for_RA_committers) - Här beskrivs kortfattat hur man hittar i de olika projekt som utgör källkoden för själva referensarkitekturen, inkl ramverkskod och maven plugin etc.
-  * [Referensarkitektur_översikt.pp](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Introduktion/Referensarkitektur_oversikt.ppt) - Övergripande presentation över hela RA.
-  * [Vision och kra](Vision_och_krav) - Vision för och krav på referensarkitekturen
+  * [Todo-lista för Referensarkitekturprojektet](Todo_RA.md) - Utestående punkter och förbättringar.
+  * [Introduktion för committers i Referensarkitekturprojektet](Introduktion_for_RA_committers.md) - Här beskrivs kortfattat hur man hittar i de olika projekt som utgör källkoden för själva referensarkitekturen, inkl ramverkskod och maven plugin etc.
+  * [Referensarkitektur_översikt.ppt](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Introduktion/Referensarkitektur_oversikt.ppt) - Övergripande presentation över hela RA.
+  * [Vision och krav](Vision_och_krav.md) - Vision för och krav på referensarkitekturen
   * Kravhantering
-    * [Gemensamma_Icke-funktionella_krav_upphandling_av_systemstod.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Kravhantering/Upphandling/Gemensamma_krav/Gemensamma_Icke-funktionella_krav_upphandling_av_systemstod.docx) - Dokumentet är tänkt att samla gemensamma, icke-funktionella krav (i dagsläget bara ett embryo, behöver fyllas på med innehåll).
-    * [Mall_Icke-funktionella_krav_upphandling_av_systemstod.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Kravhantering/Upphandling/Mallar/Mall_Icke-funktionella_krav_upphandling_av_systemstod.docx) - Mall för gemensamma icke-funktionella krav (i dagsläget ett utkast).
-  * [Logisk arkitektu](Logisk_arkitektur)
-    * [Referensmodell_arkitektur_oppna_program.pp](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Logisk_arkitektur/Referensmodell_arkitektur_oppna_program.ppt)
-    * [Modell_Referensarkitektur_oppna_program.EA](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Logisk_arkitektur/Modell_Referensarkitektur_oppna_program.EAP) - Modellfil på format för produkten Enterprise Architect.`*`
-  * [Teknisk arkitektu](Teknisk_arkitektur)
-    * [Förteckning över ramverk och tredjepartskomponente](Strukturerad_Forteckning)
+    * [Gemensamma_Icke-funktionella_krav_upphandling_av_systemstod.docx](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Kravhantering/Upphandling/Gemensamma_krav/Gemensamma_Icke-funktionella_krav_upphandling_av_systemstod.docx) - Dokumentet är tänkt att samla gemensamma, icke-funktionella krav (i dagsläget bara ett embryo, behöver fyllas på med innehåll).
+    * [Mall_Icke-funktionella_krav_upphandling_av_systemstod.docx](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Kravhantering/Upphandling/Mallar/Mall_Icke-funktionella_krav_upphandling_av_systemstod.docx) - Mall för gemensamma icke-funktionella krav (i dagsläget ett utkast).
+  * [Logisk arkitektur](Logisk_arkitektur.md)
+    * [Referensmodell_arkitektur_oppna_program.ppt](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Logisk_arkitektur/Referensmodell_arkitektur_oppna_program.ppt)
+    * [Modell_Referensarkitektur_oppna_program.EAP](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Logisk_arkitektur/Modell_Referensarkitektur_oppna_program.EAP) - Modellfil på format för produkten Enterprise Architect.`*`
+  * [Teknisk arkitektur](Teknisk_arkitektur.md)
+    * [Förteckning över ramverk och tredjepartskomponenter](Strukturerad_Forteckning.md)
     * Systemutveckling
       * Generellt
         * Konfigurationshantering
-          * [/UseMavenReleasePlugi.md]
-          * [ Anvisningar_Konfigurationshantering.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Konfigurationshantering.doc) - Detaljerade anvisningar om hur man versionerar maven-artefakter, lablar i subversion etc.
-          * [  Anvisningar_Verktyg_Subversion.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc)
+          * [UseMavenReleasePlugin]
+          * [ Anvisningar_Konfigurationshantering.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Konfigurationshantering.doc) - Detaljerade anvisningar om hur man versionerar maven-artefakter, lablar i subversion etc.
+          * [  Anvisningar_Verktyg_Subversion.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc)
         * !WebServices
-          * [Anvisningar_WSDL_desig.md]
-          * [Anvisningar_Versionering_XMLSchem.md]
+          * [Anvisningar_WSDL_design]
+          * [Anvisningar_Versionering_XMLSchema]
       * Java EE
-        * [Uppsättning av utvecklingsmiljö](Anvisningar_Utvecklingsmiljo)
-        * [Referensarkitekturens källkodsstruktu](Anvisningar_Kallkodstruktur)
-        * [Beroenden mellan verksamhetskomponente](Anvisningar_Beroenden_Mellan_Komponenter)
-        * [Anvisningar_Anslutningsskikt_Webb.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc)
-        * [Anvisningar för anslutningsskikt XForm](Anvisningar_Anslutningsskikt_formularhantering_XForms)
-        * [Anvisningar_Anslutningsskikt_Portlet.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Portlet.doc)
-        * [Anvisningar för anslutningsskikt webbservice](Anvisningar_Anslutningsskikt_WebServices)
-        * [Anvisningar för verksamhetsskikte](Anvisningar_Verksamhetsskikt)
-        * [Anvisningar för resursskikte](Anvisningar_Resursskikt)
-        * [  Anvisningar_Kontinuerlig_Integration.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Kontinuerlig_Integration.doc) - Information om kontinuerlig integration (informationen är inaktuell och behöver uppdateras efter open sourcening).
+        * [Uppsättning av utvecklingsmiljön](Anvisningar_Utvecklingsmiljo.md)
+        * [Referensarkitekturens källkodsstruktur](Anvisningar_Kallkodstruktur.md)
+        * [Beroenden mellan verksamhetskomponenter](Anvisningar_Beroenden_Mellan_Komponenter.md)
+        * [Anvisningar_Anslutningsskikt_Webb.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc)
+        * [Anvisningar för anslutningsskikt XForms](Anvisningar_Anslutningsskikt_formularhantering_XForms.md)
+        * [Anvisningar_Anslutningsskikt_Portlet.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Portlet.doc)
+        * [Anvisningar för anslutningsskikt webbservices](Anvisningar_Anslutningsskikt_WebServices.md)
+        * [Anvisningar för verksamhetsskiktet](Anvisningar_Verksamhetsskikt.md)
+        * [Anvisningar för resursskiktet](Anvisningar_Resursskikt.md)
+        * [  Anvisningar_Kontinuerlig_Integration.doc](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Kontinuerlig_Integration.doc) - Information om kontinuerlig integration (informationen är inaktuell och behöver uppdateras efter open sourcening).
   * Övriga presentationer
-    * [Tekniskt_ramverk_portal_VGR.pp](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Presentationer/Tekniskt_ramverk_portal_VGR.ppt) - Presentation som hölls för Göteborgs stad Intraservice 2008  (ouppdaterad - se hellre [http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Introduktion/Referensarkitektur_oversikt.ppt Referensarkitektur_översikt.ppt.md].
-    * [Teknisk_presentation_Callista_Developer_Conference_2008.pp](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Presentationer/Teknisk_presentation_Callista_Developer_Conference_2008.ppt) - Teknisk presentation på Callista Developer Conference 2008. Beskriver den tekniska arkitekturen inkl dess motivationsfaktorer (ouppdaterad - se hellre [http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Introduktion/Referensarkitektur_oversikt.ppt Referensarkitektur_översikt.ppt.md].
-    * [XForms-utredning.ppt](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Presentationer/XForms-utredning.pptx) - Resultatet av den XForms-utredning som genomfördes under våren 2009. Undersökta XForms-implementationer var Orbeon samt Chiba.
+    * [Tekniskt_ramverk_portal_VGR.ppt](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Presentationer/Tekniskt_ramverk_portal_VGR.ppt) - Presentation som hölls för Göteborgs stad Intraservice 2008  (ouppdaterad - se hellre [http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Introduktion/Referensarkitektur_oversikt.ppt Referensarkitektur_översikt.ppt]).
+    * [Teknisk_presentation_Callista_Developer_Conference_2008.ppt](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Presentationer/Teknisk_presentation_Callista_Developer_Conference_2008.ppt) - Teknisk presentation på Callista Developer Conference 2008. Beskriver den tekniska arkitekturen inkl dess motivationsfaktorer (ouppdaterad - se hellre [http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Introduktion/Referensarkitektur_oversikt.ppt Referensarkitektur_översikt.ppt]).
+    * [XForms-utredning.pptx](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Presentationer/XForms-utredning.pptx) - Resultatet av den XForms-utredning som genomfördes under våren 2009. Undersökta XForms-implementationer var Orbeon samt Chiba.
 
 `*` Produktsida: http://www.sparxsystems.com.au/products/. Gratis "Viewer" kan laddas ner här: http://www.sparxsystems.com.au/bin/EALite.exe

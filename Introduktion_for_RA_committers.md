@@ -4,7 +4,7 @@
 <wiki:toc/> 
 # Introduktion 
 
-Referensarkitekturen i sig innefattar främst dokument, se [Introduktion_till_RA.md]för en översikt. Utöver detta finns det referens-system, !PoCs, ramverkskod och kod för att generera upp skelett för system och komponenter. 
+Referensarkitekturen i sig innefattar främst dokument, se [Introduktion_till_RA] för en översikt. Utöver detta finns det referens-system, !PoCs, ramverkskod och kod för att generera upp skelett för system och komponenter. 
 
 # CM-struktur 
 
@@ -15,14 +15,14 @@ Referensarkitekturen har följade CM-struktur (de flesta underkatalogerna har re
       * docs - här under ligger dokumentationen (de delar som ej ligger i wikin)
       * src
         * archived - Innehåller äldre versioner av JAVG (pre Q3 2008) som sparats som referens. Se readme-filen i subversion för mer info. 
-        * poc - Innehåller PoC-projekt, se [Teknisk_arkitektur.md]för mer info. 
-        * ref-systems - Innehåller referenssystemen (i dagsläget endast ett). Se [Teknisk_arkitektur.md]och readme.txt för mer info.
+        * poc - Innehåller PoC-projekt, se [Teknisk_arkitektur] för mer info. 
+        * ref-systems - Innehåller referenssystemen (i dagsläget endast ett). Se [Teknisk_arkitektur] och readme.txt för mer info.
         * runtime - Ramverkskod som stödjer referensarkitekturen. De byggda artefakterna härifrån anges som maven dependencies i de verksamhetskomponenter som bygger på referensarkitekturen. 
         * tools - Innehåller bl a verktyg för generering av källkodsstrukturen (i form av en mavenplugin). 
 
 # Bygge 
 
-Källkoden för referensarkitekturen i sig använder Maven som byggsystem, precis som projekt som baserar sig på referensarkitekturen. Man kan därför använda samma instruktioner för att komma igång med utveckling i referensarkitekturen i sig som med projekt baserade på referensarkitekturen, se [Anvisningar_Utvecklingsmiljo.md] 
+Källkoden för referensarkitekturen i sig använder Maven som byggsystem, precis som projekt som baserar sig på referensarkitekturen. Man kan därför använda samma instruktioner för att komma igång med utveckling i referensarkitekturen i sig som med projekt baserade på referensarkitekturen, se [Anvisningar_Utvecklingsmiljo]. 
 
 # Release 
 
@@ -38,7 +38,7 @@ Att skapa en release:
 	svn co https://oppna-program.googlecode.com/svn/reference-architecture/tags/<release version>
 	
   * Stega up versionen i trunk (ändra javg-versionen i alla pom-filer). Not: Om det är en milestone eller release candidate som releasas så behövs ej detta - då ska trunk ligga kvar på SNAPSHOT.
-    * Stega även upp versionen under taggen <javg.version> i  [template pome](http://code.google.com/p/oppna-program/source/browse/reference-architecture/trunk/src/tools/maven-plugins/javg-template-plugin/src/main/template/__svn_repo/trunk/pom.xml) som används av maven-pluginen. Ex: `<javg.version>1.1-SNAPSHOT</javg.version>`
+    * Stega även upp versionen under taggen <javg.version> i  [template pomen](http://code.google.com/p/oppna-program/source/browse/reference-architecture/trunk/src/tools/maven-plugins/javg-template-plugin/src/main/template/__svn_repo/trunk/pom.xml) som används av maven-pluginen. Ex: `<javg.version>1.1-SNAPSHOT</javg.version>`
   * Gör commit på trunk (om versionen har stegats upp):
 	
 	svn -m "Increasing version for new development in trunk" commit
@@ -49,8 +49,8 @@ Att skapa en release:
 	
 	svn -m "Setting version for release of <release version>" commit
 	
-  * Kontrollera så att googleCode-svn-serverns användarnamn och lösenord stämmer i mavenfilen $USER_HOME/.m2/settings.xml (se exempel [hä](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/src/tools/maven-settings/settings.xml)). 
-  * Kör sedan maven deploy i katalogen /tags/<release version>/src/ för att deploya maven-artefakterna till [maven-repo](https://oppna-program.googlecode.com/svn/maven) (TODO: ev bör detta köras av byggservern):
+  * Kontrollera så att googleCode-svn-serverns användarnamn och lösenord stämmer i mavenfilen $USER_HOME/.m2/settings.xml (se exempel [här](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/src/tools/maven-settings/settings.xml)). 
+  * Kör sedan maven deploy i katalogen /tags/<release version>/src/ för att deploya maven-artefakterna till [maven-repot](https://oppna-program.googlecode.com/svn/maven) (TODO: ev bör detta köras av byggservern):
 	
 	mvn deploy
 	
