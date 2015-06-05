@@ -21,34 +21,34 @@ Riktlinjerna har följande huvudsyften:
 Det som tas upp av gränssnittsriktlinjer inom Öppna program berör öppna standarder, det som ofta kallas för [Open Web Platfor](http://en.wikipedia.org/wiki/Open_Web_Platform). För att nå så många som möjligt ska alla webbgränssnitt baseras på dessa standarder – HTML, CSS, !JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte användas.*
 
 ###HTML
-[Riktlinjer för HTM](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML) innehåller riktlinjer för den uppmärkningskod (HTML eller XHTML) som används för att strukturera dokument och ge innehåll betydelse.
+[Riktlinjer för HTM](/Granssnitt_Riktlinjer_for_HTML) innehåller riktlinjer för den uppmärkningskod (HTML eller XHTML) som används för att strukturera dokument och ge innehåll betydelse.
 
 ###CSS
-[Riktlinjer för CS](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS) innehåller riktlinjer för den stilmallskod (CSS) som används för att styra hur dokument presenteras.
+[Riktlinjer för CS](/Granssnitt_Riktlinjer_for_CSS) innehåller riktlinjer för den stilmallskod (CSS) som används för att styra hur dokument presenteras.
 
 ###!JavaScript
-[Riktlinjer för JavaScrip](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript) innehåller riktlinjer för den skriptkod (!JavaScript) som används för att ge webblösningar utökad funktionalitet.
+[Riktlinjer för JavaScrip](/Granssnitt_Riktlinjer_for_JavaScript) innehåller riktlinjer för den skriptkod (!JavaScript) som används för att ge webblösningar utökad funktionalitet.
 
 ###RSS/XML
-[Validering av nyhetsflöde](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden) beskriver hur man validerar den kod (RSS i XML-format) som används för att tillhandahålla nyhetsflöden.
+[Validering av nyhetsflöde](/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden) beskriver hur man validerar den kod (RSS i XML-format) som används för att tillhandahålla nyhetsflöden.
 
 ###Metadatainfogning (HTML/XHTML samt RSS/XML)
-[Kvalitetssäkring av metadatainfognin](http://code.google.com/p/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning) innehåller riktlinjer för infogning av metadata i HTML/XHTML-dokument samt i nyhetsflöden.
+[Kvalitetssäkring av metadatainfognin](/Granssnitt_Kvalitetssakring_av_metadatainfogning) innehåller riktlinjer för infogning av metadata i HTML/XHTML-dokument samt i nyhetsflöden.
 
 ###Teknisk tillgänglighet
 All gränssnittskod som används i webblösningar ska följa gällande riktlinjer för tillgänglighet enligt [WCAG 2.](http://www.w3.org/TR/WCAG20/). Se även [http://www.webbriktlinjer.se/ Vägledning för webbutveckling.md] för närvarande under utveckling på [http://beta.webbriktlinjer.se/ Betaversion av vägledning för webbutveckling.md]
 
-Hur man kan kontrollera hur väl en webblösning följer delar av dessa riktlinjer beskrivs närmare i [Utvärdering av teknisk tillgänglighe](http://code.google.com/p/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet).
+Hur man kan kontrollera hur väl en webblösning följer delar av dessa riktlinjer beskrivs närmare i [Utvärdering av teknisk tillgänglighe](/Granssnitt_Utvardering_av_teknisk_tillganglighet).
 
 ### Mobilwebb 
-[Riktlinjer för mobila webbplatse](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser) innehåller riktlinjer för utveckling av webblösningar som är anpassade för användning på mobiltelefoner och andra enheter med liten skärm eller pekskärm.
+[Riktlinjer för mobila webbplatse](/Granssnitt_Riktlinjer_For_Mobila_Webbplatser) innehåller riktlinjer för utveckling av webblösningar som är anpassade för användning på mobiltelefoner och andra enheter med liten skärm eller pekskärm.
 
 ### Krav på webbläsare 
-[Krav på webbläsar](http://code.google.com/p/oppna-program/wiki/Granssnitt_Krav_pa_webblasare) beskriver vilka krav som ställs på webbläsare för att de ska erhålla full funktionalitet och presentationskvalitet, samt exempel på aktuella webbläsare som lever upp till dessa krav.
+[Krav på webbläsar](/Granssnitt_Krav_pa_webblasare) beskriver vilka krav som ställs på webbläsare för att de ska erhålla full funktionalitet och presentationskvalitet, samt exempel på aktuella webbläsare som lever upp till dessa krav.
 
 ### Prestanda 
 Riktlinjer som syftar till att optimera webblösningars gränssnittsprestanda.
 
-  * [Introduktion till  webboptimerin](http://code.google.com/p/oppna-program/wiki/Introduktion_till_webboptimering)
-  * [Gränssnitt Riktlinjer för webboptimerin](http://code.google.com/p/oppna-program/wiki/Riktlinjer_for_webboptimering)
-  * [Gränssnitt_checklista för webboptimerin](http://code.google.com/p/oppna-program/wiki/Checklista_for_webb)
+  * [Introduktion till  webboptimerin](/Introduktion_till_webboptimering)
+  * [Gränssnitt Riktlinjer för webboptimerin](/Riktlinjer_for_webboptimering)
+  * [Gränssnitt_checklista för webboptimerin](/Checklista_for_webb)

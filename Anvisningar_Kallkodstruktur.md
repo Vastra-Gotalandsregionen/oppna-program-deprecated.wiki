@@ -89,11 +89,11 @@ Portlets deployas vanligtvis självständigt direkt i en portalserver, dvs den p
 
 ### composites 
 
-En komposit är en återanvändbar byggsten, till exempel en komponenttjänst (som får anropas inom systemet, till skillnad från integrationstjänster, se avsnittet [intsv](http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur#intsvc) ovan) eller ett antal sidor som tillsammans bildar en "dialog". Uppdelningen i kompositer härstammar bland annat från kravet på återanvändbara användningsfall. En verksamhetskomponent kan vara av typen att den bara bidrar med kompositer, ingen applikation (och då heller inga moduler). 
+En komposit är en återanvändbar byggsten, till exempel en komponenttjänst (som får anropas inom systemet, till skillnad från integrationstjänster, se avsnittet [intsv](/Anvisningar_Kallkodstruktur#intsvc) ovan) eller ett antal sidor som tillsammans bildar en "dialog". Uppdelningen i kompositer härstammar bland annat från kravet på återanvändbara användningsfall. En verksamhetskomponent kan vara av typen att den bara bidrar med kompositer, ingen applikation (och då heller inga moduler). 
 
 Respektive underkatalog innehåller den källkod som behövs för respektive komposit. Strukturen inuti komposit-delarna följer den standardiserade Maven-projektstrukturen (se [Mave](http://maven.apache.org)).
 #### svc 
-Komponenttjänster för verksamhetskomponenten. Dessa tjänster exponeras bara inom systemet (och givetvis inom verksamhetskomponenten). För att exponera en tjänst utanför systemgränsen behöver den exponeras som en integrationstjänst, se avsnitt [intsv](http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur#intsvc) ovan.
+Komponenttjänster för verksamhetskomponenten. Dessa tjänster exponeras bara inom systemet (och givetvis inom verksamhetskomponenten). För att exponera en tjänst utanför systemgränsen behöver den exponeras som en integrationstjänst, se avsnitt [intsv](/Anvisningar_Kallkodstruktur#intsvc) ovan.
 #### types 
 Gemensamma typer som kan användas inom verksamhetskomponenten eller systemet. Exempel: 
 

@@ -14,7 +14,7 @@ Så länge man inte gör något avancerat ser inte användaren någon direkt ski
 Cordova: [apache.org/cordova](http://incubator.apache.org/cordova/)
 
 ## Använd jQuery Mobile för funktionalitet, formgivning och designtema 
-[VGR:s designrekommendationer ordar för jQuery för utökad funktionalite](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript) på webben. [http://jquerymobile.com/ jQuery Mobile.md]är baserat på jQuery och bidrar med ett mobil- och touchvänligt gränssnitt och funktion.
+[VGR:s designrekommendationer ordar för jQuery för utökad funktionalite](/Granssnitt_Riktlinjer_for_JavaScript) på webben. [http://jquerymobile.com/ jQuery Mobile.md]är baserat på jQuery och bidrar med ett mobil- och touchvänligt gränssnitt och funktion.
 
 ## Lägg inte in information direkt i appen, hämta och synkronisera från extern tjänst 
 Om det med regelbundenhet tillkommer information/artiklar ska denna hämtas dynamiskt. För att man inte ska vara tvungen att ladda ner en ny version av appen är det att föredra att telefonen kollar om den har aktuell information när appen startas. Om ny information finns laddas den hem.
@@ -24,7 +24,7 @@ Någon form av mellanlagring är att rekommendera.
 
 Här är det viktigt att jobba med komprimering av textbaserad information och att bilder är optimerade för den aktuella skärmstorleken, annars kan det bli onödig kostnad och väntan för användaren.
 
-[Riktlinjen för prestandaoptimering har en del tip](http://code.google.com/p/oppna-program/wiki/Riktlinjer_for_webboptimering).
+[Riktlinjen för prestandaoptimering har en del tip](/Riktlinjer_for_webboptimering).
 
 [Se exempel på sådan tjäns](http://code.google.com/p/oppna-program-account-activation/wiki/OverviewService)
 

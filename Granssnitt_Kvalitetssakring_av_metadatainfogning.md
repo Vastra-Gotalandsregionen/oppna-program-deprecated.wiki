@@ -18,10 +18,10 @@ Att infoga RDF i HTML är komplicerat och det finns ingen perfekt metod för det
 För att verifiera att den metadata som används följer syntaxregler för det aktuella uppmärkningsspråket (HTML eller XML) finns två gratistjänster på W3C:s webbplats.
 
 ###W3C:s tjänst för validering av uppmärkningskod
-[W3C:s HTML-validerar](http://validator.w3.org/) kontrollerar att korrekt syntax används för de meta-element som innehåller metadata. Utförligare beskrivning av verktyget finns i dokumentet [http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML Riktlinjer för HTML.md]
+[W3C:s HTML-validerar](http://validator.w3.org/) kontrollerar att korrekt syntax används för de meta-element som innehåller metadata. Utförligare beskrivning av verktyget finns i dokumentet [/Granssnitt_Riktlinjer_for_HTML Riktlinjer för HTML.md]
 
 ###W3C:s tjänst för validering av nyhetsflöden
-[W3C:s nyhetsflödesvaliderar](http://validator.w3.org/feed/) kontrollerar att korrekt syntax används för att beskriva metadata i nyhetsflöden. Utförligare beskrivning av verktyget finns i dokumentet [http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflöden.md]
+[W3C:s nyhetsflödesvaliderar](http://validator.w3.org/feed/) kontrollerar att korrekt syntax används för att beskriva metadata i nyhetsflöden. Utförligare beskrivning av verktyget finns i dokumentet [/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflöden.md]
 
 ##Validering av använda metadataelement
 Alla webblösningar inom Öppna program ska använda sig av Dublin Cores metadataelement för att beskriva informationsresurser.
@@ -71,7 +71,7 @@ Manuell kontroll krävs för att avgöra om något obligatoriskt element saknas.
 ##Åtgärdande av fel
 
 ###Felaktig syntax
-Syntaxfel skall åtgärdas enligt instruktioner i det dokument som berör aktuell uppmärkningskod, antingen [Riktlinjer för HTM](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML) eller [http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflöden.md]
+Syntaxfel skall åtgärdas enligt instruktioner i det dokument som berör aktuell uppmärkningskod, antingen [Riktlinjer för HTM](/Granssnitt_Riktlinjer_for_HTML) eller [/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden Validering av nyhetsflöden.md]
 
 ###Frånvaro av obligatoriska element
 Alla obligatoriska metadataelement ska finnas i samtliga dokument. Om obligatoriska metadataelement saknas faller ansvaret för att åtgärda felet antingen på ansvarig redaktör, på systemförvaltaren, eller på båda. Se tabellen över obligatoriska metadataelement i detta dokument.

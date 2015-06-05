@@ -21,7 +21,7 @@ Det är viktigt att förstå att detta inte innebär att man ska bygga två olik
 
 ### Även JavaScriptgenererad HTML-kod ska kvalitetssäkras 
 JavaScript används ofta för att skapa eller ändra HTML-kod, antingen vid sidladdning eller som en följd av användarens interaktioner. Den resulterande koden – det som faktiskt används av webbläsaren och eventuella hjälpmedel – har samma krav på kvalitet och tillgänglighet som all annan HTML-kod. Att kod genereras av JavaScript är alltså inget �?frikort�? för att strunta de kvalitetskrav som 
-finns i [Riktlinjer för HTM](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML).
+finns i [Riktlinjer för HTM](/Granssnitt_Riktlinjer_for_HTML).
 
 ### Avancerade webbapplikationer för internt bruk 
 För avancerade webbapplikationer som efterliknar eller ersätter desktop-applikationer kan det ibland finnas skäl att göra sig beroende av att JavaScript är aktiverat i användarens webbläsare. Därför kan detta vara acceptabelt för webbapplikationer som ska användas i en kontrollerad miljö där man kan vara säker på att användarna faktiskt har JavaScript påslaget, till exempel på ett intranät eller inom en viss organisation.
@@ -148,12 +148,12 @@ När man felsöker JavaScript i webbläsaren finns det verktyg som kan underlät
 [Firefo](http://www.mozilla.com/firefox/) har inget inbyggt utvecklarverktyg, men i stället finns tillägget [http://www.getfirebug.com/ Firebug.md] som bland annat innehåller en !JavaScript-debugger och visar eventuella !JavaScriptfel i en konsoll.
 
 ###Funktionstest i webbläsare
-Att inga problem rapporteras när man verifierar sin !JavaScriptsyntax och att inga fel visas i webbläsarens felkonsoll innebär inte nödvändigtvis att skriptet kommer att fungera som det är tänkt. Därför är funktionstest i de webbläsare som är aktuella enligt dokumentet [Krav på webbläsar](http://code.google.com/p/oppna-program/wiki/Granssnitt_Krav_pa_webblasare) ett viktigt komplement.
+Att inga problem rapporteras när man verifierar sin !JavaScriptsyntax och att inga fel visas i webbläsarens felkonsoll innebär inte nödvändigtvis att skriptet kommer att fungera som det är tänkt. Därför är funktionstest i de webbläsare som är aktuella enligt dokumentet [Krav på webbläsar](/Granssnitt_Krav_pa_webblasare) ett viktigt komplement.
 
 ###Tolkning av resultaten
 Verktygen för syntaxverifiering kan beroende på inställningar vara mycket strikta i sin syntaxtolkning, vilket medför att de rapporterar viss tillåten syntax som problem. Det finns anledningar till att de gör det, så målet bör vara att åtgärda alla rapporterade problem. Verktygen tillhandahåller också dokumentation som förklarar varför de anser syntaxen vara ett problem eller ett potentiellt problem.
 
-Vid funktionstest i webbläsare skall full funktionalitet erhållas i de webbläsare som anges i dokumentet [Krav på webbläsar](http://code.google.com/p/oppna-program/wiki/Granssnitt_Krav_pa_webblasare). Inga körningsfel ska heller visas i !JavaScriptkonsollen i de testade webbläsarna.
+Vid funktionstest i webbläsare skall full funktionalitet erhållas i de webbläsare som anges i dokumentet [Krav på webbläsar](/Granssnitt_Krav_pa_webblasare). Inga körningsfel ska heller visas i !JavaScriptkonsollen i de testade webbläsarna.
 
 ###Åtgärdande av fel
 Om något av verktygen rapporterar att !JavaScriptkoden innehåller fel eller potentiella fel, eller om exekveringsfel uppstår i någon av de aktuella webbläsarna, skall det åtgärdas. Eftersom fel kan ge upphov till följdfel är det lämpligt att börja med att åtgärda det första felet för att därefter testa igen. Proceduren upprepas tills inga fel återstår.

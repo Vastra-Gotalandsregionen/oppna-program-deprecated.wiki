@@ -90,7 +90,7 @@ Följande wikisidor och dokument finns inom referensarkitekturen:
     * Systemutveckling
       * Generellt
         * Konfigurationshantering
-          * [http://code.google.com/p/oppna-program/wiki/UseMavenReleasePlugi.md]
+          * [/UseMavenReleasePlugi.md]
           * [ Anvisningar_Konfigurationshantering.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Konfigurationshantering.doc) - Detaljerade anvisningar om hur man versionerar maven-artefakter, lablar i subversion etc.
           * [  Anvisningar_Verktyg_Subversion.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc)
         * !WebServices

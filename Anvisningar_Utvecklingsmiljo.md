@@ -119,9 +119,9 @@ Not: Vi utgår här från att det finns en existerande maven-baserad projektstru
 # Installation och initial konfiguration av Eclipse för utveckling inom VGR 
 
 För utveckling inom VGR används Eclipse 3.6 tillsammans med ett antal plugins för att underlätta utvecklingen
-(För den intresserade finns de olika plugintyperna och dess konfigurering beskrivna i [Anpassningar Eclipse för VGRs utvecklingsmilj�](http://code.google.com/p/oppna-program/wiki/Anpassningar_av_VGRs_utvecklingsmiljo))
+(För den intresserade finns de olika plugintyperna och dess konfigurering beskrivna i [Anpassningar Eclipse för VGRs utvecklingsmilj�](/Anpassningar_av_VGRs_utvecklingsmiljo))
   #: Ladda ner Eclipse 3.6 från dess [nedladdningssid](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/heliosr). 
-  #: Följ [instruktionern](http://code.google.com/p/oppna-program/wiki/Anpassningar_av_VGRs_utvecklingsmiljo) för hur eclipse skall konfigureras.
+  #: Följ [instruktionern](/Anpassningar_av_VGRs_utvecklingsmiljo) för hur eclipse skall konfigureras.
 
 # Sätta upp systemet i Eclipse 
 Målet är att etablera en Eclipse-integration så att Mavens pom-xml-filer kan vara �?master�? för alla beroenden, men att vi ändå kan använda Eclipse fullt ut, med de handgrepp vi är vana vid. Det finns en [maven-plugi](http://maven.apache.org/plugins/maven-eclipse-plugin/) för att generera projektfiler för Eclipse, som används för att integrera maven med Eclipse enligt nedan (i avvaktan på att Eclipse-pluginen [http://m2eclipse.codehaus.org/ m2eclipse.md]skall bli tillräckligt stabil för att kunna användas). Detta innebär att det bara är källkoden plus mavens pom.xml-filer som behöver checkas in i versionshanteringssystemet. 
@@ -235,7 +235,7 @@ Om du inte definierat en Tomcat-server för ditt workspace än, gör det genom a
 Verifiera att det fungerar genom att högerklicka på <namn på Verksamhetskomponenten>-module-web och välj Run As -> Run on Server. Välj Tomcat-servern och kryssa i "Always use this server when running the project". Klicka på "Finish".
 
 ## Uppsättning av Liferay (vid utveckling av portlets)
-Instruktioner för att konfigurera Eclipse så att Liferay (portal server) kan användas för portalutveckling klicka på denna länk [Anvisningar_Utvecklingsmilo_Portle](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmilo_Portlet).
+Instruktioner för att konfigurera Eclipse så att Liferay (portal server) kan användas för portalutveckling klicka på denna länk [Anvisningar_Utvecklingsmilo_Portle](/Anvisningar_Utvecklingsmilo_Portlet).
 
 ## Koppla till Subversion 
 Se [  Anvisningar_Verktyg_Subversion.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc) för information om subversion och dess Eclipse-plugin. 
@@ -255,7 +255,7 @@ Se till att motsvarande inställningar som i [denna mal](http://oppna-program.go
 
 ## Skapa ett nytt system 
 
-Följande maven-kommando genererar den översta nivån (system-nivån) i strukturen samt en verksamhetskomponent. Även Subversion-kataloger (trunk etc) skapas. OBS! Kommandot kräver att du gjort [ova](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Enklare_hantering_av_javg-pluginet) nämnda ändringar i settings.xml.
+Följande maven-kommando genererar den översta nivån (system-nivån) i strukturen samt en verksamhetskomponent. Även Subversion-kataloger (trunk etc) skapas. OBS! Kommandot kräver att du gjort [ova](/Anvisningar_Utvecklingsmiljo#Enklare_hantering_av_javg-pluginet) nämnda ändringar i settings.xml.
 
 
 	
@@ -280,7 +280,7 @@ Sedan efterfrågas ett namn på det nya systemet (t.ex. webbisar):
 	[input.md]Please enter system name:
 	
 
-T ex `webbisar` (se [Anvisningar_Kallkodstruktu](http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur#Namngivning) för namngivningsregler).
+T ex `webbisar` (se [Anvisningar_Kallkodstruktu](/Anvisningar_Kallkodstruktur#Namngivning) för namngivningsregler).
 
 Till slut efterfrågas namnet på den verksamhetskomponent som per default skapas som en del av strukturen: 
 	
@@ -300,7 +300,7 @@ Om hemligheter ska anges; skapa en fil som heter `security.properties`. Denna sk
 ## Skapa en verksamhetskomponent i ett befintligt system 
 
 Följande maven-kommando skapar en ny verksamhetskomponent för ett befintligt system.
-Skall exekveras i system-nivå katalogen för det befintliga systemet. Den nya verksamhetskomponenten införlivas i byggfilen för det befintliga systemet. OBS! Kommandot kräver att du gjort [ova](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Enklare_hantering_av_javg-pluginet) nämnda ändringar i settings.xml.
+Skall exekveras i system-nivå katalogen för det befintliga systemet. Den nya verksamhetskomponenten införlivas i byggfilen för det befintliga systemet. OBS! Kommandot kräver att du gjort [ova](/Anvisningar_Utvecklingsmiljo#Enklare_hantering_av_javg-pluginet) nämnda ändringar i settings.xml.
 
 	
 	mvn javg-template:bc

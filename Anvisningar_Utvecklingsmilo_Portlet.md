@@ -102,4 +102,4 @@ Se [beskrivnin](http://code.google.com/p/oppna-program-portalramverk/wiki/Region
  #: Om allt gått bra så skall det nu ha skapats ett antal nya tabeller i `lportal` databasen (se bild). /bilder/RA/postgres/liferay_db.JPG
 
 # Konfigurera upp datasource via JNDI 
-Detta görs för att utnyttja gemensam databas pooling för alla portlets. [http://code.google.com/p/oppna-program/wiki/Anvisningar_JNDI_LiferayTomca.md]
+Detta görs för att utnyttja gemensam databas pooling för alla portlets. [/Anvisningar_JNDI_LiferayTomca.md]

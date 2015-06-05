@@ -38,7 +38,7 @@ Syftet med denna förteckning är att:
   * Hjälpa projektmedlemmar att hitta dokumentation runt olika komponenter.
   
 # Undantag 
-  * Om ett projekt av någon anledning önskar ett undantag från dessa regler. T.ex. vill använda en programvara som inte är med i nedanstående lista eller en programvara / teknik på ett annat sätt än föreskrivet så är det möjligt att skicka in en [RFC (Request For Change](http://code.google.com/p/oppna-program/issues/list) som då behandlas av Governance Council enligt definierad [http://code.google.com/p/oppna-program/wiki/Governance Governance process.md]
+  * Om ett projekt av någon anledning önskar ett undantag från dessa regler. T.ex. vill använda en programvara som inte är med i nedanstående lista eller en programvara / teknik på ett annat sätt än föreskrivet så är det möjligt att skicka in en [RFC (Request For Change](http://code.google.com/p/oppna-program/issues/list) som då behandlas av Governance Council enligt definierad [/Governance Governance process.md]
 
 # Format / Förklaring 
 
@@ -83,7 +83,7 @@ Syftet med denna förteckning är att:
 || *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
 || Maven || Byggverktyg || Apache || 3.0.4 || http://maven.apache.org || http://maven.apache.org samt [Anvisningar_Utvecklingsmiljo.md]|| S ||
 || Maven || Byggverktyg || Apache || 2.2.1 || http://maven.apache.org || http://maven.apache.org samt [Anvisningar_Utvecklingsmiljo.md]|| U ||
-|| Eclipse || IDE || Eclipse || 3.6.x (Helios) || http://www.eclipse.org/downloads || Se http://www.eclipse.org,  [sätta upp systemet i Eclips](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Sätta_upp_systemet_i_Eclipse) samt [http://code.google.com/p/oppna-program/wiki/Anpassningar_av_VGRs_utvecklingsmiljo anpassningar av Eclipse.md]för hur man konfigurerar Eclipse och installerar standard pluginer. || S ||
+|| Eclipse || IDE || Eclipse || 3.6.x (Helios) || http://www.eclipse.org/downloads || Se http://www.eclipse.org,  [sätta upp systemet i Eclips](/Anvisningar_Utvecklingsmiljo#Sätta_upp_systemet_i_Eclipse) samt [/Anpassningar_av_VGRs_utvecklingsmiljo anpassningar av Eclipse.md]för hur man konfigurerar Eclipse och installerar standard pluginer. || S ||
 || Tomcat || Applikationsserver för utveckling/test || Apache || 6.0.x || http://tomcat.apache.org/ || http://tomcat.apache.org/ samt [Anvisningar_Utvecklingsmiljo.md]och [http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc Anvisningar_Anslutningsskikt_Webb.doc.md] || S ||
 || Liferay Portal Server || Portalserver || Liferay || 5.2 CE || http://www.liferay.com || || U ||
 || Liferay Portal Server || Portalserver (JSR 268) för utveckling/test. Körs på Tomcat (det finns en distribution där man laddar hem båda två bundlade). || Liferay || 6 EE || [Liferay 6 downloa](http://sourceforge.net/projects/lportal/files/Liferay%20Portal/6.0.5/liferay-portal-tomcat-6.0.5.zip/download) || [Anvisningar_Utvecklingsmiljo.md]och [http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Portlet.doc Anvisningar_Anslutningsskikt_Portlet.doc.md] || S ||
@@ -141,9 +141,9 @@ Syftet med denna förteckning är att:
 || Spring portlet MVC || Model View Controller ramverk för portlet utveckling|| SpringSource || 3.0.x || - || [Spring Dokumentatio](http://www.springsource.org/spring-framework#documentation) || S ||
 || Spring Webflow (SWF) || Webbramverket Spring Webflow används för användningsfallslogik, inkl navigering och tillståndshantering. || !SpringSource || 2.0.8 || Nedladdas mha maven || http://www.springsource.org/webflow samt [Anvisningar_Anslutningsskikt_Webb.do](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc) || BA ||
 || Velocity  || Javabaserat template ramverk|| - || 1.x || http://velocity.apache.org/ || http://velocity.apache.org/ || S ||
-|| XForms/Orbeon || Orbeon är en open source engine för XForms-standarden. || Orbeon || 3.7 ># || http://www.orbeon.com || se [formulärhantering xform](http://code.google.com/p/oppna-program/wiki/Anvisningar_Anslutningsskikt_formularhantering_XForms)http://www.orbeon.com || BA ||
+|| XForms/Orbeon || Orbeon är en open source engine för XForms-standarden. || Orbeon || 3.7 ># || http://www.orbeon.com || se [formulärhantering xform](/Anvisningar_Anslutningsskikt_formularhantering_XForms)http://www.orbeon.com || BA ||
 
-### Javascript & Gränssnittsutveckling (se även [Riktlinjer för Javascrip](http://code.google.com/p/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript) samt [http://code.google.com/p/oppna-program/issues/detail?id#37 beslut RFC 37.md] 
+### Javascript & Gränssnittsutveckling (se även [Riktlinjer för Javascrip](/Granssnitt_Riktlinjer_for_JavaScript) samt [http://code.google.com/p/oppna-program/issues/detail?id#37 beslut RFC 37.md] 
 || *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
 || jQuery  || Javascriptramverk för användning vid webb utveckling|| jquery.com || 1.7 || http://docs.jquery.com/Downloading_jQuery || http://docs.jquery.com/ || S ||
 || jQuery plugins  || Godkända plugins till jQuery || jqueryui.com || - || http://jqueryui.com/download || http://jqueryui.com/demos/ || S ||

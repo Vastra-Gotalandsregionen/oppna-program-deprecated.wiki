@@ -14,7 +14,7 @@
 # Featuring 
   * Which techniques & frameworks are allowed to be used
   * How to request changes of the selected frameworks and corresponding versions
-  * Visualizing an official list of software [list of softwar](http://code.google.com/p/oppna-program/wiki/Strukturerad_Forteckning)
+  * Visualizing an official list of software [list of softwar](/Strukturerad_Forteckning)
 
 <br>
 
@@ -53,4 +53,4 @@ When approving changes to selected frameworks and technologies (new or upgrades)
 <br>
 
 # List of technologies and frameworks 
-  * [Software list (in swedish](http://code.google.com/p/oppna-program/wiki/Strukturerad_Forteckning)  - *WORK IN PROGRESS*
+  * [Software list (in swedish](/Strukturerad_Forteckning)  - *WORK IN PROGRESS*

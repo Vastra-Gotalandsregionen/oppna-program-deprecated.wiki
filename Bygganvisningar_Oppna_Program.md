@@ -14,8 +14,8 @@
  * Paketering för produktion
 
 #Förutsättningar
-  * Använd Maven enligt [anvisninga](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter).
-  * Använd [corporate-pomme](http://code.google.com/p/oppna-program/wiki/CorporatePom).
+  * Använd Maven enligt [anvisninga](/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter).
+  * Använd [corporate-pomme](/CorporatePom).
 
 #Profiler
 Det finns i dagsläget två profiler:
@@ -23,7 +23,7 @@ Det finns i dagsläget två profiler:
 ##open
 OBS! Gäller enbart 1.X-releaser av corporate pom.
 
-Används som standard för alla projekt skapade med [javg-plugine](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter). Standard-konfigurationen förutsätter att projektet finns tillängligt via Google code (oppna-program-`<`projektnamn`>`). Open-profilen använder ett maven-plugin för att lägga till licenstext i början på alla källkodsfiler.
+Används som standard för alla projekt skapade med [javg-plugine](/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter). Standard-konfigurationen förutsätter att projektet finns tillängligt via Google code (oppna-program-`<`projektnamn`>`). Open-profilen använder ett maven-plugin för att lägga till licenstext i början på alla källkodsfiler.
 
 När open-profilen används exkluderas alla filer som heter `security.properties`, vilka förväntas innehålla användaruppgifter eller andra hemligheter, i byggda war-filer.
 
@@ -44,12 +44,12 @@ Används för integrationstest som ligger i ett källkodspaket som heter `integr
  * Innan en release görs *måste* Öppna programs ["doneness"-kriterie](Doneness_Criterias) vara uppfyllda.
  * Se till att eventuell [brancher merga](Merge_branch_to_trunk) in i trunk innan release 
  * Använd mavens [release-plugi](http://maven.apache.org/plugins/maven-release-plugin/) och förstå vad det gör innan du gör nedanstående.
- * Lösenord till svn-repot konfigureras så [hä](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Konfiguration).
+ * Lösenord till svn-repot konfigureras så [hä](/Anvisningar_Utvecklingsmiljo#Konfiguration).
 
 Från och med version 2.0 av corporate pom publiceras artefakterna hos [Sonatypes Maven-repository för öppna projek](http://nexus.sonatype.org/oss-repository-hosting.html). För att detta ska fungera bör server-definitionen för denna repository läggas in i din settings.xml (hemkatalog/.m2/settings.xml):
 
 Utgå från filen [settings.xm](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/src/tools/maven-settings/settings.xml) 
-(Se vidare i instruktionerna för att sätta upp [utvecklings miljö](http://code.google.com/p/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Konfiguration))
+(Se vidare i instruktionerna för att sätta upp [utvecklings miljö](/Anvisningar_Utvecklingsmiljo#Konfiguration))
 
 	
 	<server>
@@ -62,8 +62,8 @@ Utgå från filen [settings.xm](http://oppna-program.googlecode.com/svn/referenc
 Kommandon som måste vara tillgängliga lokalt: svn, mvn och [gp](http://www.sonatype.com/people/2010/01/how-to-generate-pgp-signatures-with-maven/). GPG-nyckeln finns tillgänglig i VGRs interna subversion-repository på svn://svn.vgregion.se/vgr/secrets/oppna-program-gpg-key/oppna-program-private.key. Denna måste sedan importeras i gpg (gpg --import oppna-program-private.key).
 
 Det är några få skillnader i handhavandet beroende på vilken version av corporate pom som projektet använder:<br>
- * [Om corporate pom 2.0+](http://code.google.com/p/oppna-program/wiki/Bygganvisningar_Oppna_Program#Om_corporate_pom_2.0+:)<br>
- * [Om corporate pom < 2.0](http://code.google.com/p/oppna-program/wiki/Bygganvisningar_Oppna_Program#Om_corporate_pom_<_2.0:)<br>
+ * [Om corporate pom 2.0+](/Bygganvisningar_Oppna_Program#Om_corporate_pom_2.0+:)<br>
+ * [Om corporate pom < 2.0](/Bygganvisningar_Oppna_Program#Om_corporate_pom_<_2.0:)<br>
 
 Kör enligt följande: 
 ##Om corporate pom 2.0+:
@@ -138,7 +138,7 @@ Om releasandet ovan gick bra och du har använt corporate pom 2.0+ eller senare 
 Driftsättningsbara artefakter sparas inte i maven-repot. För att bygga för produktionssättning ska följande göras:
 
   1. Checka ut önskad tag (som har skapats av release-pluginet) med lämplig subversion-klient (t.ex.: `svn co http://oppna-program-tyck-till.googlecode.com/svn/tags/tyck-till-system-1.2 oppna-program-read-only`).
-  1. Om projektet innehåller hemligheter, skapa och lägg till `security.properties` i src/main/resources/ under lämplig [modu](http://code.google.com/p/oppna-program/wiki/Anvisningar_Kallkodstruktur1.modules). Viss ledning bör finnas i form av en `security.properties.template` som hittas på samma ställe.
+  1. Om projektet innehåller hemligheter, skapa och lägg till `security.properties` i src/main/resources/ under lämplig [modu](/Anvisningar_Kallkodstruktur1.modules). Viss ledning bör finnas i form av en `security.properties.template` som hittas på samma ställe.
   1. Bygg med maven: `mvn package -Pprod` (OBS! Enbart prod-profilen.)
   1. Artefakten hittas i `target` i modulens katalog.
   1. Verifiera att den war fil du tänker deploya har samma namn som existerande portlet (portleten hittas: liferay../tomcat../webapps/), annars döp om war filen.

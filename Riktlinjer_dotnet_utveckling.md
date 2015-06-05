@@ -19,7 +19,7 @@ Denna sida beskriver tekniker, ramverk och metodik som skall tillämpas vid utev
 # Bakgrund 
   * Likartat arbetssätt
   * Minskat personberoende
-  * Likartad teknik och metodik [riktlinjer vid teknikva](http://code.google.com/p/oppna-program/wiki/Governance#Guidelines)
+  * Likartad teknik och metodik [riktlinjer vid teknikva](/Governance#Guidelines)
   * Kunskapsspridning
   * Kvalité byggs in från grunden
   * God förvaltningsbarhet
@@ -30,14 +30,14 @@ Denna sida beskriver tekniker, ramverk och metodik som skall tillämpas vid utev
   * [X](http://en.wikipedia.org/wiki/Extreme_programming) (eXtrem Programming) - arbetar fler än en person på varje uppgift via parprogrammering
   * DI (Dependency Injection) - [Unit](http://unity.codeplex.com/)
   * Kodstandard - (konfiguration för varningar och konventioner i Visual Studio, kontaktperson `andreas.ostberg@vgregion.se` VGR IT)
-  * [Do](http://code.google.com/p/oppna-program/wiki/Doneness_Criterias) (Definition of Done)
+  * [Do](/Doneness_Criterias) (Definition of Done)
   * CI (Continuous Integration, MSBuild konfigurerad på byggserver)
 
 # Arkitektur 
   * VGRs Arkitekturledning granskar, stöttar och godkänner (även vid arkitekturbeslut inom förvaltning, kontaktperson staffan.dahlin@vgregion.se)
   * Integrationer hanteras av ICC (Integration Competence Center, kontaktperson `lars-ake.hallberg@vgregion.se`) 
-  * [GUI-guideline](http://code.google.com/p/oppna-program/wiki/regler_och_riktlinjer#Gränssnittsutveckling)
-  * Följa definerade [Regler Riktlinjer och Rekommendatione](http://code.google.com/p/oppna-program/wiki/regler_och_riktlinjer) 
+  * [GUI-guideline](/regler_och_riktlinjer#Gränssnittsutveckling)
+  * Följa definerade [Regler Riktlinjer och Rekommendatione](/regler_och_riktlinjer) 
 
 # Utvecklingsmiljö 
   * Microsoft Visual Studio 2012/2013, C# 5.0

@@ -528,7 +528,7 @@ Som en grund för !JavaScriptprogrammering inom portalprototypen har ramverket [
 
 När användningen av ett !JavaScriptbibliotek är befogat bör jQuery användas i första hand. För att undvika krockar och inladdning av onödig kod bör inte fler än ett bibliotek användas samtidigt om inte mycket goda skäl finns.
 
-Mer utförlig information om !JavaScriptramverk finns i dokumentet [Bibliotek och ramverk för JavaScrip](http://code.google.com/p/oppna-program/wiki/Granssnitt_Bibliotek_och_ramverk_for_JavaScript).
+Mer utförlig information om !JavaScriptramverk finns i dokumentet [Bibliotek och ramverk för JavaScrip](/Granssnitt_Bibliotek_och_ramverk_for_JavaScript).
 
 ###Kommentarer
 Använd gärna JSDoc-syntax för att kommentera !JavaScript. JSDoc är ett verktyg som använder kommentarer i !JavaScript för att generera en HTML-fil med dokumentation av scriptet. Mer information om JSDoc finns på [JSDoc Toolki](http://jsdoctoolkit.org/).
