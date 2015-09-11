@@ -13,7 +13,7 @@
 
 <hr>
 ## Strategier  
-  * [Samling VGR Strategier](strategies.md)
+  * [Samling VGR Strategier](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/strategies)
 
 <hr>
 ## Dokumentmallar  
