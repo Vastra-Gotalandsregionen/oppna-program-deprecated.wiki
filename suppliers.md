@@ -1,8 +1,4 @@
-#labels leverantörsinformation,supplierinformation
-
 # Sammanfattning för Leverantörer 
-*Innehåll*
-<wiki:toc max_depth#"3"/>
 
 ## Upphandlingsmall 
   * [exempel-IT-krav-upphandling-VGR.xlsx](dokument/upphandling/exempel-IT-krav-upphandling-VGR.xlsx)
