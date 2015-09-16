@@ -1,93 +1,95 @@
-#labels Project-RA,Gränssnitt
 
-#Utvärdering av teknisk tillgänglighet
+
+
+
+#Utv?rdering av teknisk tillg?nglighet
 
 ##Sammanfattning
-_Detta dokument innehåller riktlinjer för utvärdering av en webblösnings tekniska tillgänglighet._
+_Detta dokument inneh?ller riktlinjer f?r utv?rdering av en webbl?snings tekniska tillg?nglighet._
 
-_Med tillgänglighet avses i detta sammanhang att gränssnittskoden ska fungera för alla, oavsett om man har något funktionshinder och oavsett vilken webbläsare eller vilket operativsystem man använder._
+_Med tillg?nglighet avses i detta sammanhang att gr?nssnittskoden ska fungera f?r alla, oavsett om man har n?got funktionshinder och oavsett vilken webbl?sare eller vilket operativsystem man anv?nder._
 
-_Dokumentets målgrupp är dels gränssnitts- och systemutvecklare som ska leverera webblösningar, dels beställare som vill kvalitetskontrollera leveranser. Relativt goda kunskaper om webbutveckling, särskilt gränssnittsprogrammering, förutsätts._
+_Dokumentets m?lgrupp ?r dels gr?nssnitts- och systemutvecklare som ska leverera webbl?sningar, dels best?llare som vill kvalitetskontrollera leveranser. Relativt goda kunskaper om webbutveckling, s?rskilt gr?nssnittsprogrammering, f?ruts?tts._
 
 ##Inledning
-Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed.
+Ett mycket viktigt led i kvalitetss?kringen av all gr?nssnittsrelaterad kod ?r att s?kerst?lla att den ?r korrekt skriven, det vill s?ga f?ljer de specifikationer som finns och ?r skriven enligt god programmeringssed.
 
-En del i detta är att säkerställa att alla webblösningar är tillgängligt konstruerade och därmed fungerar med alternativa webbläsare och hjälpmedel för funktionshindrade.
+En del i detta ?r att s?kerst?lla att alla webbl?sningar ?r tillg?ngligt konstruerade och d?rmed fungerar med alternativa webbl?sare och hj?lpmedel f?r funktionshindrade.
 
-Exempel på alternativa webbläsare är sådana som används i mobiltelefoner, i handdatorer, eller på persondatorer som använder mindre vanliga operativsystem.
+Exempel p? alternativa webbl?sare ?r s?dana som anv?nds i mobiltelefoner, i handdatorer, eller p? persondatorer som anv?nder mindre vanliga operativsystem.
 
-Hjälpmedel för funktionshindrade kan vara skärmläsarprogram eller brailleterminaler, men även funktioner som textförstoring och tangentbordsnavigering, som tillhandahålls av de allra flesta webbläsare, måste gå att använda.
+Hj?lpmedel f?r funktionshindrade kan vara sk?rml?sarprogram eller brailleterminaler, men ?ven funktioner som textf?rstoring och tangentbordsnavigering, som tillhandah?lls av de allra flesta webbl?sare, m?ste g? att anv?nda.
 
-I detta dokument beskrivs hur kontroll av teknisk tillgänglighet går till. Kontrollen berör endast i begränsad omfattning hur tillgängligt skrivet eller presenterat själva innehållet är. Det är i huvudsak en fråga för interaktionsdesigners, grafiska formgivare och redaktörer.
+I detta dokument beskrivs hur kontroll av teknisk tillg?nglighet g?r till. Kontrollen ber?r endast i begr?nsad omfattning hur tillg?ngligt skrivet eller presenterat sj?lva inneh?llet ?r. Det ?r i huvudsak en fr?ga f?r interaktionsdesigners, grafiska formgivare och redakt?rer.
 
 ## Riktlinjer 
-Generellt gäller att de riktlinjer som beskrivs i W3C:s [WCAG 2.0](http://www.w3.org/TR/WCAG20/) är de som ska följas. Om inga särskilda skäl finns bör webblösningar uppnå [http://www.w3.org/TR/WCAG20/#conformance-reqs nivå AA] samt applicerbara nivå AAA-riktlinjer.
+Generellt g?ller att de riktlinjer som beskrivs i W3C:s [WCAG 2.0](http://www.w3.org/TR/WCAG20/ ) ?r de som ska f?ljas. Om inga s?rskilda sk?l finns b?r webbl?sningar uppn? [niv? AA](http://www.w3.org/TR/WCAG20/#conformance-reqs ) samt applicerbara niv? AAA-riktlinjer.
 
-Se även den svenska motsvarigheten på [Vägledning för webbutveckling](http://www.webbriktlinjer.se/) (för närvarande under utveckling på [http://beta.webbriktlinjer.se/ Betaversion av vägledning för webbutveckling]).
+Se ?ven den svenska motsvarigheten p? [V?gledning f?r webbutveckling](http://www.webbriktlinjer.se/ ) (f?r n?rvarande under utveckling p? [Betaversion av v?gledning f?r webbutveckling](http://beta.webbriktlinjer.se/ )).
 
-##Begränsningar med automatisk kontroll av tillgänglighet
-Det är mycket viktigt att vara medveten om att det inte går att göra någon fullständig kontroll av tillgänglighet med hjälp av automatiserade verktyg. Anledningen är att tillgänglighet handlar om hur användbart ett dokument eller en webbplats är för människor. I dagsläget (och inom överskådlig framtid) är det inte möjligt att på ett tillfredsställande sätt utföra sådana kontroller utan medverkan av mänsklig expertis.
+##Begr?nsningar med automatisk kontroll av tillg?nglighet
+Det ?r mycket viktigt att vara medveten om att det inte g?r att g?ra n?gon fullst?ndig kontroll av tillg?nglighet med hj?lp av automatiserade verktyg. Anledningen ?r att tillg?nglighet handlar om hur anv?ndbart ett dokument eller en webbplats ?r f?r m?nniskor. I dagsl?get (och inom ?versk?dlig framtid) ?r det inte m?jligt att p? ett tillfredsst?llande s?tt utf?ra s?dana kontroller utan medverkan av m?nsklig expertis.
 
-Dock finns tjänster som kan fungera som stöd vid utvärderingen. Vissa kontrollpunkter kan också verifieras på ett pålitligt sätt med hjälp av automatiserade verktyg.
+Dock finns tj?nster som kan fungera som st?d vid utv?rderingen. Vissa kontrollpunkter kan ocks? verifieras p? ett p?litligt s?tt med hj?lp av automatiserade verktyg.
 
-##Onlinetjänster för utvärdering av tillgänglighet
-Förutom de tjänster som beskrivs i kravdokumenten för validering av uppmärkningskod och stilmallar finns ett antal onlinetjänster som kan användas som ett stöd vid utvärderingen av ett dokuments tekniska tillgänglighet. 
+##Onlinetj?nster f?r utv?rdering av tillg?nglighet
+F?rutom de tj?nster som beskrivs i kravdokumenten f?r validering av uppm?rkningskod och stilmallar finns ett antal onlinetj?nster som kan anv?ndas som ett st?d vid utv?rderingen av ett dokuments tekniska tillg?nglighet. 
 
-  * [NetRelations Inspector](http://inspector.netrelations.se/)
-  * [WAVE](http://wave.webaim.org/)
-  * [TAW](http://www.tawdis.net/taw3/cms/en)
+  * [NetRelations Inspector](http://inspector.netrelations.se/ )
+  * [WAVE](http://wave.webaim.org/ )
+  * [TAW](http://www.tawdis.net/taw3/cms/en )
 
-Att använda dessa verktyg kräver inga avancerade förkunskaper, men för att utvärdera resultaten på ett korrekt sätt krävs expertkunskaper inom tillgänglighet.
+Att anv?nda dessa verktyg kr?ver inga avancerade f?rkunskaper, men f?r att utv?rdera resultaten p? ett korrekt s?tt kr?vs expertkunskaper inom tillg?nglighet.
 
-##Tillägg till webbläsare
-Vissa verktyg finns också som tillägg till webbläsare. Här följer några exempel.
+##Till?gg till webbl?sare
+Vissa verktyg finns ocks? som till?gg till webbl?sare. H?r f?ljer n?gra exempel.
 
 ###Firefox
 
-  * [WAVE Toolbar](http://wave.webaim.org/toolbar)
-  * [Web Developer Extension](http://chrispederick.com/work/webdeveloper/)
-  * [WCAG Contrast checker](https://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/)
+  * [WAVE Toolbar](http://wave.webaim.org/toolbar )
+  * [Web Developer Extension](http://chrispederick.com/work/webdeveloper/ )
+  * [://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/ WCAG Contrast checker](https)
 
 ###Internet Explorer
 
-  * Internet Explorer 8 och senare har ett utmärkt utvecklarverktyg inbyggt, så för den som vill använda Internet Explorer är en mycket stark rekommendation att uppgradera till version 8 eller senare.
-  * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat-ie-about.html)
+  * Internet Explorer 8 och senare har ett utm?rkt utvecklarverktyg inbyggt, s? f?r den som vill anv?nda Internet Explorer ?r en mycket stark rekommendation att uppgradera till version 8 eller senare.
+  * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat-ie-about.html )
 
-##Granskningsförfarande
-Här följer en steg-för-steg-beskrivning av hur kontrollen av teknisk tillgänglighet ska utföras. Granskningen omfattar såväl manuella som automatiska kontroller.
+##Granskningsf?rfarande
+H?r f?ljer en steg-f?r-steg-beskrivning av hur kontrollen av teknisk tillg?nglighet ska utf?ras. Granskningen omfattar s?v?l manuella som automatiska kontroller.
 
-*Notera att detta inte på något sätt är en uttömmande granskning.* Tillgänglighetsproblem kan finnas även om inga problem noteras, men de problem som orsakar störst olägenhet bör fångas upp.
+*Notera att detta inte p? n?got s?tt ?r en utt?mmande granskning.* Tillg?nglighetsproblem kan finnas ?ven om inga problem noteras, men de problem som orsakar st?rst ol?genhet b?r f?ngas upp.
 
-  1. *Validera HTML* med hjälp av W3C:s tjänst för validering av uppmärkningskod, en gratistjänst som finns på http://validator.w3.org/.
-  1. *Validera CSS* med hjälp av W3C:s tjänst för validering av stilmallskod, en gratistjänst som finns på http://jigsaw.w3.org/css-validator/.
-  1. Kontrollera hur *alternativtext* för bilder används. För dekorativa bilder ska `alt`-attributet innehålla en tom sträng (`alt#""`). Om bilden innehåller text ska `alt`-attributet innehålla motsvarande text. Om bilden är länkad ska `alt`-attributet beskriva vart länken leder. Web Developer Toolbar erbjuder ett enkelt sätt att kontrollera detta: �?Images/Replace Images With Alt Attributes�?.
-  1. Kontrollera att *inga tabeller används för layout*. HTML-tabeller ska endast användas för att presentera information i tabellformat. Det enklaste sättet att kontrollera om layouttabeller används är att använda Web Developer Extension och välja �?Outline/Outline Table Cells�?. Om områden som inte är datatabeller blir inramade använder webbplatsen eller funktionen tabeller för layout.
-  1. *Datatabeller* ska vara korrekt kodade. För att data presenterat med HTML-tabeller ska bli tillgängligt krävs att tabellerna är kodade på rätt sätt och använder de tillgänglighetsrelaterade element och attribut som finns i HTML.
-  1. Stäng av !JavaScript och kontrollera att webbplatsen eller funktionen fortfarande går att använda (om än inte på exakt samma sätt eller lika smidigt). Detta görs enklast genom att använda Web Developer Extension och välja �?Disable/Disable !JavaScript�?.
-  1. *Öka textstorleken* i webbläsaren. Dels ska textstorleken faktiskt gå att ändra (gäller Internet Explorer för Windows), dels ska inget innehåll försvinna eller bli oläsligt när textstorleken har ökats inom rimliga gränser (200% enligt WCAG 2.0). Observera att denna punkt handlar om enbart ökad textstorlek, inte den funktion som ökar storleken på allt innehåll.
-  1. Kontrollera att *rubriker används* och används på rätt sätt. Detta görs enklast genom att använda Web Developer Extension och välja �?Information/View Document Outline�?.
-  1. *Stäng av CSS* och kontrollera att webbplatsen eller funktionen fortfarande går att använda. Detta görs enklast genom att använda Web Developer Extension och välja �?CSS/Disable Styles/All Styles�?.
-  1. *Kontrollera färgkontraster* för text. Bra verktyg för detta är [Contrast Analyser](http://www.paciellogroup.com/resources/contrast-analyser.html) och [https://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/ WCAG Contrast checker].
-  1. *Lägg undan musen* och kontrollera att det går att navigera på webblösningen samt använda den eller de funktioner som tillhandahålls enbart med hjälp av tangentbordet. 
-  1. *Formulär* ska vara uppbyggda på rätt sätt. Till exempel ska alla inmatningsfält ha en förklarande fältetikett, och den ska vara explicit ihopkopplad med fältet. �?Forms/View Form Information�? i Web Developer Extension underlättar vid denna kontroll. I tabellen �?Elements�? listas de inmatningsfält som finns i respektive formulär, och i kolumnen �?Label�? visas respektive fälts etikett.
-  1. *Inga insticksprogram* ska krävas. Exempel på insticksprogram är Silverlight och Flash. Lösningar ska i stället förlita sig på och anpassa sig efter webbläsarnas stöd för webbstandarder.
-  1. Kontrollera om *ramar* (`frame`- eller `iframe`-element) används. Detta kan man antingen göra genom att kontrollera koden manuellt, eller genom att använda ett verktyg som Web Accessibility Toolbar för att synliggöra eventuella ramar: �?Structure/Show Frames�?. Om ramar används (vilket bör undvikas) ska de namnges med `title`-attribut som förtydligar deras innehåll eller syfte.
+  1.  *Validera HTML* med hj?lp av W3C:s tj?nst f?r validering av uppm?rkningskod, en gratistj?nst som finns p? http://validator.w3.org/.
+  1.  *Validera CSS* med hj?lp av W3C:s tj?nst f?r validering av stilmallskod, en gratistj?nst som finns p? http://jigsaw.w3.org/css-validator/.
+  1.  Kontrollera hur *alternativtext* f?r bilder anv?nds. F?r dekorativa bilder ska `alt`-attributet inneh?lla en tom str?ng (`alt=""`). Om bilden inneh?ller text ska `alt`-attributet inneh?lla motsvarande text. Om bilden ?r l?nkad ska `alt`-attributet beskriva vart l?nken leder. Web Developer Toolbar erbjuder ett enkelt s?tt att kontrollera detta: "Images/Replace Images With Alt Attributes".
+  1.  Kontrollera att *inga tabeller anv?nds f?r layout*. HTML-tabeller ska endast anv?ndas f?r att presentera information i tabellformat. Det enklaste s?ttet att kontrollera om layouttabeller anv?nds ?r att anv?nda Web Developer Extension och v?lja "Outline/Outline Table Cells". Om omr?den som inte ?r datatabeller blir inramade anv?nder webbplatsen eller funktionen tabeller f?r layout.
+  1.  *Datatabeller* ska vara korrekt kodade. F?r att data presenterat med HTML-tabeller ska bli tillg?ngligt kr?vs att tabellerna ?r kodade p? r?tt s?tt och anv?nder de tillg?nglighetsrelaterade element och attribut som finns i HTML.
+  1.  St?ng av !JavaScript och kontrollera att webbplatsen eller funktionen fortfarande g?r att anv?nda (om ?n inte p? exakt samma s?tt eller lika smidigt). Detta g?rs enklast genom att anv?nda Web Developer Extension och v?lja "Disable/Disable !JavaScript".
+  1.  *?ka textstorleken* i webbl?saren. Dels ska textstorleken faktiskt g? att ?ndra (g?ller Internet Explorer f?r Windows), dels ska inget inneh?ll f?rsvinna eller bli ol?sligt n?r textstorleken har ?kats inom rimliga gr?nser (200% enligt WCAG 2.0). Observera att denna punkt handlar om enbart ?kad textstorlek, inte den funktion som ?kar storleken p? allt inneh?ll.
+  1.  Kontrollera att *rubriker anv?nds* och anv?nds p? r?tt s?tt. Detta g?rs enklast genom att anv?nda Web Developer Extension och v?lja "Information/View Document Outline".
+  1.  *St?ng av CSS* och kontrollera att webbplatsen eller funktionen fortfarande g?r att anv?nda. Detta g?rs enklast genom att anv?nda Web Developer Extension och v?lja "CSS/Disable Styles/All Styles".
+  1.  *Kontrollera f?rgkontraster* f?r text. Bra verktyg f?r detta ?r [Contrast Analyser](http://www.paciellogroup.com/resources/contrast-analyser.html ) och [://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/ WCAG Contrast checker](https).
+  1.  *L?gg undan musen* och kontrollera att det g?r att navigera p? webbl?sningen samt anv?nda den eller de funktioner som tillhandah?lls enbart med hj?lp av tangentbordet. 
+  1.  *Formul?r* ska vara uppbyggda p? r?tt s?tt. Till exempel ska alla inmatningsf?lt ha en f?rklarande f?ltetikett, och den ska vara explicit ihopkopplad med f?ltet. "Forms/View Form Information" i Web Developer Extension underl?ttar vid denna kontroll. I tabellen "Elements" listas de inmatningsf?lt som finns i respektive formul?r, och i kolumnen "Label" visas respektive f?lts etikett.
+  1.  *Inga insticksprogram* ska kr?vas. Exempel p? insticksprogram ?r Silverlight och Flash. L?sningar ska i st?llet f?rlita sig p? och anpassa sig efter webbl?sarnas st?d f?r webbstandarder.
+  1.  Kontrollera om *ramar* (`frame`- eller `iframe`-element) anv?nds. Detta kan man antingen g?ra genom att kontrollera koden manuellt, eller genom att anv?nda ett verktyg som Web Accessibility Toolbar f?r att synligg?ra eventuella ramar: "Structure/Show Frames". Om ramar anv?nds (vilket b?r undvikas) ska de namnges med `title`-attribut som f?rtydligar deras inneh?ll eller syfte.
 
 ##Tolkning av resultaten
-För godkänt resultat krävs att inga fel eller problem identifieras vid granskningen. Expertkunskap inom tillgänglighet krävs för att kunna tolka resultaten av vissa granskningspunkter. 
+F?r godk?nt resultat kr?vs att inga fel eller problem identifieras vid granskningen. Expertkunskap inom tillg?nglighet kr?vs f?r att kunna tolka resultaten av vissa granskningspunkter. 
 
-##Åtgärdande av fel
-Tillgänglighetsproblem beror oftast antingen på felaktigheter i de sidmallar som webblösningen använder eller på att innehåll har matats in på ett felaktigt sätt. Det kan därför vara systemförvaltaren, redaktören, eller en kombination av dessa som är ansvariga för att korrigera upptäckta problem. Om fel inte kan åtgärdas ska de dokumenteras.
+##?tg?rdande av fel
+Tillg?nglighetsproblem beror oftast antingen p? felaktigheter i de sidmallar som webbl?sningen anv?nder eller p? att inneh?ll har matats in p? ett felaktigt s?tt. Det kan d?rf?r vara systemf?rvaltaren, redakt?ren, eller en kombination av dessa som ?r ansvariga f?r att korrigera uppt?ckta problem. Om fel inte kan ?tg?rdas ska de dokumenteras.
 
 ##Referenser
-  1. !NetRelations Inspector: http://inspector.netrelations.se/
-  1. WAVE: http://wave.webaim.org/
-  1. TAW: http://www.tawdis.net/taw3/cms/en
-  1. Firefox: http://www.mozilla.com/firefox/
-  1. Internet Explorer: http://www.microsoft.com/ie/
-  1. Web Developer Extension: http://chrispederick.com/work/webdeveloper/
-  1. Web Accessibility Toolbar: http://www.paciellogroup.com/resources/wat-ie-about.html
-  1. W3C Markup Validation Service: http://validator.w3.org/
-  1. W3C CSS Validation Service: http://jigsaw.w3.org/css-validator/
-  1. Contrast Analyser: http://www.paciellogroup.com/resources/contrast-analyser.html
-  1. WCAG Contrast checker: https://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/
+  1.  !NetRelations Inspector: http://inspector.netrelations.se/
+  1.  WAVE: http://wave.webaim.org/
+  1.  TAW: http://www.tawdis.net/taw3/cms/en
+  1.  Firefox: http://www.mozilla.com/firefox/
+  1.  Internet Explorer: http://www.microsoft.com/ie/
+  1.  Web Developer Extension: http://chrispederick.com/work/webdeveloper/
+  1.  Web Accessibility Toolbar: http://www.paciellogroup.com/resources/wat-ie-about.html
+  1.  W3C Markup Validation Service: http://validator.w3.org/
+  1.  W3C CSS Validation Service: http://jigsaw.w3.org/css-validator/
+  1.  Contrast Analyser: http://www.paciellogroup.com/resources/contrast-analyser.html
+  1.  WCAG Contrast checker: https://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/

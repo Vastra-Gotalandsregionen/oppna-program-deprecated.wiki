@@ -1,273 +1,275 @@
-#labels usability
 
-[Word-mall för rapport finns här](dokument/Mall_utvardering_av_webbplats.doc) och [Webboptimering_vgregionse exempel på rapport med vgregion.se som testobjekt finns här]
 
-# Utvärdering av exempelsajt.se 
-Denna utvärdering utgår från webbplatsens startsida. Stickprov tas på 
-undersidor om respektive bedömning kräver det. 
 
-Ikoner används för att indikera om värdet är bra nog eller behöver 
-förbättras. 
-||X|| betyder att det är bra nog eller inte värt att ta tag i. ||
-||Y|| betyder att man bör fundera på att förbättra det mätvärdet.||
 
-## Mätvärden YYYY-MM-DD 
+[Word-mall f?r rapport finns h?r](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/Mall_utvardering_av_webbplats.doc ) och [exempel p? rapport med vgregion.se som testobjekt finns h?r](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Webboptimering_vgregionse )
+
+# Utv?rdering av exempelsajt.se 
+Denna utv?rdering utg?r fr?n webbplatsens startsida. Stickprov tas p? 
+undersidor om respektive bed?mning kr?ver det. 
+
+Ikoner anv?nds f?r att indikera om v?rdet ?r bra nog eller beh?ver 
+f?rb?ttras. 
+||X|| betyder att det ?r bra nog eller inte v?rt att ta tag i. ||
+||Y|| betyder att man b?r fundera p? att f?rb?ttra det m?tv?rdet.||
+
+## M?tv?rden YYYY-MM-DD 
  * SEO Doctor: xx / 100.   
  * Yahoo YSlow: xx / 100 och Grade x.
  * Google Page Speed: xx / 100.
- * Svarstid från LORI: x sekunder innan första byte, x sekunder innan färdigladdad sida
+ * Svarstid fr?n LORI: x sekunder innan f?rsta byte, x sekunder innan f?rdigladdad sida
 
-## Sökmotoroptimering 
-God sökmotoroptimering innebär att en webbplats är tillgänglig för 
-sökmotorrobotar, att informationen på webbplatsen är korrekt 
+## S?kmotoroptimering 
+God s?kmotoroptimering inneb?r att en webbplats ?r tillg?nglig f?r 
+s?kmotorrobotar, att informationen p? webbplatsen ?r korrekt 
 beskriven och ingen data saknas. 
-###Indexerbar för sökmotorer
-Om en webbsida inte är tillgänglig för sökmotorer blir den svår att hitta vilket gör att man inte får bästa utdelning på den tid man lägger på att jobba med dess innehåll. 
+###Indexerbar f?r s?kmotorer
+Om en webbsida inte ?r tillg?nglig f?r s?kmotorer blir den sv?r att hitta vilket g?r att man inte f?r b?sta utdelning p? den tid man l?gger p? att jobba med dess inneh?ll. 
 
-###Duplicerat innehåll 
-Information och texter ska vara så unika som möjligt. Exempelvis är det 
-inte bra med flera sidor med identiska sidtitlar, rubriker eller innehåll. 
+###Duplicerat inneh?ll 
+Information och texter ska vara s? unika som m?jligt. Exempelvis ?r det 
+inte bra med flera sidor med identiska sidtitlar, rubriker eller inneh?ll. 
  
-###Håll om möjligt sidtitelns längd under 75 tecken
-Titeln på en sida bör vara kort för att den ska vara enkel att läsa. Man har en begränsad längd i en sökmotors resultatsida att tala om sidans titel. 
+###H?ll om m?jligt sidtitelns l?ngd under 75 tecken
+Titeln p? en sida b?r vara kort f?r att den ska vara enkel att l?sa. Man har en begr?nsad l?ngd i en s?kmotors resultatsida att tala om sidans titel. 
 
-###Sidtitel är lättläst och förståelig i sökmotorns resultatsida
-Eftersom sökmotorerna inte har oändlig plats för en sidas titel är det 
-viktigt att man anger det unika och viktigaste med respektive sida först i 
+###Sidtitel ?r l?ttl?st och f?rst?elig i s?kmotorns resultatsida
+Eftersom s?kmotorerna inte har o?ndlig plats f?r en sidas titel ?r det 
+viktigt att man anger det unika och viktigaste med respektive sida f?rst i 
 dess titel. 
 
-###Sidtitel innehåller relevanta sökord som beskriver sidan
-Man ska inte räkna med att en internetanvändare läser allt man skriver. 
-Därför måste din sidtitel vara kort, saklig och bekräfta ord användaren 
-söker efter så tidigt som möjligt i sidans titel. 
+###Sidtitel inneh?ller relevanta s?kord som beskriver sidan
+Man ska inte r?kna med att en internetanv?ndare l?ser allt man skriver. 
+D?rf?r m?ste din sidtitel vara kort, saklig och bekr?fta ord anv?ndaren 
+s?ker efter s? tidigt som m?jligt i sidans titel. 
  
-###Korrekta rubriknivåer används
+###Korrekta rubrikniv?er anv?nds
 Endast ett huvudrubrik-element och minst en underrubrik. 
-Underrubriker bör bilda en korrekt dokumentstruktur utan överhoppade nivåer.
-Använder webbplatsen HTML5 ha så få huvudrubriker som möjligt för att 
-det ska vara tydligt vad som är viktigast. 
+Underrubriker b?r bilda en korrekt dokumentstruktur utan ?verhoppade niv?er.
+Anv?nder webbplatsen HTML5 ha s? f? huvudrubriker som m?jligt f?r att 
+det ska vara tydligt vad som ?r viktigast. 
 
-###Sökmotorvänliga adresser
-Adressen till en webbsida är viktig för hur den kan användas utanför 
-webbplatsägarens kontroll. Bland annat dess längd för att det ska gå att 
-memorera den eller läsa upp den, men också för att adressen ibland blir 
-en länk när den läggs upp på nätet och då blir orden i adressen 
-värdefull länktext. 
+###S?kmotorv?nliga adresser
+Adressen till en webbsida ?r viktig f?r hur den kan anv?ndas utanf?r 
+webbplats?garens kontroll. Bland annat dess l?ngd f?r att det ska g? att 
+memorera den eller l?sa upp den, men ocks? f?r att adressen ibland blir 
+en l?nk n?r den l?ggs upp p? n?tet och d? blir orden i adressen 
+v?rdefull l?nktext. 
 
 ###Beskrivningstext finns
-Text som beskriver sidan, så kallad meta description, är en mycket kort 
-sammanfattning av en webbplats innehåll och syfte. Även om den texten 
-allt mer sällan visas upp för dina besökare är det en möjlighet att 
-associera sidan med kvalitativa sökord och synonymer. 
+Text som beskriver sidan, s? kallad meta description, ?r en mycket kort 
+sammanfattning av en webbplats inneh?ll och syfte. ?ven om den texten 
+allt mer s?llan visas upp f?r dina bes?kare ?r det en m?jlighet att 
+associera sidan med kvalitativa s?kord och synonymer. 
 
-###Rimligt antal länkar
-Allt för många länkar på en sida indikerar flera saker, bland annat för en 
-sökmotor ett misstänkt beteende men också rörig struktur och att en 
-besökare kan få svårt att få en översikt. Färre än 200 länkar är att föredra på samtliga sidor. 
+###Rimligt antal l?nkar
+Allt f?r m?nga l?nkar p? en sida indikerar flera saker, bland annat f?r en 
+s?kmotor ett misst?nkt beteende men ocks? r?rig struktur och att en 
+bes?kare kan f? sv?rt att f? en ?versikt. F?rre ?n 200 l?nkar ?r att f?redra p? samtliga sidor. 
  
 ###Bilder har alternativtexter
-Bilder som har ett innehåll som kompletterar sidans text behöver 
-beskrivas för besökare som inte kan se dem. Bland de som inte kan se 
-bilder finns sökmotorer, blinda och de som av en eller annan anledning 
-inte laddar in bilder när de surfar. 
-En bild som bär ett innehåll ska ha en beskrivande alternativtext eller en 
-tom alternativtext om inget lämpligt finns att beskriva. Särskilt viktigt är detta för länkade bilder då bildens alternativtext kommer att utgöra 
-länkens text. 
+Bilder som har ett inneh?ll som kompletterar sidans text beh?ver 
+beskrivas f?r bes?kare som inte kan se dem. Bland de som inte kan se 
+bilder finns s?kmotorer, blinda och de som av en eller annan anledning 
+inte laddar in bilder n?r de surfar. 
+En bild som b?r ett inneh?ll ska ha en beskrivande alternativtext eller en 
+tom alternativtext om inget l?mpligt finns att beskriva. S?rskilt viktigt ?r detta f?r l?nkade bilder d? bildens alternativtext kommer att utg?ra 
+l?nkens text. 
 
 ###Semantisk beskrivning av information
-Finns innehåll som med kan beskrivas vad den är. Detta används av 
-sökmotorer för att presentera ett företags plats, lista dess händelser och 
+Finns inneh?ll som med kan beskrivas vad den ?r. Detta anv?nds av 
+s?kmotorer f?r att presentera ett f?retags plats, lista dess h?ndelser och 
 kontaktuppgifter bland annat. 
 
 ##Webbanalys
-För att kunna dra slutsatser från en analys av en webbplats behöver man 
-spara undan information på förhand så det finns något att analysera. Det 
-är därför viktigt att man följer med i vad som är möjligt inom 
+F?r att kunna dra slutsatser fr?n en analys av en webbplats beh?ver man 
+spara undan information p? f?rhand s? det finns n?got att analysera. Det 
+?r d?rf?r viktigt att man f?ljer med i vad som ?r m?jligt inom 
 webbanalys. 
 
-###Korrekt spårning av besökare
-För att kunna göra en bra analys i efterhand av hur en webbplats 
-används är det viktigt att samla in relevant data. Exempelvis 
-sidladdningstid är en lite nyare del av Google Analytics som många 
+###Korrekt sp?rning av bes?kare
+F?r att kunna g?ra en bra analys i efterhand av hur en webbplats 
+anv?nds ?r det viktigt att samla in relevant data. Exempelvis 
+sidladdningstid ?r en lite nyare del av Google Analytics som m?nga 
 fortfarande saknar. 
  
-###Spårar användning av sökfunktion
-Om man låter statistikinsamling av användandet av webbplatsens 
-sökfunktion ske kan man dra slutsatser och eventuellt förbättra 
-användarnas upplevelse vid sökning på webbplatsen. 
+###Sp?rar anv?ndning av s?kfunktion
+Om man l?ter statistikinsamling av anv?ndandet av webbplatsens 
+s?kfunktion ske kan man dra slutsatser och eventuellt f?rb?ttra 
+anv?ndarnas upplevelse vid s?kning p? webbplatsen. 
 
 ##Prestanda
-Att optimera för prestanda är att ge besökare en så god upplevelse som 
-möjligt. Besökarna har olika tekniska förutsättningar i form av 
-uppkopplingshastighet, typ av uppkoppling och möjligheter i sina 
-webbläsare. 
-###Rimlig tid för inladdning av sidan hos en besökare
-Dels hur lång tid innan första byten skickas men också en avvägning 
-mellan nödvändig datamängd och total sidladdningstid. Med andra ord 
-en bedömning om upplevelsen kan göras bättre/snabbare. 
+Att optimera f?r prestanda ?r att ge bes?kare en s? god upplevelse som 
+m?jligt. Bes?karna har olika tekniska f?ruts?ttningar i form av 
+uppkopplingshastighet, typ av uppkoppling och m?jligheter i sina 
+webbl?sare. 
+###Rimlig tid f?r inladdning av sidan hos en bes?kare
+Dels hur l?ng tid innan f?rsta byten skickas men ocks? en avv?gning 
+mellan n?dv?ndig datam?ngd och total sidladdningstid. Med andra ord 
+en bed?mning om upplevelsen kan g?ras b?ttre/snabbare. 
 
 ###Komprimering
-Komprimering handlar om att ge se till att det som skickas till besökaren 
-är så litet som möjligt. Mindre informationsmängd går snabbare att föra 
-över.  
+Komprimering handlar om att ge se till att det som skickas till bes?karen 
+?r s? litet som m?jligt. Mindre informationsm?ngd g?r snabbare att f?ra 
+?ver.  
  
-###Användning av webbläsarens cache
-Man vill inte skicka oförändrade filer på nytt till besökare som redan har 
-laddat hem dem, det tar onödig tid och försämrar upplevelsen. 
+###Anv?ndning av webbl?sarens cache
+Man vill inte skicka of?r?ndrade filer p? nytt till bes?kare som redan har 
+laddat hem dem, det tar on?dig tid och f?rs?mrar upplevelsen. 
 
 ###Skript och stilmall skickas i kompakt format
-För att en webbsida inte ska vara onödigt seg att presentera sig för 
-besökaren vill man att så många mellanslag, radbrytningar m.m. ska tas 
+F?r att en webbsida inte ska vara on?digt seg att presentera sig f?r 
+bes?karen vill man att s? m?nga mellanslag, radbrytningar m.m. ska tas 
 bort ur koden.  
 
-###Bilder är optimerade för snabb överföring
-En bild som läggs ut på nätet behöver ha en balans mellan bildkvalitet 
-och rimlig filstorlek. Ofta går bilder att förminska ytterligare utan att ett för ögat synlig försämring av bildkvalitet uppstår. 
+###Bilder ?r optimerade f?r snabb ?verf?ring
+En bild som l?ggs ut p? n?tet beh?ver ha en balans mellan bildkvalitet 
+och rimlig filstorlek. Ofta g?r bilder att f?rminska ytterligare utan att ett f?r ?gat synlig f?rs?mring av bildkvalitet uppst?r. 
 
 ###Rimligt antal bakgrundsbilder, skript och stilmallar
-Om webbplatsen är beroende av många filer för att kunna visas upp 
-korrekt uppstår en förlängd väntetid för besökaren. Varje fil tar en stund 
-innan den börjar laddas ner och därför vill man ha en balans i antalet 
-filer som krävs. I många fall kan man kombinera många mindre filer till 
-en enda större vilket ger färre filer i kön för nedladdning. 
+Om webbplatsen ?r beroende av m?nga filer f?r att kunna visas upp 
+korrekt uppst?r en f?rl?ngd v?ntetid f?r bes?karen. Varje fil tar en stund 
+innan den b?rjar laddas ner och d?rf?r vill man ha en balans i antalet 
+filer som kr?vs. I m?nga fall kan man kombinera m?nga mindre filer till 
+en enda st?rre vilket ger f?rre filer i k?n f?r nedladdning. 
 
 ###Anrop till filer och sidor som inte finns
-Varken besökarna eller sökmotorer vill få fram felsidor eller att det 
-saknas filer sidan är beroende av för sin presentation. Även om sidan 
-kanske ser korrekt ut på skärmen kan det rent tekniskt göras anrop till 
-filer som inte finns vilket bidrar till långsammare sidvisning.
+Varken bes?karna eller s?kmotorer vill f? fram felsidor eller att det 
+saknas filer sidan ?r beroende av f?r sin presentation. ?ven om sidan 
+kanske ser korrekt ut p? sk?rmen kan det rent tekniskt g?ras anrop till 
+filer som inte finns vilket bidrar till l?ngsammare sidvisning.
 
 ###Minimalt med skript och stilmallsinformation i en enskild sidas kod
-Alla frekvent använda funktioner och instruktioner om utseende behöver 
-placeras på ett sätt som gör dem återanvändbara. Med andra ord ska 
-man i sidan ha så lite information som möjligt som är gemensam med 
-andra sidor för att få den snabb att ladda in. 
+Alla frekvent anv?nda funktioner och instruktioner om utseende beh?ver 
+placeras p? ett s?tt som g?r dem ?teranv?ndbara. Med andra ord ska 
+man i sidan ha s? lite information som m?jligt som ?r gemensam med 
+andra sidor f?r att f? den snabb att ladda in. 
 
-###Bilder skalas inte ner med hjälp av stilmall eller HTML
-En stor bild är i regel långsammare än en liten att ladda hem för en 
-besökare. Därför är det bra om bilder som används på webben har den 
-faktiska storlek i pixlar som de har när de visas för besökarna.  
+###Bilder skalas inte ner med hj?lp av stilmall eller HTML
+En stor bild ?r i regel l?ngsammare ?n en liten att ladda hem f?r en 
+bes?kare. D?rf?r ?r det bra om bilder som anv?nds p? webben har den 
+faktiska storlek i pixlar som de har n?r de visas f?r bes?karna.  
  
-###Identiska filer används inte
-Filer som gör eller innehåller samma sak ska inte hämtas flera gånger. 
-Exempel på detta är att använda flera olika versioner av skript-bibliotek 
-samtidigt för en sida, att de hämtas från olika adresser på olika 
-undersidor. Ibland förekommer det att man av misstag har exempelvis 
-filen för loggan på flera adresser vilket gör att filer med identiskt 
-innehåll kan skickas till besökaren helt i onödan. 
+###Identiska filer anv?nds inte
+Filer som g?r eller inneh?ller samma sak ska inte h?mtas flera g?nger. 
+Exempel p? detta ?r att anv?nda flera olika versioner av skript-bibliotek 
+samtidigt f?r en sida, att de h?mtas fr?n olika adresser p? olika 
+undersidor. Ibland f?rekommer det att man av misstag har exempelvis 
+filen f?r loggan p? flera adresser vilket g?r att filer med identiskt 
+inneh?ll kan skickas till bes?karen helt i on?dan. 
 
-###Rimlig nivå av skript i sidans huvud
-I vissa fall rekommenderas det att man har spårningsskript och andra 
-externa beroenden sist i sidans källkod. På grund av att dessa kan vara     beroende av varandra är det något man bör planera redan vid 
+###Rimlig niv? av skript i sidans huvud
+I vissa fall rekommenderas det att man har sp?rningsskript och andra 
+externa beroenden sist i sidans k?llkod. P? grund av att dessa kan vara     beroende av varandra ?r det n?got man b?r planera redan vid 
 konstruktionen av webbplatsen eller vid en revidering. 
 
-###Innehållsnätverk används vid behov
-Många webbplatser använder gemensamma funktioner, bland annat för 
+###Inneh?llsn?tverk anv?nds vid behov
+M?nga webbplatser anv?nder gemensamma funktioner, bland annat f?r 
 att samla statistik och en rikare upplevelse i form av exempelvis 
-bildkaruseller. Istället för att ha egna kopior av de filerna som krävs kan 
-man använda ett innehållsnätverk (CDN, Content Delivery Network) för 
-att få bättre prestanda på webbplatsen. Detta är särskilt relevant för de 
-som ännu inte jobbat med att minimera antalet filer.  
+bildkaruseller. Ist?llet f?r att ha egna kopior av de filerna som kr?vs kan 
+man anv?nda ett inneh?llsn?tverk (CDN, Content Delivery Network) f?r 
+att f? b?ttre prestanda p? webbplatsen. Detta ?r s?rskilt relevant f?r de 
+som ?nnu inte jobbat med att minimera antalet filer.  
 
-##Tillgänglighet och användbarhet
-Tillgänglighet och användbarhet handlar om att bry sig om sina 
-besökare och tillmötesgå deras behov. Man har inte kontroll över 
-besökarens förutsättningar till att ens syfte med webbplatsen uppfylls. 
-Den bör vara så lättförståelig som möjligt så de har tid att göra de 
-önskvärda handlingarna, som exempelvis köpa något, istället för att 
-försöka förstå vad som erbjuds och hur man tar sig fram. 
+##Tillg?nglighet och anv?ndbarhet
+Tillg?nglighet och anv?ndbarhet handlar om att bry sig om sina 
+bes?kare och tillm?tesg? deras behov. Man har inte kontroll ?ver 
+bes?karens f?ruts?ttningar till att ens syfte med webbplatsen uppfylls. 
+Den b?r vara s? l?ttf?rst?elig som m?jligt s? de har tid att g?ra de 
+?nskv?rda handlingarna, som exempelvis k?pa n?got, ist?llet f?r att 
+f?rs?ka f?rst? vad som erbjuds och hur man tar sig fram. 
 
 ###Webbsidan validerar
-Att en webbsida validerar är viktigt av många orsaker. En av dem är att 
-det minskar sannolikheten för tekniska hinder för dina användare 
-oavsett om användaren har någon funktionsnedsättning eller ej. 
+Att en webbsida validerar ?r viktigt av m?nga orsaker. En av dem ?r att 
+det minskar sannolikheten f?r tekniska hinder f?r dina anv?ndare 
+oavsett om anv?ndaren har n?gon funktionsneds?ttning eller ej. 
 Valideringsrapporter brukar delas upp i fel och varningar. Omotiverade 
-fel ska man inte ha och flertalet varningar är viktiga att ta tag i. 
+fel ska man inte ha och flertalet varningar ?r viktiga att ta tag i. 
 
-###Använder korrekt rubrikstruktur
-Att sidan har riktiga rubriker (h1 – h6 i HTML-koden) är ett stöd bland 
-annat för besökare som inte ser sidan. Rubriker kan användas som 
-genvägar och innehållsförteckning för de med skärmläsare, och även 
-sökmotorer. 
-Allt för vanligt är att man använder fetstilad text eller på annat sätt får 
+###Anv?nder korrekt rubrikstruktur
+Att sidan har riktiga rubriker (h1 ? h6 i HTML-koden) ?r ett st?d bland 
+annat f?r bes?kare som inte ser sidan. Rubriker kan anv?ndas som 
+genv?gar och inneh?llsf?rteckning f?r de med sk?rml?sare, och ?ven 
+s?kmotorer. 
+Allt f?r vanligt ?r att man anv?nder fetstilad text eller p? annat s?tt f?r 
 vanlig text att se ut som en rubrik eller har stor textmassa som saknar 
 underrubriker. 
  
-###Länkars text är beskrivande
-När en användare ögnar igenom en webbplats och hittar en länk 
-behöver länkens text förklara vad länken leder till. Man kan inte 
-förutsätta att ens besökare läser all text. 
-Det är vanligt att länkars klickbara text är formulerad som �?läs mer här�?     eller �?gå hit�? vilket inte indikerar om varken orsak till länken eller vad det finns bakom den. 
+###L?nkars text ?r beskrivande
+N?r en anv?ndare ?gnar igenom en webbplats och hittar en l?nk 
+beh?ver l?nkens text f?rklara vad l?nken leder till. Man kan inte 
+f?ruts?tta att ens bes?kare l?ser all text. 
+Det ?r vanligt att l?nkars klickbara text ?r formulerad som "l?s mer h?r"     eller "g? hit" vilket inte indikerar om varken orsak till l?nken eller vad det finns bakom den. 
  
-###Länktitlar används till icke-väsentlig information
-Titeln för en länk är den lilla flaggan med information som kan dyka upp 
-om man håller musmarkören över länken en stund. Den funktionen är till 
-för att ge ett mervärde om länken vilket kan användas för att beskriva 
-hur stor en PDF-fil är bland annat. Om den klickbara texten upprepas i 
-länktiteln eller om den inte tillför något kommer det bara bli ett onödigt 
-brus för besökaren. 
+###L?nktitlar anv?nds till icke-v?sentlig information
+Titeln f?r en l?nk ?r den lilla flaggan med information som kan dyka upp 
+om man h?ller musmark?ren ?ver l?nken en stund. Den funktionen ?r till 
+f?r att ge ett merv?rde om l?nken vilket kan anv?ndas f?r att beskriva 
+hur stor en PDF-fil ?r bland annat. Om den klickbara texten upprepas i 
+l?nktiteln eller om den inte tillf?r n?got kommer det bara bli ett on?digt 
+brus f?r bes?karen. 
 
 ###Favicon finns 
-En favicon är en liten bild som används i adressfältet, i flikar i 
-webbläsaren och bokmärken bland annat. Den är viktig för att 
-underlätta för att navigera mellan flikar och igenkänning bland 
-bokmärken. 
+En favicon ?r en liten bild som anv?nds i adressf?ltet, i flikar i 
+webbl?saren och bokm?rken bland annat. Den ?r viktig f?r att 
+underl?tta f?r att navigera mellan flikar och igenk?nning bland 
+bokm?rken. 
  
 ###Navigering med tangentbord fungerar
-Att använda tangentbordet för att navigera på en webbplats är ett måste 
-för vissa, för andra god ergonomi. Tangentbordsnavigering innebär till 
-exempel att man använder tab-tangenten för att hoppa mellan länkar 
-och formulärelement, eller använder speciella snabbtangenter för att 
-hoppa till nästa rubrik eller lista.
+Att anv?nda tangentbordet f?r att navigera p? en webbplats ?r ett m?ste 
+f?r vissa, f?r andra god ergonomi. Tangentbordsnavigering inneb?r till 
+exempel att man anv?nder tab-tangenten f?r att hoppa mellan l?nkar 
+och formul?relement, eller anv?nder speciella snabbtangenter f?r att 
+hoppa till n?sta rubrik eller lista.
 
-###Besökaren i fokus för utformning av texter
-När text utformas på webben ska de först och främst tilltala besökaren 
-som läsare, alla andra aspekter kommer i andra hand. Förutom att 
-anpassa skrivandet till de speciella omständigheterna på webben, 
-såsom viktigast först med mera och rubriker istället för överskrifter, ska 
-man akta sig för att fokusera på sökordsoptimering om det går ut över 
-en mänsklig läsare. 
-Det är allt för vanligt med knepigt formulerade sidtitlar, rubriker och 
-länkar. Inte sällan på grund av iver att nå högt upp på sökmotorerna. 
-Besökare genomskådar lätt detta och kan då få ett mindre positivt 
+###Bes?karen i fokus f?r utformning av texter
+N?r text utformas p? webben ska de f?rst och fr?mst tilltala bes?karen 
+som l?sare, alla andra aspekter kommer i andra hand. F?rutom att 
+anpassa skrivandet till de speciella omst?ndigheterna p? webben, 
+s?som viktigast f?rst med mera och rubriker ist?llet f?r ?verskrifter, ska 
+man akta sig f?r att fokusera p? s?kordsoptimering om det g?r ut ?ver 
+en m?nsklig l?sare. 
+Det ?r allt f?r vanligt med knepigt formulerade sidtitlar, rubriker och 
+l?nkar. Inte s?llan p? grund av iver att n? h?gt upp p? s?kmotorerna. 
+Bes?kare genomsk?dar l?tt detta och kan d? f? ett mindre positivt 
 intryck av webbplatsen. 
 
-###Språk anges i källkoden 
-För att såväl sökmotorer som uppläsningsprogram enklare ska veta 
-vilket språk som används bör man ange det med ett lang-attribut på 
-html-taggen, till exempel lang#"sv" för svenska. 
+###Spr?k anges i k?llkoden 
+F?r att s?v?l s?kmotorer som uppl?sningsprogram enklare ska veta 
+vilket spr?k som anv?nds b?r man ange det med ett lang-attribut p? 
+html-taggen, till exempel lang="sv" f?r svenska. 
  
-###Inte onödigt beroende till extrafunktioner
-För att kunna få en webbplats tilltalande för så många som möjligt är det 
-viktigt att ge en god upplevelse även för besökare som saknar stöd för 
-viss teknik i sin webbläsare eller har svårt att använda viss teknik.  
-Sådant som riskerar att ge en dålig upplevelse om det används på fel 
-sätt är bland annat Flash, JavaScript och i viss mån CSS. 
-Man måste inte avstå från att använda teknik bara för att alla inte kan 
-använda den, men genom att jobba utifrån minsta gemensamma 
-nämnare och därefter förfina gränssnittet där stöd finns når man fler. 
-Detta brukar kallas för �?progressive enhancement�? bland de som 
-utvecklar för webben.
+###Inte on?digt beroende till extrafunktioner
+F?r att kunna f? en webbplats tilltalande f?r s? m?nga som m?jligt ?r det 
+viktigt att ge en god upplevelse ?ven f?r bes?kare som saknar st?d f?r 
+viss teknik i sin webbl?sare eller har sv?rt att anv?nda viss teknik.  
+S?dant som riskerar att ge en d?lig upplevelse om det anv?nds p? fel 
+s?tt ?r bland annat Flash, JavaScript och i viss m?n CSS. 
+Man m?ste inte avst? fr?n att anv?nda teknik bara f?r att alla inte kan 
+anv?nda den, men genom att jobba utifr?n minsta gemensamma 
+n?mnare och d?refter f?rfina gr?nssnittet d?r st?d finns n?r man fler. 
+Detta brukar kallas f?r "progressive enhancement" bland de som 
+utvecklar f?r webben.
 
-###Anger storlek på bilder i HTML
-Om besökarens webbläsare får instruktioner om bildens storlek 
-behöver den inte rita om sidan när bilden är nedladdad. Därmed kan 
-man få ett stabilare intryck av sidan. 
+###Anger storlek p? bilder i HTML
+Om bes?karens webbl?sare f?r instruktioner om bildens storlek 
+beh?ver den inte rita om sidan n?r bilden ?r nedladdad. D?rmed kan 
+man f? ett stabilare intryck av sidan. 
 
 ###Fungerar med och utan www. i adressen
-Webbplatsen ska fungera oavsett om besökaren har angett www som 
-prefix eller inte. Dessutom ska man se till att bara använda en av dessa 
-varianter genom att skicka vidare besökaren till sidan på den adress 
-man valt. Detta för att det ska fungera oavsett hur man kommer in men 
-att man är tydlig med vad som anses som korrekt adress. 
+Webbplatsen ska fungera oavsett om bes?karen har angett www som 
+prefix eller inte. Dessutom ska man se till att bara anv?nda en av dessa 
+varianter genom att skicka vidare bes?karen till sidan p? den adress 
+man valt. Detta f?r att det ska fungera oavsett hur man kommer in men 
+att man ?r tydlig med vad som anses som korrekt adress. 
  
-###Endast en domän används för webbplatsen 
-För att det inte ska uppstå osäkerhet hos besökarna om vilken adress 
-som gäller är det att föredra att man endast använder en enda adress för 
-sin närvaro på webben. Inte helt ovanliga exempel är att bloggar 
-placeras på blogg.exempel.se, språk.exempel.se eller undersidor med 
-inloggningskrav finns på minasidor.exempel.se 
-Flera domäner är helt i sin ordning så länge som besökaren slipper se 
-det, exempelvis går det bra att bilder hämtas från en egen domän för att 
+###Endast en dom?n anv?nds f?r webbplatsen 
+F?r att det inte ska uppst? os?kerhet hos bes?karna om vilken adress 
+som g?ller ?r det att f?redra att man endast anv?nder en enda adress f?r 
+sin n?rvaro p? webben. Inte helt ovanliga exempel ?r att bloggar 
+placeras p? blogg.exempel.se, spr?k.exempel.se eller undersidor med 
+inloggningskrav finns p? minasidor.exempel.se 
+Flera dom?ner ?r helt i sin ordning s? l?nge som bes?karen slipper se 
+det, exempelvis g?r det bra att bilder h?mtas fr?n en egen dom?n f?r att 
 optimera prestanda. 
  

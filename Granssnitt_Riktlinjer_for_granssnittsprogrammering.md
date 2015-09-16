@@ -1,631 +1,661 @@
-#labels Project-RA,Gränssnitt
 
-#Riktlinjer för gränssnittsprogrammering
 
-##Innehåll
 
- * labels Project-RA,Gränssnitt
- * Riktlinjer för gränssnittsprogrammering
-  * Innehåll
-  * Sammanfattning
-  * Introduktion
-  * Inga insticksprogram ska användas
-  * HTML
-   * Validering
-   * #W3C:s tjänst för validering av uppmärkningskod
-   * #HTML Validator Extension för Firefox
-   * Ramverk
-   * #Doctype
-   * #Språk
-   * #Teckenkodning
-   * #Metadata
-   * #Inlänkning av CSS-filer
-   * #Inlänkning av !JavaScript-filer
-   * #`body`-elementet
-   * #Portlets/moduler
-   * Allmänna riktlinjer
-   * #Överspecificera inte
- * news-list .news-list-item .news-list-link { }
- * news-list a { }
-   * #Undvik inline-CSS
-   * #Undvik event handlers i HTML-kod
-  * CSS
-   * Validering
-   * Ramverk
-   * Allmänna riktlinjer
-   * #Skrivregler
-   * #Använd shorthand
- * my-element {
- * my-element {margin:1em 2em 3em 4em;}
-   * #Ange egenskaper i en konsekvent ordning
-   * #Undvik CSS-hack
-   * #Använd enhetlig namngivning för klasser och id
- * login-status { }
-  * !JavaScript
-   * Validering
-   * Ramverk
-   * Kommentarer
-   * Skrivregler
-   * Allmänna riktlinjer
-   * #Gör ingen interaktion beroende av mus
-   * #Gör inga antaganden
-  * Referenser
 
+#Riktlinjer f?r gr?nssnittsprogrammering
+
+##Inneh?ll
+
+
+*Riktlinjer f?r gr?nssnittsprogrammering
+ *Inneh?ll
+ *Sammanfattning
+ *Introduktion
+ *Inga insticksprogram ska anv?ndas
+ *HTML
+  *Validering
+   *W3C:s tj?nst f?r validering av uppm?rkningskod
+   *HTML Validator Extension f?r Firefox
+  *Ramverk
+   *Doctype
+*"1.0" encoding
+   *Spr?k
+*"http://www.w3.org/1999/xhtml" xml:lang
+   *Teckenkodning
+*"Content-type" content
+   *Metadata
+*"keywords" content
+*"description" content
+*"schema.DC" href
+*"schema.DCTERMS" href
+*"DC.title" content
+*"DC.identifier" scheme
+*"DC.creator" content
+*"DC.publisher" content
+*"DC.description" content
+*"DCTERMS.modified" scheme
+*"DCTERMS.created" scheme
+*"DC.type" scheme
+*"DC.format" scheme
+   *Inl?nkning av CSS-filer
+*"text/css" media
+*"stylesheet" href
+*"text/css" media
+*"stylesheet" href
+*"text/css" media
+*"screen,projection"`  p? `style`-elementet kommer filerna som laddas med `@import` att endast anv?ndas f?r visning p? sk?rm eller projektor, och inte vid utskrift. Omv?nt kommer filen som laddas med `link`-elementet att enbart anv?ndas vid utskrift eftersom `link`-elementet inneh?ller `media
+   *Inl?nkning av !JavaScript-filer
+*"text/javascript" src
+*"text/javascript" src
+*"text/javascript" src
+*"text/javascript" src
+   *`body`-elementet
+   *Portlets/moduler
+*"module-mymodule" class
+  *Allm?nna riktlinjer
+   *?verspecificera inte
+*"#" class
+*"#" class
+*"#" class
+   *Undvik inline-CSS
+   *Undvik event handlers i HTML-kod
+ *CSS
+  *Validering
+  *Ramverk
+*"doc3" class
+*"hd"` och `id
+* head, bd 
+*"doc3"` till `id
+  *Allm?nna riktlinjer
+   *Skrivregler
+   *Anv?nd shorthand
+   *Ange egenskaper i en konsekvent ordning
+   *Undvik CSS-hack
+   *Anv?nd enhetlig namngivning f?r klasser och id
+ *!JavaScript
+  *Validering
+  *Ramverk
+  *Kommentarer
+  *Skrivregler
+  *Allm?nna riktlinjer
+   *G?r ingen interaktion beroende av mus
+   *G?r inga antaganden
+ *Referenser
 
 ##Sammanfattning
-_Detta dokument innehåller riktlinjer för hur gränssnittskod för webblösningar ska skrivas. De gränssnittsspråk som omfattas av dokumentet är HTML/XHTML, CSS och !JavaScript._
+_Detta dokument inneh?ller riktlinjer f?r hur gr?nssnittskod f?r webbl?sningar ska skrivas. De gr?nssnittsspr?k som omfattas av dokumentet ?r HTML/XHTML, CSS och !JavaScript._
 
-_I dokumentet hänvisas ofta till den HTML-baserade gränssnittsprototyp som dokumenteras på och finns att ladda ner från http://code.google.com/p/oppna-program-portalramverk/.
+_I dokumentet h?nvisas ofta till den HTML-baserade gr?nssnittsprototyp som dokumenteras p? och finns att ladda ner fr?n https://github.com/Vastra-Gotalandsregionen//oppna-program-portalramverk/.
 
-_Dokumentets målgrupp är i första hand gränssnitts- och systemutvecklare som ska leverera webblösningar. Goda kunskaper om gränssnittsprogrammering med HTML, CSS och !JavaScript förutsätts._
+_Dokumentets m?lgrupp ?r i f?rsta hand gr?nssnitts- och systemutvecklare som ska leverera webbl?sningar. Goda kunskaper om gr?nssnittsprogrammering med HTML, CSS och !JavaScript f?ruts?tts._
 
 ##Introduktion
-Detta dokument behandlar riktlinjer för HTML, CSS och !JavaScript. Webblösningar inom VGR ska förlita sig på – och anpassa sig efter – webbläsarnas stöd för dessa öppna webbstandarder.
+Detta dokument behandlar riktlinjer f?r HTML, CSS och !JavaScript. Webbl?sningar inom VGR ska f?rlita sig p? ? och anpassa sig efter ? webbl?sarnas st?d f?r dessa ?ppna webbstandarder.
 
-##Inga insticksprogram ska användas
-För att nå så många som möjligt ska all funktionalitet baseras på öppna webbstandarder – HTML, CSS, !JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte användas.*
+##Inga insticksprogram ska anv?ndas
+F?r att n? s? m?nga som m?jligt ska all funktionalitet baseras p? ?ppna webbstandarder ? HTML, CSS, !JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte anv?ndas.*
 
 ##HTML
-Att skriva bra HTML-kod handlar inte bara om att validera den, även om det naturligtvis är en mycket viktig del. Det finns en mängd andra saker man behöver ta hänsyn till för att slutresultatet ska bli tillgängligt, interoperabelt och enkelt att underhålla. Här beskrivs en del av de mest grundläggande sakerna man bör tänka på.
+Att skriva bra HTML-kod handlar inte bara om att validera den, ?ven om det naturligtvis ?r en mycket viktig del. Det finns en m?ngd andra saker man beh?ver ta h?nsyn till f?r att slutresultatet ska bli tillg?ngligt, interoperabelt och enkelt att underh?lla. H?r beskrivs en del av de mest grundl?ggande sakerna man b?r t?nka p?.
 
-För uppmärkning av webblösningar inom VGR ska i första hand [XHTML 1.0 Strict](http://www.w3.org/TR/xhtml1/) användas. Det är inget självändamål att använda XHTML – i praktiken fungerar HTML 4.01 lika bra. Dock är XHTML-syntaxen tydligare och därmed enklare för utvecklare att läsa, och allt fler verktyg är förinställda på att generera XHTML-syntax. Det blir helt enkelt enklare.
+F?r uppm?rkning av webbl?sningar inom VGR ska i f?rsta hand [XHTML 1.0 Strict](http://www.w3.org/TR/xhtml1/ ) anv?ndas. Det ?r inget sj?lv?ndam?l att anv?nda XHTML ? i praktiken fungerar HTML 4.01 lika bra. Dock ?r XHTML-syntaxen tydligare och d?rmed enklare f?r utvecklare att l?sa, och allt fler verktyg ?r f?rinst?llda p? att generera XHTML-syntax. Det blir helt enkelt enklare.
 
-När det gäller [HTML5](http://www.w3.org/TR/html5/) och relaterade tekniker kan dessa också komma ifråga. Då gäller det i nuläget i första hand för mobilinriktade lösningar eftersom en lösning baserad på webbstandarder i allmänhet är att föredra framför att bygga plattformsspecifika �?appar�?.
+N?r det g?ller [HTML5](http://www.w3.org/TR/html5/ ) och relaterade tekniker kan dessa ocks? komma ifr?ga. D? g?ller det i nul?get i f?rsta hand f?r mobilinriktade l?sningar eftersom en l?sning baserad p? webbstandarder i allm?nhet ?r att f?redra framf?r att bygga plattformsspecifika "appar".
 
-Det kan också vara relevant att använda HTML5 för webblösningar som inte är specifikt mobilinriktade. Om man väljer att använda HTML5 måste man säkerställa att det inte ställer till med problem i de webbläsare som ännu inte stöder HTML5 särskilt väl. Dit hör i första hand Internet Explorer 8 och tidigare. Som vid all gränssnittutveckling gäller det att ha [Progressive Enhancement](http://en.wikipedia.org/wiki/Progressive_enhancement) som en ledstjärna och hela tiden vara medveten om hur äldre webbläsare hanterar nya element och attribut.
+Det kan ocks? vara relevant att anv?nda HTML5 f?r webbl?sningar som inte ?r specifikt mobilinriktade. Om man v?ljer att anv?nda HTML5 m?ste man s?kerst?lla att det inte st?ller till med problem i de webbl?sare som ?nnu inte st?der HTML5 s?rskilt v?l. Dit h?r i f?rsta hand Internet Explorer 8 och tidigare. Som vid all gr?nssnittutveckling g?ller det att ha [Progressive Enhancement](http://en.wikipedia.org/wiki/Progressive_enhancement ) som en ledstj?rna och hela tiden vara medveten om hur ?ldre webbl?sare hanterar nya element och attribut.
 
 ###Validering
-Ta för vana att validera all HTML regelbundet, och särskilt före leverans. Validering är en utmärkt hjälp för att kontrollera att inga misstag har slunkit in i koden, och korrekt skriven HTML är en grundförutsättning för interoperabilitet, tillgänglighet och framtidssäkring.
+Ta f?r vana att validera all HTML regelbundet, och s?rskilt f?re leverans. Validering ?r en utm?rkt hj?lp f?r att kontrollera att inga misstag har slunkit in i koden, och korrekt skriven HTML ?r en grundf?ruts?ttning f?r interoperabilitet, tillg?nglighet och framtidss?kring.
 
-Det finns flera olika kostnadsfria verktyg som hjälper till med validering av HTML.
+Det finns flera olika kostnadsfria verktyg som hj?lper till med validering av HTML.
 
-####W3C:s tjänst för validering av uppmärkningskod
-HTML valideras säkrast med hjälp av W3C:s tjänst för validering av uppmärkningskod (HTML-valideraren), en gratistjänst som finns på http://validator.w3.org/.
+####W3C:s tj?nst f?r validering av uppm?rkningskod
+HTML valideras s?krast med hj?lp av W3C:s tj?nst f?r validering av uppm?rkningskod (HTML-valideraren), en gratistj?nst som finns p? http://validator.w3.org/.
 
-I HTML-validerarens webbaserade gränssnitt kan man ange vilken kod som ska valideras genom att:
+I HTML-validerarens webbaserade gr?nssnitt kan man ange vilken kod som ska valideras genom att:
 
   * ange en URL
   * ladda upp en fil
-  * klistra in sidans kod i ett textfält
+  * klistra in sidans kod i ett textf?lt
 
-Avancerade inställningar kan göras vid behov.
+Avancerade inst?llningar kan g?ras vid behov.
 
-Många textredigerare och webbläsare har, antingen inbyggt eller som tillägg, funktionalitet för att automatiskt ladda upp HTML-kod till HTML-valideraren och rapportera eventuella problem.
+M?nga textredigerare och webbl?sare har, antingen inbyggt eller som till?gg, funktionalitet f?r att automatiskt ladda upp HTML-kod till HTML-valideraren och rapportera eventuella problem.
 
-W3C:s validerare är dock den officiella HTML-valideraren som är den som gäller om tveksamheter uppstår.
+W3C:s validerare ?r dock den officiella HTML-valideraren som ?r den som g?ller om tveksamheter uppst?r.
 
-####HTML Validator Extension för Firefox
-Ett mycket användbart tillägg för webbläsaren [Firefox](http://www.mozilla.com/firefox/) är [http://users.skynet.be/mgueury/mozilla/ HTML Validator Extension]. Tillägget kan ställas in så att det använder samma algoritm som W3C:s HTML-validerare, vilket gör det mycket pålitligt. Det kompletterar dessutom kodvalideringen med [http://tidy.sourceforge.net/ Tidy], ett verktyg som förutom kodsyntax kan varna för möjliga tillgänglighetsproblem.
+####HTML Validator Extension f?r Firefox
+Ett mycket anv?ndbart till?gg f?r webbl?saren [Firefox](http://www.mozilla.com/firefox/ ) ?r [HTML Validator Extension](http://users.skynet.be/mgueury/mozilla/ ). Till?gget kan st?llas in s? att det anv?nder samma algoritm som W3C:s HTML-validerare, vilket g?r det mycket p?litligt. Det kompletterar dessutom kodvalideringen med [Tidy](http://tidy.sourceforge.net/ ), ett verktyg som f?rutom kodsyntax kan varna f?r m?jliga tillg?nglighetsproblem.
 
-Den rekommenderade inställningen för HTML Validator Extension är "Serial", vilket innebär att koden först kontrolleras med SGML-algoritmen (den som HTML-valideraren använder) och sedan med Tidy. Denna kombination hjälper till att hitta många fel och potentiella orsaker till kompatibilitetsproblem.
+Den rekommenderade inst?llningen f?r HTML Validator Extension ?r "Serial", vilket inneb?r att koden f?rst kontrolleras med SGML-algoritmen (den som HTML-valideraren anv?nder) och sedan med Tidy. Denna kombination hj?lper till att hitta m?nga fel och potentiella orsaker till kompatibilitetsproblem.
 
-HTML Validator Extension validerar automatiskt alla sidor man öppnar i webbläsaren, och den gör det lokalt utan att skicka någon kod till en annan server. Det gör verktyget mycket lämpligt för miljöer som är inloggningsskyddade eller under utveckling, och att det alltid är aktivt gör att det är mycket enkelt att kontrollera att man använder korrekt HTML-syntax.
+HTML Validator Extension validerar automatiskt alla sidor man ?ppnar i webbl?saren, och den g?r det lokalt utan att skicka n?gon kod till en annan server. Det g?r verktyget mycket l?mpligt f?r milj?er som ?r inloggningsskyddade eller under utveckling, och att det alltid ?r aktivt g?r att det ?r mycket enkelt att kontrollera att man anv?nder korrekt HTML-syntax.
 
-En nackdel med HTML Validator Extension är att den ännu inte hanterar HTML5 korrekt.
+En nackdel med HTML Validator Extension ?r att den ?nnu inte hanterar HTML5 korrekt.
 
 ###Ramverk
-Det finns inget strikt ramverk för strukturering av HTML-kod inom VGR, men inom ramen för Portalramverksprojektet har en prototypwebbplats tagits fram. Prototypen finns dokumenterad på och kan laddas ner från http://code.google.com/p/oppna-program-portalramverk/, och kan med fördel användas som utgångspunkt och stöd vid HTML-kodning.
+Det finns inget strikt ramverk f?r strukturering av HTML-kod inom VGR, men inom ramen f?r Portalramverksprojektet har en prototypwebbplats tagits fram. Prototypen finns dokumenterad p? och kan laddas ner fr?n https://github.com/Vastra-Gotalandsregionen//oppna-program-portalramverk/, och kan med f?rdel anv?ndas som utg?ngspunkt och st?d vid HTML-kodning.
 
-För att göra det enklare att förstå hur prototypen är uppbyggd förklaras här delar av den övergripande strukturen i HTML-koden.
+F?r att g?ra det enklare att f?rst? hur prototypen ?r uppbyggd f?rklaras h?r delar av den ?vergripande strukturen i HTML-koden.
 
 ####Doctype
-Allra först i varje HTML-dokument anges vilken Document Type Declaration (Doctype) som används. Som tidigare nämnts är det XHTML 1.0 Strict:
+Allra f?rst i varje HTML-dokument anges vilken Document Type Declaration (Doctype) som anv?nds. Som tidigare n?mnts ?r det XHTML 1.0 Strict:
 
-	
-	<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-	    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-	
 
-Notera att Doctype-koden inte ska föregås av något annat än whitespace – annars kommer Internet Explorer 6 att använda [Quirks mode](http://en.wikipedia.org/wiki/Quirks_mode).
+    <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+    
 
-Quirks mode innebär i korthet att webbläsare renderar webbsidor på ett bakåtkompatibelt sätt i stället för att tolka HTML och CSS strikt enligt standarderna. Det gör att det blir större skillnader i hur webbläsare beter sig, vilket i sin tur gör det svårare att skriva HTML och CSS som ger samma resultat i alla webbläsare.
+Notera att Doctype-koden inte ska f?reg?s av n?got annat ?n whitespace ? annars kommer Internet Explorer 6 att anv?nda [Quirks mode](http://en.wikipedia.org/wiki/Quirks_mode ).
 
-I vissa böcker och annan dokumentation föregås Doctype av en XML-deklaration som kan se ut så här:
+Quirks mode inneb?r i korthet att webbl?sare renderar webbsidor p? ett bak?tkompatibelt s?tt i st?llet f?r att tolka HTML och CSS strikt enligt standarderna. Det g?r att det blir st?rre skillnader i hur webbl?sare beter sig, vilket i sin tur g?r det sv?rare att skriva HTML och CSS som ger samma resultat i alla webbl?sare.
 
-	
-	<?xml version#"1.0" encoding#"UTF-8"?>
-	
+I vissa b?cker och annan dokumentation f?reg?s Doctype av en XML-deklaration som kan se ut s? h?r:
 
-Detta leder till att IE 6 använder Quirks mode, vilket alltså inte är önskvärt. Eftersom XML-deklarationen inte är obligatorisk förutom i vissa specialfall som inte är applicerbara här bör den helt enkelt utelämnas.
 
-####Språk
-För att program, främst talsynteser och sökmotorer, ska kunna vara säkra på vilket talat språk dokumentets innehåll är på ska detta anges med hjälp av attributen `xml:lang` och `lang` på den öppnande `html`-taggen. För ett dokument vars innehåll är på svenska ser det ut så här:
+    <?xml version#"1.0" encoding"UTF-8"?>
+    
 
-	
-	<html xmlns#"http://www.w3.org/1999/xhtml" xml:lang#"sv" lang#"sv">
-	
+Detta leder till att IE 6 anv?nder Quirks mode, vilket allts? inte ?r ?nskv?rt. Eftersom XML-deklarationen inte ?r obligatorisk f?rutom i vissa specialfall som inte ?r applicerbara h?r b?r den helt enkelt utel?mnas.
 
-Språket anges med en kod enligt rekommendationerna i W3C:s dokument [Language tags in HTML and XML](http://www.w3.org/International/articles/language-tags/).
+####Spr?k
+F?r att program, fr?mst talsynteser och s?kmotorer, ska kunna vara s?kra p? vilket talat spr?k dokumentets inneh?ll ?r p? ska detta anges med hj?lp av attributen `xml:lang` och `lang` p? den ?ppnande `html`-taggen. F?r ett dokument vars inneh?ll ?r p? svenska ser det ut s? h?r:
+
+
+    <html xmlns#"http://www.w3.org/1999/xhtml" xml:lang"sv" lang="sv">
+    
+
+Spr?ket anges med en kod enligt rekommendationerna i W3C:s dokument [Language tags in HTML and XML](http://www.w3.org/International/articles/language-tags/ ).
 
 ####Teckenkodning
-Dokumentets teckenkodning ska alltid anges av webbservern via en http-header, men som ett komplement är det bra att även ange det i dokumentet. Det görs med hjälp av ett `meta`-element som ska vara det första elementet i `head`-elementet:
+Dokumentets teckenkodning ska alltid anges av webbservern via en http-header, men som ett komplement ?r det bra att ?ven ange det i dokumentet. Det g?rs med hj?lp av ett `meta`-element som ska vara det f?rsta elementet i `head`-elementet:
 
-	
-	<head>
-	    <meta http-equiv#"Content-type" content#"text/html; charset#utf-8" />
-	
 
-Unicode (UTF-8) är den rekommenderade teckenkodningen eftersom den är den förvalda i XML och HTML och innehåller i princip alla tecken man kan tänkas behöva använda för de allra flesta språk.
+    <head>
+        <meta http-equiv#"Content-type" content"text/html; charset=utf-8" />
+    
 
-Mer utförlig information om teckenkodning finns i W3C:s dokument [Tutorial: Character sets & encodings in XHTML, HTML and CSS](http://www.w3.org/International/tutorials/tutorial-char-enc/).
+Unicode (UTF-8) ?r den rekommenderade teckenkodningen eftersom den ?r den f?rvalda i XML och HTML och inneh?ller i princip alla tecken man kan t?nkas beh?va anv?nda f?r de allra flesta spr?k.
+
+Mer utf?rlig information om teckenkodning finns i W3C:s dokument [Tutorial: Character sets & encodings in XHTML, HTML and CSS](http://www.w3.org/International/tutorials/tutorial-char-enc/ ).
 
 ####Metadata
-Metadata underlättar för sökmotorer och andra verktyg att hitta och använda sig av information om ett dokument. Det kan till exempel göra sökresultat i en intern sökmotor mer träffsäkra om sökmotorn konfigureras för att använda den metadata som finns i dokumenten.
+Metadata underl?ttar f?r s?kmotorer och andra verktyg att hitta och anv?nda sig av information om ett dokument. Det kan till exempel g?ra s?kresultat i en intern s?kmotor mer tr?ffs?kra om s?kmotorn konfigureras f?r att anv?nda den metadata som finns i dokumenten.
 
-Det finns flera olika sätt att infoga metadata i HTML-dokument. I portalprototypen används Dublin Core för att ange en del grundläggande metadata med hjälp av `meta`-element i `head`-elementet:
+Det finns flera olika s?tt att infoga metadata i HTML-dokument. I portalprototypen anv?nds Dublin Core f?r att ange en del grundl?ggande metadata med hj?lp av `meta`-element i `head`-elementet:
 
-	
-	<head profile#"http://dublincore.org/documents/dcq-html/">
-	    <!-- Generell metadata -->
-	    <meta name#"keywords" content#"relevanta nyckelord för denna sida" />
-	    <meta name#"description" content#"En kort beskrivning av denna sidas innehåll." />
-	    <!-- Dublin Core -->
-	    <link rel#"schema.DC" href#"http://purl.org/DC/elements/1.1/" />
-	    <link rel#"schema.DCTERMS" href#"http://purl.org/dc/terms/" />
-	    <meta name#"DC.title" content#"Dokumentets titel" />
-	    <meta name#"DC.identifier" scheme#"DCTERMS.URI" content#"http://vgregion.se/url-till-dokumentet/" />
-	    <meta name#"DC.creator" content#"Dokumentets skapare" />
-	    <meta name#"DC.publisher" content#"Organisationens namn" />
-	    <meta name#"DC.description" content#"En kort beskrivning av dokumentets syfte och innehåll." />
-	    <meta name#"DCTERMS.modified" scheme#"DCTERMS.W3CDTF" content#"YYYY-MM-DD" />
-	    <meta name#"DCTERMS.created" scheme#"DCTERMS.W3CDTF" content#"YYYY-MM-DD" />
-	    <meta name#"DC.type" scheme#"DCTERMS.DCMIType" content#"Text" />
-	    <meta name#"DC.format" scheme#"DCTERMS.IMT" content#"text/html" />
-	
 
-Varje `meta`-elements värde anges i dess `content`-attribut och ska anpassas för varje dokument. Metadata gäller alltså på dokumentnivå, inte på webbplatsnivå.
+    <head profile="http://dublincore.org/documents/dcq-html/">
+        <!-- Generell metadata -->
+        <meta name#"keywords" content"relevanta nyckelord f?r denna sida" />
+        <meta name#"description" content"En kort beskrivning av denna sidas inneh?ll." />
+        <!-- Dublin Core -->
+        <link rel#"schema.DC" href"http://purl.org/DC/elements/1.1/" />
+        <link rel#"schema.DCTERMS" href"http://purl.org/dc/terms/" />
+        <meta name#"DC.title" content"Dokumentets titel" />
+        <meta name#"DC.identifier" scheme"DCTERMS.URI" content="http://vgregion.se/url-till-dokumentet/" />
+        <meta name#"DC.creator" content"Dokumentets skapare" />
+        <meta name#"DC.publisher" content"Organisationens namn" />
+        <meta name#"DC.description" content"En kort beskrivning av dokumentets syfte och inneh?ll." />
+        <meta name#"DCTERMS.modified" scheme"DCTERMS.W3CDTF" content="YYYY-MM-DD" />
+        <meta name#"DCTERMS.created" scheme"DCTERMS.W3CDTF" content="YYYY-MM-DD" />
+        <meta name#"DC.type" scheme"DCTERMS.DCMIType" content="Text" />
+        <meta name#"DC.format" scheme"DCTERMS.IMT" content="text/html" />
+    
+
+Varje `meta`-elements v?rde anges i dess `content`-attribut och ska anpassas f?r varje dokument. Metadata g?ller allts? p? dokumentniv?, inte p? webbplatsniv?.
 
 Mer information om infogning av metadata enligt Dublin Core:
 
-  * [DCMI Metadata Terms](http://dublincore.org/documents/dcmi-terms/)
-  * [Expressing Dublin Core in HTML/XHTML meta and link elements](http://dublincore.org/documents/dcq-html/)
+  * [DCMI Metadata Terms](http://dublincore.org/documents/dcmi-terms/ )
+  * [Expressing Dublin Core in HTML/XHTML meta and link elements](http://dublincore.org/documents/dcq-html/ )
 
-Hur detaljerad metadata som är rimligt att ange varierar mellan dokument och applikationer, men den mängd som finns i portalprototypen är en grundmängd som bör finnas med i alla VGR:s webblösningar om inte särskilda skäl att utelämna något av elementen finns.
+Hur detaljerad metadata som ?r rimligt att ange varierar mellan dokument och applikationer, men den m?ngd som finns i portalprototypen ?r en grundm?ngd som b?r finnas med i alla VGR:s webbl?sningar om inte s?rskilda sk?l att utel?mna n?got av elementen finns.
 
-####Inlänkning av CSS-filer
-När man länkar in CSS-filer bör man göra det på ett sätt som gör att äldre webbläsare (som har obefintligt eller dåligt stöd för CSS) inte läser in dem. Vidare bör man också ange vilket eller vilka medier respektive CSS-fil är avsedd för.
+####Inl?nkning av CSS-filer
+N?r man l?nkar in CSS-filer b?r man g?ra det p? ett s?tt som g?r att ?ldre webbl?sare (som har obefintligt eller d?ligt st?d f?r CSS) inte l?ser in dem. Vidare b?r man ocks? ange vilket eller vilka medier respektive CSS-fil ?r avsedd f?r.
 
-Om behovet finns kan man också ladda en fil som innehåller fixar för Internet Explorer för Windows, som har betydligt buggigare och sämre stöd för CSS än övriga aktuella webbläsare. Detta gäller särskilt IE 7 och äldre. I IE 8 är stödet för CSS 2.1 jämförbart med modernare webbläsare, men även den versionen saknar fortfarande stöd för CSS 3.
+Om behovet finns kan man ocks? ladda en fil som inneh?ller fixar f?r Internet Explorer f?r Windows, som har betydligt buggigare och s?mre st?d f?r CSS ?n ?vriga aktuella webbl?sare. Detta g?ller s?rskilt IE 7 och ?ldre. I IE 8 ?r st?det f?r CSS 2.1 j?mf?rbart med modernare webbl?sare, men ?ven den versionen saknar fortfarande st?d f?r CSS 3.
 
-CSS-filerna i portalprototypen laddas in på följande sätt för att gömma dem från äldre webbläsare samt ladda en fil med buggfixar för Internet Explorer 7 och äldre:
+CSS-filerna i portalprototypen laddas in p? f?ljande s?tt f?r att g?mma dem fr?n ?ldre webbl?sare samt ladda en fil med buggfixar f?r Internet Explorer 7 och ?ldre:
 
-	
-	<style type#"text/css" media#"screen,projection">
-	    @import '/css/grids-min.css'; /* YUI Grids CSS */
-	    @import '/css/main.css'; /* Global CSS */
-	    @import '/js/yui/assets/tabview.css'; /* CSS för YUI-widgets */
-	    @import '/js/yui/assets/border_tabs.css'; /* CSS för YUI-widgets */
-	    @import '/js/yui/assets/container.css'; /* CSS för YUI-widgets */
-	    @import '/js/yui/assets/skins/vgr/container.css'; /* CSS för YUI-widgets */
-	</style>
-	<!-- CSS för IE/Win -->
-	<!--[lt IE 8](if)>
-	<link rel#"stylesheet" href#"/css/ie.css" type#"text/css" media#"screen" />
-	<![endif]-->
-	<!-- CSS för utskrift -->
-	<link rel#"stylesheet" href#"/css/print.css" type#"text/css" media#"print" />
-	
 
-Med "äldre webbläsare" avses här i första hand Netscape 4 och äldre, Internet Explorer för Mac samt Internet Explorer 4 och äldre för Windows.
+    <style type#"text/css" media"screen,projection">
+        @import '/css/grids-min.css'; /* YUI Grids CSS */
+        @import '/css/main.css'; /* Global CSS */
+        @import '/js/yui/assets/tabview.css'; /* CSS f?r YUI-widgets */
+        @import '/js/yui/assets/border_tabs.css'; /* CSS f?r YUI-widgets */
+        @import '/js/yui/assets/container.css'; /* CSS f?r YUI-widgets */
+        @import '/js/yui/assets/skins/vgr/container.css'; /* CSS f?r YUI-widgets */
+    </style>
+    <!-- CSS f?r IE/Win -->
+    <!-- [ 8 ]  ( 8 ) (IE)(lt)(if)>
+    <link rel#"stylesheet" href"/css/ie.css" type#"text/css" media"screen" />
+    <! [ endif ]  ( endif ) -->
+    <!-- CSS f?r utskrift -->
+    <link rel#"stylesheet" href"/css/print.css" type#"text/css" media"print" />
+    
 
-`media`-attributet används för att styra vilket eller vilka media de olika CSS-filerna används till. Genom att ange `media#"screen,projection"`  på `style`-elementet kommer filerna som laddas med `@import` att endast användas för visning på skärm eller projektor, och inte vid utskrift. Omvänt kommer filen som laddas med `link`-elementet att enbart användas vid utskrift eftersom `link`-elementet innehåller `media#"print"`. Det gör att man enkelt kan göra så att till exempel layout, typsnitt och textstorlek automatisk anpassas för utskrift när användaren skriver ut ett dokument från sin webbläsare, utan att utvecklaren behöver skapa en särskild sida för utskrift.
+Med "?ldre webbl?sare" avses h?r i f?rsta hand Netscape 4 och ?ldre, Internet Explorer f?r Mac samt Internet Explorer 4 och ?ldre f?r Windows.
 
-Avsnittet som laddar in en CSS-fil enbart för Internet Explorer för Windows använder en teknik som Microsoft kallar för [Conditional Comments](http://msdn2.microsoft.com/en-us/library/ms537512(VS.85).aspx). Den stöds av Internet Explorer 5 och senare. Övriga webbläsare behandlar denna typ av kommentar som en vanlig HTML-kommentar, bortser från innehållet och laddar följaktligen inte in CSS-filen som anges där.
+`media`-attributet anv?nds f?r att styra vilket eller vilka media de olika CSS-filerna anv?nds till. Genom att ange `media#"screen,projection"`  p? `style`-elementet kommer filerna som laddas med `@import` att endast anv?ndas f?r visning p? sk?rm eller projektor, och inte vid utskrift. Omv?nt kommer filen som laddas med `link`-elementet att enbart anv?ndas vid utskrift eftersom `link`-elementet inneh?ller `media"print"`. Det g?r att man enkelt kan g?ra s? att till exempel layout, typsnitt och textstorlek automatisk anpassas f?r utskrift n?r anv?ndaren skriver ut ett dokument fr?n sin webbl?sare, utan att utvecklaren beh?ver skapa en s?rskild sida f?r utskrift.
 
-Mer detaljerade riktlinjer kring CSS finns i avsnittet [CSS](#CSS).
+Avsnittet som laddar in en CSS-fil enbart f?r Internet Explorer f?r Windows anv?nder en teknik som Microsoft kallar f?r [Conditional Comments](http://msdn2.microsoft.com/en-us/library/ms537512(VS.85).aspx ). Den st?ds av Internet Explorer 5 och senare. ?vriga webbl?sare behandlar denna typ av kommentar som en vanlig HTML-kommentar, bortser fr?n inneh?llet och laddar f?ljaktligen inte in CSS-filen som anges d?r.
 
-####Inlänkning av !JavaScript-filer
-Det sista innehållet i `head`-elementet i portalprototypen är en rad `script`-element som laddar globala !JavaScriptfiler som används på de flesta sidor i prototypen:
+Mer detaljerade riktlinjer kring CSS finns i avsnittet  [ #CSS CSS ]  ( #CSS CSS ) .
 
-	
-	<script type#"text/javascript" src#"/js/yui/utilities.js"></script>
-	<script type#"text/javascript" src#"/js/yui/container-min.js"></script>
-	<script type#"text/javascript" src#"/js/yui/tabview-min.js"></script>
-	<script type#"text/javascript" src#"/js/vgr.global.js"></script>
-	
+####Inl?nkning av !JavaScript-filer
+Det sista inneh?llet i `head`-elementet i portalprototypen ?r en rad `script`-element som laddar globala !JavaScriptfiler som anv?nds p? de flesta sidor i prototypen:
 
-Det är dels filer från !JavaScriptramverket [Yahoo! User Interface Library (YUI)](http://developer.yahoo.com/yui/) som laddas, dels en fil som innehåller globala script som är specialskrivna för prototypen. Ordningen är viktig eftersom filen `/js/vgr.global.js` innehåller funktioner som är beroende av att övriga filer laddats.
 
-All !JavaScriptkod ska ligga i externa filer. I idealfallet skulle de också ligga på ett och samma ställe i HTML-koden, men eftersom till exempel portlets i en portalmiljö inte alltid har möjlighet att lägga till saker i `head`-elementet går det också att ladda in eventuella scriptfiler först i varje enskild portlet. Exempel på detta finns i portalprototypen.
+    <script type#"text/javascript" src"/js/yui/utilities.js"></script>
+    <script type#"text/javascript" src"/js/yui/container-min.js"></script>
+    <script type#"text/javascript" src"/js/yui/tabview-min.js"></script>
+    <script type#"text/javascript" src"/js/vgr.global.js"></script>
+    
 
-Mer detaljerade riktlinjer kring !JavaScript finns i avsnittet [JavaScript](#JavaScript).
+Det ?r dels filer fr?n !JavaScriptramverket [Yahoo! User Interface Library (YUI)](http://developer.yahoo.com/yui/ ) som laddas, dels en fil som inneh?ller globala script som ?r specialskrivna f?r prototypen. Ordningen ?r viktig eftersom filen `/js/vgr.global.js` inneh?ller funktioner som ?r beroende av att ?vriga filer laddats.
+
+All !JavaScriptkod ska ligga i externa filer. I idealfallet skulle de ocks? ligga p? ett och samma st?lle i HTML-koden, men eftersom till exempel portlets i en portalmilj? inte alltid har m?jlighet att l?gga till saker i `head`-elementet g?r det ocks? att ladda in eventuella scriptfiler f?rst i varje enskild portlet. Exempel p? detta finns i portalprototypen.
+
+Mer detaljerade riktlinjer kring !JavaScript finns i avsnittet  [ #JavaScript JavaScript ]  ( #JavaScript JavaScript ) .
 
 ####`body`-elementet
-För mer avancerad gränssnittsfunktionalitet använder portalprototypen kontroller från YUI. För att de ska få rätt utseende har `body`-elementet ett klassnamn:
+F?r mer avancerad gr?nssnittsfunktionalitet anv?nder portalprototypen kontroller fr?n YUI. F?r att de ska f? r?tt utseende har `body`-elementet ett klassnamn:
 
-	
-	<body class#"yui-skin-vgr">
-	
 
-Mer information om hur man applicerar skins på YUI-kontroller finns i [Understanding YUI Skins](http://developer.yahoo.com/yui/articles/skinning/).
+    <body class="yui-skin-vgr">
+    
+
+Mer information om hur man applicerar skins p? YUI-kontroller finns i [Understanding YUI Skins](http://developer.yahoo.com/yui/articles/skinning/ ).
 
 ####Portlets/moduler
-I en portal kommer naturligtvis mycket av innehållet från portlets. För att kunna ge alla ingående portlets ett gemensamt utseende och beteende behöver de vara uppbyggda enligt samma HTML-struktur. I portalprototypen ser kodskalet för en modul ut så här:
+I en portal kommer naturligtvis mycket av inneh?llet fr?n portlets. F?r att kunna ge alla ing?ende portlets ett gemensamt utseende och beteende beh?ver de vara uppbyggda enligt samma HTML-struktur. I portalprototypen ser kodskalet f?r en modul ut s? h?r:
 
-	
-	<div id#"module-mymodule" class#"module">
-	    <h2>Modulrubrik</h2>
-	    <div class#"module-content">
-	        <p>Modulinnehåll</p>
-	    </div>
-	</div>
-	
 
-Portletens innehåll ska alltså ligga i `<div class#"module-content"></div>`.
+    <div id#"module-mymodule" class"module">
+        <h2>Modulrubrik</h2>
+        <div class="module-content">
+            <p>Modulinneh?ll</p>
+        </div>
+    </div>
+    
 
-En utförligare beskrivning av hur en modul är uppbyggd finns i [Modul/portletstruktur](http://code.google.com/p/oppna-program-portalramverk/wiki/ModulStruktur).
+Portletens inneh?ll ska allts? ligga i `<div class="module-content"></div>`.
 
-###Allmänna riktlinjer
-Här följer ett antal allmänna riktlinjer för HTML som dels underlättar underhåll, dels gör det enklare att uppnå ett fullgott resultat.
+En utf?rligare beskrivning av hur en modul ?r uppbyggd finns i [Modul/portletstruktur](https://github.com/Vastra-Gotalandsregionen/oppna-program-portalramverk/wiki/ModulStruktur ).
 
-####Överspecificera inte
-Ett vanligt misstag är att använda onödigt många klasser i sin HTML. När till exempel en lista ska märkas upp är det nästan aldrig nödvändigt att ge varje listelement ett `class`-attribut. Både CSS och !JavaScript kan komma åt de enskilda listelementen ändå genom att utgå från själva listelementet.
+###Allm?nna riktlinjer
+H?r f?ljer ett antal allm?nna riktlinjer f?r HTML som dels underl?ttar underh?ll, dels g?r det enklare att uppn? ett fullgott resultat.
 
-Undvik att skriva så här:
+####?verspecificera inte
+Ett vanligt misstag ?r att anv?nda on?digt m?nga klasser i sin HTML. N?r till exempel en lista ska m?rkas upp ?r det n?stan aldrig n?dv?ndigt att ge varje listelement ett `class`-attribut. B?de CSS och !JavaScript kan komma ?t de enskilda listelementen ?nd? genom att utg? fr?n sj?lva listelementet.
 
-	
-	<ul id#"news-list">
-	    <li class#"news-list-item">
-	        <a href#"#" class#"news-list-link"></a>
-	    </li>
-	    <li class#"news-list-item">
-	        <a href#"#" class#"news-list-link"></a>
-	    </li>
-	    <li class#"news-list-item">
-	        <a href#"#" class#"news-list-link"></a>
-	    </li>
-	</ul>
-	
+Undvik att skriva s? h?r:
 
-Det är nästan alltid fullt tillräckligt, och därmed bättre, att skriva så här:
 
-	
-	<ul id#"news-list">
-	    <li>
-	        <a href#"#"></a>
-	    </li>
-	    <li>
-	        <a href#"#"></a>
-	    </li>
-	    <li>
-	        <a href#"#"></a>
-	    </li>
-	</ul>
-	
+    <ul id="news-list">
+        <li class="news-list-item">
+            <a href#"#" class"news-list-link"></a>
+        </li>
+        <li class="news-list-item">
+            <a href#"#" class"news-list-link"></a>
+        </li>
+        <li class="news-list-item">
+            <a href#"#" class"news-list-link"></a>
+        </li>
+    </ul>
+    
 
-Motsvarande CSS skulle i det första fallet kunna se ut så här:
+Det ?r n?stan alltid fullt tillr?ckligt, och d?rmed b?ttre, att skriva s? h?r:
 
-	
-	#news-list .news-list-item .news-list-link { }
-	
 
-Men detta är fullt tillräckligt och mycket enklare att läsa:
+    <ul id="news-list">
+        <li>
+            <a href="#"></a>
+        </li>
+        <li>
+            <a href="#"></a>
+        </li>
+        <li>
+            <a href="#"></a>
+        </li>
+    </ul>
+    
 
-	
-	#news-list a { }
-	
+Motsvarande CSS skulle i det f?rsta fallet kunna se ut s? h?r:
+
+
+    1. news-list .news-list-item .news-list-link { }
+    
+
+Men detta ?r fullt tillr?ckligt och mycket enklare att l?sa:
+
+
+    1. news-list a { }
+    
 
 ####Undvik inline-CSS
-Undvik att ange CSS med hjälp av `style`-attribut. Det försvårar underhåll, saknar stöd för media-specifik CSS och gör att webbläsare inte kan cacha CSS-koden. All CSS bör i första hand specificeras i externa filer och i undantagsfall i `style`-element i `head`-elementet.
+Undvik att ange CSS med hj?lp av `style`-attribut. Det f?rsv?rar underh?ll, saknar st?d f?r media-specifik CSS och g?r att webbl?sare inte kan cacha CSS-koden. All CSS b?r i f?rsta hand specificeras i externa filer och i undantagsfall i `style`-element i `head`-elementet.
 
 ####Undvik event handlers i HTML-kod
-Skriv inga event handlers för !JavaScript direkt i HTML-koden. Använd alltid externt laddad !JavaScript. Anta att en funktion som heter `VGR.linkInfo.init()` ska köras när sidan har laddats. Skriv då inte så här:
+Skriv inga event handlers f?r !JavaScript direkt i HTML-koden. Anv?nd alltid externt laddad !JavaScript. Anta att en funktion som heter `VGR.linkInfo.init()` ska k?ras n?r sidan har laddats. Skriv d? inte s? h?r:
 
-	
-	<body onload#"VGR.linkInfo.init()">
-	
 
-Lägg i stället anropet i en extern fil och använd funktionen [onDOMReady()](http://developer.yahoo.com/yui/docs/YAHOO.util.Event.html#method_onDOMReady) som följer med YUI:
+    <body onload="VGR.linkInfo.init()">
+    
 
-	
-	YAHOO.util.Event.onDOMReady(function() {
-	    VGR.linkInfo.init();
-	});
-	
+L?gg i st?llet anropet i en extern fil och anv?nd funktionen [onDOMReady()](http://developer.yahoo.com/yui/docs/YAHOO.util.Event.html#method_onDOMReady ) som f?ljer med YUI:
 
-Det går att köra flera funktioner på detta sätt. Det går även att ha flera förekomster av `onDOMReady()` i olika !JavaScriptfiler, vilket gör att det blir mycket flexibelt att lägga till eller ta bort !JavaScriptanrop. Fler exempel på hur detta går till finns i portalprototypen, till exempel i de scriptfiler som laddas för enskilda "portlets".
+
+    YAHOO.util.Event.onDOMReady(function() {
+        VGR.linkInfo.init();
+    });
+    
+
+Det g?r att k?ra flera funktioner p? detta s?tt. Det g?r ?ven att ha flera f?rekomster av `onDOMReady()` i olika !JavaScriptfiler, vilket g?r att det blir mycket flexibelt att l?gga till eller ta bort !JavaScriptanrop. Fler exempel p? hur detta g?r till finns i portalprototypen, till exempel i de scriptfiler som laddas f?r enskilda "portlets".
 
 ##CSS
-För att styra presentationen av webblösningar ska [CSS 2.1](http://www.w3.org/TR/CSS21/) plus de delar av CSS 3 som har implementerats av webbläsare i tillräckligt hög grad användas. Observera att det mycket väl går att använda CSS som inte stöds av alla aktuella webbläsare så länge det inte medför att innehåll eller funktionalitet blir lidande i de webbläsare som har ofullständigt stöd.
+F?r att styra presentationen av webbl?sningar ska [CSS 2.1](http://www.w3.org/TR/CSS21/ ) plus de delar av CSS 3 som har implementerats av webbl?sare i tillr?ckligt h?g grad anv?ndas. Observera att det mycket v?l g?r att anv?nda CSS som inte st?ds av alla aktuella webbl?sare s? l?nge det inte medf?r att inneh?ll eller funktionalitet blir lidande i de webbl?sare som har ofullst?ndigt st?d.
 
 ###Validering
-Ta för vana att validera all CSS regelbundet, och särskilt före leverans. Även om fel i CSS i många fall inte är lika kritiska som felaktigheter i HTML kan man ofta hitta svaret till skillnader i presentationen i felaktig CSS. Det finns mer utförliga regler för hur webbläsare ska hantera felaktig CSS än det gör för felaktig HTML, men det förekommer ändå skillnader i hur de beter sig.
+Ta f?r vana att validera all CSS regelbundet, och s?rskilt f?re leverans. ?ven om fel i CSS i m?nga fall inte ?r lika kritiska som felaktigheter i HTML kan man ofta hitta svaret till skillnader i presentationen i felaktig CSS. Det finns mer utf?rliga regler f?r hur webbl?sare ska hantera felaktig CSS ?n det g?r f?r felaktig HTML, men det f?rekommer ?nd? skillnader i hur de beter sig.
 
-Det huvudsakliga verktyget för validering av CSS är W3C:s CSS-validerare, en gratistjänst som finns på http://jigsaw.w3.org/css-validator/.
+Det huvudsakliga verktyget f?r validering av CSS ?r W3C:s CSS-validerare, en gratistj?nst som finns p? http://jigsaw.w3.org/css-validator/.
 
-I CSS-validerarens webbaserade gränssnitt kan man ange den kod som ska valideras genom att:
+I CSS-validerarens webbaserade gr?nssnitt kan man ange den kod som ska valideras genom att:
 
   * ange en URL
   * ladda upp en fil
-  * klistra in kod i ett textfält
+  * klistra in kod i ett textf?lt
 
-Avancerade inställningar kan göras vid behov. Notera att CSS-valideraren är förinställd på att validera mot CSS 2.1-specifikationen. Om stilmallarna använder selektorer eller egenskaper som definieras i en senare version av CSS måste man manuellt ange vilken version valideraren ska använda. Val för detta finns i validerarens utökade gränssnitt.
+Avancerade inst?llningar kan g?ras vid behov. Notera att CSS-valideraren ?r f?rinst?lld p? att validera mot CSS 2.1-specifikationen. Om stilmallarna anv?nder selektorer eller egenskaper som definieras i en senare version av CSS m?ste man manuellt ange vilken version valideraren ska anv?nda. Val f?r detta finns i validerarens ut?kade gr?nssnitt.
 
-Var medveten om att CSS-egenskaper som använder så kallade [vendor-prefix](http://www.w3.org/TR/CSS21/syndata.html#vendor-keywords) alltid ger valideringsfel. Det innebär inte att de per automatik är förbjudna att använda, men man måste manuellt bortse från dem när man använder CSS-validering för att hitta riktiga fel som glömda semikolon eller annan felaktig syntax.
+Var medveten om att CSS-egenskaper som anv?nder s? kallade [vendor-prefix](http://www.w3.org/TR/CSS21/syndata.html#vendor-keywords ) alltid ger valideringsfel. Det inneb?r inte att de per automatik ?r f?rbjudna att anv?nda, men man m?ste manuellt bortse fr?n dem n?r man anv?nder CSS-validering f?r att hitta riktiga fel som gl?mda semikolon eller annan felaktig syntax.
 
 ###Ramverk
-I prototypen för portalramverket har ett så kallat gridsystem använts för att skapa layouten. Anledningen till detta är att det underlättar för implementering av layoutval i Websphere Portal Server. Systemet som används är [YUI Grids CSS](http://developer.yahoo.com/yui/grids/).
+I prototypen f?r portalramverket har ett s? kallat gridsystem anv?nts f?r att skapa layouten. Anledningen till detta ?r att det underl?ttar f?r implementering av layoutval i Websphere Portal Server. Systemet som anv?nds ?r [YUI Grids CSS](http://developer.yahoo.com/yui/grids/ ).
 
-YUI Grids CSS gör det möjligt att genom att skapa en struktur av HTML-element med speciella klassnamn bygga upp i det närmaste obegränsat antal layouter utan att behöva skriva ny CSS-kod för varje enskilt fall. Fullständig dokumentation finns på YUI Grids CSS-webbplatsen, men här är ett exempel på en tvåspaltslayout från portalprototypen:
+YUI Grids CSS g?r det m?jligt att genom att skapa en struktur av HTML-element med speciella klassnamn bygga upp i det n?rmaste obegr?nsat antal layouter utan att beh?va skriva ny CSS-kod f?r varje enskilt fall. Fullst?ndig dokumentation finns p? YUI Grids CSS-webbplatsen, men h?r ?r ett exempel p? en tv?spaltslayout fr?n portalprototypen:
 
-	
-	<div id#"doc3" class#"yui-t5">
-	    <div id#"hd">
-	    </div>
-	    <div id#"bd">
-	        <div id#"yui-main">
-	            <div class#"yui-b">
-	            </div>
-	        </div>
-	        <div class#"yui-b">
-	        </div>
-	    </div>
-	</div>
-	
 
-Det som gör att detta blir en tvåspaltslayout (där den högra spalten har fast bredd) är dels HTML-strukturen, dels klasserna.
+    <div id#"doc3" class"yui-t5">
+        <div id="hd">
+        </div>
+        <div id="bd">
+            <div id="yui-main">
+                <div class="yui-b">
+                </div>
+            </div>
+            <div class="yui-b">
+            </div>
+        </div>
+    </div>
+    
 
-  * `id#"doc3"` gör att hela layouten får 100% bredd och är flexibel
-  * `class#"yui-t5"` skapar två spalter med en smal och fast spalt till höger
-  * `id#"hd"` och `id#"bd"` är behållare för sidhuvud respektive innehåll (hd # head, bd # body)
-  * `id#"yui-main"` anger att detta element innehåller det som anses vara huvudinnehåll
-  * `class#"yui-b"` anger att elementet är ett innehållsblock som ska vara med i layouten
+Det som g?r att detta blir en tv?spaltslayout (d?r den h?gra spalten har fast bredd) ?r dels HTML-strukturen, dels klasserna.
 
-Genom att byta id och/eller klassnamn kan man enkelt skapa olika varianter av denna layout. Om man till exempel ändrar `id#"doc3"` till `id#"doc2"` blir layouten 950px bred och centrerad horisontellt.
+  * `id="doc3"` g?r att hela layouten f?r 100% bredd och ?r flexibel
+  * `class="yui-t5"` skapar tv? spalter med en smal och fast spalt till h?ger
+  * `id#"hd"` och `id"bd"` ?r beh?llare f?r sidhuvud respektive inneh?ll (hd # head, bd  body)
+  * `id="yui-main"` anger att detta element inneh?ller det som anses vara huvudinneh?ll
+  * `class="yui-b"` anger att elementet ?r ett inneh?llsblock som ska vara med i layouten
 
-###Allmänna riktlinjer
-Här följer ett antal allmänna riktlinjer för CSS som dels underlättar underhåll, dels gör det enklare att uppnå ett fullgott resultat.
+Genom att byta id och/eller klassnamn kan man enkelt skapa olika varianter av denna layout. Om man till exempel ?ndrar `id#"doc3"` till `id"doc2"` blir layouten 950px bred och centrerad horisontellt.
+
+###Allm?nna riktlinjer
+H?r f?ljer ett antal allm?nna riktlinjer f?r CSS som dels underl?ttar underh?ll, dels g?r det enklare att uppn? ett fullgott resultat.
 
 ####Skrivregler
-För att underlätta samarbete mellan olika utvecklare såväl som framtida underhåll är det bra om man alltid använder samma format när man skriver CSS-regler. I den CSS som är skriven för portalprototypen har följande format använts (med enstaka undantag):
+F?r att underl?tta samarbete mellan olika utvecklare s?v?l som framtida underh?ll ?r det bra om man alltid anv?nder samma format n?r man skriver CSS-regler. I den CSS som ?r skriven f?r portalprototypen har f?ljande format anv?nts (med enstaka undantag):
 
 Regler med flera egenskaper:
 
-	
-	h1 {
-	    margin-bottom:1em;
-	    font-size:2em;
-	}
-	
+
+    h1 {
+        margin-bottom:1em;
+        font-size:2em;
+    }
+    
 
 Regler med en egenskap:
 
-	
-	h1 {font-size:2em;}
-	
+
+    h1 {font-size:2em;}
+    
 
 Regler med multipla selektorer:
 
-	
-	h1,
-	h2,
-	h3 {
-	    margin-bottom:0;
-	    font-family:Arial, Helvetica, sans-serif;
-	}
-	
 
-####Använd shorthand
-I CSS finns många sätt att skriva regler i kortare format, _shorthand_, för att på så sätt göra koden mer kompakt och överskådlig. Anta att ett element ska ha olika marginal åt alla fyra håll. Då kan man skriva på följande sätt:
+    h1,
+    h2,
+    h3 {
+        margin-bottom:0;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+    
 
-	
-	#my-element {
-	    margin-top:1em;
-	    margin-right:2em;
-	    margin-bottom:3em;
-	    margin-left:4em;
-	}
-	
+####Anv?nd shorthand
+I CSS finns m?nga s?tt att skriva regler i kortare format, _shorthand_, f?r att p? s? s?tt g?ra koden mer kompakt och ?versk?dlig. Anta att ett element ska ha olika marginal ?t alla fyra h?ll. D? kan man skriva p? f?ljande s?tt:
 
-Det fungerar och är inte felaktigt. Det är däremot ineffektivt och leder i längden till onödigt stora och svåröverskådliga CSS-filer. Ett mer kompakt sätt att ange marginalerna på är detta:
 
-	
-	#my-element {margin:1em 2em 3em 4em;}
-	
+    1. my-element {
+        margin-top:1em;
+        margin-right:2em;
+        margin-bottom:3em;
+        margin-left:4em;
+    }
+    
 
-I detta sätt att skriva anges värdena i ordningen top, right, bottom, left.
+Det fungerar och ?r inte felaktigt. Det ?r d?remot ineffektivt och leder i l?ngden till on?digt stora och sv?r?versk?dliga CSS-filer. Ett mer kompakt s?tt att ange marginalerna p? ?r detta:
 
-Samma metod kan användas för egenskaperna `padding` och `border`.
 
-På liknande sätt kan även egenskaper som berör text skrivas ihop. Följande regel:
+    1. my-element {margin:1em 2em 3em 4em;}
+    
 
-	
-	h1 {
-	    font-weight:bold;
-	    font-size:1.7em;
-	    line-height:1.0;
-	    font-family:Arial, Helvetica, sans-serif;
-	}
-	
+I detta s?tt att skriva anges v?rdena i ordningen top, right, bottom, left.
 
-Kan i stället skrivas så här:
+Samma metod kan anv?ndas f?r egenskaperna `padding` och `border`.
 
-	
-	h1 {font:bold 1.7em/1.0 Arial, Helvetica, sans-serif;}
-	
+P? liknande s?tt kan ?ven egenskaper som ber?r text skrivas ihop. F?ljande regel:
 
-Det finns som tidigare nämnts ett flertal sätt att skriva shorthand-CSS. För en fullständig beskrivning av dessa, se W3C:s [CSS 2.1-specifikation](http://www.w3.org/TR/CSS21/).
+
+    h1 {
+        font-weight:bold;
+        font-size:1.7em;
+        line-height:1.0;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+    
+
+Kan i st?llet skrivas s? h?r:
+
+
+    h1 {font:bold 1.7em/1.0 Arial, Helvetica, sans-serif;}
+    
+
+Det finns som tidigare n?mnts ett flertal s?tt att skriva shorthand-CSS. F?r en fullst?ndig beskrivning av dessa, se W3C:s [CSS 2.1-specifikation](http://www.w3.org/TR/CSS21/ ).
 
 ####Ange egenskaper i en konsekvent ordning
-För att underlätta samarbete mellan olika utvecklare såväl som framtida underhåll är det bra om man alltid skriver enskilda egenskaper i CSS-regler i samma ordning. Ordningen har ingen praktisk betydelse för slutresultatet i webbläsaren, men om man som utvecklare vet att ordningen alltid är densamma går det snabbare att sätta sig in i koden och göra ändringar.
+F?r att underl?tta samarbete mellan olika utvecklare s?v?l som framtida underh?ll ?r det bra om man alltid skriver enskilda egenskaper i CSS-regler i samma ordning. Ordningen har ingen praktisk betydelse f?r slutresultatet i webbl?saren, men om man som utvecklare vet att ordningen alltid ?r densamma g?r det snabbare att s?tta sig in i koden och g?ra ?ndringar.
 
-I portalprototypen har följande ordning använts som riktlinje:
+I portalprototypen har f?ljande ordning anv?nts som riktlinje:
 
-	
-	display
-	position
-	top
-	right
-	bottom
-	left
-	z-index
-	float
-	clear
-	width
-	height
-	margin
-	padding
-	list-style
-	border
-	border-width
-	border-style
-	border-color
-	color
-	background
-	background-color
-	background-image
-	background-repeat
-	background-position
-	font
-	font-weight
-	font-size
-	line-height
-	font-family
-	text-decoration
-	text-align
-	white-space
-	
+
+    display
+    position
+    top
+    right
+    bottom
+    left
+    z-index
+    float
+    clear
+    width
+    height
+    margin
+    padding
+    list-style
+    border
+    border-width
+    border-style
+    border-color
+    color
+    background
+    background-color
+    background-image
+    background-repeat
+    background-position
+    font
+    font-weight
+    font-size
+    line-height
+    font-family
+    text-decoration
+    text-align
+    white-space
+    
 
 ####Undvik CSS-hack
-I de fall där skillnader i implementering mellan webbläsare gör det nödvändigt att förse olika webbläsare med olika CSS för att uppnå samma resultat är det önskvärt att undvika så kallade [CSS-hack](http://css-discuss.incutio.com/?page#CssHack).
+I de fall d?r skillnader i implementering mellan webbl?sare g?r det n?dv?ndigt att f?rse olika webbl?sare med olika CSS f?r att uppn? samma resultat ?r det ?nskv?rt att undvika s? kallade [CSS-hack](http://css-discuss.incutio.com/?page=CssHack ).
 
-CSS-hack innebär att man utnyttjar webbläsarbuggar och skillnader i CSS-implementationer för att gömma enskilda CSS-regler från vissa webbläsare eller att ge webbläsare med bristande CSS-stöd anpassade regler. Eftersom CSS-hack i de flesta fall bygger på inofficiella buggar anses de av många vara osäkra att använda. Best practice är att undvika dem så långt det är möjligt.
+CSS-hack inneb?r att man utnyttjar webbl?sarbuggar och skillnader i CSS-implementationer f?r att g?mma enskilda CSS-regler fr?n vissa webbl?sare eller att ge webbl?sare med bristande CSS-st?d anpassade regler. Eftersom CSS-hack i de flesta fall bygger p? inofficiella buggar anses de av m?nga vara os?kra att anv?nda. Best practice ?r att undvika dem s? l?ngt det ?r m?jligt.
 
-I praktiken är det endast Internet Explorer som behöver få anpassad CSS, eftersom övriga webbläsare som är aktuella har mycket gott stöd för CSS. För Internet Explorer för Windows finns Conditional Comments som ett säkrare alternativ till CSS-hack. Conditional Comments beskrivs närmare i avsnittet "Inlänkning av CSS-filer".
+I praktiken ?r det endast Internet Explorer som beh?ver f? anpassad CSS, eftersom ?vriga webbl?sare som ?r aktuella har mycket gott st?d f?r CSS. F?r Internet Explorer f?r Windows finns Conditional Comments som ett s?krare alternativ till CSS-hack. Conditional Comments beskrivs n?rmare i avsnittet "Inl?nkning av CSS-filer".
 
-I den IE-specifika CSS-filen kan dock ett CSS-hack användas för att skilja olika versioner av IE åt. Det så kallade [Star html-hacket](http://css-discuss.incutio.com/?page#StarHtmlHack) fungerar endast i versioner tidigare än 7 –  i IE 7 är den bugg det baseras på åtgärdad. Eftersom det är högst osannolikt att den buggen återkommer i nyare versioner av IE är det ett säkert sätt att påverka endast IE 6 och tidigare. Exempel på detta finns i filen `css/ie.css` i portalprototypen.
+I den IE-specifika CSS-filen kan dock ett CSS-hack anv?ndas f?r att skilja olika versioner av IE ?t. Det s? kallade [Star html-hacket](http://css-discuss.incutio.com/?page=StarHtmlHack ) fungerar endast i versioner tidigare ?n 7 ?  i IE 7 ?r den bugg det baseras p? ?tg?rdad. Eftersom det ?r h?gst osannolikt att den buggen ?terkommer i nyare versioner av IE ?r det ett s?kert s?tt att p?verka endast IE 6 och tidigare. Exempel p? detta finns i filen `css/ie.css` i portalprototypen.
 
-####Använd enhetlig namngivning för klasser och id
-Ytterligare en stilfråga som underlättar samarbetet mellan olika utvecklare är att använda samma skrivregler för id och klassnamn. I portalprototypen används enbart gemener, och klasser eller id som består av flera ord separeras med bindestreck. Exempel:
+####Anv?nd enhetlig namngivning f?r klasser och id
+Ytterligare en stilfr?ga som underl?ttar samarbetet mellan olika utvecklare ?r att anv?nda samma skrivregler f?r id och klassnamn. I portalprototypen anv?nds enbart gemener, och klasser eller id som best?r av flera ord separeras med bindestreck. Exempel:
 
-	
-	#login-status { }
-	.search-module { }
-	
+
+    1. login-status { }
+    .search-module { }
+    
 
 ##!JavaScript
-Grundtanken med att använda !JavaScript ska alltid vara att underlätta för användaren, inte att göra utvecklarens jobb lättare. Dessutom ska man alltid vara medveten om vad som händer när en användares webbläsare inte har !JavaScript aktiverat.
+Grundtanken med att anv?nda !JavaScript ska alltid vara att underl?tta f?r anv?ndaren, inte att g?ra utvecklarens jobb l?ttare. Dessutom ska man alltid vara medveten om vad som h?nder n?r en anv?ndares webbl?sare inte har !JavaScript aktiverat.
 
-All !JavaScript som används i VGR:s webblösningar ska vara applicerad enligt principen för [Progressive enhancement](http://en.wikipedia.org/wiki/Progressive_enhancement). I korthet innebär det att man först bygger en grundfunktionalitet som inte kräver !JavaScript, och därefter förfinar interaktionen genom att till exempel validera formulärinmatning i webbläsaren eller ladda nytt innehåll med hjälp av Ajax. På så sätt kommer användare vars webbläsare saknar stöd för !JavaScript att få en mer rudimentär, men ändå fungerande, interaktion i stället för att bli utestängda.
+All !JavaScript som anv?nds i VGR:s webbl?sningar ska vara applicerad enligt principen f?r [Progressive enhancement](http://en.wikipedia.org/wiki/Progressive_enhancement ). I korthet inneb?r det att man f?rst bygger en grundfunktionalitet som inte kr?ver !JavaScript, och d?refter f?rfinar interaktionen genom att till exempel validera formul?rinmatning i webbl?saren eller ladda nytt inneh?ll med hj?lp av Ajax. P? s? s?tt kommer anv?ndare vars webbl?sare saknar st?d f?r !JavaScript att f? en mer rudiment?r, men ?nd? fungerande, interaktion i st?llet f?r att bli utest?ngda.
 
 ###Validering
-!JavaScriptkod valideras inte på samma sätt som HTML eller CSS, men det finns verktyg som är utmärkta hjälpmedel för att hitta felaktigheter och potentiella källor till buggar. [JSLint](http://www.jslint.com/) är ett sådant.
+!JavaScriptkod valideras inte p? samma s?tt som HTML eller CSS, men det finns verktyg som ?r utm?rkta hj?lpmedel f?r att hitta felaktigheter och potentiella k?llor till buggar. [JSLint](http://www.jslint.com/ ) ?r ett s?dant.
 
-Som namnet avslöjar är JSLint en så kallad lint checker, ett program som rapporterar kodsekvenser som kan misstänkas skapa problem. Programmet är skrivet helt i !JavaScript och körs i webbläsaren. Det uppmuntrar också till gemensamma och tydliga skrivregler som minskar risken för missförstånd och buggar.
+Som namnet avsl?jar ?r JSLint en s? kallad lint checker, ett program som rapporterar kodsekvenser som kan misst?nkas skapa problem. Programmet ?r skrivet helt i !JavaScript och k?rs i webbl?saren. Det uppmuntrar ocks? till gemensamma och tydliga skrivregler som minskar risken f?r missf?rst?nd och buggar.
 
-Det går att göra en del inställningar som styr hur hård kontrollen som görs är. Rekommenderade inställningar för !JavaScript som ska användas i webbläsare är följande:
+Det g?r att g?ra en del inst?llningar som styr hur h?rd kontrollen som g?rs ?r. Rekommenderade inst?llningar f?r !JavaScript som ska anv?ndas i webbl?sare ?r f?ljande:
 
   * Strict whitespace
   * Assume a browser
   * Disallow undefined variables
   * Disallow leading `_` in identifiers
-  * Disallow ## and !
+  * Disallow == and !=
 
-All !JavaScriptkod som används i webblösningar inom VGR bör kontrolleras med hjälp av JSLint.
+All !JavaScriptkod som anv?nds i webbl?sningar inom VGR b?r kontrolleras med hj?lp av JSLint.
 
 ###Ramverk
-Som en grund för !JavaScriptprogrammering inom portalprototypen har ramverket [YUI](http://developer.yahoo.com/yui/) använts, men [http://jquery.com/ jQuery] kan också användas. De flesta script bygger på det och använder sig av funktionalitet från YUI för att förenkla och snabba upp programmeringen. Den version av YUI som används i prototypen är 2.4.1, men YUI har uppdaterats sedan prototypen byggdes.
+Som en grund f?r !JavaScriptprogrammering inom portalprototypen har ramverket [YUI](http://developer.yahoo.com/yui/ ) anv?nts, men [jQuery](http://jquery.com/ ) kan ocks? anv?ndas. De flesta script bygger p? det och anv?nder sig av funktionalitet fr?n YUI f?r att f?renkla och snabba upp programmeringen. Den version av YUI som anv?nds i prototypen ?r 2.4.1, men YUI har uppdaterats sedan prototypen byggdes.
 
-När användningen av ett !JavaScriptbibliotek är befogat bör jQuery användas i första hand. För att undvika krockar och inladdning av onödig kod bör inte fler än ett bibliotek användas samtidigt om inte mycket goda skäl finns.
+N?r anv?ndningen av ett !JavaScriptbibliotek ?r befogat b?r jQuery anv?ndas i f?rsta hand. F?r att undvika krockar och inladdning av on?dig kod b?r inte fler ?n ett bibliotek anv?ndas samtidigt om inte mycket goda sk?l finns.
 
-Mer utförlig information om !JavaScriptramverk finns i dokumentet [Bibliotek och ramverk för JavaScript](Granssnitt_Bibliotek_och_ramverk_for_JavaScript.md).
+Mer utf?rlig information om !JavaScriptramverk finns i dokumentet [Bibliotek och ramverk f?r JavaScript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Bibliotek_och_ramverk_for_JavaScript ).
 
 ###Kommentarer
-Använd gärna JSDoc-syntax för att kommentera !JavaScript. JSDoc är ett verktyg som använder kommentarer i !JavaScript för att generera en HTML-fil med dokumentation av scriptet. Mer information om JSDoc finns på [JSDoc Toolkit](http://jsdoctoolkit.org/).
+Anv?nd g?rna JSDoc-syntax f?r att kommentera !JavaScript. JSDoc ?r ett verktyg som anv?nder kommentarer i !JavaScript f?r att generera en HTML-fil med dokumentation av scriptet. Mer information om JSDoc finns p? [JSDoc Toolkit](http://jsdoctoolkit.org/ ).
  
-Här är ett exempel på hur JSDoc-syntax ser ut, hämtat från portalprototypen:
+H?r ?r ett exempel p? hur JSDoc-syntax ser ut, h?mtat fr?n portalprototypen:
 
-	
-	/**
-	 * Sets a cookie.
-	 * @param {String} name The name of the cookie to set.
-	 * @param {String} value The value of the cookie.
-	 * @param {Integer} expires Number of days until the cookie expires.
-	 * @param {String} path The path for which the cookie is valid.
-	 * @param {String} domain The domain name for which the cookie is valid.
-	 * @param {Boolean} secure Whether or not the cookie is secure.
-	 */
-	function setCookie(name, value, expires, path, domain, secure) {
-	    ...
-	}
-	
 
-Se de !JavaScriptfiler som används i portalprototypen för fler exempel på JSDoc-syntax.
+    /**
+     * Sets a cookie.
+     * @param {String} name The name of the cookie to set.
+     * @param {String} value The value of the cookie.
+     * @param {Integer} expires Number of days until the cookie expires.
+     * @param {String} path The path for which the cookie is valid.
+     * @param {String} domain The domain name for which the cookie is valid.
+     * @param {Boolean} secure Whether or not the cookie is secure.
+     */
+    function setCookie(name, value, expires, path, domain, secure) {
+        ...
+    }
+    
 
-Förutom att det underlättar skapandet av dokumentation uppmuntrar JSDoc även till kommentering av funktioner, vilket underlättar vid framtida underhåll och överlämning till andra utvecklare.
+Se de !JavaScriptfiler som anv?nds i portalprototypen f?r fler exempel p? JSDoc-syntax.
+
+F?rutom att det underl?ttar skapandet av dokumentation uppmuntrar JSDoc ?ven till kommentering av funktioner, vilket underl?ttar vid framtida underh?ll och ?verl?mning till andra utvecklare.
 
 ###Skrivregler
-Precis som för övrig kod underlättar det samarbete och underhåll om alla använder samma skrivregler. De konventioner som använts i portalprototypen är till stor del baserade på de som finns i dokumentet [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html).
+Precis som f?r ?vrig kod underl?ttar det samarbete och underh?ll om alla anv?nder samma skrivregler. De konventioner som anv?nts i portalprototypen ?r till stor del baserade p? de som finns i dokumentet [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html ).
 
-För egenutvecklade script används i portalprototypen ett "VGR"-prefix för att minimera risken för namnkrockar. I varje fil som definierar script som ska använda sig av detta prfix finns först denna rad:
+F?r egenutvecklade script anv?nds i portalprototypen ett "VGR"-prefix f?r att minimera risken f?r namnkrockar. I varje fil som definierar script som ska anv?nda sig av detta prfix finns f?rst denna rad:
 
-	
-	if (typeof VGR ### "undefined") { var VGR # {}; }
-	
 
-Där kontrolleras om variabeln `VGR` finns, och om inte så skapas den. Därefter läggs nya funktioner in under den på följande sätt:
+    if (typeof VGR === "undefined") { var VGR = {}; }
+    
 
-	
-	VGR.clearCookies # function() {
-	    ...
-	}
-	
+D?r kontrolleras om variabeln `VGR` finns, och om inte s? skapas den. D?refter l?ggs nya funktioner in under den p? f?ljande s?tt:
 
-På så sätt skyddas alla funktioner och variabler från andra script.
 
-###Allmänna riktlinjer
-Här följer ett antal allmänna riktlinjer som dels underlättar underhåll, dels gör det enklare att uppnå ett fullgott resultat.
+    VGR.clearCookies = function() {
+        ...
+    }
+    
 
-####Gör ingen interaktion beroende av mus
-Ett mycket vanligt misstag vid implementering av !JavaScriptlösningar är att skapa interaktivitet som kräver mus. Användare som endast använder tangentbordet för att navigera flyttar oftast inte muspekaren, utan flyttar i stället tangentbordsfokus genom att tabba sig fram eller med hjälp av andra kortkommandon. Det innebär att de endast kan interagera med element som kan få tangentbordsfokus, det vill säga länkar och formulärkontroller.
+P? s? s?tt skyddas alla funktioner och variabler fr?n andra script.
 
-Att göra funktionalitet beroende av mus, till exempel drag-and-drop utan tangentbordsalternativ, innebär därför stora tillgänglighetsproblem och får ej förekomma.
+###Allm?nna riktlinjer
+H?r f?ljer ett antal allm?nna riktlinjer som dels underl?ttar underh?ll, dels g?r det enklare att uppn? ett fullgott resultat.
 
-####Gör inga antaganden
-Skriv inte program som förutsätter att ett visst HTML-element finns i dokumentet. Kontrollera först att det verkligen finns. Anta att ett script ska lägga på eventhanterare på två länkar med olika id:n. Då kan man anta att elementen finns och skriva så här:
+####G?r ingen interaktion beroende av mus
+Ett mycket vanligt misstag vid implementering av !JavaScriptl?sningar ?r att skapa interaktivitet som kr?ver mus. Anv?ndare som endast anv?nder tangentbordet f?r att navigera flyttar oftast inte muspekaren, utan flyttar i st?llet tangentbordsfokus genom att tabba sig fram eller med hj?lp av andra kortkommandon. Det inneb?r att de endast kan interagera med element som kan f? tangentbordsfokus, det vill s?ga l?nkar och formul?rkontroller.
 
-	
-	var linkA # document.getElementById('linkA');
-	var linkB # document.getElementById('linkB');
-	linkA.onclick # alert('linkA');
-	linkB.onclick # alert('linkB');
-	
+Att g?ra funktionalitet beroende av mus, till exempel drag-and-drop utan tangentbordsalternativ, inneb?r d?rf?r stora tillg?nglighetsproblem och f?r ej f?rekomma.
 
-Problemet med det är att om antingen `addLang` eller `removeLang` inte finns kommer det att ge ett fel vid körningen. Ett bättre sätt är att först kontrollera att elementen faktiskt finns i det aktuella dokumentet:
+####G?r inga antaganden
+Skriv inte program som f?ruts?tter att ett visst HTML-element finns i dokumentet. Kontrollera f?rst att det verkligen finns. Anta att ett script ska l?gga p? eventhanterare p? tv? l?nkar med olika id:n. D? kan man anta att elementen finns och skriva s? h?r:
 
-	
-	var linkA # document.getElementById('linkA');
-	var linkB # document.getElementById('linkB');
-	if (!linkA || !linkB) { return; }
-	linkA.onclick # alert('linkA');
-	linkB.onclick # alert('linkB');
-	
 
-Om något av elementen inte finns i dokumentet avbryts scriptet innan det försöker anropa elementen, och inget fel uppstår.
+    var linkA = document.getElementById('linkA');
+    var linkB = document.getElementById('linkB');
+    linkA.onclick = alert('linkA');
+    linkB.onclick = alert('linkB');
+    
+
+Problemet med det ?r att om antingen `addLang` eller `removeLang` inte finns kommer det att ge ett fel vid k?rningen. Ett b?ttre s?tt ?r att f?rst kontrollera att elementen faktiskt finns i det aktuella dokumentet:
+
+
+    var linkA = document.getElementById('linkA');
+    var linkB = document.getElementById('linkB');
+    if (!linkA || !linkB) { return; }
+    linkA.onclick = alert('linkA');
+    linkB.onclick = alert('linkB');
+    
+
+Om n?got av elementen inte finns i dokumentet avbryts scriptet innan det f?rs?ker anropa elementen, och inget fel uppst?r.
 
 ##Referenser
-  1. XHTML 1.0 Strict: http://www.w3.org/TR/xhtml1/
-  1. W3C Markup Validation Service: http://validator.w3.org/
-  1. Firefox: http://www.mozilla.com/firefox/
-  1. HTML Validator Extension: http://users.skynet.be/mgueury/mozilla/
-  1. Tidy: http://tidy.sourceforge.net/
-  1. Quirks mode: http://en.wikipedia.org/wiki/Quirks_mode
-  1. Language tags in HTML and XML: http://www.w3.org/International/articles/language-tags/
-  1. Tutorial: Character sets & encodings in XHTML, HTML and CSS: http://www.w3.org/International/tutorials/tutorial-char-enc/
-  1. DCMI Metadata Terms: http://dublincore.org/documents/dcmi-terms/
-  1. Expressing Dublin Core in HTML/XHTML meta and link elements: http://dublincore.org/documents/dcq-html/
-  1. About Conditional Comments: http://msdn2.microsoft.com/en-us/library/ms537512(VS.85).aspx
-  1. YUI: http://developer.yahoo.com/yui/
-  1. jQuery: http://jquery.com/
-  1. Understanding YUI Skins: http://developer.yahoo.com/yui/articles/skinning/
-  1. onDOMReady: http://developer.yahoo.com/yui/docs/YAHOO.util.Event.html1.method_onDOMReady
-  1. CSS 2.1 Specification: http://www.w3.org/TR/CSS21/
-  1. The W3C CSS Validation Service: http://jigsaw.w3.org/css-validator/
-  1. Yahoo! UI Library: Grids CSS: http://developer.yahoo.com/yui/grids/
-  1. CSS Hack: http://css-discuss.incutio.com/?page#CssHack
-  1. Star Html Hack: http://css-discuss.incutio.com/?page#StarHtmlHack
-  1. Progressive enhancement: http://en.wikipedia.org/wiki/Progressive_enhancement
-  1. JSLint: http://www.jslint.com/
-  1. JSDoc Homepage: http://jsdoc.sourceforge.net/
-  1. JSDoc Toolkit: http://jsdoctoolkit.org/
-  1. Code Conventions for the !JavaScript Programming Language: http://javascript.crockford.com/code.html
+  1.  XHTML 1.0 Strict: http://www.w3.org/TR/xhtml1/
+  1.  W3C Markup Validation Service: http://validator.w3.org/
+  1.  Firefox: http://www.mozilla.com/firefox/
+  1.  HTML Validator Extension: http://users.skynet.be/mgueury/mozilla/
+  1.  Tidy: http://tidy.sourceforge.net/
+  1.  Quirks mode: http://en.wikipedia.org/wiki/Quirks_mode
+  1.  Language tags in HTML and XML: http://www.w3.org/International/articles/language-tags/
+  1.  Tutorial: Character sets & encodings in XHTML, HTML and CSS: http://www.w3.org/International/tutorials/tutorial-char-enc/
+  1.  DCMI Metadata Terms: http://dublincore.org/documents/dcmi-terms/
+  1.  Expressing Dublin Core in HTML/XHTML meta and link elements: http://dublincore.org/documents/dcq-html/
+  1.  About Conditional Comments: http://msdn2.microsoft.com/en-us/library/ms537512(VS.85).aspx
+  1.  YUI: http://developer.yahoo.com/yui/
+  1.  jQuery: http://jquery.com/
+  1.  Understanding YUI Skins: http://developer.yahoo.com/yui/articles/skinning/
+  1.  onDOMReady: http://developer.yahoo.com/yui/docs/YAHOO.util.Event.html#method_onDOMReady
+  1.  CSS 2.1 Specification: http://www.w3.org/TR/CSS21/
+  1.  The W3C CSS Validation Service: http://jigsaw.w3.org/css-validator/
+  1.  Yahoo! UI Library: Grids CSS: http://developer.yahoo.com/yui/grids/
+  1.  CSS Hack: http://css-discuss.incutio.com/?page=CssHack
+  1.  Star Html Hack: http://css-discuss.incutio.com/?page=StarHtmlHack
+  1.  Progressive enhancement: http://en.wikipedia.org/wiki/Progressive_enhancement
+  1.  JSLint: http://www.jslint.com/
+  1.  JSDoc Homepage: http://jsdoc.sourceforge.net/
+  1.  JSDoc Toolkit: http://jsdoctoolkit.org/
+  1.  Code Conventions for the !JavaScript Programming Language: http://javascript.crockford.com/code.html

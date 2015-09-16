@@ -1,43 +1,58 @@
-# Sammanfattning för Leverantörer 
+
+
+
+
+# Sammanfattning f?r Leverant?rer 
+*Inneh?ll*
+
+* Sammanfattning f?r Leverant?rer 
+ * Upphandlingsmall 
+ * Presentationer 
+ * Strategier  
+ * Dokumentmallar  
+ * Governance 
+ * Referensarkitektur / Teknikstack 
+ * Webbutveckling & Mobilitet 
+ * ?vrigt 
 
 ## Upphandlingsmall 
-  * [exempel-IT-krav-upphandling-VGR.xlsx](dokument/upphandling/exempel-IT-krav-upphandling-VGR.xlsx)
+  * [exempel-IT-krav-upphandling-VGR.xlsx](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/upphandling/exempel-IT-krav-upphandling-VGR.xlsx )
 
 <hr>
 ## Presentationer 
-  * [Samtliga presentationer leverantörsseminarium 2014-10-10](dokument/presentationer/levarentorsdragningar-samlat-2014-10-10.pdf)
+  * [Samtliga presentationer leverant?rsseminarium 2014-10-10](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/presentationer/levarentorsdragningar-samlat-2014-10-10.pdf )
 
 <hr>
 ## Strategier  
-  * [Samling VGR Strategier](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/strategies)
+  * [Samling VGR Strategier](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/strategies )
 
 <hr>
 ## Dokumentmallar  
-  * [SAD (Systemarkitekturbeskrivning)](dokument/Mall_SAD_VGR_1.0.docx)
+  * [SAD (Systemarkitekturbeskrivning)](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/Mall_SAD_VGR_1.0.docx )
 
 <hr>
 ## Governance 
-  * [Governance process](Governance#Oppna-Program_Governance)
-  * [Styrande principer och guidelines vid teknikval](Governance#Guidelines)
-  * [RFC request for change](http://code.google.com/p/oppna-program/issues/list)
+  * [Governance process](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Governance#Oppna-Program_Governance )
+  * [Styrande principer och guidelines vid teknikval](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Governance#Guidelines )
+  * [RFC request for change](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/list )
 
 <hr>
 ## Referensarkitektur / Teknikstack 
-  * [.Net Referensaarkitektur](Riktlinjer_dotnet_utveckling.md)
-  * [.Java Referensaarkitektur introduktion](Introduktion_till_RA.md)
-  * [.Java software list](Strukturerad_Forteckning.md)
+  * [.Net Referensaarkitektur](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_dotnet_utveckling )
+  * [.Java Referensaarkitektur introduktion](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_RA )
+  * [.Java software list](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Strukturerad_Forteckning )
 
 <hr>
 ## Webbutveckling & Mobilitet 
 <wiki:comment>
-  * [Rekommendation för Mobil apputveckling](Rekommendation_for_apputveckling_via_webbteknik.md)
+  * [Rekommendation f?r Mobil apputveckling](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik )
 </wiki:comment>
-  * [Riktlinjer för utveckling baserad på SharePoint](Riktlinjer_for_sharepointutveckling.md)
-  * [Riktlinjer för mobila webbplatser](Granssnitt_Riktlinjer_For_Mobila_Webbplatser.md)
-  * [Introduktion till webboptimering](Introduktion_till_webboptimering.md)
-  * [Riktlinjer för webboptimering](Riktlinjer_for_webboptimering.md)
+  * [Riktlinjer f?r utveckling baserad p? SharePoint](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_sharepointutveckling )
+  * [Riktlinjer f?r mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser )
+  * [Introduktion till webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_webboptimering )
+  * [Riktlinjer f?r webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering )
 
 <hr>
-## Övrigt 
-  * [Integration Competence Center - ICC](http://code.google.com/p/oppna-program-icc/)
-  * [Lista med Öppna Programs wiki sidor](http://code.google.com/p/oppna-program/w/list)
+## ?vrigt 
+  * [Integration Competence Center - ICC](https://github.com/Vastra-Gotalandsregionen//oppna-program-icc/ )
+  * [Lista med ?ppna Programs wiki sidor](https://github.com/Vastra-Gotalandsregionen//oppna-program/w/list )

@@ -1,227 +1,228 @@
-#labels Project-RA
-# Innehåll 
 
- * labels Project-RA
- * Innehåll
- * Introduktion
-  * Förkortningar och termer
-  * Bakgrund
-  * Syfte
-  * Referenser
-   * Allmänt
-   * Yttre arkitektur
-   * Inre arkitektur
- * Sammanfattning
- * Den yttre arkitekturen
-  * Orkestrerande integrationstjänster
-  * Atomära integrationstjänster
-   * Synkrona, atomära tjänster
-   * Asynkrona, atomära tjänster
-  * Exempel
- * Den inre arkitekturen
-  * Verksamhetskomponenter
-   * Processkomponent
-   * Entitetskomponent
-   * Adapterkomponent
-   * Plattformskomponent
-  * Exempel
- * Samverkan yttre och inre arkitektur
- * Exempel profil
 
+
+# Inneh?ll 
+
+
+* Inneh?ll 
+* Introduktion 
+ * F?rkortningar och termer 
+ * Bakgrund 
+ * Syfte 
+ * Referenser 
+  * Allm?nt 
+  * Yttre arkitektur 
+  * Inre arkitektur 
+* Sammanfattning 
+* Den yttre arkitekturen 
+ * Orkestrerande integrationstj?nster 
+ * Atom?ra integrationstj?nster 
+  * Synkrona, atom?ra tj?nster 
+  * Asynkrona, atom?ra tj?nster 
+ * Exempel 
+* Den inre arkitekturen 
+ * Verksamhetskomponenter 
+  * Processkomponent 
+  * Entitetskomponent 
+  * Adapterkomponent 
+  * Plattformskomponent 
+ * Exempel 
+* Samverkan yttre och inre arkitektur 
+* Exempel profil 
 
 # Introduktion 
 
-## Förkortningar och termer 
+## F?rkortningar och termer  
 
-|| *Förkortning* || *Betydelse* ||
-|| VGR || Västra Götalandsregionen ||
-|| SSL || Stockholms Läns Landsting ||
-|| 3R || Samarbete mellan tre regioner; VGR, Region Skåne och SLL ||
-|| RIV || Regelverk för interoperabilitet i vården ||
-|| BIF || Bastjänster för informationsförsörjning ||
-|| MIM || Meddelandeinformationsmodell, begrepp från RIV ||
+|| *F?rkortning* || *Betydelse* ||
+|| VGR || V?stra G?talandsregionen ||
+|| SSL || Stockholms L?ns Landsting ||
+|| 3R || Samarbete mellan tre regioner; VGR, Region Sk?ne och SLL ||
+|| RIV || Regelverk f?r interoperabilitet i v?rden ||
+||?BIF || Bastj?nster f?r informationsf?rs?rjning ||
+|| MIM || Meddelandeinformationsmodell, begrepp fr?n RIV ||
 || OSOA || Open Service Oriented Architecture - Organisationen bakom bland annat SCA ||
 || SCA || Service Component Architecture ||
 || SKL || Sveriges Kommuner och Landsting ||
 
 
 ## Bakgrund 
-Här beskrivs den logiska delen av den referensarkitektur som har tagits fram gemensamt inom 3R och släppts som öppen källkod av VGR här under öppna program. 
+H?r beskrivs den logiska delen av den referensarkitektur som har tagits fram gemensamt inom 3R och sl?ppts som ?ppen k?llkod av VGR h?r under ?ppna program. 
 
-Referensarkitekturen innefattar även en mer konkret och implementationsnära teknisk arkitektur, se [Teknisk_arkitektur].
+Referensarkitekturen innefattar ?ven en mer konkret och implementationsn?ra teknisk arkitektur, se  [ Teknisk_arkitektur ]  ( Teknisk_arkitektur ) .
 
 ## Syfte 
 
-Den logiska referensarkitekturens viktigaste innehåll är dess metamodeller, så kallade _referensmodeller_. Dessa definierar det vokabulär som skall användas när man talar om arkitektur, och svarar på frågor som "Vad menar vi med ett _system_ och hur förhåller det sig till en _komponent_?" etc.
+Den logiska referensarkitekturens viktigaste inneh?ll ?r dess metamodeller, s? kallade _referensmodeller_. Dessa definierar det vokabul?r som skall anv?ndas n?r man talar om arkitektur, och svarar p? fr?gor som "Vad menar vi med ett _system_ och hur f?rh?ller det sig till en _komponent_?" etc.
 
-Alla IT-lösningar som upphandlas och utvecklas skall baseras på dessa referensmodeller. Syftet med den logiska arkitekturen och referensmodellerna är alltså att definiera den taxonomi som tillämpas både internt och i kommunikationen med leverantörer samt den struktur som förväntas av de lösningar som byggs eller upphandlas.
+Alla IT-l?sningar som upphandlas och utvecklas skall baseras p? dessa referensmodeller. Syftet med den logiska arkitekturen och referensmodellerna ?r allts? att definiera den taxonomi som till?mpas b?de internt och i kommunikationen med leverant?rer samt den struktur som f?rv?ntas av de l?sningar som byggs eller upphandlas.
 
-Se även [Introduktion_till_RA] för övergripande syfte med att ha en referensarkitektur. 
+Se ?ven  [ Introduktion_till_RA ]  ( Introduktion_till_RA )  f?r ?vergripande syfte med att ha en referensarkitektur. 
 
 ## Referenser 
-### Allmänt 
+### Allm?nt 
 || *Organisation* || *Dokument* || *Beskrivning* ||
-|| 3R || [Modell_Referensarkitektur_oppna_program.EAP](http://oppna-program.googlecode.com/svn/reference-architecture/trunk/docs/Logisk_arkitektur/Modell_Referensarkitektur_oppna_program.EAP) || Modell för referensarkitektur. Formatet är specifikt för produkten Enterprise Architect. Produktsida: http://www.sparxsystems.com.au/products/. Gratis "Viewer" kan laddas ner här: http://www.sparxsystems.com.au/bin/EALite.exe ||
+|| 3R || [Modell_Referensarkitektur_oppna_program.EAP](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Logisk_arkitektur/Modell_Referensarkitektur_oppna_program.EAP ) || Modell f?r referensarkitektur. Formatet ?r specifikt f?r produkten Enterprise Architect. Produktsida: http://www.sparxsystems.com.au/products/. Gratis "Viewer" kan laddas ner h?r: http://www.sparxsystems.com.au/bin/EALite.exe ||
 
 ### Yttre arkitektur 
 
 || *Organisation* || *Dokument* || *Beskrivning* ||
-|| Carelink || [ VIT-bokens tekniska arkitektur](http://www.carelink.se/utvecklingsarbete/sakerhet/nationell_arkitektur/vit-bokens_tekniska_arkit/) || VIT-bokens tekniska arkitektur (T-boken) är en övergripande teknisk anvisning framtagen av sjukvårdsrådgivningen/Carelink på uppdrag av SKLs arkitekturledning. T-boken är i sin tur en del i en övergripande arkitektur som täcker perspektiven Verksamhet, Information och Teknik - den s.k. VIT-boken. T-boken innehåller bl a en referensarkitektur som den yttre arkitekturen är baserad på. ||
+|| Carelink || [ VIT-bokens tekniska arkitektur](http://www.carelink.se/utvecklingsarbete/sakerhet/nationell_arkitektur/vit-bokens_tekniska_arkit/ ) || VIT-bokens tekniska arkitektur (T-boken) ?r en ?vergripande teknisk anvisning framtagen av sjukv?rdsr?dgivningen/Carelink p? uppdrag av SKLs arkitekturledning. T-boken ?r i sin tur en del i en ?vergripande arkitektur som t?cker perspektiven Verksamhet, Information och Teknik - den s.k. VIT-boken. T-boken inneh?ller bl a en referensarkitektur som den yttre arkitekturen ?r baserad p?. ||
 
 ### Inre arkitektur 
 
 || *Organisation* || *Dokument* || *Beskrivning* ||
-|| OSOA || [SCA](http://www.osoa.org/display/Main/Service+Component+Architecture+Home) || Innehåller ett antal specifikationer kring SCA. ||
+|| OSOA || [SCA](http://www.osoa.org/display/Main/Service+Component+Architecture+Home ) || Inneh?ller ett antal specifikationer kring SCA. ||
 
-Se [Introduktion_till_RA] för länkar till övriga dokument inom referensarktekturen.
+Se  [ Introduktion_till_RA ]  ( Introduktion_till_RA )  f?r l?nkar till ?vriga dokument inom referensarktekturen.
 
 # Sammanfattning 
-Den logiska referensarkitekturen är uppdelad i en inre och en yttre arkitektur. Arkitekturen är formaliserad med hjälp av referensmodeller, ett slags metamodeller som beskriver termer/entiteter samt hur dessa relaterar till varandra. 
+Den logiska referensarkitekturen ?r uppdelad i en inre och en yttre arkitektur. Arkitekturen ?r formaliserad med hj?lp av referensmodeller, ett slags metamodeller som beskriver termer/entiteter samt hur dessa relaterar till varandra. 
 
-Referensmodellerna består av två delar: en referensmodell för den _inre_ arkitekturen och en referensmodell för den _yttre_ arkitekturen.
+Referensmodellerna best?r av tv? delar: en referensmodell f?r den _inre_ arkitekturen och en referensmodell f?r den _yttre_ arkitekturen.
 
-Den inre arkitekturen beskriver principer för arkitekturen inom de _system_ som utvecklas eller upphandlas. Varje system modulariseras genom att delas upp i ett antal _verksamhetskomponenter_. Den inre arkitekturen bygger på principerna för SCA. 
+Den inre arkitekturen beskriver principer f?r arkitekturen inom de _system_ som utvecklas eller upphandlas. Varje system modulariseras genom att delas upp i ett antal _verksamhetskomponenter_. Den inre arkitekturen bygger p? principerna f?r SCA. 
 
-Den yttre arkiteturen beskriver hur systemen integreras med varandra genom en tjänsteorienterad arkitektur. Referensmodellen för den yttre arkitekturen definierar _integrationstjänster_, vilket är de tjänster som krävs för integration av verksamhetens processer. Integrationstjänsterna är indelade i olika _tjänstedomäner_. 
+Den yttre arkiteturen beskriver hur systemen integreras med varandra genom en tj?nsteorienterad arkitektur. Referensmodellen f?r den yttre arkitekturen definierar _integrationstj?nster_, vilket ?r de tj?nster som kr?vs f?r integration av verksamhetens processer. Integrationstj?nsterna ?r indelade i olika _tj?nstedom?ner_. 
 
-Kopplingen mellan den inre och den yttre arkitekturen utgörs av att en tjänstedomän, i idealfallet, är lika med ett system. Det är _verksamhetskomponenterna_ som publicerar de integrationstjänster som behövs för att systemet ska kunna integreras med andra system. 
+Kopplingen mellan den inre och den yttre arkitekturen utg?rs av att en tj?nstedom?n, i idealfallet, ?r lika med ett system. Det ?r _verksamhetskomponenterna_ som publicerar de integrationstj?nster som beh?vs f?r att systemet ska kunna integreras med andra system. 
 
 
-Yttre arkiteturer - dvs specifikationer av integrationstjänster - drivs fram och ägs av en _Enterprise Architecture_-funktion. Inre arkitektur – de verksamhetskomponenter som sammantaget realiserar beställd funktionalitet inom ramen för en tjänstedomän/ett system – bildar ett fristående förvaltningsobjekt. Enterprise Architecture bistår projekten vid modellering av inre arkitetur, men tar inget ägarskap för modellerna.
+Yttre arkiteturer - dvs specifikationer av integrationstj?nster - drivs fram och ?gs av en _Enterprise Architecture_-funktion. Inre arkitektur ? de verksamhetskomponenter som sammantaget realiserar best?lld funktionalitet inom ramen f?r en tj?nstedom?n/ett system ? bildar ett frist?ende f?rvaltningsobjekt. Enterprise Architecture bist?r projekten vid modellering av inre arkitetur, men tar inget ?garskap f?r modellerna.
 
-Referensarkitekturen är framtagen gemensamt för �?3R�? (tre regioner: VGR, Region Skåne, SLL), men kan påföras restriktioner drivna av regionala krav. Dessa region- eller tjänstedomän-specifika anvisningar kallas _profiler_. 
+Referensarkitekturen ?r framtagen gemensamt f?r "3R" (tre regioner: VGR, Region Sk?ne, SLL), men kan p?f?ras restriktioner drivna av regionala krav. Dessa region- eller tj?nstedom?n-specifika anvisningar kallas _profiler_. 
 
 # Den yttre arkitekturen 
 
-[[bilder/RA/Logisk_arkitektur_Yttre_ark_Refmodell.png]]
+![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Logisk_arkitektur_Yttre_ark_Refmodell.png)
 
-_Bilden visar referensmodellen för den yttre arkitekturen._ 
+_Bilden visar referensmodellen f?r den yttre arkitekturen._ 
 
-Den yttre arkitekturen består av ett antal _verksamhetsdomäner_ (ex Vård, Läkemedel etc), som i sin tur innehåller ett antal _tjänstedomäner_. Varje tjänstedomän innehåller en eller flera _integrationstjänster_. En integrationstjänst är antingen _orkestrerande_ eller _atomär_. 
+Den yttre arkitekturen best?r av ett antal _verksamhetsdom?ner_ (ex V?rd, L?kemedel etc), som i sin tur inneh?ller ett antal _tj?nstedom?ner_. Varje tj?nstedom?n inneh?ller en eller flera _integrationstj?nster_. En integrationstj?nst ?r antingen _orkestrerande_ eller _atom?r_. 
 
-## Orkestrerande integrationstjänster 
+## Orkestrerande integrationstj?nster 
 
-En orkestrerande integrationstjänsts syfte är att orkestrera en process. De har ett primärt gränssnitt samt en eller flera så kallade _partner-länkar_. Det primära gränssnittet har som regel bara en operation, vars semantik därför är likvärdig med tjänsten som helhet. Orkestrerande processer definieras alltså i termer av den process de orkestrerar, snarare än av en uppsättning operationer. Processbeskrivningen kan ses som en del av tjänstedefinitionen.
+En orkestrerande integrationstj?nsts syfte ?r att orkestrera en process. De har ett prim?rt gr?nssnitt samt en eller flera s? kallade _partner-l?nkar_. Det prim?ra gr?nssnittet har som regel bara en operation, vars semantik d?rf?r ?r likv?rdig med tj?nsten som helhet. Orkestrerande processer definieras allts? i termer av den process de orkestrerar, snarare ?n av en upps?ttning operationer. Processbeskrivningen kan ses som en del av tj?nstedefinitionen.
 
-En partner-länk är ett beroende till en atomär integrationstjänst. De atomära integrationstjänsterna kan vara synkrona (uppdrag/svar), asynkrona envägs eller asynkrona tvåvägs. För länkar till asynkrona tvåvägstjänster tillkommer en svarstjänst, genom vilken partnern, dvs de atomära tjänsten, levererar det asynkrona svarsmeddelandet. Denna svarstjänst ägs av den atomära tjänsten och hör till dess tjänstedomän men måste implementeras av den orkestrerande tjänsten. 
+En partner-l?nk ?r ett beroende till en atom?r integrationstj?nst. De atom?ra integrationstj?nsterna kan vara synkrona (uppdrag/svar), asynkrona env?gs eller asynkrona tv?v?gs. F?r l?nkar till asynkrona tv?v?gstj?nster tillkommer en svarstj?nst, genom vilken partnern, dvs de atom?ra tj?nsten, levererar det asynkrona svarsmeddelandet. Denna svarstj?nst ?gs av den atom?ra tj?nsten och h?r till dess tj?nstedom?n men m?ste implementeras av den orkestrerande tj?nsten. 
 
-En asynkron tvåvägstjänst kan också innefatta en svarstjänst för att ta emot felmeddelanden, vilken, på samma vis som svarstjänsten, implementeras av den orkestrerande tjänsten. 
+En asynkron tv?v?gstj?nst kan ocks? innefatta en svarstj?nst f?r att ta emot felmeddelanden, vilken, p? samma vis som svarstj?nsten, implementeras av den orkestrerande tj?nsten. 
 
-Även den orkestrerande tjänten i sig kan vara synkron eller asynkron, dvs dess primära gränssnitt/operation kan vara antingen synkron eller asynkron. 
+?ven den orkestrerande tj?nten i sig kan vara synkron eller asynkron, dvs dess prim?ra gr?nssnitt/operation kan vara antingen synkron eller asynkron. 
 
-## Atomära integrationstjänster 
+## Atom?ra integrationstj?nster 
 
-De atomära tjänsternas gränssnitt är just gränssnitt i traditionell bemärkelse. De representerar ett informationsobjekt eller en uppgift och därmed associerade operationer. En atomär tjänst har inga beroenden till andra tjänster. De representerar atomära transaktioner med ickefunktionella krav på �?allt eller inget�?. En atomär integrationstjänst kan vara synkron eller asynkron. 
+De atom?ra tj?nsternas gr?nssnitt ?r just gr?nssnitt i traditionell bem?rkelse. De representerar ett informationsobjekt eller en uppgift och d?rmed associerade operationer. En atom?r tj?nst har inga beroenden till andra tj?nster. De representerar atom?ra transaktioner med ickefunktionella krav p? "allt eller inget". En atom?r integrationstj?nst kan vara synkron eller asynkron. 
 
-Definitionen av en atomär integrationstjänst gör inte några antaganden om hur implementationen ser ut, denna arkitektur definieras av den inre arkitekturen.
+Definitionen av en atom?r integrationstj?nst g?r inte n?gra antaganden om hur implementationen ser ut, denna arkitektur definieras av den inre arkitekturen.
 
-### Synkrona, atomära tjänster 
+### Synkrona, atom?ra tj?nster 
 
-En synkron tjänst definieras av traditionella uppdrag/svar-operationer. 
+En synkron tj?nst definieras av traditionella uppdrag/svar-operationer. 
 
-### Asynkrona, atomära tjänster 
+### Asynkrona, atom?ra tj?nster 
 
-En asynkron tjänst kan vara antingen envägs- eller tvåvägs. I båda fallen finns ett uppdragsgränssnitt med envägsoperationer (utan svar). I fallet tvåvägstjänst finns dessutom ett svarsgränssnitt – också detta med envägsoperationer. Svarsgränssnittet måste realiseras av den eller de orkestrerande tjänst(er) som skall anropa den asynkrona integrationstjänsten, dvs som har en partnerlänk till den.  
+En asynkron tj?nst kan vara antingen env?gs- eller tv?v?gs. I b?da fallen finns ett uppdragsgr?nssnitt med env?gsoperationer (utan svar). I fallet tv?v?gstj?nst finns dessutom ett svarsgr?nssnitt ? ocks? detta med env?gsoperationer. Svarsgr?nssnittet m?ste realiseras av den eller de orkestrerande tj?nst(er) som skall anropa den asynkrona integrationstj?nsten, dvs som har en partnerl?nk till den.  
 
-Asynkrona envägstjänster används i första hand för att synkronisera information som föds ur systemarvet. 
+Asynkrona env?gstj?nster anv?nds i f?rsta hand f?r att synkronisera information som f?ds ur systemarvet. 
 
-Asynkrona tvåvägstjänster är till för att möjliggöra asynkron orkestrering från en orkestrerande integrationstjänst. Dessa tjänster kan vara av batch-liknande karaktär, eller av andra skäl lämpa sig bäst för asynkron integration.
+Asynkrona tv?v?gstj?nster ?r till f?r att m?jligg?ra asynkron orkestrering fr?n en orkestrerande integrationstj?nst. Dessa tj?nster kan vara av batch-liknande karakt?r, eller av andra sk?l l?mpa sig b?st f?r asynkron integration.
 
-Som vi såg ovan är ägarskap av gränssnitt olika för orkestrerande och för atomära integrationstjänster. Atomära integrationstjänster äger såväl det producerande som eventuella konsumerande gränssnitt (dvs svarsgränssnitten). Av detta följer att orkestrerande integrationstjänster endast äger det primära gränssnittet. Syftet med dessa ägasrskapsregler är att behålla de atomära integrationstjänsternas obereonde till sin omgivning.
+Som vi s?g ovan ?r ?garskap av gr?nssnitt olika f?r orkestrerande och f?r atom?ra integrationstj?nster. Atom?ra integrationstj?nster ?ger s?v?l det producerande som eventuella konsumerande gr?nssnitt (dvs svarsgr?nssnitten). Av detta f?ljer att orkestrerande integrationstj?nster endast ?ger det prim?ra gr?nssnittet. Syftet med dessa ?gasrskapsregler ?r att beh?lla de atom?ra integrationstj?nsternas obereonde till sin omgivning.
 
 ## Exempel 
-[[bilder/RA/Logisk_arkitektur_Yttre_ark_exempel.png]]
+![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Logisk_arkitektur_Yttre_ark_exempel.png)
 
-Bilden illustrerar tre tjänstedomäner, varav en (tjänstedomän B) är en process-nära tjänstedomän bestående av en orkestrerande integrationstjänst. Tjänstedomän A och C består av ett antal atomära integrationstjänster. Illustrationen visar inte att tjänstedomänerna i sin tur kan delas in i verksamhetsdomäner.
+Bilden illustrerar tre tj?nstedom?ner, varav en (tj?nstedom?n B) ?r en process-n?ra tj?nstedom?n best?ende av en orkestrerande integrationstj?nst. Tj?nstedom?n A och C best?r av ett antal atom?ra integrationstj?nster. Illustrationen visar inte att tj?nstedom?nerna i sin tur kan delas in i verksamhetsdom?ner.
 
-Den orkestrerande tjänsten i tjänstedomän B har två partnerlänkar, en till en asynkron tvåvägstjänst i tjänstedomän A och en till en synkron tjänst i tjänstedomän C.
+Den orkestrerande tj?nsten i tj?nstedom?n B har tv? partnerl?nkar, en till en asynkron tv?v?gstj?nst i tj?nstedom?n A och en till en synkron tj?nst i tj?nstedom?n C.
 
-Notera att svarsgränssnittet för en den asynkrona tvåvägstjänsten hör hemma i tjänstedomän A. Detta förhållande framgår inte av illustrationen, där svarsgränssnittet felaktigt tycks ägas av den orkestrerande integrationstjänsten (vilket skulle innebära att det hamnar i fel tjänstedomän). 
+Notera att svarsgr?nssnittet f?r en den asynkrona tv?v?gstj?nsten h?r hemma i tj?nstedom?n A. Detta f?rh?llande framg?r inte av illustrationen, d?r svarsgr?nssnittet felaktigt tycks ?gas av den orkestrerande integrationstj?nsten (vilket skulle inneb?ra att det hamnar i fel tj?nstedom?n). 
 
 # Den inre arkitekturen 
-Aktivering av funktionalitet kräver inte integration eller integrationstjänster. Integrationstjänster syftar till att realisera integrationsbehov, mellan tjänstedomäner. De teknologier och koncept på vilka integrationstjänster vilar, är inte lämpade för modularisering av funktionalitet i syfte att nå återanvändning, reducera komplexitet eller standardisera implementationen av verksamhetsregler.
+Aktivering av funktionalitet kr?ver inte integration eller integrationstj?nster. Integrationstj?nster syftar till att realisera integrationsbehov, mellan tj?nstedom?ner. De teknologier och koncept p? vilka integrationstj?nster vilar, ?r inte l?mpade f?r modularisering av funktionalitet i syfte att n? ?teranv?ndning, reducera komplexitet eller standardisera implementationen av verksamhetsregler.
 
-Vi behöver därför en inre arkitektur, som definierar principer för varje systems interna arkitektur. Den inre arkitekturen måste innefatta ett angreppssätt för modularisering, som är tillräckligt lättviktigt och tillräckligt väl integrerat i vald realiseringsplattform för att inte vara i konflikt med dessa mål.
+Vi beh?ver d?rf?r en inre arkitektur, som definierar principer f?r varje systems interna arkitektur. Den inre arkitekturen m?ste innefatta ett angreppss?tt f?r modularisering, som ?r tillr?ckligt l?ttviktigt och tillr?ckligt v?l integrerat i vald realiseringsplattform f?r att inte vara i konflikt med dessa m?l.
 
-[[bilder/RA/Logisk_arkitektur_Inre_ark_Refmodell.png]]
+![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Logisk_arkitektur_Inre_ark_Refmodell.png)
 
-_Referensmodell för den inre arkitekturen._
+_Referensmodell f?r den inre arkitekturen._
 
-Huvudentiteten i referensmodellen för den inre arkitekturen är ett _system_. Grunden för modulariseringen inom system är en enhet som kallas _verksamhetskomponent_, varje system består av ett antal, hierarkiskt ordande, verksamhetskomponenter. 
+Huvudentiteten i referensmodellen f?r den inre arkitekturen ?r ett _system_. Grunden f?r modulariseringen inom system ?r en enhet som kallas _verksamhetskomponent_, varje system best?r av ett antal, hierarkiskt ordande, verksamhetskomponenter. 
 
 ## Verksamhetskomponenter 
 
-En verksamhetskomponent är en relativt stor enhet som representerar ett väl avgränsat funktionsområde/begrepp. Begreppet skall vara relevant för verksamheten och av tillräcklig omfattning för att vara synligt i planer, funktionella beskrivningar, konfigurationsstyrning, ändringshantering och leveranshantering. Det betyder att dess realisering kan spänna över så väl användargränssnitt, som verksamhetsregler och informationshanteringsregler. Detta gäller oavsett komponentens typ, även om tyngdpunkten mellan skikten förskjuts beroende på dess klassificering. 
+En verksamhetskomponent ?r en relativt stor enhet som representerar ett v?l avgr?nsat funktionsomr?de/begrepp. Begreppet skall vara relevant f?r verksamheten och av tillr?cklig omfattning f?r att vara synligt i planer, funktionella beskrivningar, konfigurationsstyrning, ?ndringshantering och leveranshantering. Det betyder att dess realisering kan sp?nna ?ver s? v?l anv?ndargr?nssnitt, som verksamhetsregler och informationshanteringsregler. Detta g?ller oavsett komponentens typ, ?ven om tyngdpunkten mellan skikten f?rskjuts beroende p? dess klassificering. 
 
-En verksamhetskomponent klassificeras efter den typ av funktionalitet den representerar: processorienterad, informationsorienterad (entitetskomponent), adapter eller generell / stödjande karaktär (plattformskomponent). 
+En verksamhetskomponent klassificeras efter den typ av funktionalitet den representerar: processorienterad, informationsorienterad (entitetskomponent), adapter eller generell / st?djande karakt?r (plattformskomponent). 
 
-[[bilder/RA/Logisk_arkitektur_Inre_ark_Verksamhetskomponent.png]]
+![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Logisk_arkitektur_Inre_ark_Verksamhetskomponent.png)
 
 _En verksamhetskomponent och dess skikt._
 
-En verksamhetskomponent kan består av upp till tre skikt, anslutningsskikt, verksamhetsskikt och resursskikt. Tyngdpunkten beror på vilken typ av komponent det är och i vissa fall kan något eller några skikt uteslutas helt. 
+En verksamhetskomponent kan best?r av upp till tre skikt, anslutningsskikt, verksamhetsskikt och resursskikt. Tyngdpunkten beror p? vilken typ av komponent det ?r och i vissa fall kan n?got eller n?gra skikt uteslutas helt. 
 
-Anslutningsskiktet innehåller gränssnitt i form av implementerade integrationstjänster och användargränssnitt. 
+Anslutningsskiktet inneh?ller gr?nssnitt i form av implementerade integrationstj?nster och anv?ndargr?nssnitt. 
 
-Verksamhetsskiktet innehåller verksamhetsregler och resursskiktet innehåller informationshanteringsregler. 
+Verksamhetsskiktet inneh?ller verksamhetsregler och resursskiktet inneh?ller informationshanteringsregler. 
 
 ### Processkomponent 
-En processkomponents funktionalitet representerar en aktivitet eller process. De regler som allokeras till en processkomponent har ofta sitt ursprung i ett användningsfall eller processmodell. Processkomponenten har sin tyngdpunkt i verksamhets- och anslutningsskiktet. Anslutningsskiktet realiserar ofta integrationstjänster (SOA-tjänster), användartjänster (t ex portlets, eller en dialog i en rik klient) eller både och. Om anslutningsskiktet i processkomponenten realiserar en orkestrerande integrationstjänst (t ex i form av ett bpel-skript), saknas i regel övriga skikt. 
+En processkomponents funktionalitet representerar en aktivitet eller process. De regler som allokeras till en processkomponent har ofta sitt ursprung i ett anv?ndningsfall eller processmodell. Processkomponenten har sin tyngdpunkt i verksamhets- och anslutningsskiktet. Anslutningsskiktet realiserar ofta integrationstj?nster (SOA-tj?nster), anv?ndartj?nster (t ex portlets, eller en dialog i en rik klient) eller b?de och. Om anslutningsskiktet i processkomponenten realiserar en orkestrerande integrationstj?nst (t ex i form av ett bpel-skript), saknas i regel ?vriga skikt. 
 
-Verksamhetsskiktet i en processkomponent är av uppgiftsorienterad karaktär. Om anslutningsskitet definierar en användardialog, kan distribuerad kommunikation krävas mellan anslutningsskiktet och verksamhetsskiktet (en så kallad rik klient). Det är dock önskvärt att anslutningsskiktet i detta fall delas upp i den distribuerade dialoghanteringen och en server-del med specifikt ansvar för att ansluta dialog-delen. På så sätt minskas verksamhetsskiktets beroende till klienten. Man får dessutom en beredskap för att realisera sessionbaserad hantering på server-sidan, vilket inte kan ske i verksamhetsskiktets tillståndslösa komponenttjänster. 
+Verksamhetsskiktet i en processkomponent ?r av uppgiftsorienterad karakt?r. Om anslutningsskitet definierar en anv?ndardialog, kan distribuerad kommunikation kr?vas mellan anslutningsskiktet och verksamhetsskiktet (en s? kallad rik klient). Det ?r dock ?nskv?rt att anslutningsskiktet i detta fall delas upp i den distribuerade dialoghanteringen och en server-del med specifikt ansvar f?r att ansluta dialog-delen. P? s? s?tt minskas verksamhetsskiktets beroende till klienten. Man f?r dessutom en beredskap f?r att realisera sessionbaserad hantering p? server-sidan, vilket inte kan ske i verksamhetsskiktets tillst?ndsl?sa komponenttj?nster. 
 
 
-### Entitetskomponent 
-En _entitetskomponent_ (informationsorienterad) representerar regler för åtkomst och lagring av en logiskt sammanhängande delmängd av en informationsmodell. Dessa regler beskrivs i det undre av tre möjliga skikt: resursskiktet. Det överliggande verksamhetsskitet beskriver regler av mer bearbetande karaktär, som spänner över flera av de ägda informationsobjekten. Dessa regler kan också referera till andra – i hierarkin underordnade – entitetskomponenter. Regler som rör presentation, flödesstyrning och rent allmänt att reagera på händelser från omgivningen, beskrivs i det översta skiktet, kallat anslutningsskikt. Anslutningsskiktet kan definiera ett användargränssnitt för administration av den ägda informationen. Detta ska inte vara ett processtödjande gränssnitt, utan enbart erbjuda informationstjänster som är hårt kopplade till den ägda informationen. Anslutningsskiktet kan också fånga händelser från systemets omgivning genom att realisera integrationstjänster. Mellan skikten definieras gränssnitt, som kallas komponenttjänster. De översätts direkt från UML till plattformens motsvarighet för gränssnittsdefinitioner (t.ex. Java-interface). Verksamhetskomponenter samverkar så väl intern som mellan komponenttjänster. Samverkan mellan verksamhetskomponenter sker alltid i harmoni med den hierarkiska struktur i vilken verksamhetskomponenterna är inordnade. Integration mellan komponenttjänsterna tillåts bara inom ett system. Hur stor är då en entitetskomponent? En entitetskomponents ansvar täcker den mängd regler, verksamhetstjänster och dataaccesstjänster som blir följden av att ha ägarskap för ett utsnitt om 5 – 40 instansklasser i en traditionellt modellerad �?blomblad�?. (...med reservation för att HL7 ställer detta mätetal på kant)
+### Entitetskomponent  
+En _entitetskomponent_ (informationsorienterad) representerar regler f?r ?tkomst och lagring av en logiskt sammanh?ngande delm?ngd av en informationsmodell. Dessa regler beskrivs i det undre av tre m?jliga skikt: resursskiktet. Det ?verliggande verksamhetsskitet beskriver regler av mer bearbetande karakt?r, som sp?nner ?ver flera av de ?gda informationsobjekten. Dessa regler kan ocks? referera till andra ? i hierarkin underordnade ? entitetskomponenter. Regler som r?r presentation, fl?desstyrning och rent allm?nt att reagera p? h?ndelser fr?n omgivningen, beskrivs i det ?versta skiktet, kallat anslutningsskikt. Anslutningsskiktet kan definiera ett anv?ndargr?nssnitt f?r administration av den ?gda informationen. Detta ska inte vara ett processt?djande gr?nssnitt, utan enbart erbjuda informationstj?nster som ?r h?rt kopplade till den ?gda informationen. Anslutningsskiktet kan ocks? f?nga h?ndelser fr?n systemets omgivning genom att realisera integrationstj?nster. Mellan skikten definieras gr?nssnitt, som kallas komponenttj?nster. De ?vers?tts direkt fr?n UML till plattformens motsvarighet f?r gr?nssnittsdefinitioner (t.ex. Java-interface). Verksamhetskomponenter samverkar s? v?l intern som mellan komponenttj?nster. Samverkan mellan verksamhetskomponenter sker alltid i harmoni med den hierarkiska struktur i vilken verksamhetskomponenterna ?r inordnade. Integration mellan komponenttj?nsterna till?ts bara inom ett system. Hur stor ?r d? en entitetskomponent? En entitetskomponents ansvar t?cker den m?ngd regler, verksamhetstj?nster och dataaccesstj?nster som blir f?ljden av att ha ?garskap f?r ett utsnitt om 5 ? 40 instansklasser i en traditionellt modellerad "blomblad". (...med reservation f?r att HL7 st?ller detta m?tetal p? kant)
 
-Transaktionshantering är formaliserad med avseende på samverkan mellan komponenttjänster. Den komponenttjänst (operation i tjänsten) som ligger överst i en anropskedja (alltid anropad från anslutningsskiktet i den egna verksamhetskomponenten) ansvarar för all underliggande uppdatering av databaser koordineras i form av en atomär transaktion. 
-Krav på behörighetskontroll definieras genom policy på operationer i komponenttjänster. Behörighetskrav är naturligt ett ansvar för de funktioner som har kunskap kring det data som hanteras. Det finns dock stor potential för rationalisering och ökad robusthet, om policy kan representeras även i den tekniska realiseringen. Såväl Java- som .Net-plattformen har en mekanism som lämpar sig väl för deklarativ anslutning till behörighetsfunktionen. I Java-plattformen kan anrop till behörighetsfunktionen generaliseras till s.k. Annoteringar. Motsvarigheten i .Net kallas Attribut. Detta förutsätter att anslutningsskiktet har en generell - och helst transparent - mekanism för att tillgängliggöra biljett-information via trådkontexten. 
+Transaktionshantering ?r formaliserad med avseende p? samverkan mellan komponenttj?nster. Den komponenttj?nst (operation i tj?nsten) som ligger ?verst i en anropskedja (alltid anropad fr?n anslutningsskiktet i den egna verksamhetskomponenten) ansvarar f?r all underliggande uppdatering av databaser koordineras i form av en atom?r transaktion. 
+Krav p? beh?righetskontroll definieras genom policy p? operationer i komponenttj?nster. Beh?righetskrav ?r naturligt ett ansvar f?r de funktioner som har kunskap kring det data som hanteras. Det finns dock stor potential f?r rationalisering och ?kad robusthet, om policy kan representeras ?ven i den tekniska realiseringen. S?v?l Java- som .Net-plattformen har en mekanism som l?mpar sig v?l f?r deklarativ anslutning till beh?righetsfunktionen. I Java-plattformen kan anrop till beh?righetsfunktionen generaliseras till s.k. Annoteringar. Motsvarigheten i .Net kallas Attribut. Detta f?ruts?tter att anslutningsskiktet har en generell - och helst transparent - mekanism f?r att tillg?ngligg?ra biljett-information via tr?dkontexten. 
 
-Denna plötsliga tekniska djupdykning kan tyckas malplacerad. Den är dock viktig för att underbygga förtroende för ansatsens realiserbarhet. Om vi associerat ansvaret för behörighetskontroll till integrationstjänster (d.v.s. anslutningsskiktet för verksamhetskomponenter som realiserar integrationstjänster), hade vi introducerat en risk för redundans. Verksamhetskomponenter anropar varandra via komponenttjänster. En komponenttjänst i en entitetskomponent som anropas i tre led med ursprung i en processkomponent måste fortfarande ta ansvar för behörighetskontroll för den informationsåtkomst entitetskomponenten ansvarar för.
+Denna pl?tsliga tekniska djupdykning kan tyckas malplacerad. Den ?r dock viktig f?r att underbygga f?rtroende f?r ansatsens realiserbarhet. Om vi associerat ansvaret f?r beh?righetskontroll till integrationstj?nster (d.v.s. anslutningsskiktet f?r verksamhetskomponenter som realiserar integrationstj?nster), hade vi introducerat en risk f?r redundans. Verksamhetskomponenter anropar varandra via komponenttj?nster. En komponenttj?nst i en entitetskomponent som anropas i tre led med ursprung i en processkomponent m?ste fortfarande ta ansvar f?r beh?righetskontroll f?r den informations?tkomst entitetskomponenten ansvarar f?r.
 
 ### Adapterkomponent 
-Adapterkomponenter används för att anropa funktioner som inte har interoperabilitet enligt referensarkitekturen, dvs externa system som *inte* erbjuder tjänster enligt den yttre arkitekturen.
+Adapterkomponenter anv?nds f?r att anropa funktioner som inte har interoperabilitet enligt referensarkitekturen, dvs externa system som *inte* erbjuder tj?nster enligt den yttre arkitekturen.
 
-### Plattformskomponent 
+### Plattformskomponent  
 
-[[bilder/RA/Logisk_arkitektur_Plattformstjanster.png]]
+![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Logisk_arkitektur_Plattformstjanster.png)
 
 _Exempel plattoformskomponenter_
 
-En plattformskomponent är en komponent av generell/stödjande karaktär, vanligtvis tekniskt orienterad.
+En plattformskomponent ?r en komponent av generell/st?djande karakt?r, vanligtvis tekniskt orienterad.
 
-Plattformskomponenter som bedöms vara av allmänt värde – även utanför det system de tillhör, kan  propageras till verksamhets/systemövergripande plattformsfunktioner. Dessa ägs då av EA-ramverket, som kan sägas representera en �?virtuell�? domän uppdelad i tekniska tjänstedomäner i syfte att inordna delade plattformskomponenter i referensarkitekturens strukturer.
+Plattformskomponenter som bed?ms vara av allm?nt v?rde ? ?ven utanf?r det system de tillh?r, kan  propageras till verksamhets/system?vergripande plattformsfunktioner. Dessa ?gs d? av EA-ramverket, som kan s?gas representera en "virtuell" dom?n uppdelad i tekniska tj?nstedom?ner i syfte att inordna delade plattformskomponenter i referensarkitekturens strukturer.
 
-## Exempel 
+## Exempel  
 
-[[bilder/RA/Logisk_arkitektur_Inre_ark.png]]
+![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Logisk_arkitektur_Inre_ark.png)
 
 _Bilden illustrerar ett system och dess verksamhetskomponenter_
 
-Två av processkomponenterna i bilden realiserar inte någon integrationstjänst, men har trots detta ett anslutningsskikt. Det innebär att komponenterna definierar en eller flera användartjänster.
+Tv? av processkomponenterna i bilden realiserar inte n?gon integrationstj?nst, men har trots detta ett anslutningsskikt. Det inneb?r att komponenterna definierar en eller flera anv?ndartj?nster.
 
 
 
 # Samverkan yttre och inre arkitektur 
 
-[[bilder/RA/Logisk_arkitektur_Samverkan.png]]
+![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Logisk_arkitektur_Samverkan.png)
 
 _Bilden illustrerar samverkan mellan yttre och inre arkitektur._
 
-En mängd samverkande verksamhetskomponenter bildar ett System. Samverkan mellan system kallas integration och ska ske via atomära integrationstjänster som koordineras av orkestrerande integrationstjänster, enligt principer definierade av den yttre referens arkitekturen. Grunden för vad som bildar ett system, är i idealfallet den samma som för en tjänstedomän. Bilden illustrerar ett schematiskt exempel på detta förhållande.
+En m?ngd samverkande verksamhetskomponenter bildar ett System. Samverkan mellan system kallas integration och ska ske via atom?ra integrationstj?nster som koordineras av orkestrerande integrationstj?nster, enligt principer definierade av den yttre referens arkitekturen. Grunden f?r vad som bildar ett system, ?r i idealfallet den samma som f?r en tj?nstedom?n. Bilden illustrerar ett schematiskt exempel p? detta f?rh?llande.
  
-Tjänstedomänens integrationstjänster utgör systemets gränsyta. Tjänstedomän �?A�? ovan representerar ett typiskt operativt verksamhetsstöd för en del av vårdprocessen. Systemet kan ha upphandlats av en leverantör. Tjänstedomänens (och systemet) funktionella ansvar definieras av en �?blombladsmodell�? och den funktionalitet den syftar till att understöda. System �?C�? i bilden är av samma karaktär. Enterprise Architecture för 3R har definierat de integrationstjänster som krävs för att funktionaliteten ska kunna integreras i den övergripande vårdprocessen. Integrationstjänsterna representerar m.a.o. de strategiska behoven av integration av verksamhetens processer. Tjänstedomänen �?B�? representerar däremot själva integrationen av vårdprocessen (eller en viktig aspekt av integrationen). Den består således huvudsakligen av orkestrerande integrationstjänster. Dessa realiseras av ett för domänen vigt system – nämligen System �?B�?. System �?B�? är uppbyggt av sinsemellan oberoende processkomponenter. Var och en av dessa realiserar en orkestrerande integrationstjänst. De består således bara ett anslutningsskikt med tänkt realisering i WS-BPEL.
+Tj?nstedom?nens integrationstj?nster utg?r systemets gr?nsyta. Tj?nstedom?n "A" ovan representerar ett typiskt operativt verksamhetsst?d f?r en del av v?rdprocessen. Systemet kan ha upphandlats av en leverant?r. Tj?nstedom?nens (och systemet) funktionella ansvar definieras av en "blombladsmodell" och den funktionalitet den syftar till att underst?da. System "C" i bilden ?r av samma karakt?r. Enterprise Architecture f?r 3R har definierat de integrationstj?nster som kr?vs f?r att funktionaliteten ska kunna integreras i den ?vergripande v?rdprocessen. Integrationstj?nsterna representerar m.a.o. de strategiska behoven av integration av verksamhetens processer. Tj?nstedom?nen "B" representerar d?remot sj?lva integrationen av v?rdprocessen (eller en viktig aspekt av integrationen). Den best?r s?ledes huvudsakligen av orkestrerande integrationstj?nster. Dessa realiseras av ett f?r dom?nen vigt system ? n?mligen System "B". System "B" ?r uppbyggt av sinsemellan oberoende processkomponenter. Var och en av dessa realiserar en orkestrerande integrationstj?nst. De best?r s?ledes bara ett anslutningsskikt med t?nkt realisering i WS-BPEL.
 
 # Exempel profil 
-Profiler används för att reducera frihetsgraden för ett specifikt system eller organisation. En profil kan också användas för att härleda nya termer från existerande. Nedanstående profil-exempel illustrerar båda fallen.
+Profiler anv?nds f?r att reducera frihetsgraden f?r ett specifikt system eller organisation. En profil kan ocks? anv?ndas f?r att h?rleda nya termer fr?n existerande. Nedanst?ende profil-exempel illustrerar b?da fallen.
 
-  1. Integrationstjänster realiseras uteslutande av Entitetskomponenter.
-  1. Entitetskomponenter exporterar (publicerar) inte användartjänster.
-  1. Entitetstjänsterna i Resursskiktet realiseras m.h.a. HTBs datatjänster 
-  1. En Tillämpning definieras som en eller flera Process-komponenter begränsade av följande regler:
-    1. Anslutningsskikt med enbart Användartjänster (Integrationstjänster publiceras ej). 
-    1. Resursskikt saknas.
-    1. Komponenttjänster i andra verksamhetskomponenter refereras ej.
+  1.  Integrationstj?nster realiseras uteslutande av Entitetskomponenter.
+  1.  Entitetskomponenter exporterar (publicerar) inte anv?ndartj?nster.
+  1.  Entitetstj?nsterna i Resursskiktet realiseras m.h.a. HTBs datatj?nster 
+  1.  En Till?mpning definieras som en eller flera Process-komponenter begr?nsade av f?ljande regler:
+    1.  Anslutningsskikt med enbart Anv?ndartj?nster (Integrationstj?nster publiceras ej). 
+    1.  Resursskikt saknas.
+    1.  Komponenttj?nster i andra verksamhetskomponenter refereras ej.
 
 
 

@@ -1,12 +1,14 @@
-#labels Project-RA,Phase-Implementation
 
-# Anpassningar Eclipse för VGRs utvecklingsmiljö 
+
+
+
+# Anpassningar Eclipse f?r VGRs utvecklingsmilj? 
 
 ## Anpassningar av eclipse.ini 
 
-  * -showLocation - Används för att visa namnet på ditt workspace i headern på eclipse
-  * -Duser.name#<Change to your name in eclipse.ini> - Används för att kunna bestämma utvecklarens namn i @author i javadoc
-  * -Xms128m och -Xmx512m - Används för att öka eclipse tillgänliga minne.
+  * -showLocation - Anv?nds f?r att visa namnet p? ditt workspace i headern p? eclipse
+  * -Duser.name=<Change to your name in eclipse.ini> - Anv?nds f?r att kunna best?mma utvecklarens namn i @author i javadoc
+  * -Xms128m och -Xmx512m - Anv?nds f?r att ?ka eclipse tillg?nliga minne.
 
 ## Installerade pluginer i eclipse 
 
@@ -18,7 +20,7 @@
 
 ## Anpassningar i workspacet 
 
-Alla följande ändringar är gjorda under menyn Windows --> Preferences inne i Eclipse.
+Alla f?ljande ?ndringar ?r gjorda under menyn Windows --> Preferences inne i Eclipse.
 
 ### Kodformatering 
 
@@ -27,13 +29,13 @@ Alla följande ändringar är gjorda under menyn Windows --> Preferences inne i 
     * Java --> Properties File Editor Text Font --> Consolas 14
     * !JavaScript --> !JavaScript Editor Text Font --> Consolas 14
     * Structured Text Editors --> Structured Text Editor Text Font --> Consolas 14
-  * Java --> Code Style --> Formatter (Anpassning av Eclipse Style - du måste skapa en ny profil med New baserad på Eclipse Style)
+  * Java --> Code Style --> Formatter (Anpassning av Eclipse Style - du m?ste skapa en ny profil med New baserad p? Eclipse Style)
     * Indentation --> General Settings --> Tab policy --> Use spaces
     * Indentation --> Indent --> Declarations within class body --> on
     * Indentation --> Indent --> Statements within 'switch' body --> on
     * Line wrapping --> General Settings --> Maximum line width --> 115
     * Comments --> Line width --> Maximum line width for comments --> 115
-  * Java --> Code Style --> Clean Up (Anpassning av Eclipse Style - du måste skapa en ny profil med New baserad på Eclipse Style)
+  * Java --> Code Style --> Clean Up (Anpassning av Eclipse Style - du m?ste skapa en ny profil med New baserad p? Eclipse Style)
     * Code Organizing --> Formatter --> Format source code --> on
     * Code Organizing --> Formatter --> Remove trailing whitespace --> on
     * Code Organizing --> Formatter --> Correct indentation --> on
@@ -47,15 +49,15 @@ Alla följande ändringar är gjorda under menyn Windows --> Preferences inne i 
     * Code Organizing --> Formatter --> Remove trailing whitespace --> on
     * Code Organizing --> Formatter --> Correct indentation --> on
     * Code Style --> Control statements --> Use blocks in if/while/for/do statements --> on
-    * Code Style --> Variable declarations --> Use modifier ‘final’ where possible --> off
+    * Code Style --> Variable declarations --> Use modifier ?final? where possible --> off
     * Unnecessary Code --> Unused code --> Remove unused imports --> on
-    * Unnecessary Code --> Unnecessary code --> Remove unnecessary ‘$NON-NLS$’ --> on
-  * !JavaScript --> Code Style --> Formatter (Anpassning av Eclipse Style - du måste skapa en ny profil med New baserad på Eclipse Style)
+    * Unnecessary Code --> Unnecessary code --> Remove unnecessary ?$NON-NLS$? --> on
+  * !JavaScript --> Code Style --> Formatter (Anpassning av Eclipse Style - du m?ste skapa en ny profil med New baserad p? Eclipse Style)
     * Indentation --> General Settings --> Tab policy --> Use spaces only
     * Indentation --> Indent --> Statements within 'switch' body --> on
     * Line wrapping --> Line width and indentation levels --> Maximum line width --> 115
     * Comments --> Line width --> Maximum line width for comments --> 115
-  * !JavaScript --> Code Style --> Clean Up (Anpassning av Eclipse Style - du måste skapa en ny profil med New baserad på Eclipse Style)
+  * !JavaScript --> Code Style --> Clean Up (Anpassning av Eclipse Style - du m?ste skapa en ny profil med New baserad p? Eclipse Style)
     * Code Style --> Control Statement --> Use blocks in if/while/for/do statements --> on
     * Code Organizing --> Formatter --> Format source code --> on
     * Code Organizing --> Formatter --> Remove trailing whitespace --> on
@@ -99,77 +101,77 @@ Alla följande ändringar är gjorda under menyn Windows --> Preferences inne i 
 
   * Java --> Code Style --> Code Templates
     * Comments --> Overriding methods
-	
-	/**
-	 *@inheritDoc
-	*/
-	
+
+    /**
+     *@inheritDoc
+    */
+    
 
     * Comments --> Files
-	Clicka på Edit och ta bort innehållet och tryck ok
+	Clicka p? Edit och ta bort inneh?llet och tryck ok
 	
     * Comments --> Types
-	Se till att checkboxen "Automatically add comments...." är selekterad och tryck ok
+	Se till att checkboxen "Automatically add comments...." ?r selekterad och tryck ok
 
     * Code --> New Java files -->
-	
-	${filecomment}
-	${package_declaration}
-	import org.slf4j.Logger;
-	import org.slf4j.LoggerFactory;
-	
-	${typecomment}
-	${type_declaration}
-	
+
+    ${filecomment}
+    ${package_declaration}
+    import org.slf4j.Logger;
+    import org.slf4j.LoggerFactory;
+    
+    ${typecomment}
+    ${type_declaration}
+    
 
     * Code --> Class body -->
-	
-	private static final Logger LOGGER # LoggerFactory.getLogger(${type_name}.class);
-	
+
+    private static final Logger LOGGER = LoggerFactory.getLogger(${type_name}.class);
+    
     * Code --> Method body
-	
-	throw new UnsupportedOperationException("TODO: Implement this method");
-	
+
+    throw new UnsupportedOperationException("TODO: Implement this method");
+    
     * Code --> Catch block body -->
-	
-	throw new RuntimeException("TODO: Handle this exception better", ${exception_var});
-	
+
+    throw new RuntimeException("TODO: Handle this exception better", ${exception_var});
+    
   * Java --> Editor --> Templates
     * Skapa ny template: logger
-    * Använd följande pattern:
-	
-	private static final Log LOG # LogFactory.getLog(${enclosing_type}.class);
-	
+    * Anv?nd f?ljande pattern:
+
+    private static final Log LOG = LogFactory.getLog(${enclosing_type}.class);
+    
     * Skapa ny template: loglevel
-    * Använd följande pattern:
-	
-	${logger:var(org.apache.commons.logging.Log)}.${level}(${});
-	
-	${cursor}
-	
+    * Anv?nd f?ljande pattern:
+
+    ${logger:var(org.apache.commons.logging.Log)}.${level}(${});
+    
+    ${cursor}
+    
 o  Skapa ny template: test
 
-o  Använd följande pattern:
-	
-	@${testType:newType(org.junit.Test)}
-	
-	public void should${DoSomething}() throws Exception {
-	// Given
-	${cursor}
-	
-	// When
-	// Then
-	}
-	
+o  Anv?nd f?ljande pattern:
+
+    @${testType:newType(org.junit.Test)}
+    
+    public void should${DoSomething}() throws Exception {
+    // Given
+    ${cursor}
+    
+    // When
+    // Then
+    }
+    
 ### Pluginkonfiguration 
 
   * Checkstyle
     * General Settings --> Include rule names in violation message --> on
     * General Settings --> Include module id (if available) in violation message --> on
-    * Global Check Configuration --> Create new…
+    * Global Check Configuration --> Create new?
       * Typ --> Remote Configuration
 	  * Name (skriv ett valfritt namn)
-      * Location --> http://oppna-program.googlecode.com/svn/dev-environment/checkstyle/sun_checks_vgr.xml
+      * Location --> https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/dev-environment/checkstyle/sun_checks_vgr.xml
 	  * Tryck ok
       * Set as Default --> Activate
   * Jenkins
