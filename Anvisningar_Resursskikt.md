@@ -2,15 +2,15 @@
 
 
 
-# Innehï¿½ll  
+# Innehåll  
 
 
-* Innehï¿½ll 
+* Innehåll 
 * Introduktion 
 
 # Introduktion 
 
-TODO: denna anvisning behï¿½ver tas fram. 
+TODO: denna anvisning behöver tas fram. 
 
 
 

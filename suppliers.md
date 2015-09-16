@@ -2,10 +2,10 @@
 
 
 
-# Sammanfattning fï¿½r Leverantï¿½rer 
-*Innehï¿½ll*
+# Sammanfattning för Leverantörer 
+*Innehåll*
 
-* Sammanfattning fï¿½r Leverantï¿½rer 
+* Sammanfattning för Leverantörer 
  * Upphandlingsmall 
  * Presentationer 
  * Strategier  
@@ -13,14 +13,14 @@
  * Governance 
  * Referensarkitektur / Teknikstack 
  * Webbutveckling & Mobilitet 
- * ï¿½vrigt 
+ * Övrigt 
 
 ## Upphandlingsmall 
   * [exempel-IT-krav-upphandling-VGR.xlsx](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/upphandling/exempel-IT-krav-upphandling-VGR.xlsx )
 
 <hr>
 ## Presentationer 
-  * [Samtliga presentationer leverantï¿½rsseminarium 2014-10-10](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/presentationer/levarentorsdragningar-samlat-2014-10-10.pdf )
+  * [Samtliga presentationer leverantörsseminarium 2014-10-10](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/presentationer/levarentorsdragningar-samlat-2014-10-10.pdf )
 
 <hr>
 ## Strategier  
@@ -45,14 +45,14 @@
 <hr>
 ## Webbutveckling & Mobilitet 
 <wiki:comment>
-  * [Rekommendation fï¿½r Mobil apputveckling](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik )
+  * [Rekommendation för Mobil apputveckling](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik )
 </wiki:comment>
-  * [Riktlinjer fï¿½r utveckling baserad pï¿½ SharePoint](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_sharepointutveckling )
-  * [Riktlinjer fï¿½r mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser )
+  * [Riktlinjer för utveckling baserad på SharePoint](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_sharepointutveckling )
+  * [Riktlinjer för mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser )
   * [Introduktion till webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_webboptimering )
-  * [Riktlinjer fï¿½r webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering )
+  * [Riktlinjer för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering )
 
 <hr>
-## ï¿½vrigt 
+## Övrigt 
   * [Integration Competence Center - ICC](https://github.com/Vastra-Gotalandsregionen//oppna-program-icc/ )
-  * [Lista med ï¿½ppna Programs wiki sidor](https://github.com/Vastra-Gotalandsregionen//oppna-program/w/list )
+  * [Lista med Öppna Programs wiki sidor](https://github.com/Vastra-Gotalandsregionen//oppna-program/w/list )

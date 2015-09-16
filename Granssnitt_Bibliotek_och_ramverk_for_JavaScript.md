@@ -2,56 +2,56 @@
 
 
 
-#Bibliotek och ramverk fï¿½r !JavaScript
+#Bibliotek och ramverk för !JavaScript
 
 ##Sammanfattning
-_Detta dokument innehï¿½ller riktlinjer fï¿½r anvï¿½ndning av bibliotek eller ramverk fï¿½r !JavaScript. Dokumentets mï¿½lgrupp ï¿½r i fï¿½rsta hand utvecklare som har behov av att anvï¿½nda !JavaScript fï¿½r att fï¿½rfina en webblï¿½snings grï¿½nssnitt. Goda kunskaper om grï¿½nssnittsprogrammering fï¿½rutsï¿½tts._
+_Detta dokument innehåller riktlinjer för användning av bibliotek eller ramverk för !JavaScript. Dokumentets målgrupp är i första hand utvecklare som har behov av att använda !JavaScript för att förfina en webblösnings gränssnitt. Goda kunskaper om gränssnittsprogrammering förutsätts._
 
 ##Inledning
-Fï¿½r att underlï¿½tta och snabba upp mer avancerad !JavaScriptprogrammering har de senaste ï¿½ren ett stort antal bibliotek och ramverk fï¿½r !JavaScript kommit ut. De allra flesta ï¿½r open source och kostnadsfria fï¿½r vem som helst att anvï¿½nda.
+För att underlätta och snabba upp mer avancerad !JavaScriptprogrammering har de senaste åren ett stort antal bibliotek och ramverk för !JavaScript kommit ut. De allra flesta är open source och kostnadsfria för vem som helst att använda.
 
-!JavaScriptbibliotek har bï¿½de fï¿½r- och nackdelar som det ï¿½r viktigt att vara medveten om.
+!JavaScriptbibliotek har både för- och nackdelar som det är viktigt att vara medveten om.
 
-Fï¿½rdelar:
+Fördelar:
 
-  * Snabbar upp rutinmï¿½ssiga delar av utvecklingen
-  * Hjï¿½lper till att hantera skillnader i hur olika webblï¿½sare hanterar delar av !JavaScriptsprï¿½ket
-  * Tillhandahï¿½ller funktionalitet som kan ta lï¿½ng tid att utveckla sjï¿½lv
+  * Snabbar upp rutinmässiga delar av utvecklingen
+  * Hjälper till att hantera skillnader i hur olika webbläsare hanterar delar av !JavaScriptspråket
+  * Tillhandahåller funktionalitet som kan ta lång tid att utveckla själv
 
 Nackdelar:
 
-  * Abstraherar delar av koden, vilket kan gï¿½ra det svï¿½rare att felsï¿½ka
-  * Lockar lï¿½tt till ï¿½veranvï¿½ndning, vilket kan leda till svï¿½ranvï¿½nda, otillgï¿½ngliga och lï¿½ngsamma webblï¿½sningar
-  * Kan leda till att !JavaScriptkod skrivs med en syntax som inte liknar normal !JavaScript, vilket gï¿½r det svï¿½rare fï¿½r utvecklare som inte ï¿½r bekanta med ett visst bibliotek att sï¿½tta sig in i nï¿½gon annans kod
+  * Abstraherar delar av koden, vilket kan göra det svårare att felsöka
+  * Lockar lätt till överanvändning, vilket kan leda till svåranvända, otillgängliga och långsamma webblösningar
+  * Kan leda till att !JavaScriptkod skrivs med en syntax som inte liknar normal !JavaScript, vilket gör det svårare för utvecklare som inte är bekanta med ett visst bibliotek att sätta sig in i någon annans kod
 
-Trots de nackdelar som finns vï¿½ger fï¿½rdelarna ï¿½ver, sï¿½ !JavaScriptbibliotek bï¿½r anvï¿½ndas dï¿½r det ï¿½r befogat, det vill sï¿½ga dï¿½r det snabbar upp och fï¿½renklar utvecklingen av webblï¿½sningar som kan gï¿½ras mer anvï¿½ndbara med hjï¿½lp av !JavaScript.
+Trots de nackdelar som finns väger fördelarna över, så !JavaScriptbibliotek bör användas där det är befogat, det vill säga där det snabbar upp och förenklar utvecklingen av webblösningar som kan göras mer användbara med hjälp av !JavaScript.
 
 ##jQuery
-Efter att ha utvï¿½rderat ett antal av de !JavaScriptbibliotek som finns att vï¿½lja pï¿½ ï¿½r rekommendationen att i fï¿½rsta hand anvï¿½nda [jQuery](http://jquery.com/ ). Anledningarna ï¿½r flera:
+Efter att ha utvärderat ett antal av de !JavaScriptbibliotek som finns att välja på är rekommendationen att i första hand använda [jQuery](http://jquery.com/ ). Anledningarna är flera:
 
-  * Det ï¿½r ett omfattande bibliotek som tï¿½cker de flesta behov som kan tï¿½nkas uppstï¿½
-  * Det har ett brett stï¿½d bland utvecklare
-  * jQuery har ett bra webblï¿½sarstï¿½d som finns beskrivet i [Browser Compatibility](http://docs.jquery.com/Browser_Compatibility )
+  * Det är ett omfattande bibliotek som täcker de flesta behov som kan tänkas uppstå
+  * Det har ett brett stöd bland utvecklare
+  * jQuery har ett bra webbläsarstöd som finns beskrivet i [Browser Compatibility](http://docs.jquery.com/Browser_Compatibility )
 
-Pï¿½ jQuerys webbplats finns biblioteket att ladda ner i en rad olika konfigurationer. Dï¿½r finns ï¿½ven API-dokumentation, demos, blogginlï¿½gg och lï¿½nkar till exempel pï¿½ hur andra utvecklare har anvï¿½nt jQuery.
+På jQuerys webbplats finns biblioteket att ladda ner i en rad olika konfigurationer. Där finns även API-dokumentation, demos, blogginlägg och länkar till exempel på hur andra utvecklare har använt jQuery.
 
 ###Plugins
-En sak som lockar mï¿½nga till jQuery ï¿½r den uppsjï¿½ av plugins som finns fï¿½r utï¿½kad funktionalitet. Det ï¿½r naturligtvis bra att det finns fï¿½rdig kod som man kan anvï¿½nda, men tyvï¿½rr hï¿½ller mï¿½nga plugins en lï¿½g kvalitetsnivï¿½, framfï¿½rallt nï¿½r det gï¿½ller tillgï¿½nglighet. Dï¿½rfï¿½r mï¿½ste man innan man anvï¿½nder en plugin noga undersï¿½ka att den uppfyller fï¿½ljande grundlï¿½ggande krav:
+En sak som lockar många till jQuery är den uppsjö av plugins som finns för utökad funktionalitet. Det är naturligtvis bra att det finns färdig kod som man kan använda, men tyvärr håller många plugins en låg kvalitetsnivå, framförallt när det gäller tillgänglighet. Därför måste man innan man använder en plugin noga undersöka att den uppfyller följande grundläggande krav:
 
-  * Funktionaliteten ska vara anvï¿½ndbar och begriplig ï¿½ven fï¿½r personer som inte anvï¿½nder mus
-  * Det ska finnas alternativ fï¿½r webblï¿½sare som har JavaScript inaktiverat
-  * Pluginen ska vara _unobtrusive_, alltsï¿½ inte krï¿½va tillï¿½gg i HTML-koden som orsakar problem eller fï¿½rvirring nï¿½r JavaScript saknas
-  * Funktionaliteten ska vara skï¿½rmlï¿½sarvï¿½nlig
+  * Funktionaliteten ska vara användbar och begriplig även för personer som inte använder mus
+  * Det ska finnas alternativ för webbläsare som har JavaScript inaktiverat
+  * Pluginen ska vara _unobtrusive_, alltså inte kräva tillägg i HTML-koden som orsakar problem eller förvirring när JavaScript saknas
+  * Funktionaliteten ska vara skärmläsarvänlig
 
-Om speciella fall uppstï¿½r som krï¿½ver funktionalitet som inte finns i jQuery kan det vara relevant att vï¿½lja ett annat bibliotek. I sï¿½dana fall bï¿½r dock det valet motiveras sakligt och inte vara baserat pï¿½ personligt godtycke.
+Om speciella fall uppstår som kräver funktionalitet som inte finns i jQuery kan det vara relevant att välja ett annat bibliotek. I sådana fall bör dock det valet motiveras sakligt och inte vara baserat på personligt godtycke.
 
 ##YUI Library
-Tidigare rekommenderades [Yahoo! YUI](http://developer.yahoo.com/yui/ ) som fï¿½rstahandsval av Javascriptbibliotek fï¿½r alla typer av webblï¿½sningar. Nu ï¿½r det i fï¿½rsta hand aktuellt fï¿½r funktioner (portlets eller applikationer) som ska kï¿½ras pï¿½ Liferay eftersom det anvï¿½nder Alloy, ett ramverk byggt pï¿½ YUI 3. Fï¿½r sï¿½dana lï¿½sningar ska Alloy anvï¿½ndas.
+Tidigare rekommenderades [Yahoo! YUI](http://developer.yahoo.com/yui/ ) som förstahandsval av Javascriptbibliotek för alla typer av webblösningar. Nu är det i första hand aktuellt för funktioner (portlets eller applikationer) som ska köras på Liferay eftersom det använder Alloy, ett ramverk byggt på YUI 3. För sådana lösningar ska Alloy användas.
 
-Fï¿½r andra typer av lï¿½sningar kan YUI anvï¿½ndas om behovet finns, men jQuery ï¿½r fï¿½rstahandsval.
+För andra typer av lösningar kan YUI användas om behovet finns, men jQuery är förstahandsval.
 
 ##Progressive enhancement
-Precis som i all grï¿½nssnittsutveckling gï¿½ller det att !JavaScriptbibliotek ska anvï¿½ndas enligt principen fï¿½r progressive enhancement, det vill sï¿½ga att man fï¿½rst bygger en stabil grund som fungerar utan !JavaScript, fï¿½r att sedan anvï¿½nda !JavaScript fï¿½r att fï¿½rfina grï¿½nssnittet och gï¿½ra det enklare och snabbare att anvï¿½nda.
+Precis som i all gränssnittsutveckling gäller det att !JavaScriptbibliotek ska användas enligt principen för progressive enhancement, det vill säga att man först bygger en stabil grund som fungerar utan !JavaScript, för att sedan använda !JavaScript för att förfina gränssnittet och göra det enklare och snabbare att använda.
 
 ##Referenser
   1.  jQuery-dokumentation http://docs.jquery.com/Main_Page

@@ -2,10 +2,10 @@
 
 
 
-# Innehï¿½ll  
+# Innehåll  
 
 
-* Innehï¿½ll 
+* Innehåll 
 * Introduktion 
 * Vald XForms implementation 
  * Orbeon 
@@ -13,26 +13,26 @@
 
 # Introduktion 
 
-Standarden [XForms](http://www.w3.org/TR/xforms/ ) kan anvï¿½ndas fï¿½r formulï¿½rhantering. Denna anvisning beskriver hur XForms skall anvï¿½ndas, vilka implementationer som ï¿½r tillï¿½tna etc. 
+Standarden [XForms](http://www.w3.org/TR/xforms/ ) kan användas för formulärhantering. Denna anvisning beskriver hur XForms skall användas, vilka implementationer som är tillåtna etc. 
 
 # Vald XForms implementation  
 
 ## Orbeon 
 
-Open Sourceprodukten [Orbeon](http://www.orbeon.com ) anvï¿½nds idag som implementation/XForms-engine. Orbeon ï¿½r en ajax-baserad, serverside XForms-implementation. Detta innebï¿½r att stï¿½d i browsern fï¿½r XForms ï¿½r inte nï¿½dvï¿½ndigt.
+Open Sourceprodukten [Orbeon](http://www.orbeon.com ) används idag som implementation/XForms-engine. Orbeon är en ajax-baserad, serverside XForms-implementation. Detta innebär att stöd i browsern för XForms är inte nödvändigt.
 
 ### Features 
  
-  * Har ett noscript-lï¿½ge (med begrï¿½nsad funktionalitet). 
+  * Har ett noscript-läge (med begränsad funktionalitet). 
   * Open Source 
   * Kommersiell support
   * Licens: LGPL
 
-Orbeon bestï¿½r av fï¿½ljande delar: 
+Orbeon består av följande delar: 
 
   * XForms Engine 
   * XML pipeline Engine 
   * Page Flow Controller (PFC)
   * XForms builder (Alpha)
 
-Vi anvï¿½nder bara XForms Engine delen eftersom resten inte ï¿½r enligt XForms-standarden. Se mer om bakgrunden till beslutet om valet av Orbeon sam hur den skall anvï¿½ndas i presentationen [XForms-utredning.pptx](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Presentationer/XForms-utredning.pptx ). 
+Vi använder bara XForms Engine delen eftersom resten inte är enligt XForms-standarden. Se mer om bakgrunden till beslutet om valet av Orbeon sam hur den skall användas i presentationen [XForms-utredning.pptx](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Presentationer/XForms-utredning.pptx ). 

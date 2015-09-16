@@ -2,184 +2,184 @@
 
 
 
-*Denna sida ï¿½r under arbete*
+*Denna sida är under arbete*
 
-# Innehï¿½ll 
+# Innehåll 
 
 
-* Innehï¿½ll 
+* Innehåll 
 * Syfte 
 * Undantag 
-* Format / Fï¿½rklaring 
+* Format / Förklaring 
 * Gruppering av mjukvara 
  * Konfigureringshantering 
  * Kontinuerlig integration 
- * Runtimemiljï¿½ 
- * Utvecklingsmiljï¿½ 
- * Ramverk fï¿½r Kommunikation/webservices/rest/xml/RSS 
+ * Runtimemiljö 
+ * Utvecklingsmiljö 
+ * Ramverk för Kommunikation/webservices/rest/xml/RSS 
   * SOAP-baserad Web Service ([JAX-WS](http://jcp.org/en/jsr/summary?id=224 )) 
   * REST-baserad Web Service ([JAX-RS](http://jcp.org/en/jsr/summary?id=311 )) 
   * RSS / ATOM [ATOM (Syndicate Format)](http://www.ietf.org/rfc/rfc4287.txt ) [ATOM (Publishing Format)](http://www.ietf.org/rfc/rfc5023.txt )
   * XML-binding ([JAXB](http://jcp.org/en/jsr/detail?id=222 ))
   * JSon-binding 
   * HTTP-client 
- * Ramverk fï¿½r Javautveckling 
+ * Ramverk för Javautveckling 
   * Serverutveckling 
-  * Javascript & Grï¿½nssnittsutveckling (se ï¿½ven [Riktlinjer fï¿½r Javascript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) samt [beslut RFC 37](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=37 )) 
-  * Ramverk fï¿½r webbsï¿½kerhet 
+  * Javascript & Gränssnittsutveckling (se även [Riktlinjer för Javascript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) samt [beslut RFC 37](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=37 )) 
+  * Ramverk för webbsäkerhet 
 *52 RFC 52])|| jSoup || 1.6 >
- * Ramverk fï¿½r Test 
- * ï¿½vriga Ramverk 
+ * Ramverk för Test 
+ * Övriga Ramverk 
 * TODO's 
 
 # Syfte  
 
-Syftet med denna fï¿½rteckning ï¿½r att:
+Syftet med denna förteckning är att:
 
-  * Hjï¿½lpa projektmedlemmar att snabbt se vilka komponenter som ska anvï¿½ndas.
-  * Hjï¿½lpa projektmedlemmar att hitta dokumentation runt olika komponenter.
+  * Hjälpa projektmedlemmar att snabbt se vilka komponenter som ska användas.
+  * Hjälpa projektmedlemmar att hitta dokumentation runt olika komponenter.
   
 # Undantag 
-  * Om ett projekt av nï¿½gon anledning ï¿½nskar ett undantag frï¿½n dessa regler. T.ex. vill anvï¿½nda en programvara som inte ï¿½r med i nedanstï¿½ende lista eller en programvara / teknik pï¿½ ett annat sï¿½tt ï¿½n fï¿½reskrivet sï¿½ ï¿½r det mï¿½jligt att skicka in en [RFC (Request For Change)](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/list ) som dï¿½ behandlas av Governance Council enligt definierad [Governance process](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Governance ).
+  * Om ett projekt av någon anledning önskar ett undantag från dessa regler. T.ex. vill använda en programvara som inte är med i nedanstående lista eller en programvara / teknik på ett annat sätt än föreskrivet så är det möjligt att skicka in en [RFC (Request For Change)](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/list ) som då behandlas av Governance Council enligt definierad [Governance process](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Governance ).
 
-# Format / Fï¿½rklaring  
+# Format / Förklaring  
 
-|| *Namn* || *Namnet pï¿½ komponenten* ||
+|| *Namn* || *Namnet på komponenten* ||
 || Info || Kort info om komponenten||
-|| Leverantï¿½r || Komponentens leverantï¿½r eller open source organsation. ||
-|| Versioner || De versioner av komponenten som har testats inom ramen fï¿½r RA. ||
-|| Download || URL dï¿½r komponenten kan laddas ned ifrï¿½n. ||
-|| Dokumentation || URL dï¿½r man hittar dokumentation och anvï¿½ndarguider. ||
-|| Status || (B)Bevakning, (P)Pilotstatus, (BA)Begrï¿½nsad anvï¿½ndning,(S)Standard, (U)Under utfasning, (X)Utfasad.||
+|| Leverantör || Komponentens leverantör eller open source organsation. ||
+|| Versioner || De versioner av komponenten som har testats inom ramen för RA. ||
+|| Download || URL där komponenten kan laddas ned ifrån. ||
+|| Dokumentation || URL där man hittar dokumentation och användarguider. ||
+|| Status || (B)Bevakning, (P)Pilotstatus, (BA)Begränsad användning,(S)Standard, (U)Under utfasning, (X)Utfasad.||
 
 
-|| *Status* || *Fï¿½rklaring* ||
-|| (B)Bevakning || Inget aktivt arbete men av intresse att hï¿½lla under bevakning. Ingen garanti fï¿½r att det kommer att upphï¿½jas till status standard. || 
-|| (P)Pilotstatus || Att beaktas som "experimental"/utprovning. Ett utpekat projekt provar tekniken/produkten begrï¿½nsad omfattning. Ingen garanti fï¿½r att det kommer att upphï¿½jas till status standard. || 
-|| (BA)Begrï¿½nsad anvï¿½ndning || Fï¿½r endast anvï¿½ndas efter godkï¿½nnande av Governance Council. || 
-|| (S)Standard || Utpekad version av en viss mjukvara som ï¿½r godkï¿½nd fï¿½r anvï¿½ndning. || 
-|| (U)Under utfasning || Att betraktas som  "declining". Gammal version eller hela mjukvaran skall ersï¿½ttas nï¿½r lï¿½mpligt tillfï¿½lle ges. Ingen nyutveckling tillï¿½ts men kan fortsatt anvï¿½ndas i fï¿½rvaltning i begrï¿½nsad omfattning. Skall under normala fï¿½rhï¿½llande vara utfasad senast 18 mï¿½nader efter det att beslut om utfasning tagits. || 
-|| (X) Utfasad || Fï¿½r inte lï¿½ngre anvï¿½ndas. || 
+|| *Status* || *Förklaring* ||
+|| (B)Bevakning || Inget aktivt arbete men av intresse att hålla under bevakning. Ingen garanti för att det kommer att upphöjas till status standard. || 
+|| (P)Pilotstatus || Att beaktas som "experimental"/utprovning. Ett utpekat projekt provar tekniken/produkten begränsad omfattning. Ingen garanti för att det kommer att upphöjas till status standard. || 
+|| (BA)Begränsad användning || Får endast användas efter godkännande av Governance Council. || 
+|| (S)Standard || Utpekad version av en viss mjukvara som är godkänd för användning. || 
+|| (U)Under utfasning || Att betraktas som  "declining". Gammal version eller hela mjukvaran skall ersättas när lämpligt tillfälle ges. Ingen nyutveckling tillåts men kan fortsatt användas i förvaltning i begränsad omfattning. Skall under normala förhållande vara utfasad senast 18 månader efter det att beslut om utfasning tagits. || 
+|| (X) Utfasad || Får inte längre användas. || 
 
 # Gruppering av mjukvara 
 
 ## Konfigureringshantering 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| Subclipse || Alternativ eclipseplugin fï¿½r subversion || Tigris.org ||  || http://subclipse.tigris.org/ || http://subclipse.tigris.org/ || S ||
-|| Subversion || Versionshanteringssystem - finns ett antal olika klienter - se nedan. || Tigris.org || 1.6.x || http://subversion.tigris.org/getting.html (se ï¿½ven dokumentet [  Anvisningar_Verktyg_Subversion.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc ) fï¿½r olika klienter) || http://subversion.tigris.org samt dokumentet [  Anvisningar_Verktyg_Subversion.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc ). || S ||
-|| Subversive || Eclipseplugin fï¿½r subversion || Eclipse ||  || http://www.eclipse.org/subversive/ || http://www.eclipse.org/subversive/ samt dokumentet [  Anvisningar_Verktyg_Subversion.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc ). || S ||
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| Subclipse || Alternativ eclipseplugin för subversion || Tigris.org ||  || http://subclipse.tigris.org/ || http://subclipse.tigris.org/ || S ||
+|| Subversion || Versionshanteringssystem - finns ett antal olika klienter - se nedan. || Tigris.org || 1.6.x || http://subversion.tigris.org/getting.html (se även dokumentet [  Anvisningar_Verktyg_Subversion.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc ) för olika klienter) || http://subversion.tigris.org samt dokumentet [  Anvisningar_Verktyg_Subversion.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc ). || S ||
+|| Subversive || Eclipseplugin för subversion || Eclipse ||  || http://www.eclipse.org/subversive/ || http://www.eclipse.org/subversive/ samt dokumentet [  Anvisningar_Verktyg_Subversion.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc ). || S ||
 
 ## Kontinuerlig integration 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| Jenkins || CI-verktyg som anvï¿½nds fï¿½r att bygga javaprojekt kontinuerligt || jenkins-ci || >1.395 || http://mirrors.jenkins-ci.org/war/latest/jenkins.war || http://wiki.jenkins-ci.org/display/JENKINS/Use+Jenkins || S ||
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| Jenkins || CI-verktyg som används för att bygga javaprojekt kontinuerligt || jenkins-ci || >1.395 || http://mirrors.jenkins-ci.org/war/latest/jenkins.war || http://wiki.jenkins-ci.org/display/JENKINS/Use+Jenkins || S ||
 
-## Runtimemiljï¿½ 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+## Runtimemiljö 
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
 || !WebSphere Application Server || Applikationsserver || IBM || 6.1 ||  || http://www-01.ibm.com/software/webservers/appserv/was/ || U ||
 || !WebSphere Portal Server || Portalserver || IBM || 6.1 ||  || http://www-01.ibm.com/software/websphere/portal/ || U ||
 || Apache Tomcat || Applikationsserver || Apache || 6.0.x ||  || http://tomcat.apache.org/download-60.cgi || S ||
 || Liferay Portal Server || Portalserver || Liferay || 5.2 CE ||  || http://www.liferay.com/ || U ||
 || Liferay Portal Server || Portalserver || Liferay || 6 EE ||  || http://www.liferay.com/ || S ||
 
-## Utvecklingsmiljï¿½ 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+## Utvecklingsmiljö 
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
 || Maven || Byggverktyg || Apache || 3.0.4 || http://maven.apache.org || http://maven.apache.org samt  [ Anvisningar_Utvecklingsmiljo ]  ( Anvisningar_Utvecklingsmiljo )  || S ||
 || Maven || Byggverktyg || Apache || 2.2.1 || http://maven.apache.org || http://maven.apache.org samt  [ Anvisningar_Utvecklingsmiljo ]  ( Anvisningar_Utvecklingsmiljo )  || U ||
-|| Eclipse || IDE || Eclipse || 3.6.x (Helios) || http://www.eclipse.org/downloads || Se http://www.eclipse.org,  [sï¿½tta upp systemet i Eclipse](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Sï¿½tta_upp_systemet_i_Eclipse ) samt [anpassningar av Eclipse](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anpassningar_av_VGRs_utvecklingsmiljo ) fï¿½r hur man konfigurerar Eclipse och installerar standard pluginer. || S ||
-|| Tomcat || Applikationsserver fï¿½r utveckling/test || Apache || 6.0.x || http://tomcat.apache.org/ || http://tomcat.apache.org/ samt  [ Anvisningar_Utvecklingsmiljo ]  ( Anvisningar_Utvecklingsmiljo )  och [Anvisningar_Anslutningsskikt_Webb.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc ). || S ||
+|| Eclipse || IDE || Eclipse || 3.6.x (Helios) || http://www.eclipse.org/downloads || Se http://www.eclipse.org,  [sätta upp systemet i Eclipse](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Sätta_upp_systemet_i_Eclipse ) samt [anpassningar av Eclipse](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anpassningar_av_VGRs_utvecklingsmiljo ) för hur man konfigurerar Eclipse och installerar standard pluginer. || S ||
+|| Tomcat || Applikationsserver för utveckling/test || Apache || 6.0.x || http://tomcat.apache.org/ || http://tomcat.apache.org/ samt  [ Anvisningar_Utvecklingsmiljo ]  ( Anvisningar_Utvecklingsmiljo )  och [Anvisningar_Anslutningsskikt_Webb.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc ). || S ||
 || Liferay Portal Server || Portalserver || Liferay || 5.2 CE || http://www.liferay.com || || U ||
-|| Liferay Portal Server || Portalserver (JSR 268) fï¿½r utveckling/test. Kï¿½rs pï¿½ Tomcat (det finns en distribution dï¿½r man laddar hem bï¿½da tvï¿½ bundlade). || Liferay || 6 EE || [Liferay 6 download](http://sourceforge.net/projects/lportal/files/Liferay%20Portal/6.0.5/liferay-portal-tomcat-6.0.5.zip/download ) ||  [ Anvisningar_Utvecklingsmiljo ]  ( Anvisningar_Utvecklingsmiljo )  och [Anvisningar_Anslutningsskikt_Portlet.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Portlet.doc ). || S ||
+|| Liferay Portal Server || Portalserver (JSR 268) för utveckling/test. Körs på Tomcat (det finns en distribution där man laddar hem båda två bundlade). || Liferay || 6 EE || [Liferay 6 download](http://sourceforge.net/projects/lportal/files/Liferay%20Portal/6.0.5/liferay-portal-tomcat-6.0.5.zip/download ) ||  [ Anvisningar_Utvecklingsmiljo ]  ( Anvisningar_Utvecklingsmiljo )  och [Anvisningar_Anslutningsskikt_Portlet.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Portlet.doc ). || S ||
 
-## Ramverk fï¿½r Kommunikation/webservices/rest/xml/RSS 
+## Ramverk för Kommunikation/webservices/rest/xml/RSS 
 ### SOAP-baserad Web Service ([JAX-WS](http://jcp.org/en/jsr/summary?id=224 )) 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| Apache CXF || ï¿½ppen kï¿½llkods ramverk fï¿½r service ramverk baserat pï¿½ t.ex. JAX-WS || Apache || 2.4.x || Nedladdas mha maven || http://cxf.apache.org/ || P ||
-|| Apache CXF || ï¿½ppen kï¿½llkods ramverk fï¿½r service ramverk baserat pï¿½ t.ex. JAX-WS || Apache || 2.3.x || Nedladdas mha maven || http://cxf.apache.org/ || S ||
-|| Apache CXF || ï¿½ppen kï¿½llkods ramverk fï¿½r service ramverk baserat pï¿½ t.ex. JAX-WS || Apache || < 2.3 || Nedladdas mha maven || http://cxf.apache.org/ || U ||
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| Apache CXF || Öppen källkods ramverk för service ramverk baserat på t.ex. JAX-WS || Apache || 2.4.x || Nedladdas mha maven || http://cxf.apache.org/ || P ||
+|| Apache CXF || Öppen källkods ramverk för service ramverk baserat på t.ex. JAX-WS || Apache || 2.3.x || Nedladdas mha maven || http://cxf.apache.org/ || S ||
+|| Apache CXF || Öppen källkods ramverk för service ramverk baserat på t.ex. JAX-WS || Apache || < 2.3 || Nedladdas mha maven || http://cxf.apache.org/ || U ||
 
 ### REST-baserad Web Service ([JAX-RS](http://jcp.org/en/jsr/summary?id=311 )) 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| Apache CXF || ï¿½ppen kï¿½llkods ramverk fï¿½r service ramverk baserat pï¿½ t.ex. JAX-RS || Apache || 2.4.x || Nedladdas mha maven || http://cxf.apache.org/ || P ||
-|| Apache CXF || ï¿½ppen kï¿½llkods ramverk fï¿½r service ramverk baserat pï¿½ t.ex. JAX-RS || Apache || 2.3.x || Nedladdas mha maven || http://cxf.apache.org/ || S ||
-|| Apache CXF || ï¿½ppen kï¿½llkods ramverk fï¿½r service ramverk baserat pï¿½ t.ex. JAX-RS || Apache || < 2.3 || Nedladdas mha maven || http://cxf.apache.org/ || U ||
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| Apache CXF || Öppen källkods ramverk för service ramverk baserat på t.ex. JAX-RS || Apache || 2.4.x || Nedladdas mha maven || http://cxf.apache.org/ || P ||
+|| Apache CXF || Öppen källkods ramverk för service ramverk baserat på t.ex. JAX-RS || Apache || 2.3.x || Nedladdas mha maven || http://cxf.apache.org/ || S ||
+|| Apache CXF || Öppen källkods ramverk för service ramverk baserat på t.ex. JAX-RS || Apache || < 2.3 || Nedladdas mha maven || http://cxf.apache.org/ || U ||
 
 ### RSS / ATOM [ATOM (Syndicate Format)](http://www.ietf.org/rfc/rfc4287.txt ) [ATOM (Publishing Format)](http://www.ietf.org/rfc/rfc5023.txt )
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| Apache Abdera || ï¿½ppen kï¿½llkods ramverk fï¿½r RSS / Atom klienter || Apache || 1.1.x || Nedladdas mha maven || http://abdera.apache.org/ || S ||
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| Apache Abdera || Öppen källkods ramverk för RSS / Atom klienter || Apache || 1.1.x || Nedladdas mha maven || http://abdera.apache.org/ || S ||
 
 ### XML-binding ([JAXB](http://jcp.org/en/jsr/detail?id=222 ))
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| JAXB || Ramverk fï¿½r XML-binding || Oracle || 2.1.x || Nedladdas mha maven || http://jaxb.java.net/ || S ||
-|| StAX || Ramverk fï¿½r strï¿½mande XML-binding || Oracle || - || Nedladdas mha maven || http://jcp.org/en/jsr/detail?id=173 || S ||
-|| SAX || Ramverk fï¿½r strï¿½mande XML-binding || Oracle || - || Nedladdas mha maven || - || S ||
-|| XStream || Ramverk fï¿½r XML-binding, motsvarar Jaxb|| Thoughtworks || alla version || Nedladdas mha maven || http://xstream.codehaus.org/ || U ||
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| JAXB || Ramverk för XML-binding || Oracle || 2.1.x || Nedladdas mha maven || http://jaxb.java.net/ || S ||
+|| StAX || Ramverk för strömande XML-binding || Oracle || - || Nedladdas mha maven || http://jcp.org/en/jsr/detail?id=173 || S ||
+|| SAX || Ramverk för strömande XML-binding || Oracle || - || Nedladdas mha maven || - || S ||
+|| XStream || Ramverk för XML-binding, motsvarar Jaxb|| Thoughtworks || alla version || Nedladdas mha maven || http://xstream.codehaus.org/ || U ||
 
 ### JSon-binding 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| Jackson || Ramverk fï¿½r JSon-binding || - || 1.8.0 || http://wiki.fasterxml.com/JacksonDownload || http://jackson.codehaus.org/ || S ||
-|| Jackson || Ramverk fï¿½r JSon-binding || - || < 1.8.0 || http://wiki.fasterxml.com/JacksonDownload || http://jackson.codehaus.org/ || U ||
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| Jackson || Ramverk för JSon-binding || - || 1.8.0 || http://wiki.fasterxml.com/JacksonDownload || http://jackson.codehaus.org/ || S ||
+|| Jackson || Ramverk för JSon-binding || - || < 1.8.0 || http://wiki.fasterxml.com/JacksonDownload || http://jackson.codehaus.org/ || U ||
 
 ### HTTP-client 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| Apache HttpComponents || HTTP anrop || Apache || 4.0.x || http://wiki.fasterxml.com/JacksonDownload || Enligt http://hc.apache.org/httpclient-3.x/ ï¿½r "Commons HttpClient" projektet end of life och ersatt med [Apache HttpComponents](http://hc.apache.org/ ) projektet.<br> || S ||
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| Apache HttpComponents || HTTP anrop || Apache || 4.0.x || http://wiki.fasterxml.com/JacksonDownload || Enligt http://hc.apache.org/httpclient-3.x/ är "Commons HttpClient" projektet end of life och ersatt med [Apache HttpComponents](http://hc.apache.org/ ) projektet.<br> || S ||
 
 
-## Ramverk fï¿½r Javautveckling 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| Spring Framework || Ramverk fï¿½r lï¿½s koppling av komponenter/klasser genom dependency injection. || !SpringSource || 3.0.x || Nedladdas mha maven || http://www.springsource.org/ samt  [ Anvisningar_Verksamhetsskikt ]  ( Anvisningar_Verksamhetsskikt )  || S ||
-|| Spring Framework || Ramverk fï¿½r lï¿½s koppling av komponenter/klasser genom dependency injection. || !SpringSource || <= 2.5.6 || Nedladdas mha maven || http://www.springsource.org/ samt  [ Anvisningar_Verksamhetsskikt ]  ( Anvisningar_Verksamhetsskikt )  || U ||
-|| Spring Ldap || Webbramverket Spring Ldap anvï¿½nds fï¿½r underlï¿½tta ï¿½tkomst mot Ldap-kataloger. || !SpringSource || 1.3.0 || Nedladdas mha maven||  || S ||
-|| JPA || Java Persitence API - Anvï¿½nds fï¿½r kommunikation med db || Nedladdas mha maven || 2.0.x  ||  || http://en.wikipedia.org/wiki/Java_Persistence_API || S ||
+## Ramverk för Javautveckling 
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| Spring Framework || Ramverk för lös koppling av komponenter/klasser genom dependency injection. || !SpringSource || 3.0.x || Nedladdas mha maven || http://www.springsource.org/ samt  [ Anvisningar_Verksamhetsskikt ]  ( Anvisningar_Verksamhetsskikt )  || S ||
+|| Spring Framework || Ramverk för lös koppling av komponenter/klasser genom dependency injection. || !SpringSource || <= 2.5.6 || Nedladdas mha maven || http://www.springsource.org/ samt  [ Anvisningar_Verksamhetsskikt ]  ( Anvisningar_Verksamhetsskikt )  || U ||
+|| Spring Ldap || Webbramverket Spring Ldap används för underlätta åtkomst mot Ldap-kataloger. || !SpringSource || 1.3.0 || Nedladdas mha maven||  || S ||
+|| JPA || Java Persitence API - Används för kommunikation med db || Nedladdas mha maven || 2.0.x  ||  || http://en.wikipedia.org/wiki/Java_Persistence_API || S ||
 || Hibernate || Implementation av JPA || JBoss || 3.4.x || http://www.hibernate.org/ || http://www.hibernate.org/ || S ||
 
 
 ### Serverutveckling 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| Facelets || En renderingsteknik fï¿½r JSF som bygger pï¿½ XHTML-templates. || java.net || 1.1.14 || Nedladdas mha maven || https://facelets.dev.java.net/ samt [Anvisningar_Anslutningsskikt_Webb.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc ) || BA ||
-|| JSF || Java Server Faces, Standard/ramverk fï¿½r webbutveckling (MVC) inom Java EE. || Sun || 1.2 || Nedladdas mha maven Suns RI ï¿½r den implemenetation som anvï¿½nds. || http://www.jcp.org/en/jsr/detail?id=127 samt [Anvisningar_Anslutningsskikt_Webb.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc ) || BA ||
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| Facelets || En renderingsteknik för JSF som bygger på XHTML-templates. || java.net || 1.1.14 || Nedladdas mha maven || https://facelets.dev.java.net/ samt [Anvisningar_Anslutningsskikt_Webb.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc ) || BA ||
+|| JSF || Java Server Faces, Standard/ramverk för webbutveckling (MVC) inom Java EE. || Sun || 1.2 || Nedladdas mha maven Suns RI är den implemenetation som används. || http://www.jcp.org/en/jsr/detail?id=127 samt [Anvisningar_Anslutningsskikt_Webb.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc ) || BA ||
 || JSP  || Java Server Pages, vynderings teknologi || Oracle || 2.0 || - || [JSP technology](http://www.oracle.com/technetwork/java/javaee/jsp/index.html ) || S ||
-|| Portlet-Api || Anvï¿½nds fï¿½r utveckling av portlets. (JSR-268) || Nedladdas mha maven || 2.0 ||  || [Spring Dokumentation](http://www.springsource.org/spring-framework#documentation ) <br> http://jcp.org/en/jsr/detail?id=268 <br> Anvisningar_Utvecklingsmilo_Portlet  || S ||
-|| Spring MVC || Model View Controller ramverk fï¿½r webbutveckling || SpringSource || 3.0.x || - || [Spring Dokumentation](http://www.springsource.org/spring-framework#documentation ) || S ||
-|| Spring portlet MVC || Model View Controller ramverk fï¿½r portlet utveckling|| SpringSource || 3.0.x || - || [Spring Dokumentation](http://www.springsource.org/spring-framework#documentation ) || S ||
-|| Spring Webflow (SWF) || Webbramverket Spring Webflow anvï¿½nds fï¿½r anvï¿½ndningsfallslogik, inkl navigering och tillstï¿½ndshantering. || !SpringSource || 2.0.8 || Nedladdas mha maven || http://www.springsource.org/webflow samt [Anvisningar_Anslutningsskikt_Webb.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc ) || BA ||
+|| Portlet-Api || Används för utveckling av portlets. (JSR-268) || Nedladdas mha maven || 2.0 ||  || [Spring Dokumentation](http://www.springsource.org/spring-framework#documentation ) <br> http://jcp.org/en/jsr/detail?id=268 <br> Anvisningar_Utvecklingsmilo_Portlet  || S ||
+|| Spring MVC || Model View Controller ramverk för webbutveckling || SpringSource || 3.0.x || - || [Spring Dokumentation](http://www.springsource.org/spring-framework#documentation ) || S ||
+|| Spring portlet MVC || Model View Controller ramverk för portlet utveckling|| SpringSource || 3.0.x || - || [Spring Dokumentation](http://www.springsource.org/spring-framework#documentation ) || S ||
+|| Spring Webflow (SWF) || Webbramverket Spring Webflow används för användningsfallslogik, inkl navigering och tillståndshantering. || !SpringSource || 2.0.8 || Nedladdas mha maven || http://www.springsource.org/webflow samt [Anvisningar_Anslutningsskikt_Webb.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc ) || BA ||
 || Velocity  || Javabaserat template ramverk|| - || 1.x || http://velocity.apache.org/ || http://velocity.apache.org/ || S ||
-|| XForms/Orbeon || Orbeon ï¿½r en open source engine fï¿½r XForms-standarden. || Orbeon || 3.7 >= || http://www.orbeon.com || se [formulï¿½rhantering xforms](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Anslutningsskikt_formularhantering_XForms )http://www.orbeon.com || BA ||
+|| XForms/Orbeon || Orbeon är en open source engine för XForms-standarden. || Orbeon || 3.7 >= || http://www.orbeon.com || se [formulärhantering xforms](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Anslutningsskikt_formularhantering_XForms )http://www.orbeon.com || BA ||
 
-### Javascript & Grï¿½nssnittsutveckling (se ï¿½ven [Riktlinjer fï¿½r Javascript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) samt [beslut RFC 37](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=37 )) 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| jQuery  || Javascriptramverk fï¿½r anvï¿½ndning vid webb utveckling|| jquery.com || 1.7 || http://docs.jquery.com/Downloading_jQuery || http://docs.jquery.com/ || S ||
-|| jQuery plugins  || Godkï¿½nda plugins till jQuery || jqueryui.com || - || http://jqueryui.com/download || http://jqueryui.com/demos/ || S ||
-|| YUI || Javascriptramverk <br>Att anvï¿½ndas vid utveckling baserad pï¿½ Liferay|| Yahoo || 3.x  || http://yuilibrary.com/download/yui3/ || http://yuilibrary.com/yui/docs/ || BA ||
-|| Alloy  || Add on till YUI.<br>Att anvï¿½ndas vid utveckling baserad pï¿½ Liferay || Liferay || Beroende pï¿½ Liferay portal server version eftersom den bundlade versionen anvï¿½nds || http://alloy.liferay.com/download.php || http://alloy.liferay.com/deploy/api/ || BA ||
-|| GWT  || Att anvï¿½ndas endast under specifika omstï¿½ndigheter (se ï¿½ven [issue 64](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=64 )) || Google || GWT 2.6 || http://http://www.gwtproject.org/download.html || http://www.gwtproject.org/doc/latest/DevGuide.html || BA ||
+### Javascript & Gränssnittsutveckling (se även [Riktlinjer för Javascript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) samt [beslut RFC 37](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=37 )) 
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| jQuery  || Javascriptramverk för användning vid webb utveckling|| jquery.com || 1.7 || http://docs.jquery.com/Downloading_jQuery || http://docs.jquery.com/ || S ||
+|| jQuery plugins  || Godkända plugins till jQuery || jqueryui.com || - || http://jqueryui.com/download || http://jqueryui.com/demos/ || S ||
+|| YUI || Javascriptramverk <br>Att användas vid utveckling baserad på Liferay|| Yahoo || 3.x  || http://yuilibrary.com/download/yui3/ || http://yuilibrary.com/yui/docs/ || BA ||
+|| Alloy  || Add on till YUI.<br>Att användas vid utveckling baserad på Liferay || Liferay || Beroende på Liferay portal server version eftersom den bundlade versionen används || http://alloy.liferay.com/download.php || http://alloy.liferay.com/deploy/api/ || BA ||
+|| GWT  || Att användas endast under specifika omständigheter (se även [issue 64](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=64 )) || Google || GWT 2.6 || http://http://www.gwtproject.org/download.html || http://www.gwtproject.org/doc/latest/DevGuide.html || BA ||
 
-### Ramverk fï¿½r webbsï¿½kerhet 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| jSoup || Javaramverk fï¿½r manipulering bl.a. av HTML DOM. <br>Ramverket skall anvï¿½ndas fï¿½r att motverka XSS attacker (se [|| Nedladdas mha maven (se exempel i[https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=52 RFC 52](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id#52 RFC 52])|| jSoup || 1.6 > ))|| http://jsoup.org/ || P ||
+### Ramverk för webbsäkerhet 
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| jSoup || Javaramverk för manipulering bl.a. av HTML DOM. <br>Ramverket skall användas för att motverka XSS attacker (se [|| Nedladdas mha maven (se exempel i[https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=52 RFC 52](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id#52 RFC 52])|| jSoup || 1.6 > ))|| http://jsoup.org/ || P ||
 
-## Ramverk fï¿½r Test 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| JUnit || JUnit anvï¿½nds fï¿½r enhetstester || JUnit || 4.8.1 || Nedladdas mha maven || Doneness_Criterias och http://www.junit.org/ || S ||
-|| QUnit || QUnit anvï¿½nds fï¿½r test av Javascript, see ï¿½ven [RFC 55](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=55 ) || QUnit || 1.x || - || http://qunitjs.com/ || P ||
-|| Sinon.JS || Sinon.JS anvï¿½nds som Mockningsramverk vid test av Javascript, see ï¿½ven [RFC 61](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=61 ) || Sinon.JS || 1.x || - || http://sinonjs.org/ || P ||
+## Ramverk för Test 
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| JUnit || JUnit används för enhetstester || JUnit || 4.8.1 || Nedladdas mha maven || Doneness_Criterias och http://www.junit.org/ || S ||
+|| QUnit || QUnit används för test av Javascript, see även [RFC 55](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=55 ) || QUnit || 1.x || - || http://qunitjs.com/ || P ||
+|| Sinon.JS || Sinon.JS används som Mockningsramverk vid test av Javascript, see även [RFC 61](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=61 ) || Sinon.JS || 1.x || - || http://sinonjs.org/ || P ||
 
-## ï¿½vriga Ramverk 
-|| *Namn* || *Info* || *Leverantï¿½r* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
-|| XMLUnit || XMLUnit anvï¿½nds vid smart jï¿½mfï¿½relse av XML strukturer, see ï¿½ven [RFC 63](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=63 ) || XMLUnit || 1.4 || - || http://xmlunit.sourceforge.net/ || S ||
+## Övriga Ramverk 
+|| *Namn* || *Info* || *Leverantör* || *Versioner* || *Download* || *Dokumentation* || *Status* ||
+|| XMLUnit || XMLUnit används vid smart jämförelse av XML strukturer, see även [RFC 63](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/detail?id=63 ) || XMLUnit || 1.4 || - || http://xmlunit.sourceforge.net/ || S ||
 
 # TODO's 
- 1.  Fï¿½rtydliga anvï¿½ndning av prioriteringsfï¿½ltet, t ex:
-  * *low*: Fï¿½r framtiden, avvakta denna RFC
+ 1.  Förtydliga användning av prioriteringsfältet, t ex:
+  * *low*: För framtiden, avvakta denna RFC
   * *medium*: Default prio
-  * *high*: Verksamhetskritiskt projekt som skall starta inom kort behï¿½ver denna RFC fï¿½r att nï¿½ sina verksamhetskritiska mï¿½l
-  * *critical*: Verksamhetskritiskt projekt som ï¿½r i sin slutfas med kan inte leverera utan att denna RFC godkï¿½nns
- 1.  Listan fï¿½r *Ramverk fï¿½r Javautveckling* bï¿½r delas upp i ett separat fï¿½r web-ramverk och ett fï¿½r resten.
- 1.  Bï¿½rja skissa pï¿½ governance process och rï¿½d BILDER!!!
-  * anvï¿½nd issue-mekanismen fï¿½r att fï¿½r in fï¿½rï¿½ndringsunderlag...
- 1.  Prata med Anders om listan ovanfï¿½r, specifikt *Ramverk fï¿½r Javautveckling*
-  * Utgï¿½ frï¿½n superpom'en
+  * *high*: Verksamhetskritiskt projekt som skall starta inom kort behöver denna RFC för att nå sina verksamhetskritiska mål
+  * *critical*: Verksamhetskritiskt projekt som är i sin slutfas med kan inte leverera utan att denna RFC godkänns
+ 1.  Listan för *Ramverk för Javautveckling* bör delas upp i ett separat för web-ramverk och ett för resten.
+ 1.  Börja skissa på governance process och råd BILDER!!!
+  * använd issue-mekanismen för att får in förändringsunderlag...
+ 1.  Prata med Anders om listan ovanför, specifikt *Ramverk för Javautveckling*
+  * Utgå från superpom'en
  1.  RFC
-  * Varfï¿½r ett nytt ramverk / version av ramverk? (infï¿½r kategorisering)
-  * Ersï¿½tter nï¿½got befintligt / motivera varfï¿½r duger inte det som vi redan har ?
-  * Vad innebï¿½r det att infï¿½r afï¿½rï¿½ndringen? (Licenskostnad, Risker, Utbildning, Tester, Migreringsarbete av befintlig kod, "whats the business case ?"
-  * Tillhandahï¿½ll lï¿½nk fï¿½r hur man ansï¿½ker om att fï¿½rï¿½ndra ovanstï¿½ende lista.
+  * Varför ett nytt ramverk / version av ramverk? (inför kategorisering)
+  * Ersätter något befintligt / motivera varför duger inte det som vi redan har ?
+  * Vad innebär det att inför aförändringen? (Licenskostnad, Risker, Utbildning, Tester, Migreringsarbete av befintlig kod, "whats the business case ?"
+  * Tillhandahåll länk för hur man ansöker om att förändra ovanstående lista.

@@ -1,16 +1,16 @@
 
 
 
-#Innehï¿½ll
+#Innehåll
 
-*Innehï¿½ll
-*Fï¿½rutsï¿½ttningar
+*Innehåll
+*Förutsättningar
 *Profiler
  *open
  *internal
  *prod
  *itest
-* Att gï¿½ra en release till maven-repot 
+* Att göra en release till maven-repot 
  *Om corporate pom 2.0+:
 *name -Dpassword
 *name -Dpassword
@@ -18,44 +18,44 @@
  *Om corporate pom < 2.0:
 *true -Darguments
 *"-Pinternal" -Darguments
-* Paketering fï¿½r produktion 
-#Fï¿½rutsï¿½ttningar
-  * Anvï¿½nd Maven enligt [anvisningar](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter ).
-  * Anvï¿½nd [corporate-pommen](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/CorporatePom ).
+* Paketering för produktion 
+#Förutsättningar
+  * Använd Maven enligt [anvisningar](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter ).
+  * Använd [corporate-pommen](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/CorporatePom ).
 
 #Profiler
-Det finns i dagslï¿½get tvï¿½ profiler:
+Det finns i dagsläget två profiler:
 
 ##open
-OBS! Gï¿½ller enbart 1.X-releaser av corporate pom.
+OBS! Gäller enbart 1.X-releaser av corporate pom.
 
-Anvï¿½nds som standard fï¿½r alla projekt skapade med [javg-pluginet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter ). Standard-konfigurationen fï¿½rutsï¿½tter att projektet finns tillï¿½ngligt via Google code (oppna-program-`<`projektnamn`>`). Open-profilen anvï¿½nder ett maven-plugin fï¿½r att lï¿½gga till licenstext i bï¿½rjan pï¿½ alla kï¿½llkodsfiler.
+Används som standard för alla projekt skapade med [javg-pluginet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Skapa_nya_system_och_verksamhetskomponenter ). Standard-konfigurationen förutsätter att projektet finns tillängligt via Google code (oppna-program-`<`projektnamn`>`). Open-profilen använder ett maven-plugin för att lägga till licenstext i början på alla källkodsfiler.
 
-Nï¿½r open-profilen anvï¿½nds exkluderas alla filer som heter `security.properties`, vilka fï¿½rvï¿½ntas innehï¿½lla anvï¿½ndaruppgifter eller andra hemligheter, i byggda war-filer.
+När open-profilen används exkluderas alla filer som heter `security.properties`, vilka förväntas innehålla användaruppgifter eller andra hemligheter, i byggda war-filer.
 
 ##internal
-OBS! Gï¿½ller enbart 1.X-releaser av corporate pom.
+OBS! Gäller enbart 1.X-releaser av corporate pom.
 
-Anvï¿½nds fï¿½r interna projekt, dvs ej ï¿½ppen kï¿½llkod. Corporate-pommen stipulerar att dessa huserar hos VGR.
+Används för interna projekt, dvs ej öppen källkod. Corporate-pommen stipulerar att dessa huserar hos VGR.
 
 ##prod
-Anvï¿½nds vid bygge fï¿½r produktion och innebï¿½r viss optimering.
+Används vid bygge för produktion och innebär viss optimering.
 
 ##itest
-Anvï¿½nds fï¿½r integrationstest som ligger i ett kï¿½llkodspaket som heter `integrationtest` under `src/test/java/`.
+Används för integrationstest som ligger i ett källkodspaket som heter `integrationtest` under `src/test/java/`.
 
-# Att gï¿½ra en release till maven-repot 
+# Att göra en release till maven-repot 
 
- * Sï¿½kerstï¿½ll att ditt lokala SVN repository ï¿½r uppdaterat och att alla filer ï¿½r incheckade.
- * Innan en release gï¿½rs *mï¿½ste* ï¿½ppna programs  [ "doneness"-kriterier ]  ( "doneness"-kriterier ) (Doneness_Criterias) vara uppfyllda.
+ * Säkerställ att ditt lokala SVN repository är uppdaterat och att alla filer är incheckade.
+ * Innan en release görs *måste* Öppna programs  [ "doneness"-kriterier ]  ( "doneness"-kriterier ) (Doneness_Criterias) vara uppfyllda.
  * Se till att eventuell  [ mergas ]  ( mergas ) (brancher)(Merge_branch_to_trunk) in i trunk innan release 
- * Anvï¿½nd mavens [release-plugin](http://maven.apache.org/plugins/maven-release-plugin/ ) och fï¿½rstï¿½ vad det gï¿½r innan du gï¿½r nedanstï¿½ende.
- * Lï¿½senord till svn-repot konfigureras sï¿½ [hï¿½r](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Konfiguration ).
+ * Använd mavens [release-plugin](http://maven.apache.org/plugins/maven-release-plugin/ ) och förstå vad det gör innan du gör nedanstående.
+ * Lösenord till svn-repot konfigureras så [här](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Konfiguration ).
 
-Frï¿½n och med version 2.0 av corporate pom publiceras artefakterna hos [Sonatypes Maven-repository fï¿½r ï¿½ppna projekt](http://nexus.sonatype.org/oss-repository-hosting.html ). Fï¿½r att detta ska fungera bï¿½r server-definitionen fï¿½r denna repository lï¿½ggas in i din settings.xml (hemkatalog/.m2/settings.xml):
+Från och med version 2.0 av corporate pom publiceras artefakterna hos [Sonatypes Maven-repository för öppna projekt](http://nexus.sonatype.org/oss-repository-hosting.html ). För att detta ska fungera bör server-definitionen för denna repository läggas in i din settings.xml (hemkatalog/.m2/settings.xml):
 
-Utgï¿½ frï¿½n filen [settings.xml](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/src/tools/maven-settings/settings.xml ) 
-(Se vidare i instruktionerna fï¿½r att sï¿½tta upp [utvecklings miljï¿½n](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Konfiguration ))
+Utgå från filen [settings.xml](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/src/tools/maven-settings/settings.xml ) 
+(Se vidare i instruktionerna för att sätta upp [utvecklings miljön](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Konfiguration ))
 
 
     <server>
@@ -65,18 +65,18 @@ Utgï¿½ frï¿½n filen [settings.xml](https://github.com/Vastra-Gotalandsregionen/o
     </server>
     
 
-Kommandon som mï¿½ste vara tillgï¿½ngliga lokalt: svn, mvn och [gpg](http://www.sonatype.com/people/2010/01/how-to-generate-pgp-signatures-with-maven/ ). GPG-nyckeln finns tillgï¿½nglig i VGRs interna subversion-repository pï¿½ svn://svn.vgregion.se/vgr/secrets/oppna-program-gpg-key/oppna-program-private.key. Denna mï¿½ste sedan importeras i gpg (gpg --import oppna-program-private.key).
+Kommandon som måste vara tillgängliga lokalt: svn, mvn och [gpg](http://www.sonatype.com/people/2010/01/how-to-generate-pgp-signatures-with-maven/ ). GPG-nyckeln finns tillgänglig i VGRs interna subversion-repository på svn://svn.vgregion.se/vgr/secrets/oppna-program-gpg-key/oppna-program-private.key. Denna måste sedan importeras i gpg (gpg --import oppna-program-private.key).
 
-Det ï¿½r nï¿½gra fï¿½ skillnader i handhavandet beroende pï¿½ vilken version av corporate pom som projektet anvï¿½nder:<br>
+Det är några få skillnader i handhavandet beroende på vilken version av corporate pom som projektet använder:<br>
  * [Om corporate pom 2.0+:](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Bygganvisningar_Oppna_Program#Om_corporate_pom_2.0+: )<br>
  * [https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Bygganvisningar_Oppna_Program#Om_corporate_pom_<
 
-Kï¿½r enligt fï¿½ljande: 
+Kör enligt följande: 
 ##Om corporate pom 2.0+:
 
 
-  1.  *`mvn release:prepare -DdryRun=true`* [lï¿½s mer om dry run hï¿½r](http://maven.apache.org/plugins/maven-release-plugin/prepare-mojo.html#dryRun )
-     (man kan lï¿½gga pï¿½ kommando flaggan *-B* fï¿½r att ï¿½ka versionsnumreringen med ett steg automatiskt) 
+  1.  *`mvn release:prepare -DdryRun=true`* [läs mer om dry run här](http://maven.apache.org/plugins/maven-release-plugin/prepare-mojo.html#dryRun )
+     (man kan lägga på kommando flaggan *-B* för att öka versionsnumreringen med ett steg automatiskt) 
   1.  verifiera att maven bygget lyckas (skall visa BUILD SUCCESSFUL)
   1.  *`mvn release:clean`*
   1.  *`mvn release:prepare`* (alternativt *` mvn release:prepare -Dusername#name -Dpasswordpw`*)
@@ -89,10 +89,10 @@ Kï¿½r enligt fï¿½ljande:
         Command output:<br>
         svn: Commit failed (details follow):<br>
         svn: File '/svn/tags/commons-util-system-1.2/core-bc/composites/schema/pom.xml' already exists<br>
-   kï¿½r `svn update` fï¿½ljt av `mvn release:prepare` igen
-   ([se vidare fï¿½r en utfï¿½rlig fï¿½rklaring](http://weblogs.java.net/blog/2008/12/18/subversion-maven-and-release-plugin ))
-   * Om nï¿½got gï¿½r fel:*` mvn release:rollback  release:clean`* (Det ï¿½r inte alltid mï¿½jligt att kï¿½ra release:rollback beronede pï¿½ vilket fel som intrï¿½ffat. Vid dryRun kï¿½rningar rï¿½cker det dock med release:clean.)
-   * Om man fï¿½r problem med authorization i release:prepare:
+   kör `svn update` följt av `mvn release:prepare` igen
+   ([se vidare för en utförlig förklaring](http://weblogs.java.net/blog/2008/12/18/subversion-maven-and-release-plugin ))
+   * Om något går fel:*` mvn release:rollback  release:clean`* (Det är inte alltid möjligt att köra release:rollback beronede på vilket fel som inträffat. Vid dryRun körningar räcker det dock med release:clean.)
+   * Om man får problem med authorization i release:prepare:
      INFO ------------------------------------------------------------------------<br>
      ERROR BUILD FAILURE<br>
      INFO ------------------------------------------------------------------------<br>
@@ -103,25 +103,25 @@ Kï¿½r enligt fï¿½ljande:
      svn: Commit failed (details follow):<br>
      svn: MKACTIVITY of '/svn/!svn/act/4cee154e-86a6-4d57-86d7-8c0b81bf4d4c': authorization failed: Could not authenticate to server: rejected Basic challenge (https://oppna-program-cv-iframe.googlecode.com)<br>
      <br>
-    kï¿½r:*` mvn release:prepare -Dusername#name -Dpasswordpw`* </br>
-      (ovanstï¿½ende username och password ï¿½r de svn kontouppgifter som du checkade ut projektet med)
-    [beskrivning av felet finner du hï¿½r](http://www.rosshuggett.com/2010/06/solution-to-svn-authorization-failed.html )
+    kör:*` mvn release:prepare -Dusername#name -Dpasswordpw`* </br>
+      (ovanstående username och password är de svn kontouppgifter som du checkade ut projektet med)
+    [beskrivning av felet finner du här](http://www.rosshuggett.com/2010/06/solution-to-svn-authorization-failed.html )
 
   1.  Om release:prepare gick bra: 
-    *`*mvn release:perform -Darguments#"-Dgpg.passphraselï¿½senord"* </br>
-       (ovanstï¿½ende password ï¿½r password till maven repot dï¿½r releasen skall lagras)
+    *`*mvn release:perform -Darguments#"-Dgpg.passphraselösenord"* </br>
+       (ovanstående password är password till maven repot där releasen skall lagras)
   1.  Sonartype Nexus sumbit till release-repository:
-    * ï¿½ppna-projekt:
-     Om releasandet ovan gick bra och du har anvï¿½nt corporate pom 2.0+ eller senare sï¿½ att artefakterna har skickats till staging-arean pï¿½ Sonatypes Nexus-repository ï¿½r nï¿½sta steg att validera och submitta fï¿½r ï¿½verflyttning till release-repositoryt. Logga in pï¿½ [ï¿½ppna programs staging-area](http://oss.sonatype.org/index.html#staging ) och vï¿½lj Close fï¿½ljt av Release om valideringen lyckades.
+    * Öppna-projekt:
+     Om releasandet ovan gick bra och du har använt corporate pom 2.0+ eller senare så att artefakterna har skickats till staging-arean på Sonatypes Nexus-repository är nästa steg att validera och submitta för överflyttning till release-repositoryt. Logga in på [Öppna programs staging-area](http://oss.sonatype.org/index.html#staging ) och välj Close följt av Release om valideringen lyckades.
     * Interna projekt:
-     Staging ï¿½r inte aktiverat pï¿½ det interna repositoriet. Man kan dock validera att allt ser riktigt ut.
-     Gï¿½ till `http://portalutv.vgregion.se/nexus` och leta upp releasen i Releases.
+     Staging är inte aktiverat på det interna repositoriet. Man kan dock validera att allt ser riktigt ut.
+     Gå till `http://portalutv.vgregion.se/nexus` och leta upp releasen i Releases.
 
 ##Om corporate pom < 2.0:
-  1.  `mvn release:prepare -DdryRun#true -Darguments"-Pinternal"` (skippa -Darguments om open-profilen ska anvï¿½ndas, lï¿½gg pï¿½ argumentet -B fï¿½r att automatiskt stega till nï¿½sta version). 
+  1.  `mvn release:prepare -DdryRun#true -Darguments"-Pinternal"` (skippa -Darguments om open-profilen ska användas, lägg på argumentet -B för att automatiskt stega till nästa version). 
   1.  verifiera att maven bygget lyckas (skall visa BUILD SUCCESSFUL)
   1.  `mvn release:clean`
-  1.  `mvn release:prepare -Darguments="-Pinternal"` (skippa -Darguments om open-profilen ska anvï¿½ndas)
+  1.  `mvn release:prepare -Darguments="-Pinternal"` (skippa -Darguments om open-profilen ska användas)
    * Om release:prepare misslyckas med
         ERROR BUILD FAILURE<br>
         INFO ------------------------------------------------------------------------<br>
@@ -131,20 +131,20 @@ Kï¿½r enligt fï¿½ljande:
         Command output:<br>
         svn: Commit failed (details follow):<br>
         svn: File '/svn/tags/commons-util-system-1.2/core-bc/composites/schema/pom.xml' already exists<br>
-   kï¿½r `svn update` fï¿½ljt av `mvn release:prepare ...` igen
-   ([se vidare fï¿½r en utfï¿½rlig fï¿½rklaring](http://weblogs.java.net/blog/2008/12/18/subversion-maven-and-release-plugin ))
-   * Om nï¿½got gï¿½r fel: `mvn release:rollback  release:clean` (Det ï¿½r inte alltid mï¿½jligt att kï¿½ra release:rollback beronede pï¿½ vilket fel som intrï¿½ffat. Vid dryRun kï¿½rningar rï¿½cker det dock med release:clean.)
-  1.  Om release:prepare gick bra: `mvn release:perform -Darguments#"-Pinternal" -Darguments"-Dgpg.passphrase=lï¿½senord"` </br>
-(skippa -Darguments="-Pinternal" om open-profilen ska anvï¿½ndas, ovanstï¿½ende lï¿½senord ï¿½r lï¿½senordet till det Maven repo dï¿½r den byggda artifakten skall lagras.)
+   kör `svn update` följt av `mvn release:prepare ...` igen
+   ([se vidare för en utförlig förklaring](http://weblogs.java.net/blog/2008/12/18/subversion-maven-and-release-plugin ))
+   * Om något går fel: `mvn release:rollback  release:clean` (Det är inte alltid möjligt att köra release:rollback beronede på vilket fel som inträffat. Vid dryRun körningar räcker det dock med release:clean.)
+  1.  Om release:prepare gick bra: `mvn release:perform -Darguments#"-Pinternal" -Darguments"-Dgpg.passphrase=lösenord"` </br>
+(skippa -Darguments="-Pinternal" om open-profilen ska användas, ovanstående lösenord är lösenordet till det Maven repo där den byggda artifakten skall lagras.)
 
 
-Om releasandet ovan gick bra och du har anvï¿½nt corporate pom 2.0+ eller senare sï¿½ att artefakterna har skickats till staging-arean pï¿½ Sonatypes Nexus-repository ï¿½r nï¿½sta steg att validera och submitta fï¿½r ï¿½verflyttning till release-repositoryt. Logga in pï¿½ [ï¿½ppna programs staging-area](http://oss.sonatype.org/index.html#staging ) och vï¿½lj Close fï¿½ljt av Promote om valideringen lyckades.
+Om releasandet ovan gick bra och du har använt corporate pom 2.0+ eller senare så att artefakterna har skickats till staging-arean på Sonatypes Nexus-repository är nästa steg att validera och submitta för överflyttning till release-repositoryt. Logga in på [Öppna programs staging-area](http://oss.sonatype.org/index.html#staging ) och välj Close följt av Promote om valideringen lyckades.
 
-# Paketering fï¿½r produktion 
-Driftsï¿½ttningsbara artefakter sparas inte i maven-repot. Fï¿½r att bygga fï¿½r produktionssï¿½ttning ska fï¿½ljande gï¿½ras:
+# Paketering för produktion 
+Driftsättningsbara artefakter sparas inte i maven-repot. För att bygga för produktionssättning ska följande göras:
 
-  1.  Checka ut ï¿½nskad tag (som har skapats av release-pluginet) med lï¿½mplig subversion-klient (t.ex.: `svn co https://github.com/Vastra-Gotalandsregionen/oppna-program-tyck-till/raw/gh-pages/tags/tyck-till-system-1.2 oppna-program-read-only`).
-  1.  Om projektet innehï¿½ller hemligheter, skapa och lï¿½gg till `security.properties` i src/main/resources/ under lï¿½mplig [modul](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Kallkodstruktur#modules ). Viss ledning bï¿½r finnas i form av en `security.properties.template` som hittas pï¿½ samma stï¿½lle.
+  1.  Checka ut önskad tag (som har skapats av release-pluginet) med lämplig subversion-klient (t.ex.: `svn co https://github.com/Vastra-Gotalandsregionen/oppna-program-tyck-till/raw/gh-pages/tags/tyck-till-system-1.2 oppna-program-read-only`).
+  1.  Om projektet innehåller hemligheter, skapa och lägg till `security.properties` i src/main/resources/ under lämplig [modul](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Kallkodstruktur#modules ). Viss ledning bör finnas i form av en `security.properties.template` som hittas på samma ställe.
   1.  Bygg med maven: `mvn package -Pprod` (OBS! Enbart prod-profilen.)
   1.  Artefakten hittas i `target` i modulens katalog.
-  1.  Verifiera att den war fil du tï¿½nker deploya har samma namn som existerande portlet (portleten hittas: liferay../tomcat../webapps/), annars dï¿½p om war filen.
+  1.  Verifiera att den war fil du tänker deploya har samma namn som existerande portlet (portleten hittas: liferay../tomcat../webapps/), annars döp om war filen.

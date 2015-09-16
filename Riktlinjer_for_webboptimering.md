@@ -2,163 +2,163 @@
 
 
 
-#Riktlinjer fï¿½r webboptimering
+#Riktlinjer för webboptimering
 
 ##Introduktion
-Detta dokument vï¿½gleder informatï¿½rer och utvecklare fï¿½r hur webbplatser, vanliga och mobila, ska prestera fï¿½r att hï¿½lla en acceptabel teknisk kvalitet gentemot besï¿½karen.
-Mï¿½let med webboptimering ï¿½r att fï¿½ en webbplats att upplevas som snabb och funktionell fï¿½r besï¿½kare, sï¿½kmotorer med flera.
-Det som avses i detta dokument ï¿½r de delar av webbplatser/webbapplikationer som en vanlig besï¿½kare anvï¿½nder, alltsï¿½ inte zoner fï¿½r superanvï¿½ndare eller systemadministratï¿½rer.
-Hï¿½r listas dels krav pï¿½ webbplatser men ocksï¿½ rekommendationer, se rutorna med fï¿½rgad bakgrund. De krav som en webbplats inte klarar av att leva upp till ska dokumenteras och fï¿½rklaras fï¿½r aktuell webbplatsansvarig.
+Detta dokument vägleder informatörer och utvecklare för hur webbplatser, vanliga och mobila, ska prestera för att hålla en acceptabel teknisk kvalitet gentemot besökaren.
+Målet med webboptimering är att få en webbplats att upplevas som snabb och funktionell för besökare, sökmotorer med flera.
+Det som avses i detta dokument är de delar av webbplatser/webbapplikationer som en vanlig besökare använder, alltså inte zoner för superanvändare eller systemadministratörer.
+Här listas dels krav på webbplatser men också rekommendationer, se rutorna med färgad bakgrund. De krav som en webbplats inte klarar av att leva upp till ska dokumenteras och förklaras för aktuell webbplatsansvarig.
 ###Laddningstid
  ####Krav:
- En webbsida ska inte ta mer ï¿½n 2 sekunder att ladda ner, redaktionellt material exkluderat, vid fï¿½rsta besï¿½ket fï¿½r en anvï¿½ndare som sitter pï¿½ en fast uppkoppling jï¿½mfï¿½rbar med 8 Mbit/s ADSL.
+ En webbsida ska inte ta mer än 2 sekunder att ladda ner, redaktionellt material exkluderat, vid första besöket för en användare som sitter på en fast uppkoppling jämförbar med 8 Mbit/s ADSL.
 
-Att en webbplats laddas in snabbt ï¿½r viktigt fï¿½r besï¿½karens upplevelse, men anvï¿½nder besï¿½karen en mobil uppkoppling kan ï¿½ven en normalt sett snabb webbplats bli alldeles fï¿½r lï¿½ngsam.
-Fï¿½rutom ï¿½verfï¿½ringshastigheten skiljer sig ï¿½ven anslutningstiden mellan en fast och en mobil internetuppkoppling.
-Fï¿½r en aktuell jï¿½mfï¿½relse av hur svenska folkets internetuppkopplingar beter sig kan man besï¿½ka www.bredbandskollen.se och gï¿½ in pï¿½ statistik.
-Nedan ï¿½r data frï¿½n 2011 fï¿½r olika typer av uppkopplingar baserat pï¿½ de tio stï¿½rsta leverantï¿½rerna inom respektive typ. Hastigheten ï¿½r ett genomsnitt fï¿½r att ladda ner smï¿½ och stora filer, svarstiden ï¿½r hur lï¿½ng tid det tar innan nï¿½gon data bï¿½rjar skickas.
+Att en webbplats laddas in snabbt är viktigt för besökarens upplevelse, men använder besökaren en mobil uppkoppling kan även en normalt sett snabb webbplats bli alldeles för långsam.
+Förutom överföringshastigheten skiljer sig även anslutningstiden mellan en fast och en mobil internetuppkoppling.
+För en aktuell jämförelse av hur svenska folkets internetuppkopplingar beter sig kan man besöka www.bredbandskollen.se och gå in på statistik.
+Nedan är data från 2011 för olika typer av uppkopplingar baserat på de tio största leverantörerna inom respektive typ. Hastigheten är ett genomsnitt för att ladda ner små och stora filer, svarstiden är hur lång tid det tar innan någon data börjar skickas.
 || *Typ av uppkoppling* || *Nedladdningshastighet* || *Svarstid (latens)* ||
 || 6-8 Mbit/s ADSL || 4,4-5,3 Mbit/s || 0,04-0,07 sekunder ||
 || 384 Kbit/s 3G || 0,07-0,31 Mbit/s || 0,2-0,9 sekunder ||
 || Upp till 3 Mbit/s 3G || 0,67-2,1 Mbit/s || 0,14-0,3 sekunder ||
 
-Till detta mï¿½ste man ocksï¿½ tï¿½nka pï¿½ att webbservern kommer att fï¿½rdrï¿½ja uppkopplingen. Tabellen ovan innebï¿½r att det fï¿½r en besï¿½kare med fï¿½rsta generationen av 3G-uppkoppling tar nï¿½stan en sekund innan den kan ta emot en fil. ï¿½r det dï¿½ mï¿½nga filer finns det bï¿½de begrï¿½nsningar pï¿½ hur mï¿½nga anslutningar som kan ï¿½teranvï¿½ndas och vad ï¿½verfï¿½ringshastigheten mï¿½ktar med.
-Det kan med andra ord ta flera minuter att ladda in en sida som anvï¿½nder nï¿½gra javascript-bibliotek, flertalet CSS-filer, nï¿½gra bilder och mycket text om sidan inte optimerats.
-Anvisningarna i detta dokument har potential att gï¿½ra en webbplats betydligt snabbare bï¿½de fï¿½r vanliga besï¿½kare och de med mobil uppkoppling.
+Till detta måste man också tänka på att webbservern kommer att fördröja uppkopplingen. Tabellen ovan innebär att det för en besökare med första generationen av 3G-uppkoppling tar nästan en sekund innan den kan ta emot en fil. Är det då många filer finns det både begränsningar på hur många anslutningar som kan återanvändas och vad överföringshastigheten mäktar med.
+Det kan med andra ord ta flera minuter att ladda in en sida som använder några javascript-bibliotek, flertalet CSS-filer, några bilder och mycket text om sidan inte optimerats.
+Anvisningarna i detta dokument har potential att göra en webbplats betydligt snabbare både för vanliga besökare och de med mobil uppkoppling.
 ##HTML-kod
  ####Krav:
- HTML-koden ska bara innehï¿½lla det som behï¿½vs fï¿½r att fungera.
+ HTML-koden ska bara innehålla det som behövs för att fungera.
 
-Att hï¿½lla koden sï¿½ ren som mï¿½jligt minskar mï¿½ngden data som skickas och bidrar till en bï¿½ttre upplevelse fï¿½r besï¿½karen. 
-Exempel pï¿½ material som inte ska finnas i HTML-koden ï¿½r taggar med kommentarer eller bort-kommenterad kod. Dessa kommentarer stï¿½djer ofta utvecklare i deras arbete och fï¿½r gï¿½rna finnas i utvecklingsprojektet, men de tillfï¿½r inget fï¿½r besï¿½karen och ska inte vara med i en produktionsmiljï¿½.
+Att hålla koden så ren som möjligt minskar mängden data som skickas och bidrar till en bättre upplevelse för besökaren. 
+Exempel på material som inte ska finnas i HTML-koden är taggar med kommentarer eller bort-kommenterad kod. Dessa kommentarer stödjer ofta utvecklare i deras arbete och får gärna finnas i utvecklingsprojektet, men de tillför inget för besökaren och ska inte vara med i en produktionsmiljö.
  
-###Microformats, Schema.org och semantisk mï¿½rkning
+###Microformats, Schema.org och semantisk märkning
  ####Krav:
- Strukturerad information ska mï¿½rkas upp i enlighet med gï¿½llande semantisk praxis, exempelvis med hjï¿½lp av Microformats eller Schema.org
+ Strukturerad information ska märkas upp i enlighet med gällande semantisk praxis, exempelvis med hjälp av Microformats eller Schema.org
 
-Finns det exempelvis kalenderhï¿½ndelser, kontaktinformation eller recensioner lagrad pï¿½ lï¿½mpligt sï¿½tt i webbplatsens system sï¿½ ska dessa mï¿½rkas upp enligt en semantisk standard.
-Semantiska standarder som rekommenderas finns att lï¿½sa pï¿½ [www.schema.org](http://www.schema.org ) och [www.microformats.org](http://www.microformats.org ) 
+Finns det exempelvis kalenderhändelser, kontaktinformation eller recensioner lagrad på lämpligt sätt i webbplatsens system så ska dessa märkas upp enligt en semantisk standard.
+Semantiska standarder som rekommenderas finns att läsa på [www.schema.org](http://www.schema.org ) och [www.microformats.org](http://www.microformats.org ) 
 ##CSS
 ###Antal stilmallar
  ####Krav:
- Anvï¿½nd endast en stilmall pï¿½ webbplatsen.
+ Använd endast en stilmall på webbplatsen.
 
-Om inte annat ï¿½r specificerat ska hela webbplatsen bara anvï¿½nda en och samma stilmall. Utskriftsversion och den fï¿½r skï¿½rmlï¿½ge fï¿½r samsas i stilmallen med hjï¿½lp av sï¿½ kallade media-queries om inte annat indikeras vid bestï¿½llningen eller finns motstridiga krav.
+Om inte annat är specificerat ska hela webbplatsen bara använda en och samma stilmall. Utskriftsversion och den för skärmläge får samsas i stilmallen med hjälp av så kallade media-queries om inte annat indikeras vid beställningen eller finns motstridiga krav.
 ###Inline-CSS i HTML-koden
  ####Krav:
  Ingen CSS-kod ska finnas inkluderat i HTML-koden.
 
-Fï¿½rutom att det underlï¿½ttar att skilja pï¿½ form och innehï¿½ll genom att separera CSS och HTML sï¿½ bidrar formgivningskod i HTML till stï¿½rre filer. Filer som tar lï¿½ngre tid att ladda ner jï¿½mfï¿½rt med respektive sidas HTML-kod och en, webblï¿½sar-cachad, stilmall som inte ens skickas med om en ny undersida ska visas.
+Förutom att det underlättar att skilja på form och innehåll genom att separera CSS och HTML så bidrar formgivningskod i HTML till större filer. Filer som tar längre tid att ladda ner jämfört med respektive sidas HTML-kod och en, webbläsar-cachad, stilmall som inte ens skickas med om en ny undersida ska visas.
 ###Minifiering av CSS
  ####Krav:
- CSS-filer ska inte innehï¿½lla onï¿½diga mellanrum, radbrytningar, kommentarer etc.
+ CSS-filer ska inte innehålla onödiga mellanrum, radbrytningar, kommentarer etc.
 
-Om en CSS-fil fungerar utan onï¿½diga mellanrum, kommentarer och radbrytningar kan man spara en hel del data som mï¿½ste skickas till besï¿½karen av webbplatsen.
-Mï¿½nga anvï¿½nder YUI Compressor eller Firefix-tillï¿½gget YSlow fï¿½r detta ï¿½ se [YUI compressor](http://developer.yahoo.com/yui/compressor/ ) fï¿½r mer information.
+Om en CSS-fil fungerar utan onödiga mellanrum, kommentarer och radbrytningar kan man spara en hel del data som måste skickas till besökaren av webbplatsen.
+Många använder YUI Compressor eller Firefix-tillägget YSlow för detta – se [YUI compressor](http://developer.yahoo.com/yui/compressor/ ) för mer information.
 
 ##Javascript
-###Anvï¿½nd CDN
+###Använd CDN
  ####Krav:
- Anvï¿½nd lï¿½mpligt Content Delivery Network fï¿½r javascript-bibliotek som exempelvis jQuery.
+ Använd lämpligt Content Delivery Network för javascript-bibliotek som exempelvis jQuery.
 
-Att anvï¿½nda ett Content Delivery Network fï¿½r javascript innebï¿½r ett flertal oftast positiva saker fï¿½r besï¿½karen, nï¿½mligen att:
- * Ett CDN ï¿½r ofta, eller har potential till att vara, snabbare ï¿½n vanliga webbplatser pï¿½ att skicka filer.
- * Eventuellt behï¿½ver inte besï¿½karen ladda hem filen frï¿½n CDN dï¿½ denne nyligen var inne pï¿½ en annan webbplats som anvï¿½nder samma fil frï¿½n samma CDN.
- * Beroende pï¿½ hur ett CDN anvï¿½nds kan en anslutning till den egna webbplatsen frigï¿½ras.
+Att använda ett Content Delivery Network för javascript innebär ett flertal oftast positiva saker för besökaren, nämligen att:
+ * Ett CDN är ofta, eller har potential till att vara, snabbare än vanliga webbplatser på att skicka filer.
+ * Eventuellt behöver inte besökaren ladda hem filen från CDN då denne nyligen var inne på en annan webbplats som använder samma fil från samma CDN.
+ * Beroende på hur ett CDN används kan en anslutning till den egna webbplatsen frigöras.
 
-Det rekommenderas att fï¿½lja gï¿½llande praxis pï¿½ omrï¿½det fï¿½r vilket CDN man anvï¿½nder och vilken version av javascript-biblioteket man vï¿½ljer. Exempelvis finns valen fï¿½r jQuery hos Googles CDN att kï¿½ra med den senaste versionen av jQuery 1.6, alternativt direkt peka ut att det ï¿½r just jQuery 1.6.2 som ska anvï¿½ndas.
-Som vï¿½gledning i valet ï¿½r att gï¿½ra som majoriteten av webbplatser som besï¿½karen rimligtvis nyligen besï¿½kt ï¿½ det ï¿½kar chansen fï¿½r att filen redan ï¿½r i webblï¿½sarens cache och inte behï¿½ver laddas ner.
-Att tï¿½nka pï¿½ ï¿½r att om sidans adress eller innehï¿½ll kan bestï¿½ av kï¿½nsliga uppgifter bï¿½r man istï¿½llet ï¿½vervï¿½ga att anvï¿½nda ett CDN man sjï¿½lv kontrollerar.
+Det rekommenderas att följa gällande praxis på området för vilket CDN man använder och vilken version av javascript-biblioteket man väljer. Exempelvis finns valen för jQuery hos Googles CDN att köra med den senaste versionen av jQuery 1.6, alternativt direkt peka ut att det är just jQuery 1.6.2 som ska användas.
+Som vägledning i valet är att göra som majoriteten av webbplatser som besökaren rimligtvis nyligen besökt – det ökar chansen för att filen redan är i webbläsarens cache och inte behöver laddas ner.
+Att tänka på är att om sidans adress eller innehåll kan bestå av känsliga uppgifter bör man istället överväga att använda ett CDN man själv kontrollerar.
 ###Antal javascript-filer
  ####Krav:
- En webbplats ska inte ha mer ï¿½n en javascript-fil utï¿½ver script som hï¿½mtas frï¿½n etablerade CDN, annonsnï¿½tverk eller statistiktjï¿½nster.
+ En webbplats ska inte ha mer än en javascript-fil utöver script som hämtas från etablerade CDN, annonsnätverk eller statistiktjänster.
 
-Fï¿½r webbutvecklare och under testfasen av en webbapplikation ï¿½r det smidigt att separera ett eventuellt flertal av anvï¿½nda javascript-filer. Dock ï¿½r det bï¿½ttre fï¿½r en, sï¿½rskilt mobilt uppkopplad, besï¿½kare om det laddas ner sï¿½ fï¿½ filer som mï¿½jligt.
-Rekommendationen ï¿½r att ï¿½vervï¿½ga olika tekniker fï¿½r att slï¿½ samman flera javascript-filer till en enda. I Visual Studio kan man exempelvis gï¿½ra detta som ett byggskript nï¿½r en kodpublicering skapas.
+För webbutvecklare och under testfasen av en webbapplikation är det smidigt att separera ett eventuellt flertal av använda javascript-filer. Dock är det bättre för en, särskilt mobilt uppkopplad, besökare om det laddas ner så få filer som möjligt.
+Rekommendationen är att överväga olika tekniker för att slå samman flera javascript-filer till en enda. I Visual Studio kan man exempelvis göra detta som ett byggskript när en kodpublicering skapas.
 ###Javascript ska refereras
  ####Krav:
- Javascript ska inte ligga i HTML-koden, det ska aktiveras frï¿½n HTML-kod men funktioner ska finnas i externa filer.
+ Javascript ska inte ligga i HTML-koden, det ska aktiveras från HTML-kod men funktioner ska finnas i externa filer.
 
-Fï¿½rutom att det underlï¿½ttar att skilja pï¿½ funktion och innehï¿½ll genom att separera javascript och HTML sï¿½ bidrar javascript i HTML till stï¿½rre filer. Filer som tar lï¿½ngre tid att ladda ner jï¿½mfï¿½rt med respektive sidas HTML-kod och en av webblï¿½saren cachad extern javascript-fil nï¿½r en ny undersida ska visas.
+Förutom att det underlättar att skilja på funktion och innehåll genom att separera javascript och HTML så bidrar javascript i HTML till större filer. Filer som tar längre tid att ladda ner jämfört med respektive sidas HTML-kod och en av webbläsaren cachad extern javascript-fil när en ny undersida ska visas.
  
 ###Minifiering av javascript
  ####Krav:
- Javascript-filer ska inte innehï¿½lla onï¿½diga mellanrum, radbrytningar, kommentarer etc.
+ Javascript-filer ska inte innehålla onödiga mellanrum, radbrytningar, kommentarer etc.
 
-Om en javascript-fil fungerar utan onï¿½diga mellanrum, kommentarer och radbrytningar kan man spara en hel del data som mï¿½ste skickas till besï¿½karen av webbplatsen.
-YUI Compressor eller Firefix-tillï¿½gget YSlow kan hjï¿½lpa till med att skapa en sï¿½dan fil ï¿½ se [YUI compressor](http://developer.yahoo.com/yui/compressor/ ) fï¿½r mer information.
+Om en javascript-fil fungerar utan onödiga mellanrum, kommentarer och radbrytningar kan man spara en hel del data som måste skickas till besökaren av webbplatsen.
+YUI Compressor eller Firefix-tillägget YSlow kan hjälpa till med att skapa en sådan fil – se [YUI compressor](http://developer.yahoo.com/yui/compressor/ ) för mer information.
 
 ##Bilder
 ###Inte dynamisk omskalning av storlek
  ####Krav:
- Bilder som skickas till besï¿½karen ska inte vid fï¿½rfrï¿½gan skalas om innan de skickas. Inte heller omskalning med hjï¿½lp av CSS eller HTML ï¿½r en lï¿½sning pï¿½ annat ï¿½n avvikelser.
+ Bilder som skickas till besökaren ska inte vid förfrågan skalas om innan de skickas. Inte heller omskalning med hjälp av CSS eller HTML är en lösning på annat än avvikelser.
 
-Det finns tre varianter av att skala om bilder vid varje sidvisning som bï¿½r undvikas: 
+Det finns tre varianter av att skala om bilder vid varje sidvisning som bör undvikas: 
  1.  Ett bildhanteringssystem som skalar om en bild innan den skickas.
- 1.  Skicka en stor bild till besï¿½karen och gï¿½ra den mindre stor med CSS.
+ 1.  Skicka en stor bild till besökaren och göra den mindre stor med CSS.
  1.  Stor bild skickas och skalas ner med HTML-attribut.
-Den fï¿½rsta kan fungera om den tekniska lï¿½sningen innehï¿½ller en effektiv cache, annars lï¿½gger man pï¿½ onï¿½dig vï¿½ntetid innan bilden kan skickas. Tvï¿½an och trean ï¿½r aldrig en bra idï¿½ dï¿½ det innebï¿½r att en onï¿½digt trï¿½gladdad bild skickas till varje besï¿½kare.
-Dock ï¿½r det ok med _overflow: hidden;_ och att sï¿½tta en ï¿½vre grï¿½ns fï¿½r bilder storlek inom ett element via CSS.
+Den första kan fungera om den tekniska lösningen innehåller en effektiv cache, annars lägger man på onödig väntetid innan bilden kan skickas. Tvåan och trean är aldrig en bra idé då det innebär att en onödigt trögladdad bild skickas till varje besökare.
+Dock är det ok med _overflow: hidden;_ och att sätta en övre gräns för bilder storlek inom ett element via CSS.
 ###Kombinera formgivningsbilder
  ####Krav:
- CSS sprites ska ï¿½vervï¿½gas fï¿½r bilder som inte ï¿½r av redaktionell natur, exempelvis knappar, logotyper, bakgrunder etc.
+ CSS sprites ska övervägas för bilder som inte är av redaktionell natur, exempelvis knappar, logotyper, bakgrunder etc.
 
-Mï¿½nga moderna webbplatser ï¿½r rikligt formgivna med ikoner, egendesignade knappar och andra bilder.
-Ofta gï¿½r det att ï¿½tminstone halvera antalet bilder pï¿½ sidan genom att slï¿½ ihop flera filer till en stï¿½rre. Vinsten ï¿½r att en stï¿½rre fil sï¿½ gott som alltid gï¿½r snabbare att ladda hem ï¿½n flera filer som tillsammans ï¿½r lika stora.
-Fï¿½r att utfï¿½ra detta kan man antingen manuellt skapa bilderna i bildbehandlingsprogram eller ge tjï¿½nster som [Spriteme.org](http://www.spriteme.org ) en chans att skapa bild/CSS ï¿½t en.
+Många moderna webbplatser är rikligt formgivna med ikoner, egendesignade knappar och andra bilder.
+Ofta går det att åtminstone halvera antalet bilder på sidan genom att slå ihop flera filer till en större. Vinsten är att en större fil så gott som alltid går snabbare att ladda hem än flera filer som tillsammans är lika stora.
+För att utföra detta kan man antingen manuellt skapa bilderna i bildbehandlingsprogram eller ge tjänster som [Spriteme.org](http://www.spriteme.org ) en chans att skapa bild/CSS åt en.
 ###Bilder ska optimeras
  ####Krav:
- En bildfil ska inte vara onï¿½digt stor. Leverantï¿½ren av en webbapplikation ansvarar fï¿½r att optimering gï¿½rs pï¿½ bilder som fï¿½ljer med designen.
+ En bildfil ska inte vara onödigt stor. Leverantören av en webbapplikation ansvarar för att optimering görs på bilder som följer med designen.
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/vgregion.se-smushit.png)
 
-Nï¿½stan alla webbplatser har bilder som kan gï¿½ras mindre utan en kvalitetsfï¿½rlust som gï¿½r att se med blotta ï¿½gat. Sï¿½rskilt bilder som har med formgivningen att gï¿½ra behï¿½ver testas fï¿½r sin filstorlek dï¿½ de ï¿½terkommer pï¿½ de flesta undersidorna pï¿½ en webbplats.
-Ett bra verktyg fï¿½r detta ï¿½r Yahoos Smush.it som lï¿½mpligen kï¿½rs via Firefox-tillï¿½gget YSlow ï¿½ dï¿½r kollar den alla bilder som anvï¿½nds pï¿½ en undersida.
+Nästan alla webbplatser har bilder som kan göras mindre utan en kvalitetsförlust som går att se med blotta ögat. Särskilt bilder som har med formgivningen att göra behöver testas för sin filstorlek då de återkommer på de flesta undersidorna på en webbplats.
+Ett bra verktyg för detta är Yahoos Smush.it som lämpligen körs via Firefox-tillägget YSlow – där kollar den alla bilder som används på en undersida.
 
 ##Cache och komprimering
 ###Expiration date
  ####Krav:
- Standardinstï¿½llningen ska vara att samtliga filer har ett utgï¿½ngsdatum pï¿½ 30 dagar. Undantag gï¿½rs fï¿½r filer som troligen kommer uppdateras under den tiden.
+ Standardinställningen ska vara att samtliga filer har ett utgångsdatum på 30 dagar. Undantag görs för filer som troligen kommer uppdateras under den tiden.
 
-Expiration date anvï¿½nds fï¿½r att tala om fï¿½r webblï¿½saren vilka filer den ska ladda ner och hur lï¿½nge de filerna anses vara aktuella. Om denna funktion anvï¿½nds korrekt kommer fï¿½rre filer skickas till besï¿½karen och ge en snabbare upplevelse. Dessutom sparar man bandbredd till servern och det i sig kan ge bï¿½ttre prestanda vid trafiktoppar.
+Expiration date används för att tala om för webbläsaren vilka filer den ska ladda ner och hur länge de filerna anses vara aktuella. Om denna funktion används korrekt kommer färre filer skickas till besökaren och ge en snabbare upplevelse. Dessutom sparar man bandbredd till servern och det i sig kan ge bättre prestanda vid trafiktoppar.
 
 ###ETags
  ####Krav:
- ETags ska beaktas om webbplatsen drivs pï¿½ flera olika webbservrar.
+ ETags ska beaktas om webbplatsen drivs på flera olika webbservrar.
 
-ETags ï¿½r en form av signatur fï¿½r att identifiera en fil. Det ï¿½r frï¿½mst ett sï¿½tt att fï¿½rsï¿½ka undvika problem nï¿½r webbplatsen ligger i en skalbar miljï¿½ istï¿½llet fï¿½r en enskild webbserver
+ETags är en form av signatur för att identifiera en fil. Det är främst ett sätt att försöka undvika problem när webbplatsen ligger i en skalbar miljö istället för en enskild webbserver
 
 ###Komprimera statiska och dynamiska filer
  ####Krav:
- Alla filer som skickas frï¿½n webbservern ska vara i ett komprimerat format.
+ Alla filer som skickas från webbservern ska vara i ett komprimerat format.
 
-GZip ï¿½r en populï¿½r komprimeringslï¿½sning fï¿½r bï¿½de ï¿½ppna och proprietï¿½ra webbservrar. Cirka 70% av storleken pï¿½ text-baserade filer ï¿½r mï¿½jlig att spara in och cirka 90% av dagens webblï¿½sare (enligt Yahoo) stï¿½djer denna typ av komprimering.
+GZip är en populär komprimeringslösning för både öppna och proprietära webbservrar. Cirka 70% av storleken på text-baserade filer är möjlig att spara in och cirka 90% av dagens webbläsare (enligt Yahoo) stödjer denna typ av komprimering.
  
-##Verktyg fï¿½r att utvï¿½rdera optimering
+##Verktyg för att utvärdera optimering
 ###YSlow
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/yslow.png)
 
-[://addons.mozilla.org/en-US/firefox/addon/yslow/ YSlow](https) ï¿½r ett tillï¿½gg till webblï¿½saren Firefox. Med YSlow fï¿½r man en ï¿½versikt fï¿½r merparten av de tekniska aspekterna pï¿½ en webbplats genom ett betyg pï¿½ A ï¿½ F per problemomrï¿½de.
-Ett ï¿½vergripande betyg och ett nummer fï¿½r jï¿½mfï¿½relse - Grade D och 69/100 i exemplet ovan.
-Under fliken Tools finns verktyg fï¿½r att minifiera javascript och CSS, Smush.it fï¿½r optimering av bilder och annat nyttigt.
+[://addons.mozilla.org/en-US/firefox/addon/yslow/ YSlow](https) är ett tillägg till webbläsaren Firefox. Med YSlow får man en översikt för merparten av de tekniska aspekterna på en webbplats genom ett betyg på A – F per problemområde.
+Ett övergripande betyg och ett nummer för jämförelse - Grade D och 69/100 i exemplet ovan.
+Under fliken Tools finns verktyg för att minifiera javascript och CSS, Smush.it för optimering av bilder och annat nyttigt.
 
 ###Google Page Speed 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/page-speed-goteborg-se.png)
 
-[Google Page Speed](http://code.google.com/speed/page-speed/download.html ) finns som tillï¿½gg till Firefox och Google Chrome, dock rekommenderas man kï¿½ra den i Chrome fï¿½r bï¿½sta tillfï¿½rlitlighet.
-Detta verktyg ger ett page speed score och listar eventuella problemomrï¿½den pï¿½ detaljnivï¿½.
+[Google Page Speed](http://code.google.com/speed/page-speed/download.html ) finns som tillägg till Firefox och Google Chrome, dock rekommenderas man köra den i Chrome för bästa tillförlitlighet.
+Detta verktyg ger ett page speed score och listar eventuella problemområden på detaljnivå.
 
 ###lori (Life-of-request info)
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/lori.png)
 
-[://addons.mozilla.org/en-US/firefox/addon/lori-life-of-request-info/ Lori](https) ï¿½r ett tillï¿½gg fï¿½r Firefox fï¿½r att se laddningstid pï¿½ en webbplats. Den lï¿½mpar sig bï¿½de fï¿½r utvecklare och nï¿½r bestï¿½llaren verifierar en levererad webbapplikation. 
-Fï¿½r varje sidvisning visar den informationen markerad med orange i ovan bild, nï¿½mligen frï¿½n vï¿½nster:
- * Tiden innan den fï¿½rsta datan tas emot frï¿½n webbservern. Det indikerar tiden fï¿½r nï¿½r webblï¿½saren ges chansen att bï¿½rja presentera nï¿½got fï¿½r besï¿½karen.
- * Tid det tog innan sidan var presenterad fullstï¿½ndigt, alltsï¿½ sidladdningstid.
- * Storleken pï¿½ allt material som behï¿½vs fï¿½r att presentera sidan.
- * Antalet fï¿½rfrï¿½gningar till filer. Detta vï¿½rde fï¿½r gï¿½rna vara lï¿½gt, men har dock visat sig lite otillfï¿½rlitligt och inte lï¿½ngre sï¿½rskilt relevant.
+[://addons.mozilla.org/en-US/firefox/addon/lori-life-of-request-info/ Lori](https) är ett tillägg för Firefox för att se laddningstid på en webbplats. Den lämpar sig både för utvecklare och när beställaren verifierar en levererad webbapplikation. 
+För varje sidvisning visar den informationen markerad med orange i ovan bild, nämligen från vänster:
+ * Tiden innan den första datan tas emot från webbservern. Det indikerar tiden för när webbläsaren ges chansen att börja presentera något för besökaren.
+ * Tid det tog innan sidan var presenterad fullständigt, alltså sidladdningstid.
+ * Storleken på allt material som behövs för att presentera sidan.
+ * Antalet förfrågningar till filer. Detta värde får gärna vara lågt, men har dock visat sig lite otillförlitligt och inte längre särskilt relevant.
 
 ###Slowcop.com
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/slowcop.png)
 
-[Slowcop](http://www.slowcop.com ) fï¿½rsï¿½ker ge en sammanstï¿½llning och kombinerar faktorer frï¿½n Google Page Speed med en tidslinje ï¿½ver filer som laddas ner. Mycket bra verktyg ï¿½ven fï¿½r de som inte ï¿½r speciellt tekniskt lagda eller om man gï¿½rna undviker tillï¿½gg i webblï¿½saren.
+[Slowcop](http://www.slowcop.com ) försöker ge en sammanställning och kombinerar faktorer från Google Page Speed med en tidslinje över filer som laddas ner. Mycket bra verktyg även för de som inte är speciellt tekniskt lagda eller om man gärna undviker tillägg i webbläsaren.

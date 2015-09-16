@@ -1,12 +1,12 @@
 
 
-#Att infï¿½ra corporate-pommen - dvs viss gemensam byggkonfiguration
+#Att införa corporate-pommen - dvs viss gemensam byggkonfiguration
 
-Fï¿½rutom att lï¿½gga till corporate-pommen (enligt nedan) ï¿½r det ï¿½ven klokt att ta bort onï¿½dig konfiguration som redan finns i common-pommen.
+Förutom att lägga till corporate-pommen (enligt nedan) är det även klokt att ta bort onödig konfiguration som redan finns i common-pommen.
 
-Fï¿½r att bygga ett internt projekt sï¿½ krï¿½vs det att man anvï¿½nder internal-profilen: -Pinternal. Annars anvï¿½nds open som default.
+För att bygga ett internt projekt så krävs det att man använder internal-profilen: -Pinternal. Annars används open som default.
 
-Lï¿½gg till fï¿½ljande i den system-pom som anvï¿½nds:
+Lägg till följande i den system-pom som används:
 
 
       <parent>
@@ -16,9 +16,9 @@ Lï¿½gg till fï¿½ljande i den system-pom som anvï¿½nds:
       </parent>
     
 
-+ en av fï¿½ljande:
++ en av följande:
 
-ï¿½ppna projekt:
+öppna projekt:
 
 
     <repositories>
@@ -42,9 +42,9 @@ interna projekt:
     
 
 ##Mer om corporate-pommen
-Ligger [hï¿½r](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/maven/se/vgregion/common/profile/1.4/profile-1.4.pom ) (med viss reservation fï¿½r versions-delen av URL:en). "Kï¿½llkoden" fï¿½r denna pom finns [hï¿½r](https://github.com/Vastra-Gotalandsregionen//oppna-program-commons/source/browse/corporate-pom/trunk/pom.xml ).
+Ligger [här](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/maven/se/vgregion/common/profile/1.4/profile-1.4.pom ) (med viss reservation för versions-delen av URL:en). "Källkoden" för denna pom finns [här](https://github.com/Vastra-Gotalandsregionen//oppna-program-commons/source/browse/corporate-pom/trunk/pom.xml ).
 
 ##Mer om system-pommen
-System-pommen skapas av javg-pluginet direkt under "trunk" och vid generering av nya projekt lï¿½ggs common-pommen till automatiskt. Fï¿½r mer information om system-pommen, se referensarkitekturens wiki (lï¿½mplig startpunkt kan vara exempelvis https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Kallkodstruktur)
-Fï¿½r att redigera den system-pom som javg-pluginet genererar, checka ut oppna-program och redigera/commita:
+System-pommen skapas av javg-pluginet direkt under "trunk" och vid generering av nya projekt läggs common-pommen till automatiskt. För mer information om system-pommen, se referensarkitekturens wiki (lämplig startpunkt kan vara exempelvis https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Kallkodstruktur)
+För att redigera den system-pom som javg-pluginet genererar, checka ut oppna-program och redigera/commita:
 reference-architecture/trunk/src/tools/maven-plugins/javg-template-plugin/src/main/template/__svn_repo/trunk/pom.xml

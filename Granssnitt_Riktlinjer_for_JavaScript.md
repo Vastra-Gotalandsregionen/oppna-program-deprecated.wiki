@@ -2,81 +2,81 @@
 
 
 
-#Riktlinjer fï¿½r !JavaScript
+#Riktlinjer för !JavaScript
 
 ##Sammanfattning
-_Detta dokument innehï¿½ller riktlinjer fï¿½r kvalitetssï¿½kring av !JavaScriptkod som exekveras i anvï¿½ndarens webblï¿½sare samt rekommendationer kring val av JavaScriptramverk._
+_Detta dokument innehåller riktlinjer för kvalitetssäkring av !JavaScriptkod som exekveras i användarens webbläsare samt rekommendationer kring val av JavaScriptramverk._
 
-_Dokumentets mï¿½lgrupp ï¿½r dels grï¿½nssnitts- och systemutvecklare som ska leverera webblï¿½sningar, dels bestï¿½llare som vill kvalitetskontrollera leveranser. Goda kunskaper om grï¿½nssnittsprogrammering fï¿½rutsï¿½tts._
+_Dokumentets målgrupp är dels gränssnitts- och systemutvecklare som ska leverera webblösningar, dels beställare som vill kvalitetskontrollera leveranser. Goda kunskaper om gränssnittsprogrammering förutsätts._
 
 ##Inledning
-Ett mycket viktigt led i kvalitetssï¿½kringen av all grï¿½nssnittsrelaterad kod som anvï¿½nds fï¿½r webblï¿½sningar ï¿½r att sï¿½kerstï¿½lla att den ï¿½r korrekt skriven, det vill sï¿½ga fï¿½ljer de specifikationer som finns och ï¿½r skriven enligt god programmeringssed.
+Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod som används för webblösningar är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed.
 
-I detta dokument finns riktlinjer fï¿½r progressive enhancement, val av JavaScriptramverk, allmï¿½nna tips fï¿½r att underlï¿½tta underhï¿½ll och samarbete vid utveckling, samt riktlinjer fï¿½r kvalitetssï¿½kring och testning av JavaScript.
+I detta dokument finns riktlinjer för progressive enhancement, val av JavaScriptramverk, allmänna tips för att underlätta underhåll och samarbete vid utveckling, samt riktlinjer för kvalitetssäkring och testning av JavaScript.
 
-Hï¿½r anvï¿½nds den mer utbredda termen !JavaScript i stï¿½llet fï¿½r det standardiserade [ECMAScript](http://www.ecma-international.org/publications/standards/Ecma-262.htm ). !JavaScript ï¿½r kompatibelt med ECMAScript men tillhandahï¿½ller utï¿½kad funktionalitet. Fï¿½r en detaljerad beskrivning av hur !JavaScript och ECMAScript fï¿½rhï¿½ller sig till varandra, se [://developer.mozilla.org/en/Core_JavaScript_1.5_Guide/JavaScript_Overview#JavaScript_and_the_ECMAScript_Specification JavaScript and the ECMAScript Specification](https) pï¿½ Mozilla Developer Center.
+Här används den mer utbredda termen !JavaScript i stället för det standardiserade [ECMAScript](http://www.ecma-international.org/publications/standards/Ecma-262.htm ). !JavaScript är kompatibelt med ECMAScript men tillhandahåller utökad funktionalitet. För en detaljerad beskrivning av hur !JavaScript och ECMAScript förhåller sig till varandra, se [://developer.mozilla.org/en/Core_JavaScript_1.5_Guide/JavaScript_Overview#JavaScript_and_the_ECMAScript_Specification JavaScript and the ECMAScript Specification](https) på Mozilla Developer Center.
 
 ## Progressive enhancement 
-Nï¿½r man anvï¿½nder !JavaScript ï¿½r det viktigt att gï¿½ra det enligt principen fï¿½r [progressive enhancement](http://en.wikipedia.org/wiki/Progressive_enhancement ). Det innebï¿½r att man fï¿½rst bygger en stabil grund som fungerar utan !JavaScript. Sedan anvï¿½nder man !JavaScript fï¿½r att fï¿½rfina grï¿½nssnittet, gï¿½ra det enklare och snabbare att anvï¿½nda och tillfï¿½ra funktionalitet som inte finns i HTML. Genom att gï¿½ra detta fï¿½r man i allmï¿½nhet ett mer robust grï¿½nssnitt.
+När man använder !JavaScript är det viktigt att göra det enligt principen för [progressive enhancement](http://en.wikipedia.org/wiki/Progressive_enhancement ). Det innebär att man först bygger en stabil grund som fungerar utan !JavaScript. Sedan använder man !JavaScript för att förfina gränssnittet, göra det enklare och snabbare att använda och tillföra funktionalitet som inte finns i HTML. Genom att göra detta får man i allmänhet ett mer robust gränssnitt.
 
-Det ï¿½r viktigt att fï¿½rstï¿½ att detta inte innebï¿½r att man ska bygga tvï¿½ olika lï¿½sningar. Det ï¿½r ocksï¿½ viktigt att fï¿½rstï¿½ att interaktionen med applikationen inte behï¿½ver, eller kanske inte ens bï¿½r, vara likadan utan JavaScript som med.
+Det är viktigt att förstå att detta inte innebär att man ska bygga två olika lösningar. Det är också viktigt att förstå att interaktionen med applikationen inte behöver, eller kanske inte ens bör, vara likadan utan JavaScript som med.
 
-### ï¿½ven JavaScriptgenererad HTML-kod ska kvalitetssï¿½kras 
-JavaScript anvï¿½nds ofta fï¿½r att skapa eller ï¿½ndra HTML-kod, antingen vid sidladdning eller som en fï¿½ljd av anvï¿½ndarens interaktioner. Den resulterande koden ï¿½ det som faktiskt anvï¿½nds av webblï¿½saren och eventuella hjï¿½lpmedel ï¿½ har samma krav pï¿½ kvalitet och tillgï¿½nglighet som all annan HTML-kod. Att kod genereras av JavaScript ï¿½r alltsï¿½ inget "frikort" fï¿½r att strunta de kvalitetskrav som 
-finns i [Riktlinjer fï¿½r HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML ).
+### Även JavaScriptgenererad HTML-kod ska kvalitetssäkras 
+JavaScript används ofta för att skapa eller ändra HTML-kod, antingen vid sidladdning eller som en följd av användarens interaktioner. Den resulterande koden – det som faktiskt används av webbläsaren och eventuella hjälpmedel – har samma krav på kvalitet och tillgänglighet som all annan HTML-kod. Att kod genereras av JavaScript är alltså inget "frikort" för att strunta de kvalitetskrav som 
+finns i [Riktlinjer för HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML ).
 
-### Avancerade webbapplikationer fï¿½r internt bruk 
-Fï¿½r avancerade webbapplikationer som efterliknar eller ersï¿½tter desktop-applikationer kan det ibland finnas skï¿½l att gï¿½ra sig beroende av att JavaScript ï¿½r aktiverat i anvï¿½ndarens webblï¿½sare. Dï¿½rfï¿½r kan detta vara acceptabelt fï¿½r webbapplikationer som ska anvï¿½ndas i en kontrollerad miljï¿½ dï¿½r man kan vara sï¿½ker pï¿½ att anvï¿½ndarna faktiskt har JavaScript pï¿½slaget, till exempel pï¿½ ett intranï¿½t eller inom en viss organisation.
+### Avancerade webbapplikationer för internt bruk 
+För avancerade webbapplikationer som efterliknar eller ersätter desktop-applikationer kan det ibland finnas skäl att göra sig beroende av att JavaScript är aktiverat i användarens webbläsare. Därför kan detta vara acceptabelt för webbapplikationer som ska användas i en kontrollerad miljö där man kan vara säker på att användarna faktiskt har JavaScript påslaget, till exempel på ett intranät eller inom en viss organisation.
 
-ï¿½ven i dessa fall ï¿½r det dock ett starkt ï¿½nskemï¿½l, men inte ett absolut krav, att grundfunktionalitet ska finnas utan JavaScript. Webbapplikationer som krï¿½ver JavaScript ska ge information om detta nï¿½r stï¿½d saknas.
+Även i dessa fall är det dock ett starkt önskemål, men inte ett absolut krav, att grundfunktionalitet ska finnas utan JavaScript. Webbapplikationer som kräver JavaScript ska ge information om detta när stöd saknas.
 
-### Publikt ï¿½tkomliga webblï¿½sningar 
-Fï¿½r publikt ï¿½tkomliga webblï¿½sningar, sï¿½rskilt sï¿½dana som ï¿½r riktade mot allmï¿½nheten, gï¿½ller att grundfunktionalitet ska finnas ï¿½ven utan JavaScript.
+### Publikt åtkomliga webblösningar 
+För publikt åtkomliga webblösningar, särskilt sådana som är riktade mot allmänheten, gäller att grundfunktionalitet ska finnas även utan JavaScript.
 
-## Bibliotek/ramverk fï¿½r JavaScript 
-Fï¿½r att underlï¿½tta och snabba upp !JavaScriptprogrammering finns ett stort antal bibliotek och ramverk fï¿½r !JavaScript. De allra flesta ï¿½r open source och kostnadsfria att anvï¿½nda.
+## Bibliotek/ramverk för JavaScript 
+För att underlätta och snabba upp !JavaScriptprogrammering finns ett stort antal bibliotek och ramverk för !JavaScript. De allra flesta är open source och kostnadsfria att använda.
 
-!JavaScriptbibliotek har bï¿½de fï¿½r- och nackdelar som det ï¿½r viktigt att vara medveten om.
+!JavaScriptbibliotek har både för- och nackdelar som det är viktigt att vara medveten om.
 
-Fï¿½rdelar:
+Fördelar:
 
-  * Snabbar upp rutinmï¿½ssiga delar av utvecklingen
-  * Hjï¿½lper till att hantera skillnader i hur olika webblï¿½sare hanterar delar av !JavaScriptsprï¿½ket
-  * Tillhandahï¿½ller funktionalitet som kan ta lï¿½ng tid att utveckla sjï¿½lv
+  * Snabbar upp rutinmässiga delar av utvecklingen
+  * Hjälper till att hantera skillnader i hur olika webbläsare hanterar delar av !JavaScriptspråket
+  * Tillhandahåller funktionalitet som kan ta lång tid att utveckla själv
 
 Nackdelar:
 
-  * Abstraherar delar av koden, vilket kan gï¿½ra det svï¿½rare att felsï¿½ka
-  * Kan locka till ï¿½veranvï¿½ndning, vilket kan leda till svï¿½ranvï¿½nda, otillgï¿½ngliga och lï¿½ngsamma webblï¿½sningar
-  * Kan leda till att !JavaScriptkod skrivs med en syntax som inte liknar normal !JavaScript, vilket gï¿½r det svï¿½rare fï¿½r utvecklare som inte ï¿½r bekanta med ett visst bibliotek att sï¿½tta sig in i nï¿½gon annans kod
+  * Abstraherar delar av koden, vilket kan göra det svårare att felsöka
+  * Kan locka till överanvändning, vilket kan leda till svåranvända, otillgängliga och långsamma webblösningar
+  * Kan leda till att !JavaScriptkod skrivs med en syntax som inte liknar normal !JavaScript, vilket gör det svårare för utvecklare som inte är bekanta med ett visst bibliotek att sätta sig in i någon annans kod
 
-Sammantaget vï¿½ger fï¿½rdelarna ï¿½ver, sï¿½ !JavaScriptbibliotek bï¿½r anvï¿½ndas dï¿½r det ï¿½r befogat, det vill sï¿½ga dï¿½r det snabbar upp och fï¿½renklar utvecklingen av webblï¿½sningar som kan gï¿½ras mer anvï¿½ndbara med hjï¿½lp av !JavaScript.
+Sammantaget väger fördelarna över, så !JavaScriptbibliotek bör användas där det är befogat, det vill säga där det snabbar upp och förenklar utvecklingen av webblösningar som kan göras mer användbara med hjälp av !JavaScript.
 
-Inom ï¿½ppna program anvï¿½nds i huvudsak tvï¿½ olika JavaScriptramverk: [YUI](http://yuilibrary.com/ ) (ofta tillsammans med [Alloy](http://alloy.liferay.com/ )) och [jQuery](http://jquery.com/ ). De ï¿½r i stora drag likvï¿½rdiga funktionellt, sï¿½ vilket som bï¿½r anvï¿½ndas beror pï¿½ applikationsomrï¿½det och hur utvecklingsgruppen ï¿½r sammansatt. Dï¿½rfï¿½r gï¿½ller fï¿½ljande tumregel:
+Inom Öppna program används i huvudsak två olika JavaScriptramverk: [YUI](http://yuilibrary.com/ ) (ofta tillsammans med [Alloy](http://alloy.liferay.com/ )) och [jQuery](http://jquery.com/ ). De är i stora drag likvärdiga funktionellt, så vilket som bör användas beror på applikationsområdet och hur utvecklingsgruppen är sammansatt. Därför gäller följande tumregel:
 
-jQuery (samt [jQuery UI](http://jqueryui.com/ ) och [jQuery Mobile](http://jquerymobile.com/ ) dï¿½r behovet finns) ï¿½r fï¿½rstahandsval fï¿½r publika webbtjï¿½nster som inte ï¿½r byggda pï¿½ Liferay. YUI (samt Alloy) bï¿½r anvï¿½ndas fï¿½r tjï¿½nster som bygger pï¿½ Liferay (dï¿½r YUI + Alloy redan anvï¿½nds) och kan anvï¿½ndas dï¿½r det av andra anledningar faller sig naturligt. Dï¿½remot ska man sï¿½ lï¿½ngt det ï¿½r mï¿½jligt undvika att anvï¿½nda bï¿½da ramverken i samma projekt.
+jQuery (samt [jQuery UI](http://jqueryui.com/ ) och [jQuery Mobile](http://jquerymobile.com/ ) där behovet finns) är förstahandsval för publika webbtjänster som inte är byggda på Liferay. YUI (samt Alloy) bör användas för tjänster som bygger på Liferay (där YUI + Alloy redan används) och kan användas där det av andra anledningar faller sig naturligt. Däremot ska man så långt det är möjligt undvika att använda båda ramverken i samma projekt.
 
-En stor anledning till att jQuery ï¿½r fï¿½rstahandsval fï¿½r publika webbtjï¿½nster som inte ï¿½r byggda pï¿½ Liferay ï¿½r att det finns betydligt fler grï¿½nssnitts- och webbutvecklare som ï¿½r vï¿½l insatta i hur man anvï¿½nder det ï¿½n YUI.
+En stor anledning till att jQuery är förstahandsval för publika webbtjänster som inte är byggda på Liferay är att det finns betydligt fler gränssnitts- och webbutvecklare som är väl insatta i hur man använder det än YUI.
 
 ### Versioner 
 
-Om inga beroenden till specifika versioner finns bï¿½r man utgï¿½ frï¿½n den senaste versionen av respektive ramverk vid nyutveckling.
+Om inga beroenden till specifika versioner finns bör man utgå från den senaste versionen av respektive ramverk vid nyutveckling.
 
 ###Plugins
-Till bï¿½de YUI och jQuery, men kanske sï¿½rskilt till jQuery, finns mï¿½nga plugins som ger utï¿½kad funktionalitet. Det ï¿½r naturligtvis bra att det finns fï¿½rdig kod som man kan anvï¿½nda, men tyvï¿½rr hï¿½ller mï¿½nga tredjepartsplugins en lï¿½g kvalitetsnivï¿½, framfï¿½rallt nï¿½r det gï¿½ller tillgï¿½nglighet. Dï¿½rfï¿½r mï¿½ste man innan man anvï¿½nder en plugin undersï¿½ka att den uppfyller fï¿½ljande grundlï¿½ggande krav:
+Till både YUI och jQuery, men kanske särskilt till jQuery, finns många plugins som ger utökad funktionalitet. Det är naturligtvis bra att det finns färdig kod som man kan använda, men tyvärr håller många tredjepartsplugins en låg kvalitetsnivå, framförallt när det gäller tillgänglighet. Därför måste man innan man använder en plugin undersöka att den uppfyller följande grundläggande krav:
 
-  * Funktionaliteten ska vara anvï¿½ndbar och begriplig ï¿½ven fï¿½r personer som inte anvï¿½nder mus
-  * Det ska finnas alternativ fï¿½r webblï¿½sare som har JavaScript inaktiverat
-  * Pluginen ska vara _unobtrusive_, alltsï¿½ inte krï¿½va tillï¿½gg i HTML-koden som orsakar problem eller fï¿½rvirring nï¿½r JavaScript saknas
-  * Funktionaliteten ska vara skï¿½rmlï¿½sarvï¿½nlig
+  * Funktionaliteten ska vara användbar och begriplig även för personer som inte använder mus
+  * Det ska finnas alternativ för webbläsare som har JavaScript inaktiverat
+  * Pluginen ska vara _unobtrusive_, alltså inte kräva tillägg i HTML-koden som orsakar problem eller förvirring när JavaScript saknas
+  * Funktionaliteten ska vara skärmläsarvänlig
 
-##Allmï¿½nna riktlinjer
-Hï¿½r fï¿½ljer ett antal allmï¿½nna riktlinjer som dels underlï¿½ttar underhï¿½ll, dels gï¿½r det enklare att uppnï¿½ ett fullgott resultat.
+##Allmänna riktlinjer
+Här följer ett antal allmänna riktlinjer som dels underlättar underhåll, dels gör det enklare att uppnå ett fullgott resultat.
 
 ###Kommentarer
-Anvï¿½nd gï¿½rna JSDoc-syntax fï¿½r att kommentera !JavaScript. JSDoc ï¿½r ett verktyg som anvï¿½nder kommentarer i !JavaScript fï¿½r att generera en HTML-fil med dokumentation av scriptet. Mer information om JSDoc finns pï¿½ [jsdoc-toolkit - A documentation generator for JavaScript](https://github.com/Vastra-Gotalandsregionen//jsdoc-toolkit/ ).
+Använd gärna JSDoc-syntax för att kommentera !JavaScript. JSDoc är ett verktyg som använder kommentarer i !JavaScript för att generera en HTML-fil med dokumentation av scriptet. Mer information om JSDoc finns på [jsdoc-toolkit - A documentation generator for JavaScript](https://github.com/Vastra-Gotalandsregionen//jsdoc-toolkit/ ).
  
-Hï¿½r ï¿½r ett exempel pï¿½ hur JSDoc-syntax ser ut:
+Här är ett exempel på hur JSDoc-syntax ser ut:
 
 
     /**
@@ -93,18 +93,18 @@ Hï¿½r ï¿½r ett exempel pï¿½ hur JSDoc-syntax ser ut:
     }
     
 
-Fï¿½rutom att det underlï¿½ttar skapandet av dokumentation uppmuntrar JSDoc ï¿½ven till kommentering av funktioner, vilket underlï¿½ttar vid framtida underhï¿½ll och ï¿½verlï¿½mning till andra utvecklare.
+Förutom att det underlättar skapandet av dokumentation uppmuntrar JSDoc även till kommentering av funktioner, vilket underlättar vid framtida underhåll och överlämning till andra utvecklare.
 
 ###Skrivregler
-Precis som fï¿½r ï¿½vrig kod underlï¿½ttar det samarbete och underhï¿½ll om alla anvï¿½nder samma skrivregler. En uppsï¿½ttning konventioner som man kan utgï¿½ ifrï¿½n ï¿½r de som finns i dokumentet [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html ).
+Precis som för övrig kod underlättar det samarbete och underhåll om alla använder samma skrivregler. En uppsättning konventioner som man kan utgå ifrån är de som finns i dokumentet [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html ).
 
-###Gï¿½r ingen interaktion beroende av mus
-Ett mycket vanligt misstag vid implementering av !JavaScriptlï¿½sningar ï¿½r att skapa interaktivitet som krï¿½ver mus. Anvï¿½ndare som endast anvï¿½nder tangentbordet fï¿½r att navigera flyttar oftast inte muspekaren, utan flyttar i stï¿½llet tangentbordsfokus genom att tabba sig fram eller med hjï¿½lp av andra kortkommandon. Det innebï¿½r att de endast kan interagera med element som kan fï¿½ tangentbordsfokus, det vill sï¿½ga lï¿½nkar och formulï¿½rkontroller.
+###Gör ingen interaktion beroende av mus
+Ett mycket vanligt misstag vid implementering av !JavaScriptlösningar är att skapa interaktivitet som kräver mus. Användare som endast använder tangentbordet för att navigera flyttar oftast inte muspekaren, utan flyttar i stället tangentbordsfokus genom att tabba sig fram eller med hjälp av andra kortkommandon. Det innebär att de endast kan interagera med element som kan få tangentbordsfokus, det vill säga länkar och formulärkontroller.
 
-Att gï¿½ra funktionalitet beroende av mus, till exempel drag-and-drop utan tangentbordsalternativ, innebï¿½r dï¿½rfï¿½r stora tillgï¿½nglighetsproblem och fï¿½r ej fï¿½rekomma.
+Att göra funktionalitet beroende av mus, till exempel drag-and-drop utan tangentbordsalternativ, innebär därför stora tillgänglighetsproblem och får ej förekomma.
 
-###Gï¿½r inga antaganden om HTML-kod
-Skriv inte program som fï¿½rutsï¿½tter att ett visst HTML-element finns i dokumentet. Kontrollera fï¿½rst att det verkligen finns. Anta att ett script ska lï¿½gga pï¿½ eventhanterare pï¿½ tvï¿½ lï¿½nkar med olika id:n. Dï¿½ kan man anta att elementen finns och skriva sï¿½ hï¿½r:
+###Gör inga antaganden om HTML-kod
+Skriv inte program som förutsätter att ett visst HTML-element finns i dokumentet. Kontrollera först att det verkligen finns. Anta att ett script ska lägga på eventhanterare på två länkar med olika id:n. Då kan man anta att elementen finns och skriva så här:
 
 
     var linkA = document.getElementById('linkA');
@@ -113,7 +113,7 @@ Skriv inte program som fï¿½rutsï¿½tter att ett visst HTML-element finns i dokume
     linkB.onclick = alert('linkB');
     
 
-Problemet med det ï¿½r att om antingen `addLang` eller `removeLang` inte finns kommer det att ge ett fel vid kï¿½rningen. Ett bï¿½ttre sï¿½tt ï¿½r att fï¿½rst kontrollera att elementen faktiskt finns i det aktuella dokumentet:
+Problemet med det är att om antingen `addLang` eller `removeLang` inte finns kommer det att ge ett fel vid körningen. Ett bättre sätt är att först kontrollera att elementen faktiskt finns i det aktuella dokumentet:
 
 
     var linkA = document.getElementById('linkA');
@@ -123,42 +123,42 @@ Problemet med det ï¿½r att om antingen `addLang` eller `removeLang` inte finns k
     linkB.onclick = alert('linkB');
     
 
-Om nï¿½got av elementen inte finns i dokumentet avbryts scriptet innan det fï¿½rsï¿½ker anropa elementen, och inget fel uppstï¿½r.
+Om något av elementen inte finns i dokumentet avbryts scriptet innan det försöker anropa elementen, och inget fel uppstår.
 
-I mï¿½nga fall ï¿½r det att fï¿½redra att lï¿½ta skriptet sjï¿½lv skapa en del av den HTML-struktur det behï¿½ver.
+I många fall är det att föredra att låta skriptet själv skapa en del av den HTML-struktur det behöver.
 
-### Lï¿½gg all kod i externa filer 
-Sï¿½ lï¿½ngt som mï¿½jligt bï¿½r man strï¿½va efter att lï¿½gga JavaScriptkod i externa filer fï¿½r att gï¿½ra den cachebar. I vissa fall kan man dock behï¿½va lï¿½gga vissa initieringsanrop direkt i `script`-element.
+### Lägg all kod i externa filer 
+Så långt som möjligt bör man sträva efter att lägga JavaScriptkod i externa filer för att göra den cachebar. I vissa fall kan man dock behöva lägga vissa initieringsanrop direkt i `script`-element.
 
 ## Syntaxverifiering och testning 
-Att validera !JavaScript ï¿½r inte lika rakt pï¿½ sak som att validera HTML eller CSS, men det finns verktyg fï¿½r syntaxverifiering som ï¿½r utmï¿½rkta hjï¿½lpmedel fï¿½r att hitta felaktigheter och potentiella kï¿½llor till buggar.
+Att validera !JavaScript är inte lika rakt på sak som att validera HTML eller CSS, men det finns verktyg för syntaxverifiering som är utmärkta hjälpmedel för att hitta felaktigheter och potentiella källor till buggar.
 
-Utï¿½ver att verifiera att man har anvï¿½nt korrekt syntax behï¿½ver man ocksï¿½ genomfï¿½ra funktionstester i webblï¿½sare.
+Utöver att verifiera att man har använt korrekt syntax behöver man också genomföra funktionstester i webbläsare.
 
 ### Syntaxverifiering 
-Fï¿½r att verifiera !JavaScriptsyntax kan man anvï¿½nda "lint checkers" som rapporterar kodsekvenser som kan misstï¿½nkas skapa problem och kontrollerar att man fï¿½ljer syntaxregler. Det finns olika sï¿½dana, och en del utvecklingsverktyg har den typen av funktionalitet inbyggd eller tillgï¿½nglig som tillï¿½gg. Det ï¿½r svï¿½rt att rekommendera en specifik lint checker fï¿½re nï¿½gon annan ï¿½ det viktigaste ï¿½r att man anvï¿½nder nï¿½got sï¿½dant verktyg nï¿½r man utvecklar.
+För att verifiera !JavaScriptsyntax kan man använda "lint checkers" som rapporterar kodsekvenser som kan misstänkas skapa problem och kontrollerar att man följer syntaxregler. Det finns olika sådana, och en del utvecklingsverktyg har den typen av funktionalitet inbyggd eller tillgänglig som tillägg. Det är svårt att rekommendera en specifik lint checker före någon annan – det viktigaste är att man använder något sådant verktyg när man utvecklar.
 
-Om man inte har mï¿½jlighet att verifiera JavaScript direkt i sin texteditor eller IDE kan man anvï¿½nda webbaserade verktyg. Hï¿½r ï¿½r tvï¿½ exempel:
+Om man inte har möjlighet att verifiera JavaScript direkt i sin texteditor eller IDE kan man använda webbaserade verktyg. Här är två exempel:
 
-  * [JSLint](http://www.jslint.com/ ) bestï¿½r av ett textinmatningsfï¿½lt som man klistrar in koden som ska verifieras i. Se [JSLint Options](http://www.jslint.com/lint.html#options ) fï¿½r vilka instï¿½llningar man kan gï¿½ra fï¿½r att styra hur hï¿½rd kontrollen som gï¿½rs ï¿½r.
-  * [JavaScript Lint](http://www.javascriptlint.com/ ) har ï¿½ven det ett textinmatningsfï¿½lt dï¿½r man klistrar in sin kod, men verktyget finns ï¿½ven som ett fristï¿½ende program.
+  * [JSLint](http://www.jslint.com/ ) består av ett textinmatningsfält som man klistrar in koden som ska verifieras i. Se [JSLint Options](http://www.jslint.com/lint.html#options ) för vilka inställningar man kan göra för att styra hur hård kontrollen som görs är.
+  * [JavaScript Lint](http://www.javascriptlint.com/ ) har även det ett textinmatningsfält där man klistrar in sin kod, men verktyget finns även som ett fristående program.
 
-###Webblï¿½sarbaserade verktyg
-Nï¿½r man felsï¿½ker JavaScript i webblï¿½saren finns det verktyg som kan underlï¿½tta mycket. De flesta webblï¿½sare har numera mycket bra verktyg inbyggda ï¿½ i senare versioner har Internet Explorer, Chrome, Safari och Opera det.
+###Webbläsarbaserade verktyg
+När man felsöker JavaScript i webbläsaren finns det verktyg som kan underlätta mycket. De flesta webbläsare har numera mycket bra verktyg inbyggda – i senare versioner har Internet Explorer, Chrome, Safari och Opera det.
 
 ####Firebug (Firefox)
-[Firefox](http://www.mozilla.com/firefox/ ) har inget inbyggt utvecklarverktyg, men i stï¿½llet finns tillï¿½gget [Firebug](http://www.getfirebug.com/ ), som bland annat innehï¿½ller en !JavaScript-debugger och visar eventuella !JavaScriptfel i en konsoll.
+[Firefox](http://www.mozilla.com/firefox/ ) har inget inbyggt utvecklarverktyg, men i stället finns tillägget [Firebug](http://www.getfirebug.com/ ), som bland annat innehåller en !JavaScript-debugger och visar eventuella !JavaScriptfel i en konsoll.
 
-###Funktionstest i webblï¿½sare
-Att inga problem rapporteras nï¿½r man verifierar sin !JavaScriptsyntax och att inga fel visas i webblï¿½sarens felkonsoll innebï¿½r inte nï¿½dvï¿½ndigtvis att skriptet kommer att fungera som det ï¿½r tï¿½nkt. Dï¿½rfï¿½r ï¿½r funktionstest i de webblï¿½sare som ï¿½r aktuella enligt dokumentet [Krav pï¿½ webblï¿½sare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare ) ett viktigt komplement.
+###Funktionstest i webbläsare
+Att inga problem rapporteras när man verifierar sin !JavaScriptsyntax och att inga fel visas i webbläsarens felkonsoll innebär inte nödvändigtvis att skriptet kommer att fungera som det är tänkt. Därför är funktionstest i de webbläsare som är aktuella enligt dokumentet [Krav på webbläsare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare ) ett viktigt komplement.
 
 ###Tolkning av resultaten
-Verktygen fï¿½r syntaxverifiering kan beroende pï¿½ instï¿½llningar vara mycket strikta i sin syntaxtolkning, vilket medfï¿½r att de rapporterar viss tillï¿½ten syntax som problem. Det finns anledningar till att de gï¿½r det, sï¿½ mï¿½let bï¿½r vara att ï¿½tgï¿½rda alla rapporterade problem. Verktygen tillhandahï¿½ller ocksï¿½ dokumentation som fï¿½rklarar varfï¿½r de anser syntaxen vara ett problem eller ett potentiellt problem.
+Verktygen för syntaxverifiering kan beroende på inställningar vara mycket strikta i sin syntaxtolkning, vilket medför att de rapporterar viss tillåten syntax som problem. Det finns anledningar till att de gör det, så målet bör vara att åtgärda alla rapporterade problem. Verktygen tillhandahåller också dokumentation som förklarar varför de anser syntaxen vara ett problem eller ett potentiellt problem.
 
-Vid funktionstest i webblï¿½sare skall full funktionalitet erhï¿½llas i de webblï¿½sare som anges i dokumentet [Krav pï¿½ webblï¿½sare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare ). Inga kï¿½rningsfel ska heller visas i !JavaScriptkonsollen i de testade webblï¿½sarna.
+Vid funktionstest i webbläsare skall full funktionalitet erhållas i de webbläsare som anges i dokumentet [Krav på webbläsare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare ). Inga körningsfel ska heller visas i !JavaScriptkonsollen i de testade webbläsarna.
 
-###ï¿½tgï¿½rdande av fel
-Om nï¿½got av verktygen rapporterar att !JavaScriptkoden innehï¿½ller fel eller potentiella fel, eller om exekveringsfel uppstï¿½r i nï¿½gon av de aktuella webblï¿½sarna, skall det ï¿½tgï¿½rdas. Eftersom fel kan ge upphov till fï¿½ljdfel ï¿½r det lï¿½mpligt att bï¿½rja med att ï¿½tgï¿½rda det fï¿½rsta felet fï¿½r att dï¿½refter testa igen. Proceduren upprepas tills inga fel ï¿½terstï¿½r.
+###Åtgärdande av fel
+Om något av verktygen rapporterar att !JavaScriptkoden innehåller fel eller potentiella fel, eller om exekveringsfel uppstår i någon av de aktuella webbläsarna, skall det åtgärdas. Eftersom fel kan ge upphov till följdfel är det lämpligt att börja med att åtgärda det första felet för att därefter testa igen. Proceduren upprepas tills inga fel återstår.
 
 ##Referenser
   1.  ECMAScript: http://www.ecma-international.org/publications/standards/Ecma-262.htm

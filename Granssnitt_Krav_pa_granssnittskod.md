@@ -2,32 +2,32 @@
 
 
 
-#Krav pï¿½ grï¿½nssnittskod
+#Krav på gränssnittskod
 
 ##Sammanfattning
-_Detta dokument beskriver ï¿½vergripande de krav som stï¿½lls pï¿½ den grï¿½nssnittskod (HTML/XHTML, CSS, !JavaScript/ECMAScript, RSS/XML) som anvï¿½nds fï¿½r webblï¿½sningar inom Vï¿½stra Gï¿½talandsregionen. Detaljerade beskrivningar av hur respektive kodtyp valideras och kvalitetskontrolleras finns i separata dokument._
+_Detta dokument beskriver övergripande de krav som ställs på den gränssnittskod (HTML/XHTML, CSS, !JavaScript/ECMAScript, RSS/XML) som används för webblösningar inom Västra Götalandsregionen. Detaljerade beskrivningar av hur respektive kodtyp valideras och kvalitetskontrolleras finns i separata dokument._
 
-_Dokumentets mï¿½lgrupp bestï¿½r i fï¿½rsta hand av bestï¿½llare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratï¿½rer som vill kontrollera att det de levererar hï¿½ller ï¿½nskad kvalitet. Relativt goda kunskaper om grï¿½nssnittsprogrammering fï¿½rutsï¿½tts._
+_Dokumentets målgrupp består i första hand av beställare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratörer som vill kontrollera att det de levererar håller önskad kvalitet. Relativt goda kunskaper om gränssnittsprogrammering förutsätts._
 
 ##Inledning
-Ett mycket viktigt led i kvalitetssï¿½kringen av all grï¿½nssnittsrelaterad kod som anvï¿½nds fï¿½r webblï¿½sningar ï¿½r att sï¿½kerstï¿½lla att den ï¿½r korrekt skriven, det vill sï¿½ga fï¿½ljer de specifikationer som finns och ï¿½r skriven enligt god programmeringssed.
+Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod som används för webblösningar är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed.
 
-##Uppmï¿½rkningskod (HTML/XHTML)
-Den uppmï¿½rkningskod som anvï¿½nds fï¿½r att strukturera dokument och ge innehï¿½ll betydelse skall validera enligt vald standard (HTML 4.01 Strict eller XHTML 1.0 Strict). Hur valideringen gï¿½r till beskrivs nï¿½rmare i [Riktlinjer fï¿½r HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML ).
+##Uppmärkningskod (HTML/XHTML)
+Den uppmärkningskod som används för att strukturera dokument och ge innehåll betydelse skall validera enligt vald standard (HTML 4.01 Strict eller XHTML 1.0 Strict). Hur valideringen går till beskrivs närmare i [Riktlinjer för HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML ).
 
 ##Stilmallskod (CSS)
-Den stilmallskod (CSS) som anvï¿½nds fï¿½r att styra hur dokument presenteras skall validera enligt vald nivï¿½, till exempel CSS 2.1 eller 3. Hur valideringen gï¿½r till beskrivs nï¿½rmare i [Riktlinjer fï¿½r CSS](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS ).
+Den stilmallskod (CSS) som används för att styra hur dokument presenteras skall validera enligt vald nivå, till exempel CSS 2.1 eller 3. Hur valideringen går till beskrivs närmare i [Riktlinjer för CSS](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS ).
 
 ##!JavaScript/ECMAScript
-Den skriptkod (!JavaScript/ECMAScript) som anvï¿½nds fï¿½r att ge en webblï¿½sning utï¿½kad funktionalitet skall kvalitetssï¿½kras med hjï¿½lp av de verktyg som finns beskrivna i [Riktlinjer fï¿½r JavaScript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) samt funktionstestas i de webblï¿½sare som ï¿½r relevanta enligt [Krav pï¿½ webblï¿½sare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare ).
+Den skriptkod (!JavaScript/ECMAScript) som används för att ge en webblösning utökad funktionalitet skall kvalitetssäkras med hjälp av de verktyg som finns beskrivna i [Riktlinjer för JavaScript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) samt funktionstestas i de webbläsare som är relevanta enligt [Krav på webbläsare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare ).
 
-##Nyhetsflï¿½den (RSS/XML)
-Den kod (RSS i XML-format) som anvï¿½nds fï¿½r att tillhandahï¿½lla nyhetsflï¿½den skall validera enligt vald standard (RSS 1.0 eller RSS 2.0). Hur valideringen gï¿½r till beskrivs nï¿½rmare i [Validering av nyhetsflï¿½den](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden ).
+##Nyhetsflöden (RSS/XML)
+Den kod (RSS i XML-format) som används för att tillhandahålla nyhetsflöden skall validera enligt vald standard (RSS 1.0 eller RSS 2.0). Hur valideringen går till beskrivs närmare i [Validering av nyhetsflöden](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden ).
 
 ##Metadatainfogning (HTML/XHTML samt RSS/XML)
-Den metadata som infogas i HTML/XHTML-dokument samt i nyhetsflï¿½den skall infogas pï¿½ korrekt sï¿½tt samt motsvara kraven pï¿½ ingï¿½ende metadata. Hur kvalitetskontrollen gï¿½r till beskrivs nï¿½rmare i [Kvalitetssï¿½kring av metadatainfogning](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning ).
+Den metadata som infogas i HTML/XHTML-dokument samt i nyhetsflöden skall infogas på korrekt sätt samt motsvara kraven på ingående metadata. Hur kvalitetskontrollen går till beskrivs närmare i [Kvalitetssäkring av metadatainfogning](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning ).
 
-##Teknisk tillgï¿½nglighet
-All grï¿½nssnittskod som anvï¿½nds i webblï¿½sningar skall fï¿½lja gï¿½llande riktlinjer fï¿½r tillgï¿½nglighet enligt [WCAG 2.0](http://www.w3.org/TR/WCAG20/ ). Vï¿½gledningen 24-timmarswebben bï¿½r ocksï¿½ fungera som ett stï¿½d, trots att dess framtid i nulï¿½get ï¿½r osï¿½ker i och med att Verva har lagts ned. I begreppet teknisk tillgï¿½nglighet ingï¿½r ocksï¿½ att inga insticksprogram som Silverlight eller Flash ska krï¿½vas, utan lï¿½sningar ska i stï¿½llet fï¿½rlita sig pï¿½ och anpassa sig efter webblï¿½sarnas stï¿½d fï¿½r webbstandarder.
+##Teknisk tillgänglighet
+All gränssnittskod som används i webblösningar skall följa gällande riktlinjer för tillgänglighet enligt [WCAG 2.0](http://www.w3.org/TR/WCAG20/ ). Vägledningen 24-timmarswebben bör också fungera som ett stöd, trots att dess framtid i nuläget är osäker i och med att Verva har lagts ned. I begreppet teknisk tillgänglighet ingår också att inga insticksprogram som Silverlight eller Flash ska krävas, utan lösningar ska i stället förlita sig på och anpassa sig efter webbläsarnas stöd för webbstandarder.
 
-Hur delar av dessa riktlinjer kontrolleras beskrivs nï¿½rmare i [Utvï¿½rdering av teknisk tillgï¿½nglighet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet ).
+Hur delar av dessa riktlinjer kontrolleras beskrivs närmare i [Utvärdering av teknisk tillgänglighet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet ).

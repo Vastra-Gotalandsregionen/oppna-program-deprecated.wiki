@@ -4,25 +4,25 @@
 
 # Inledning  
 
-Fï¿½ljande generella rekommendationer/regler skall gï¿½lla fï¿½r XML schema-design (detaljer fï¿½ljer nedan):
+Följande generella rekommendationer/regler skall gälla för XML schema-design (detaljer följer nedan):
 
-  * Namngivningskonventioner: !UpperCamelCase fï¿½r typer, som ï¿½ven skall ha suffixet 'Type' och lowerCamelCase fï¿½r attribut och element. Fï¿½r namespaces anvï¿½nds fï¿½ljande standard: `urn:<mainType>.schema.<tjï¿½nstedomï¿½n>.vgr.se:v1`.
-  * Element eller attribut: Anvï¿½nd element fï¿½r information och attribut endast fï¿½r metadata.
+  * Namngivningskonventioner: !UpperCamelCase för typer, som även skall ha suffixet 'Type' och lowerCamelCase för attribut och element. För namespaces används följande standard: `urn:<mainType>.schema.<tjänstedomän>.vgr.se:v1`.
+  * Element eller attribut: Använd element för information och attribut endast för metadata.
   * XML-schema design pattern: Venetian Blind
-  * XML-schema fil-struktur: Gruppera typer som hï¿½r ihop i samma schema (pï¿½ samma sï¿½tt som javaklasser grupperas i paket). Vid nya minor-versioner mï¿½ste alla nya element hamna i separata scheman med andra namespaces, se versionshantering nedan.
+  * XML-schema fil-struktur: Gruppera typer som hör ihop i samma schema (på samma sätt som javaklasser grupperas i paket). Vid nya minor-versioner måste alla nya element hamna i separata scheman med andra namespaces, se versionshantering nedan.
 
-Fï¿½ljande riktlinjer gï¿½llande versionshatering skall gï¿½lla:
+Följande riktlinjer gällande versionshatering skall gälla:
 
   * Versioneringsstandard: *<major.minor>*
-  * Versionsdeklaration: Target-namespace skall innehï¿½lla major-versionen. Hela versionsnumret anges i attributet "version" i schemat.
+  * Versionsdeklaration: Target-namespace skall innehålla major-versionen. Hela versionsnumret anges i attributet "version" i schemat.
   * Namespaces i instans-dokument: elementFormDefault skall vara satt till 'qualified' i alla scheman.
-  * xsd:any fï¿½r att uppnï¿½ framï¿½tkompatibilitet: Anvï¿½nd xsd:any-element som "placeholder" fï¿½r framtida, icke-obligatoriska element: `<xsd:any processContents#"lax" minOccurs"0" maxOccurs#"unbounded" namespace"##other"/>`
+  * xsd:any för att uppnå framåtkompatibilitet: Använd xsd:any-element som "placeholder" för framtida, icke-obligatoriska element: `<xsd:any processContents#"lax" minOccurs"0" maxOccurs#"unbounded" namespace"##other"/>`
 
 # Rekommendationer  
 ## Generella rekommendationer 
 ### Namngivningskonventioner 
 
-Att ha en generell strategi fï¿½r namngivning underlï¿½ttar lï¿½sning av schman. Rekommendationen ï¿½r !UpperCamelCase fï¿½r typer, som ï¿½ven skall suffixas med 'Type'. Fï¿½r element och attribut rekommenderas lowerCamelCase. Exempel:
+Att ha en generell strategi för namngivning underlättar läsning av schman. Rekommendationen är !UpperCamelCase för typer, som även skall suffixas med 'Type'. För element och attribut rekommenderas lowerCamelCase. Exempel:
 
     <complexType name="AddressEntryType">
     		<sequence>
@@ -42,35 +42,35 @@ Att ha en generell strategi fï¿½r namngivning underlï¿½ttar lï¿½sning av schman.
      <xsd:element name#"address" type"tns:AddressEntryType"/>
     
 
-Namespaces skall fï¿½lja fï¿½ljande konvention:
+Namespaces skall följa följande konvention:
 
-`urn:<mainType>.schema.<tjï¿½nstedomï¿½n>.vgr.se:v1`
+`urn:<mainType>.schema.<tjänstedomän>.vgr.se:v1`
 
-dï¿½r `<mainType>` ï¿½r huvudtypen i schemat eller ett passande samlingsnamn fï¿½r de typer som definieras. Exempel:
+där `<mainType>` är huvudtypen i schemat eller ett passande samlingsnamn för de typer som definieras. Exempel:
 
 `urn:AddressEntry.schema.core.vgr.se:v1`
 
-Dï¿½p schema-filen till `<typ>_v<major>.xsd`, ex `AddressEntry_v1.xsd`.
+Döp schema-filen till `<typ>_v<major>.xsd`, ex `AddressEntry_v1.xsd`.
 
 Se mer om versionshantering nedan.
 
 ### Element eller attribut? 
 
-Anvï¿½nd alltid element fï¿½r information och attribut fï¿½r att annotera informationen med metadata. Detta innbï¿½r i praktiken att all information som en mï¿½nniska skulle kunna tï¿½nkas vara intresserad av ska hamna i element medan metadata som behï¿½vs dï¿½ XMLen skall processas i kod skall "dï¿½ljas" i attribut.
+Använd alltid element för information och attribut för att annotera informationen med metadata. Detta innbär i praktiken att all information som en människa skulle kunna tänkas vara intresserad av ska hamna i element medan metadata som behövs då XMLen skall processas i kod skall "döljas" i attribut.
 
 ### XML-schema design pattern 
 
-Det design pattern som rekommenderas fï¿½r XML scheman ï¿½r det som kallas "Venetian Blind".
+Det design pattern som rekommenderas för XML scheman är det som kallas "Venetian Blind".
 
-Venetian Blind design innebï¿½r att man fï¿½ljer dessa regler:
+Venetian Blind design innebär att man följer dessa regler:
 
-  * Den interna strukturen i ett meddelande byggs upp med hjï¿½lp av globalt deklarerade typer.
-  * Endast root-elementet ï¿½r deklarerat som ett globalt element. I web service-fallet innebï¿½r det att request och response-elementen ï¿½r globalt deklarerade element medan resten ï¿½r typer.
-    * Not: I vissa fall kan ï¿½ven andra element ï¿½n request och response behï¿½va vara globala, t ex anvï¿½nds element-referenser till globala element i importerade scheman fï¿½r att stï¿½dja versioneringsstrategin, se nedan.
+  * Den interna strukturen i ett meddelande byggs upp med hjälp av globalt deklarerade typer.
+  * Endast root-elementet är deklarerat som ett globalt element. I web service-fallet innebär det att request och response-elementen är globalt deklarerade element medan resten är typer.
+    * Not: I vissa fall kan även andra element än request och response behöva vara globala, t ex används element-referenser till globala element i importerade scheman för att stödja versioneringsstrategin, se nedan.
 
-Fï¿½rdelen med detta design pattern ï¿½r att man maximerar mï¿½jligheterna till ï¿½teranvï¿½ndning, eftersom alla typer ï¿½r globala.
+Fördelen med detta design pattern är att man maximerar möjligheterna till återanvändning, eftersom alla typer är globala.
 
-Fï¿½r att stï¿½dja versioneringsstrategin (se nedan) skall elementFormDefault vara satt till 'qualified' i alla scheman.
+För att stödja versioneringsstrategin (se nedan) skall elementFormDefault vara satt till 'qualified' i alla scheman.
 
 Exempel:
 
@@ -105,43 +105,43 @@ Exempel:
     
     
 
-I ovanstï¿½ende exempel blir typerna !ContactType, !ContactIdType, !CategoryType samt !AddressType ï¿½teranvï¿½ndbara.
+I ovanstående exempel blir typerna !ContactType, !ContactIdType, !CategoryType samt !AddressType återanvändbara.
 
 ### XML-schema fil-struktur 
 
-Anvï¿½nd en fil per schema, dvs anvï¿½nds ett och samma targetNamespace endast i en schema-fil. Deklarera globala typer fï¿½rst och globala element pï¿½ slutet. Gruppera typer/element som hï¿½r ihop i samma schema, ungefï¿½r som javaklasser grupperas i paket. 
+Använd en fil per schema, dvs används ett och samma targetNamespace endast i en schema-fil. Deklarera globala typer först och globala element på slutet. Gruppera typer/element som hör ihop i samma schema, ungefär som javaklasser grupperas i paket. 
 
-Anvï¿½nd minst tvï¿½ scheman fï¿½r varje 'tjï¿½nst', ett fï¿½r ï¿½teranvï¿½ndbara typer (och vid behov tillhï¿½rande element) samt ett grï¿½nssnittsschema, som ï¿½r kopplat till en specifik tjï¿½nst och innehï¿½ller dess request och response-element och, vid behov, typer. Vid en ny minor-version mï¿½ste alla utï¿½kningar definieras i egna scheman som importeras, se mer om versionshantering nedan.
+Använd minst två scheman för varje 'tjänst', ett för återanvändbara typer (och vid behov tillhörande element) samt ett gränssnittsschema, som är kopplat till en specifik tjänst och innehåller dess request och response-element och, vid behov, typer. Vid en ny minor-version måste alla utökningar definieras i egna scheman som importeras, se mer om versionshantering nedan.
 
 ## Versionshantering 
-### Framï¿½t- och bakï¿½tkompatibilitet 
+### Framåt- och bakåtkompatibilitet 
 
-Begreppen bakï¿½t- och framï¿½tkompatibilitet beskriver vilka fï¿½rï¿½ndringar som ï¿½r mï¿½jliga att introducera utan att alla klienter behï¿½ver ï¿½ndras:
+Begreppen bakåt- och framåtkompatibilitet beskriver vilka förändringar som är möjliga att introducera utan att alla klienter behöver ändras:
 
-  * Bakï¿½tkompatibilitet innebï¿½r mï¿½jligheten fï¿½r en klient att fortsï¿½tta skicka gamla versioner av ett meddelande, trots att tjï¿½nsten har uppgraderats till en nyare version. Det vill sï¿½ga den som implementerar tjï¿½nsten pï¿½ serversidan mï¿½ste kunna hantera ï¿½ven den gamla meddelandeversionen.
-  * Framï¿½tkompatibilitet innebï¿½r mï¿½jligheten fï¿½r en klient att kunna ta emot nya versioner av ett meddelande med samma resultat som tidigare.
+  * Bakåtkompatibilitet innebär möjligheten för en klient att fortsätta skicka gamla versioner av ett meddelande, trots att tjänsten har uppgraderats till en nyare version. Det vill säga den som implementerar tjänsten på serversidan måste kunna hantera även den gamla meddelandeversionen.
+  * Framåtkompatibilitet innebär möjligheten för en klient att kunna ta emot nya versioner av ett meddelande med samma resultat som tidigare.
 
-I normalfallet medfï¿½r alla ï¿½ndringar en fï¿½rï¿½ndring i implementationen av tjï¿½nsten pï¿½ serversidan (vi tar hï¿½r inte upp fallet dï¿½ klienten uppdateras men inte servern, detta scenario kan fï¿½rekomma i integrationssammanhang men bï¿½r vara mindre vanligt), vilket innebï¿½r att bakï¿½tkompatibilitet generellt sett ï¿½r enklare att uppnï¿½ ï¿½n framï¿½tkompatibilitet.
+I normalfallet medför alla ändringar en förändring i implementationen av tjänsten på serversidan (vi tar här inte upp fallet då klienten uppdateras men inte servern, detta scenario kan förekomma i integrationssammanhang men bör vara mindre vanligt), vilket innebär att bakåtkompatibilitet generellt sett är enklare att uppnå än framåtkompatibilitet.
 
-I praktiken finns det bara en typ av fï¿½rï¿½ndring som uppfyller ovanstï¿½ende: tillï¿½gg av nya, icke-obligatoriska element.
+I praktiken finns det bara en typ av förändring som uppfyller ovanstående: tillägg av nya, icke-obligatoriska element.
 ### Versioneringsstandard 
 
-Fï¿½r att fï¿½ enhetlighet ï¿½r det viktigt att samma principer fï¿½r versionering anvï¿½nds i alla XML Scheman. Versionsnumreringen skall vara uppdelad i tvï¿½ delar; majorversion och minorversion.
+För att få enhetlighet är det viktigt att samma principer för versionering används i alla XML Scheman. Versionsnumreringen skall vara uppdelad i två delar; majorversion och minorversion.
 
-En upprï¿½kning av respektive delversion beror pï¿½ vilken typ av fï¿½rï¿½ndring som gï¿½rs och vem som berï¿½rs av fï¿½rï¿½ndringen.
+En uppräkning av respektive delversion beror på vilken typ av förändring som görs och vem som berörs av förändringen.
 
-  * Upprï¿½kning av huvudversion: Stora och/eller strukturella fï¿½rï¿½ndringar i aktuellt schema jï¿½mfï¿½rt med versionen innan. Dessa fï¿½rï¿½ndringar bryter mot bakï¿½t-/framï¿½tkompatibiliteten.
-  * Upprï¿½kning av underversion: Mindre fï¿½rï¿½ndring som ï¿½r bï¿½de framï¿½t- och bakï¿½tkompatibel fï¿½r klienten jï¿½mfï¿½rt med versionen innan. Vanligtvis tillï¿½gg av icke-obligatoriska element nï¿½gonstans i frï¿½gan eller svaret.
+  * Uppräkning av huvudversion: Stora och/eller strukturella förändringar i aktuellt schema jämfört med versionen innan. Dessa förändringar bryter mot bakåt-/framåtkompatibiliteten.
+  * Uppräkning av underversion: Mindre förändring som är både framåt- och bakåtkompatibel för klienten jämfört med versionen innan. Vanligtvis tillägg av icke-obligatoriska element någonstans i frågan eller svaret.
 
-Om en "major" version rï¿½knas upp, sï¿½ "nollstï¿½lls" minor-versionen, exempel:
+Om en "major" version räknas upp, så "nollställs" minor-versionen, exempel:
 
   * "1.5" -> "2.0"
 
 ### Versionsdeklaration 
 
-Endast major-versionen skall ï¿½terspeglas i schemats targetNamespace. I versions-attributet skall schemats hela versionnummer ï¿½terfinnas.
+Endast major-versionen skall återspeglas i schemats targetNamespace. I versions-attributet skall schemats hela versionnummer återfinnas.
 
-Ex fï¿½r ett schema med version 1.2:
+Ex för ett schema med version 1.2:
 
 
     <schema xmlns="http://www.w3.org/2001/XMLSchema"
@@ -157,7 +157,7 @@ Schemat sparas i en fil som suffixas `_v<major>`: !AddressEntry_v1.xsd
 
 ### Namespaces i instansdokument 
 
-Fï¿½r att versioneringsstrategin skall fungera fullt ut ï¿½r det viktigt att alla element i instans-dokument ï¿½r namespace-qualified. Detta uppnï¿½r vi genom att sï¿½tta elementFormDefault till 'qualified' pï¿½ alla scheman.
+För att versioneringsstrategin skall fungera fullt ut är det viktigt att alla element i instans-dokument är namespace-qualified. Detta uppnår vi genom att sätta elementFormDefault till 'qualified' på alla scheman.
 
 Exempel:
 
@@ -166,15 +166,15 @@ Exempel:
     elementFormDefault="qualified" ...>
     
 
-Lï¿½s mer hï¿½r: http://www.xfront.com/HideVersusExpose.html
+Läs mer här: http://www.xfront.com/HideVersusExpose.html
 
-### xsd:any fï¿½r att uppnï¿½ framï¿½tkompatibilitet 
+### xsd:any för att uppnå framåtkompatibilitet 
 
-Fï¿½r att uppnï¿½ framï¿½tkompatibilitet mï¿½ste man "fï¿½rbereda" sina XML scheman fï¿½r detta redan i ursprungsversionen (det vill sï¿½ga den version som de ï¿½ldre klienterna har genererats med). Det man kan ï¿½stadkomma pï¿½ detta vis ï¿½r mï¿½jligheten att kunna lï¿½gga pï¿½ ytterligare icke-obligatoriska element utan att de som validerar med en ï¿½ldre version av schemat fï¿½r den sakens skull stï¿½ter pï¿½ problem.
+För att uppnå framåtkompatibilitet måste man "förbereda" sina XML scheman för detta redan i ursprungsversionen (det vill säga den version som de äldre klienterna har genererats med). Det man kan åstadkomma på detta vis är möjligheten att kunna lägga på ytterligare icke-obligatoriska element utan att de som validerar med en äldre version av schemat för den sakens skull stöter på problem.
 
-De klienter som ï¿½r intresserade av de nya elementen genererar om sin kod, medan ï¿½vriga klienter fortsï¿½tter fungera utan att pï¿½verkas.
+De klienter som är intresserade av de nya elementen genererar om sin kod, medan övriga klienter fortsätter fungera utan att påverkas.
 
-Fï¿½r att uppnï¿½ denna typ av framï¿½tkompatibilitet rekommenderar vi anvï¿½ndandet av schema konstruktionen xsd:any sist i alla komplexa typer som ska kunna utï¿½kas:
+För att uppnå denna typ av framåtkompatibilitet rekommenderar vi användandet av schema konstruktionen xsd:any sist i alla komplexa typer som ska kunna utökas:
 
 
     <xsd:complexType name="Person">
@@ -186,16 +186,16 @@ Fï¿½r att uppnï¿½ denna typ av framï¿½tkompatibilitet rekommenderar vi anvï¿½nda
     </xsd:complexType>
     
 
-Notera att, pï¿½ grund av Unique Particle Attribution-regeln i XML schema 1.0-specen mï¿½ste namespace vara satt till "##other" pï¿½ any-elementet. Detta innebï¿½r att alla element som lï¿½ggs till i den nya versionen mï¿½ste definieras i ett eget XML schema (som importeras), vilken har ett annat targetNamespace ï¿½n schemat som utï¿½kas.
+Notera att, på grund av Unique Particle Attribution-regeln i XML schema 1.0-specen måste namespace vara satt till "##other" på any-elementet. Detta innebär att alla element som läggs till i den nya versionen måste definieras i ett eget XML schema (som importeras), vilken har ett annat targetNamespace än schemat som utökas.
 
 
     <import namespace="urn:Category.schema.core.vgr.se:v1"
     	  schemaLocation="Category_V1.xsd"/>
     
 
-Notera att det nya schemat ï¿½r i version 1.0, eftersom det fï¿½ljer sin egen versionsnumrering. Namespacet ï¿½r specifikt fï¿½r den nya Schema-typen och alltsï¿½ skilt frï¿½n ursprungsschemats namespace.
+Notera att det nya schemat är i version 1.0, eftersom det följer sin egen versionsnumrering. Namespacet är specifikt för den nya Schema-typen och alltså skilt från ursprungsschemats namespace.
 
-Ursprungsschemat ï¿½ndras (utan att byta targetNamespace eller namn pï¿½ filen) sï¿½ att den komplexa typen refererar ett globalt element i det nya schemat.
+Ursprungsschemat ändras (utan att byta targetNamespace eller namn på filen) så att den komplexa typen refererar ett globalt element i det nya schemat.
 
 
     <xsd:schema
@@ -218,7 +218,7 @@ Ursprungsschemat ï¿½ndras (utan att byta targetNamespace eller namn pï¿½ filen) 
     ...
     
 
-Sï¿½ hï¿½r ser det nya schemat, dï¿½r det refererade address-elementet definieras, ut:
+Så här ser det nya schemat, där det refererade address-elementet definieras, ut:
 
 
     <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema"
@@ -239,45 +239,45 @@ Sï¿½ hï¿½r ser det nya schemat, dï¿½r det refererade address-elementet definiera
     </xsd:schema>
     
     
-Notera att !AddressEntryType hï¿½r i sin tur har en placesholder fï¿½r nya utï¿½kningar. Detta gï¿½r det mï¿½jligt att i nï¿½sta minor version utï¿½ka ï¿½ven denna typ.
+Notera att !AddressEntryType här i sin tur har en placesholder för nya utökningar. Detta gör det möjligt att i nästa minor version utöka även denna typ.
 
-Se PoC schema-versioning fï¿½r ett konkret exempel pï¿½ hur versionshanteringen ser ut i praktiken.
-### Stï¿½dning vid ny majorversion 
+Se PoC schema-versioning för ett konkret exempel på hur versionshanteringen ser ut i praktiken.
+### Städning vid ny majorversion 
 
-Nï¿½r en ny major-version slï¿½pps ï¿½r det lï¿½mpligt att "stï¿½da" lite i floran av scheman, som kan ha uppstï¿½tt om ett antal minor-versioner har slï¿½ppts. Dï¿½r det ï¿½r lï¿½mpligt gï¿½r det bra att flytta in typer som tidigare definierats i egna scheman till huvudschemat, i exemplet ovan skulle t ex !AddressEntryType kunna flyttas in i person-schemat. Notera att den genererade java-klassen dï¿½ hamnar i ett annat java-paket (per default), sï¿½ vid migrering behï¿½ver man gï¿½ra motsvarande "organize imports" i Eclipse fï¿½r att lï¿½sa upp detta problem (dock innebï¿½r en ny major-version troligen stï¿½rre/andra fï¿½rï¿½ndringar ï¿½n sï¿½).
-### Fï¿½rdelar och nackdelar med versioneringsstrategin 
+När en ny major-version släpps är det lämpligt att "städa" lite i floran av scheman, som kan ha uppstått om ett antal minor-versioner har släppts. Där det är lämpligt går det bra att flytta in typer som tidigare definierats i egna scheman till huvudschemat, i exemplet ovan skulle t ex !AddressEntryType kunna flyttas in i person-schemat. Notera att den genererade java-klassen då hamnar i ett annat java-paket (per default), så vid migrering behöver man göra motsvarande "organize imports" i Eclipse för att lösa upp detta problem (dock innebär en ny major-version troligen större/andra förändringar än så).
+### Fördelar och nackdelar med versioneringsstrategin 
 
-Fï¿½rdelar:
+Fördelar:
 
-  * Det ï¿½r mï¿½jligt att (transitivt) utï¿½ka en typ med nya, ickeobligatoriska element utan att alla klienter mï¿½ste uppdateras.
-  * Versioneringen pï¿½verkar inte strukturen av versionerade komplexa typer. Det ï¿½r inte acceptabelt att en anvï¿½ndare av version n givet en komplex typ skall behï¿½va lï¿½sa n typdefinioner fï¿½r att kunna fï¿½rstï¿½ innehï¿½llet av version n av den komplexa typen.
-  * Versioneringen pï¿½verkar inte programmeringsmodellen dvs sï¿½ att versioneringen resulterar i en defragmentering av den logiska modell som representeras av schemat. Tillï¿½gg av nya element till ett schema skall transformeras till en variabel i motsvarande bindningsklass.
+  * Det är möjligt att (transitivt) utöka en typ med nya, ickeobligatoriska element utan att alla klienter måste uppdateras.
+  * Versioneringen påverkar inte strukturen av versionerade komplexa typer. Det är inte acceptabelt att en användare av version n givet en komplex typ skall behöva läsa n typdefinioner för att kunna förstå innehållet av version n av den komplexa typen.
+  * Versioneringen påverkar inte programmeringsmodellen dvs så att versioneringen resulterar i en defragmentering av den logiska modell som representeras av schemat. Tillägg av nya element till ett schema skall transformeras till en variabel i motsvarande bindningsklass.
 
 Nackdelar:
 
-  * Alla typer som skall versioneras separat hamnar i egna schema-filer vilket gï¿½r det krï¿½ngligt att lï¿½sa/underhï¿½lla schema-filerna.
+  * Alla typer som skall versioneras separat hamnar i egna schema-filer vilket gör det krångligt att läsa/underhålla schema-filerna.
   * Alla typer som skall versioneras separat hamnar i separata namespaces vilket default genererar bindningsklasser i skilda paket i java.
 
 ### Alternativa strategier 
 
-Det finns nï¿½gra alternativa strategier fï¿½r att versionshantera XML Scheman och Web Services, i Designing and versioning compatible Web services beskrivs tre grundlï¿½ggande strategier, som kan implementeras pï¿½ lite olika sï¿½tt:
+Det finns några alternativa strategier för att versionshantera XML Scheman och Web Services, i Designing and versioning compatible Web services beskrivs tre grundläggande strategier, som kan implementeras på lite olika sätt:
 
   1.  Kompatibelt XML schema design approach
   1.  Service adapter approach
-  1.  Tillhandahï¿½lla multipla versioner
+  1.  Tillhandahålla multipla versioner
 
-Den valda versioneringsstrategin som beskrivs ovan ï¿½r en variant pï¿½ alt 1, som dessutom anvï¿½nder sig av alt 3 (under en ï¿½vergï¿½ngsperiod) fï¿½r stï¿½rre fï¿½rï¿½ndringar. Implementationsmï¿½ssigt skiljer sig dock vï¿½r approach frï¿½n den som beskrivs i artikeln, frï¿½mst kring hur man valt att uppfylla Unique Particle Attribution-regeln:
+Den valda versioneringsstrategin som beskrivs ovan är en variant på alt 1, som dessutom använder sig av alt 3 (under en övergångsperiod) för större förändringar. Implementationsmässigt skiljer sig dock vår approach från den som beskrivs i artikeln, främst kring hur man valt att uppfylla Unique Particle Attribution-regeln:
 
-  * Vï¿½r approach innebï¿½r att vi uppfyller regeln genom att sï¿½tta namespace=##other pï¿½ xsd:any-elementet. Detta innebï¿½r att alla nya element mï¿½ste definieras i ett nytt schema som importeras. Strukturen i genererad kod pï¿½verkas dock inte (mer ï¿½n att de nya java-klasserna hamnar i andra java-paket).
-  * Den approach som beskrivs i artikeln uppfyller regeln genom att tillï¿½gg nï¿½stlas i varandra a la "ryska dockor".
-    * Fï¿½rdelen ï¿½r att man slipper lï¿½gga alla utï¿½kningar i nya scheman.
-    * Den avgï¿½rande nackdelen ï¿½r att strukturen pï¿½ meddelandet och genererad kod fï¿½rï¿½ndras fï¿½r varje ny minor-version. Programmeringsmodellen blir alltsï¿½ pï¿½verkad av versioneringsstrategin vilket bedï¿½ms vara en avgï¿½rande nackdel.
+  * Vår approach innebär att vi uppfyller regeln genom att sätta namespace=##other på xsd:any-elementet. Detta innebär att alla nya element måste definieras i ett nytt schema som importeras. Strukturen i genererad kod påverkas dock inte (mer än att de nya java-klasserna hamnar i andra java-paket).
+  * Den approach som beskrivs i artikeln uppfyller regeln genom att tillägg nästlas i varandra a la "ryska dockor".
+    * Fördelen är att man slipper lägga alla utökningar i nya scheman.
+    * Den avgörande nackdelen är att strukturen på meddelandet och genererad kod förändras för varje ny minor-version. Programmeringsmodellen blir alltså påverkad av versioneringsstrategin vilket bedöms vara en avgörande nackdel.
 
-Alternativ 2 innebï¿½r att man med hjï¿½lp av t ex XSLT-stylesheets transformerar inkommande meddelanden innan sjï¿½lva tjï¿½nsteimplementationen anropas. Pï¿½ tillbakavï¿½gen anvï¿½nds transformering av svarsmeddelandet pï¿½ motsvarande vis. Denna approach har valts bort pï¿½ grund av de nackdelar som finns listade i artikeln:
+Alternativ 2 innebär att man med hjälp av t ex XSLT-stylesheets transformerar inkommande meddelanden innan själva tjänsteimplementationen anropas. På tillbakavägen används transformering av svarsmeddelandet på motsvarande vis. Denna approach har valts bort på grund av de nackdelar som finns listade i artikeln:
 
-  * Krï¿½ver att man kan "jacka in" en XSLT transformation innan/efter implementationen av servicen.
-  * Det syns inte i WSDL/Schema att servicen ï¿½r kompatibel med ï¿½ldre versioner.
-  * Transformeringen kan pï¿½verka prestandan.
-  * XSLT stylesheets mï¿½ste underhï¿½llas.
+  * Kräver att man kan "jacka in" en XSLT transformation innan/efter implementationen av servicen.
+  * Det syns inte i WSDL/Schema att servicen är kompatibel med äldre versioner.
+  * Transformeringen kan påverka prestandan.
+  * XSLT stylesheets måste underhållas.
 
-Alternativ 3 anvï¿½nds som sagt fï¿½r major-versioner, men rekommenderas inte fï¿½r minor-versioner eftersom det innebï¿½r att man mï¿½ste underhï¿½lla mï¿½nga samtidiga, snarlika versioner av samma tjï¿½nst. Fï¿½r tjï¿½nster som sï¿½llan uppdateras, eller som bara har en klient kan detta vara ett tï¿½nkbart alternativ ï¿½ven fï¿½r mindre fï¿½rï¿½ndringar.
+Alternativ 3 används som sagt för major-versioner, men rekommenderas inte för minor-versioner eftersom det innebär att man måste underhålla många samtidiga, snarlika versioner av samma tjänst. För tjänster som sällan uppdateras, eller som bara har en klient kan detta vara ett tänkbart alternativ även för mindre förändringar.

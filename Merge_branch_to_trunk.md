@@ -1,14 +1,14 @@
 
-Hur mergar jag fï¿½rï¿½ndringar i en branch in i trunken
+Hur mergar jag förändringar i en branch in i trunken
 
 # Introduktion 
-Nï¿½r man har gjort utveckling i en branch av ett projekt som man ï¿½ven vill ha ï¿½ver till trunken behï¿½ver man merga dessa tvï¿½. Nedan fï¿½ljer en kort beskrivning av hur man gï¿½r till vï¿½ga. Utfï¿½rligare beskrivning [hittas hï¿½r](http://svnbook.red-bean.com/nightly/en/svn.branchmerge.basicmerging.html#svn.branchemerge.basicmerging.reintegrate ).
+När man har gjort utveckling i en branch av ett projekt som man även vill ha över till trunken behöver man merga dessa två. Nedan följer en kort beskrivning av hur man går till väga. Utförligare beskrivning [hittas här](http://svnbook.red-bean.com/nightly/en/svn.branchmerge.basicmerging.html#svn.branchemerge.basicmerging.reintegrate ).
 
 # Beskrivning 
 
  1.  Checka ut hela projektet(inkl. trunk och branch)
- 1.  Gï¿½ in i ï¿½nskad branch och kï¿½r fï¿½ljande kommando: 'svn log --verbose --stop-on-copy'
+ 1.  Gå in i önskad branch och kör följande kommando: 'svn log --verbose --stop-on-copy'
  1.  I den listning som visas leta upp det revisionspann som skall mergas in. T.ex revsion 123 till HEAD.
- 1.  Gï¿½ tillbaka till trunk och kï¿½r fï¿½ljande kommando 'svn merge --revision <startRevision>:<slutRevision> svn://<din sï¿½kvï¿½g till branchen>', t.ex. 'svn merge --revision 123:HEAD svn://svn.vgregion.se/vgr/min-profil/branches/min-profil-liferay-5.2'
- 1.  Verifiera att din lokal kopia (Working Copy) har fï¿½tt in fï¿½rï¿½ndringarna frï¿½n branchen genom att kï¿½ra 'svn stat'. Titta ï¿½ven i nï¿½gon fil fï¿½r att se att allt har blivit rï¿½tt.
- 1.  Commita in fï¿½rï¿½ndringarna i trunken mha 'svn commit -m"<Ett commit-meddelande>"'
+ 1.  Gå tillbaka till trunk och kör följande kommando 'svn merge --revision <startRevision>:<slutRevision> svn://<din sökväg till branchen>', t.ex. 'svn merge --revision 123:HEAD svn://svn.vgregion.se/vgr/min-profil/branches/min-profil-liferay-5.2'
+ 1.  Verifiera att din lokal kopia (Working Copy) har fått in förändringarna från branchen genom att köra 'svn stat'. Titta även i någon fil för att se att allt har blivit rätt.
+ 1.  Commita in förändringarna i trunken mha 'svn commit -m"<Ett commit-meddelande>"'

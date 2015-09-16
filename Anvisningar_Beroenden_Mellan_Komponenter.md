@@ -2,90 +2,90 @@
 
 
 
-# Innehï¿½ll 
+# Innehåll 
 
-* Innehï¿½ll 
+* Innehåll 
 * Introduktion 
 * Beroenden inom och mellan verksamhetskomponenter 
  * Maven relationer mellan byggfiler 
-  * Versionerad relation med arv (barn pekar ut fï¿½rï¿½lder) 
-  * Filssystemsrelation (fï¿½rï¿½lder pekar ut barn) 
+  * Versionerad relation med arv (barn pekar ut förälder) 
+  * Filssystemsrelation (förälder pekar ut barn) 
  * Byggrelationer inom en verksamhetskomponent 
  * Versionering av en verksamhetskomponent med Maven 
  * SNAPSHOT-versioner och kontinuerlig integration 
-  * Anvï¿½ndning 
-  * ï¿½versikt av miljï¿½n 
+  * Användning 
+  * Översikt av miljön 
  * Publicera stabila versioner till Maven remote repository 
 # Introduktion 
-Hï¿½r beskrivs hur beroenden inom och mellan verksamhetskomponenter fungerar och hur detta understï¿½ds av byggsystemet. 
+Här beskrivs hur beroenden inom och mellan verksamhetskomponenter fungerar och hur detta understöds av byggsystemet. 
 
 # Beroenden inom och mellan verksamhetskomponenter  
-Fï¿½rutsatt att man har tvï¿½ verksamhetskomponenter inom ett system, _Processkomponent 1_ och _Entitetskomponent 1_, sï¿½ skulle Processkomponent 1 kunna ha ett bereonde till Entitetskomponent 1 sï¿½ hï¿½r: 
+Förutsatt att man har två verksamhetskomponenter inom ett system, _Processkomponent 1_ och _Entitetskomponent 1_, så skulle Processkomponent 1 kunna ha ett bereonde till Entitetskomponent 1 så här: 
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Anvisningar_Beroenden_Komponenter_Verksamhetskomponenter.png)
 
-Beroendet kan t ex bestï¿½ i att Processkomponent 1 ï¿½teranvï¿½nder en webbdialog frï¿½n Entitetskomponent 1: 
+Beroendet kan t ex bestå i att Processkomponent 1 återanvänder en webbdialog från Entitetskomponent 1: 
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Anvisningar_Beroenden_Komponenter_KompWebBeroende.png)
 
-Pï¿½ designnivï¿½ skulle de interna beroendena inom resp verksamhetskomponent samt de externa beroendena frï¿½n den ena komponenten till den andra dï¿½ se ut sï¿½hï¿½r: 
+På designnivå skulle de interna beroendena inom resp verksamhetskomponent samt de externa beroendena från den ena komponenten till den andra då se ut såhär: 
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Anvisningar_Beroenden_Komponenter_KompWebBeroendeDesign.png)
 
-Ovanstï¿½ende illstration visar att applikationen _Gui Ear_ ï¿½r beroende av modulen _Web_ som i sin tur ï¿½r beroende av kompositen _Web Comp_ som i sin tur ï¿½r beroende av bï¿½de _Svc_ och _Types_, allt inom processkomponenten. Dessutom har _Web Comp_ i processkomponenten ett beroende till en annan _Web Comp_ i entitetskomponenten. Maven-mï¿½ssigt innebï¿½r alla beroenden att byggfilerna (`pom.xml`) i respektive applikation/modul/komposit har en dependency till motstï¿½ende applikation/modul/komposit. 
+Ovanstående illstration visar att applikationen _Gui Ear_ är beroende av modulen _Web_ som i sin tur är beroende av kompositen _Web Comp_ som i sin tur är beroende av både _Svc_ och _Types_, allt inom processkomponenten. Dessutom har _Web Comp_ i processkomponenten ett beroende till en annan _Web Comp_ i entitetskomponenten. Maven-mässigt innebär alla beroenden att byggfilerna (`pom.xml`) i respektive applikation/modul/komposit har en dependency till motstående applikation/modul/komposit. 
 
 
-Ett annat typ av beroende ï¿½r nï¿½r komponenttjï¿½nster exponerade i en verksamhetskomponent ï¿½teranvï¿½nds i en annan. Nedanstï¿½ende bild illustrerar att Processkomponent 2 ï¿½teranvï¿½nder/anropar en komponenttjï¿½nst frï¿½n Entitetskomponent 2: 
+Ett annat typ av beroende är när komponenttjänster exponerade i en verksamhetskomponent återanvänds i en annan. Nedanstående bild illustrerar att Processkomponent 2 återanvänder/anropar en komponenttjänst från Entitetskomponent 2: 
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Anvisningar_Beroenden_Komponenter_KompSvcBeroende.png)
 
-Pï¿½ designnivï¿½ skulle de interna beroendena inom resp verksamhetskomponent samt de externa beroendena frï¿½n den ena komponenten till den andra dï¿½ se ut sï¿½hï¿½r: 
+På designnivå skulle de interna beroendena inom resp verksamhetskomponent samt de externa beroendena från den ena komponenten till den andra då se ut såhär: 
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Anvisningar_Beroenden_Komponenter_KompSvcBeroendeDesign.png)
 
-Ovanstï¿½ende illstration visar att applikationen _Gui Ear_ ï¿½r beroende av modulen _Web_ som i sin tur ï¿½r beroende av kompositen _Web Comp_ som i sin tur ï¿½r beroende av bï¿½de _Svc_ och _Types_, allt inom processkomponenten. Dessutom har _Web Comp_ i processkomponenten ett beroende till en komponenttjï¿½nst i _Svc_ i entitetskomponenten. Maven-mï¿½ssigt innebï¿½r alla beroenden att byggfilerna (`pom.xml`) i respektive applikation/modul/komposit har en dependency till motstï¿½ende applikation/modul/komposit. 
+Ovanstående illstration visar att applikationen _Gui Ear_ är beroende av modulen _Web_ som i sin tur är beroende av kompositen _Web Comp_ som i sin tur är beroende av både _Svc_ och _Types_, allt inom processkomponenten. Dessutom har _Web Comp_ i processkomponenten ett beroende till en komponenttjänst i _Svc_ i entitetskomponenten. Maven-mässigt innebär alla beroenden att byggfilerna (`pom.xml`) i respektive applikation/modul/komposit har en dependency till motstående applikation/modul/komposit. 
 
-Kommunikationen mellan verksamhetskomponenterna (dvs nï¿½r web-comp i processkomponent 2 anropar en tjï¿½nst i svc-lagret i entitetskomponent 2) bestï¿½r normalt i ett java-anrop, men om verksamhetskomponenterna ï¿½r deployade pï¿½ olika maskiner krï¿½vs nï¿½gon form av distribuerad kommunikation, t ex i form av web service-anrop eller nï¿½gon annan typ av remote kommunikation. 
+Kommunikationen mellan verksamhetskomponenterna (dvs när web-comp i processkomponent 2 anropar en tjänst i svc-lagret i entitetskomponent 2) består normalt i ett java-anrop, men om verksamhetskomponenterna är deployade på olika maskiner krävs någon form av distribuerad kommunikation, t ex i form av web service-anrop eller någon annan typ av remote kommunikation. 
 
 
 ## Maven relationer mellan byggfiler 
-Det ï¿½r viktigt att fï¿½rstï¿½ hur Maven anvï¿½nder fï¿½rï¿½ldra-barn relationer mellan byggfiler (`pom.xml`) och hur det pï¿½verkar versioneringen. Det finns tvï¿½ typer av beroenden som beskrivs hï¿½r.
+Det är viktigt att förstå hur Maven använder föräldra-barn relationer mellan byggfiler (`pom.xml`) och hur det påverkar versioneringen. Det finns två typer av beroenden som beskrivs här.
 
-### Versionerad relation med arv (barn pekar ut fï¿½rï¿½lder) 
-I den hï¿½r relationen pekar barnet ut fï¿½rï¿½ldern via Maven repositoriet. Fï¿½rï¿½ldern kvalificeras med namn och version. Den hï¿½r relationen ï¿½r alltsï¿½ inte via filsystemet (fï¿½r anvï¿½ndare med erfarenhet frï¿½n Maven 1: detta skiljer sig kraftigt i version 2 av Maven kontra tidigare version).
+### Versionerad relation med arv (barn pekar ut förälder) 
+I den här relationen pekar barnet ut föräldern via Maven repositoriet. Föräldern kvalificeras med namn och version. Den här relationen är alltså inte via filsystemet (för användare med erfarenhet från Maven 1: detta skiljer sig kraftigt i version 2 av Maven kontra tidigare version).
 
-I den hï¿½r relationen ï¿½rver barnet egenskaper frï¿½n fï¿½rï¿½ldern.
+I den här relationen ärver barnet egenskaper från föräldern.
 
-Det ï¿½r mycket viktigt att versionerna ï¿½verensstï¿½mmer. Uppgraderas versionen pï¿½ fï¿½rï¿½ldern sï¿½ mï¿½ste ï¿½ven barnets byggfil uppgraderas med den nya fï¿½rï¿½ldra-versionen.
+Det är mycket viktigt att versionerna överensstämmer. Uppgraderas versionen på föräldern så måste även barnets byggfil uppgraderas med den nya föräldra-versionen.
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Anvisningar_Beroenden_Komponenter_VersionForalderOchBarn.png)
 
-### Filssystemsrelation (fï¿½rï¿½lder pekar ut barn) 
-I den hï¿½r relationen pekar fï¿½rï¿½ldern ut barnet med en relativ sï¿½kvï¿½g pï¿½ filsystemet.
-Relationen ï¿½r inte versionerad och det enda syftet med den ï¿½r att kunna bygga underliggande projekt med en ï¿½verordnad byggfil.
+### Filssystemsrelation (förälder pekar ut barn) 
+I den här relationen pekar föräldern ut barnet med en relativ sökväg på filsystemet.
+Relationen är inte versionerad och det enda syftet med den är att kunna bygga underliggande projekt med en överordnad byggfil.
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Anvisningar_Beroenden_Komponenter_FilsystemrelationForalderTillBarn.png)
 
 ## Byggrelationer inom en verksamhetskomponent 
-En verksamhetskomponents byggfil (den `pom.xml` som ligger direkt i komponentens katalog i filsystemet) ska bygga alla underliggande delar direkt (inte via mellanliggande byggfiler med _packaging type_ satt till _pom_). Anledningen ï¿½r att fï¿½renkla versionering genom att ha sï¿½ fï¿½ versionerade beroenden som mï¿½jligt.
+En verksamhetskomponents byggfil (den `pom.xml` som ligger direkt i komponentens katalog i filsystemet) ska bygga alla underliggande delar direkt (inte via mellanliggande byggfiler med _packaging type_ satt till _pom_). Anledningen är att förenkla versionering genom att ha så få versionerade beroenden som möjligt.
 ## Versionering av en verksamhetskomponent med Maven 
-En verksamhetskomponent versioneras alltid som en enhet vilket innebï¿½r att de ingï¿½ende delarnas pom.xml inte definierar nï¿½got eget `<version>` element utan ï¿½rver versionen frï¿½n verksamhetskomponentens pom.xml.
-Se [ Anvisningar_Konfigurationshantering.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Konfigurationshantering.doc ) fï¿½r mer om versionering.
+En verksamhetskomponent versioneras alltid som en enhet vilket innebär att de ingående delarnas pom.xml inte definierar något eget `<version>` element utan ärver versionen från verksamhetskomponentens pom.xml.
+Se [ Anvisningar_Konfigurationshantering.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Konfigurationshantering.doc ) för mer om versionering.
 ## SNAPSHOT-versioner och kontinuerlig integration 
-### Anvï¿½ndning 
-Fï¿½r att slippa bygga hela systemet varje gï¿½ng under utveckling/testfas sï¿½ gï¿½r det att bygga pï¿½ den nivï¿½ som ï¿½r intressant fï¿½r tillfï¿½llet (dï¿½r ï¿½ndringar sker). I det lï¿½get kommer beroenden att lï¿½sas upp mot Maven repositoriet och i de fall de inte finns dï¿½r (eller ï¿½r fï¿½r gamla baserade pï¿½ SNAPSHOT-uppdateringsfrekvens) sï¿½ kommer beroendena lï¿½sas upp mot ett Maven remote-repository.
+### Användning 
+För att slippa bygga hela systemet varje gång under utveckling/testfas så går det att bygga på den nivå som är intressant för tillfället (där ändringar sker). I det läget kommer beroenden att lösas upp mot Maven repositoriet och i de fall de inte finns där (eller är för gamla baserade på SNAPSHOT-uppdateringsfrekvens) så kommer beroendena lösas upp mot ett Maven remote-repository.
 
-Det Maven remote-repository som anvï¿½nds ï¿½r det som populeras av den kontinuerliga integrationsprocessen (se !Anvisningar_Kontinuerlig_Integration.doc). Det repositoriet innehï¿½ller SNAPSHOT-artefakter byggda pï¿½ den senast incheckade kodbasen i versionshanteringssystemet (med en liten efterslï¿½pning < ca 15min).
+Det Maven remote-repository som används är det som populeras av den kontinuerliga integrationsprocessen (se !Anvisningar_Kontinuerlig_Integration.doc). Det repositoriet innehåller SNAPSHOT-artefakter byggda på den senast incheckade kodbasen i versionshanteringssystemet (med en liten eftersläpning < ca 15min).
 
-### ï¿½versikt av miljï¿½n 
-Det hï¿½r ï¿½r en ï¿½versikt av det som beskrevs i fï¿½regï¿½ende avsnitt.
+### Översikt av miljön 
+Det här är en översikt av det som beskrevs i föregående avsnitt.
 Scenario:
-  * "Utvecklare 1" gï¿½r en fï¿½rï¿½ndring i en komponent som "Utvecklare 2" ï¿½r beroende av och checkar in sin ï¿½ndring i versionshanteringssystemet.
-  * Den kontinuerliga integrationsprocessen upptï¿½cker fï¿½rï¿½ndringen (med en liten fï¿½rdrï¿½jning), bygger pï¿½ systemnivï¿½ och publicerar artefakterna i ett Maven-repository med remote-access. Notera: enbart SNAPSHOT-artefakter publiceras pï¿½ det hï¿½r viset, stabila versioner publiceras inte av den kontinuerliga integrationsprocessen, det ï¿½r ett manuellt arbete.
-  * "Utvecklare 2" bygger sin komponent som ï¿½r beroende av den som "Utvecklare 1" ï¿½ndrade. Beroendet lï¿½ses upp mot Maven remote-repositoryt och "Utvecklare 2" fï¿½r med den senaste kodbasen utan att behï¿½va bygga alla komponenter som det finns beroenden till.
+  * "Utvecklare 1" gör en förändring i en komponent som "Utvecklare 2" är beroende av och checkar in sin ändring i versionshanteringssystemet.
+  * Den kontinuerliga integrationsprocessen upptäcker förändringen (med en liten fördröjning), bygger på systemnivå och publicerar artefakterna i ett Maven-repository med remote-access. Notera: enbart SNAPSHOT-artefakter publiceras på det här viset, stabila versioner publiceras inte av den kontinuerliga integrationsprocessen, det är ett manuellt arbete.
+  * "Utvecklare 2" bygger sin komponent som är beroende av den som "Utvecklare 1" ändrade. Beroendet löses upp mot Maven remote-repositoryt och "Utvecklare 2" får med den senaste kodbasen utan att behöva bygga alla komponenter som det finns beroenden till.
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Anvisningar_Beroenden_Komponenter_OversiktByggprocess.png)
 
 
 ## Publicera stabila versioner till Maven remote repository 
-Detta ï¿½r en del av konfigurationshantering och beskrivs dï¿½rfï¿½r i dokumentet [ Anvisningar_Konfigurationshantering.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Konfigurationshantering.doc ).
+Detta är en del av konfigurationshantering och beskrivs därför i dokumentet [ Anvisningar_Konfigurationshantering.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Konfigurationshantering.doc ).

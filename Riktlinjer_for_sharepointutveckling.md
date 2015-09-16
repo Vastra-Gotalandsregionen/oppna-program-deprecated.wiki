@@ -1,34 +1,34 @@
 
 
 
-#Riktlinjer fï¿½r `SharePoint`utveckling
-Oavsett om en `SharePoint`installation skall vare "`SharePoint` on premise" eller "`SharePoint` online" sï¿½ skall nedanstï¿½ende riktlinjer fï¿½ljas fï¿½r att pï¿½ bï¿½sta sï¿½tt 
-fï¿½lja Micosofts strategi fï¿½r `SharePoint` som ï¿½r vï¿½ldigt tydlig: "Cloud First".<br> All utveckling fï¿½r VGR som ï¿½r baserad pï¿½ `SharePoint` skall utfï¿½ras pï¿½ ett sï¿½dant sï¿½tt att 
-den ï¿½r "Cloud Ready". Detta betyder bland annat att all utveckling pï¿½ och anpassning av `Sharepoint` skall ske pï¿½ ett sï¿½dant sï¿½tt att installationen enkelt skall kunna flyttas till en `SharePoint` Online hosting om sï¿½ ï¿½nskas.
+#Riktlinjer för `SharePoint`utveckling
+Oavsett om en `SharePoint`installation skall vare "`SharePoint` on premise" eller "`SharePoint` online" så skall nedanstående riktlinjer följas för att på bästa sätt 
+följa Micosofts strategi för `SharePoint` som är väldigt tydlig: "Cloud First".<br> All utveckling för VGR som är baserad på `SharePoint` skall utföras på ett sådant sätt att 
+den är "Cloud Ready". Detta betyder bland annat att all utveckling på och anpassning av `Sharepoint` skall ske på ett sådant sätt att installationen enkelt skall kunna flyttas till en `SharePoint` Online hosting om så önskas.
 
-* Avsteg frï¿½n nedanstï¿½ende riktlinjer skall godkï¿½nnas av VGR arkitekturledning* (kontaktpersoner: `staffan.dahlin@vgregion.se, hans.gyllensten@vgregion.se`)
+* Avsteg från nedanstående riktlinjer skall godkännas av VGR arkitekturledning* (kontaktpersoner: `staffan.dahlin@vgregion.se, hans.gyllensten@vgregion.se`)
 
-  1. 	Anvï¿½nd: Utveckling skall ske i enlighet med [App Model for SharePoint](http://msdn.microsoft.com/en-us/library/office/fp179930(v=office.15).aspx ) och CSOM (Client Side Object Model) 
+  1. 	Använd: Utveckling skall ske i enlighet med [App Model for SharePoint](http://msdn.microsoft.com/en-us/library/office/fp179930(v=office.15).aspx ) och CSOM (Client Side Object Model) 
   1. 	Undvik: Custom Master Pages 
-    * Anvï¿½nd teman och custom CSS fï¿½r anpassning och branding 
-  1. 	Anvï¿½nd inte: Full Trust Code (FTC aka Farm Solutions) 
+    * Använd teman och custom CSS för anpassning och branding 
+  1. 	Använd inte: Full Trust Code (FTC aka Farm Solutions) 
     * Ej supportat i `SharePoint` Online eller PLA (Product Line Architecture) 
-  1. 	Anvï¿½nd inte: Sandbox Solutions innehï¿½llande kod 
-    * Detta ï¿½r inte rekommenderat i `SharePoint` Online eller PLA
-  1. 	Undvik: Sandbox solutions innehï¿½llande deklarativa element 
-    * ï¿½vervï¿½g CAM (Cloud App Model) fï¿½r att provisionera artefakter.
-  1. 	Anvï¿½nd inte: Web templates 
+  1. 	Använd inte: Sandbox Solutions innehållande kod 
+    * Detta är inte rekommenderat i `SharePoint` Online eller PLA
+  1. 	Undvik: Sandbox solutions innehållande deklarativa element 
+    * Överväg CAM (Cloud App Model) för att provisionera artefakter.
+  1. 	Använd inte: Web templates 
     * Web templates kan ha sidoeffekter vid uppgradering av standardmallarna i `SharePoint`. 
-  1. 	Anvï¿½nd inte: Site Definitions 
-    * Site Definitions stï¿½ds inte i `SharePoint` Online eller PLA
-  1. 	Anvï¿½nd inte: Egenutvecklade `WebParts` med server side kod 
-    * Det ï¿½r inte mï¿½jligt att installera egenutvecklade Web Parts med server side programkod i `SharePoint` online eller PLA
-    * Det ï¿½r dock mï¿½jligt att anvï¿½nda och konfigurera de Web Parts som kommer bundlade med `SharePoint`
-    * Ett alternativ ï¿½r att anvï¿½nda App parts eller Java script pï¿½ klienten som anropar en server side tjï¿½nst.
-  1. 	Anvï¿½nd: Designmï¿½nster och komponenter utvecklade inom Office Dev Patterns and Practices (http://aka.ms/officedevpnp) 
-    * Dessa ï¿½r granskade och godkï¿½nda av produktgruppen inom Microsoft
+  1. 	Använd inte: Site Definitions 
+    * Site Definitions stöds inte i `SharePoint` Online eller PLA
+  1. 	Använd inte: Egenutvecklade `WebParts` med server side kod 
+    * Det är inte möjligt att installera egenutvecklade Web Parts med server side programkod i `SharePoint` online eller PLA
+    * Det är dock möjligt att använda och konfigurera de Web Parts som kommer bundlade med `SharePoint`
+    * Ett alternativ är att använda App parts eller Java script på klienten som anropar en server side tjänst.
+  1. 	Använd: Designmönster och komponenter utvecklade inom Office Dev Patterns and Practices (http://aka.ms/officedevpnp) 
+    * Dessa är granskade och godkända av produktgruppen inom Microsoft
 	
-<br>Relaterade lï¿½nkar:
+<br>Relaterade länkar:
     * [://channel9.msdn.com/Events/TechEd/Europe/2014/DEV-B308 TechEd 2014 Transforming your `SharePoint` Full Trust Code to the `SharePoint` App Model](https)
 	
 	

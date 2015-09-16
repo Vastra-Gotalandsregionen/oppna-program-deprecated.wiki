@@ -2,15 +2,15 @@
 
 
 
-# IT-strategier fï¿½r VGR 
+# IT-strategier för VGR 
 
-## ï¿½vergripande IS- IT-strategi  
+## Övergripande IS- IT-strategi  
   * [VGR IS-IT-strategi 2014-2016](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-is-it-strategi-2014-2016.pdf )
 
 <hr>  
 ## [Integration](https://github.com/Vastra-Gotalandsregionen//oppna-program-icc/ )  
   * [VGR Integrationsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program-icc/wiki/dokument/Integrationsstrategi.pdf )
-  * [Checklista fï¿½r VGR integrationsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program-icc/wiki/dokument/Integrationsstrategi_checklista.pdf )
+  * [Checklista för VGR integrationsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program-icc/wiki/dokument/Integrationsstrategi_checklista.pdf )
 
 <hr>  
 ## Infrastruktur  
@@ -19,5 +19,5 @@
   * [VGR Datakommunikationsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-datakomstrategi.pdf )
 
 <hr>  
-## Sï¿½kerhet  
-  * [VGR IT-Sï¿½kerhetsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-sakerhetsstrategi.pdf )
+## Säkerhet  
+  * [VGR IT-Säkerhetsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-sakerhetsstrategi.pdf )

@@ -2,20 +2,20 @@
 
 
 
-# Innehï¿½ll  
+# Innehåll  
 
 
-* Innehï¿½ll 
+* Innehåll 
 * Introduktion 
 * Styrande principer 
- * Principen om kanoniska tjï¿½nstegrï¿½nssnitt 
- * Principen fï¿½r organisationsoberoende 
- * Principen fï¿½r lï¿½st kopplade tjï¿½nster 
+ * Principen om kanoniska tjänstegränssnitt 
+ * Principen för organisationsoberoende 
+ * Principen för löst kopplade tjänster 
  * Skiktprincipen 
  * Grundfunktionsprincipen 
- * Principen "En funktion en lï¿½sning" 
+ * Principen "En funktion en lösning" 
  * Samverkansprincipen 
- * ï¿½garskapsprincipen 
+ * Ägarskapsprincipen 
 * Detaljerade anvisningar 
 * Exempelapplikationer och Proofs of Concept 
  * Exempelapplikationer 
@@ -25,87 +25,87 @@
 
 # Introduktion 
 
-Den tekniska arkitekturen innehï¿½ller principer och detaljerade riktlinjer fï¿½r hur de logiska referensmodellerna konkret skall implementeras:
+Den tekniska arkitekturen innehåller principer och detaljerade riktlinjer för hur de logiska referensmodellerna konkret skall implementeras:
 
-    * Styrande principer som bestï¿½mmer hur system skall designas fï¿½r att uppfylla visionen.
-    * Konkreta regelverk/anvisningar som hjï¿½lper projekten att uppfylla principerna
+    * Styrande principer som bestämmer hur system skall designas för att uppfylla visionen.
+    * Konkreta regelverk/anvisningar som hjälper projekten att uppfylla principerna
     * Exempelapplikationer och Proof of Concepts (PoC)
-    * Ramverkskod, verktyg fï¿½r kodgenerering etc 
+    * Ramverkskod, verktyg för kodgenerering etc 
 
 # Styrande principer  
 
-Fï¿½ljande sï¿½ kallade _styrande principer_ skall vara gï¿½llande i alla implementationer: 
+Följande så kallade _styrande principer_ skall vara gällande i alla implementationer: 
 
-  * Principen om kanoniska tjï¿½nstegrï¿½nssnitt
-  * Principen fï¿½r organisationsoberoende
-  * Principen fï¿½r lï¿½st kopplade tjï¿½nster
+  * Principen om kanoniska tjänstegränssnitt
+  * Principen för organisationsoberoende
+  * Principen för löst kopplade tjänster
   * Skiktprincipen
   * Grundfunktionsprincipen
-  * Principen "En funktion en lï¿½sning"
+  * Principen "En funktion en lösning"
   * Samverkansprincipen
-  * ï¿½garskapsprincipen
+  * Ägarskapsprincipen
 
-## Principen om kanoniska tjï¿½nstegrï¿½nssnitt  
+## Principen om kanoniska tjänstegränssnitt  
 
-Integrationstjï¿½nster skall organiseras i _verksamhetsdomï¿½ner_ och publiceras i namnrymder motsvarande dessa domï¿½ner.  
+Integrationstjänster skall organiseras i _verksamhetsdomäner_ och publiceras i namnrymder motsvarande dessa domäner.  
 
-En _tjï¿½nstedomï¿½n_ ï¿½r en uppsï¿½ttning grï¿½nssnittsdefinitioner fï¿½r en verksamhetsdomï¿½n, t.ex. "Bestï¿½llning och Svar". 
+En _tjänstedomän_ är en uppsättning gränssnittsdefinitioner för en verksamhetsdomän, t.ex. "Beställning och Svar". 
 
-All integration mellan processer och system sker via dessa s.k. kanoniska grï¿½nssnitt.
+All integration mellan processer och system sker via dessa s.k. kanoniska gränssnitt.
 
-## Principen fï¿½r organisationsoberoende  
+## Principen för organisationsoberoende  
 
-System ska i alla avseenden kunna anvï¿½ndas pï¿½ nationell nivï¿½, t.ex. ska tjï¿½nstegrï¿½nssnitt och informationsmodeller ha en nationell vy av informationen.
+System ska i alla avseenden kunna användas på nationell nivå, t.ex. ska tjänstegränssnitt och informationsmodeller ha en nationell vy av informationen.
 
-## Principen fï¿½r lï¿½st kopplade tjï¿½nster  
+## Principen för löst kopplade tjänster  
 
-All integration sker mot integrationstjï¿½nster publicerade av _Plattform fï¿½r Tjï¿½nsteorienterad Integration_ (PTI) - inte direkt mot publicerande system. PTI ska fungera som en regionï¿½vergripande tjï¿½nste-mï¿½klare som synliggï¿½r alla regionens tjï¿½nster via kanoniska grï¿½nssnitt och ansvarar fï¿½r samverkan med nationella tjï¿½nster.
+All integration sker mot integrationstjänster publicerade av _Plattform för Tjänsteorienterad Integration_ (PTI) - inte direkt mot publicerande system. PTI ska fungera som en regionövergripande tjänste-mäklare som synliggör alla regionens tjänster via kanoniska gränssnitt och ansvarar för samverkan med nationella tjänster.
 
 ## Skiktprincipen  
 
-Systems presentationsskikt ska kunna kompletteras eller ersï¿½ttas utan ingrepp i applikationslogiken. 
+Systems presentationsskikt ska kunna kompletteras eller ersättas utan ingrepp i applikationslogiken. 
 
 ## Grundfunktionsprincipen  
 
-System ska baseras pï¿½ gemensamma grundfunktioner - inte inkludera interna motsvarigheter.
+System ska baseras på gemensamma grundfunktioner - inte inkludera interna motsvarigheter.
 
-## Principen "En funktion en lï¿½sning" 
+## Principen "En funktion en lösning" 
 
-Vi efterstrï¿½var en lï¿½sning fï¿½r varje funktion. Systemstï¿½d ska upphandlas, utvecklas och driftsï¿½ttas med detta i ï¿½tanke. Denna princip relaterar till Grundfunktionsprincipen.
+Vi eftersträvar en lösning för varje funktion. Systemstöd ska upphandlas, utvecklas och driftsättas med detta i åtanke. Denna princip relaterar till Grundfunktionsprincipen.
 
 ## Samverkansprincipen 
 
-System ska vara anslutna till regionala och nationella standards fï¿½r samverkan, dï¿½r sï¿½ ï¿½r tillï¿½mpbart. Vid upphandling tas hï¿½nsyn till standards under utveckling.
+System ska vara anslutna till regionala och nationella standards för samverkan, där så är tillämpbart. Vid upphandling tas hänsyn till standards under utveckling.
 
-Standards som i en framtid fï¿½rvï¿½ntas bli tillï¿½mpbara: 
+Standards som i en framtid förväntas bli tillämpbara: 
   * Teknisk samverkan: BIF, Teknisk RIV, Siths etc
-  * Semantisk samverkan: HL7, ï¿½ 
+  * Semantisk samverkan: HL7, … 
 
-## ï¿½garskapsprincipen 
+## Ägarskapsprincipen 
 
-Referensarkitekturens instansiering ska ske i harmoni med organisationens ansvarsstrukturer. Detta kan leda till kompromisser mellan ideal arkitektur och krav pï¿½ livscykelhantering.
+Referensarkitekturens instansiering ska ske i harmoni med organisationens ansvarsstrukturer. Detta kan leda till kompromisser mellan ideal arkitektur och krav på livscykelhantering.
 
-Tjï¿½nstedomï¿½ner och system ska ha definierade ï¿½gare fï¿½r livscykelns alla faser. Respektive systemfï¿½rvaltare ï¿½ger sina anpassningskomponenter, ï¿½ven om de tekniskt realiseras i PTI.
+Tjänstedomäner och system ska ha definierade ägare för livscykelns alla faser. Respektive systemförvaltare äger sina anpassningskomponenter, även om de tekniskt realiseras i PTI.
 
 # Detaljerade anvisningar  
 
-Den tekniska arkitekturen definierar detaljerade anvisningar inom en rad omrï¿½den: 
+Den tekniska arkitekturen definierar detaljerade anvisningar inom en rad områden: 
 
 *Ramverk/komponenter:*
-  *  [ Strukturerad_Forteckning ]  ( Strukturerad_Forteckning )  - Beskriver de externa komponenter/ramverk som ska anvï¿½ndas inom respektive omrï¿½de. 
+  *  [ Strukturerad_Forteckning ]  ( Strukturerad_Forteckning )  - Beskriver de externa komponenter/ramverk som ska användas inom respektive område. 
 
-*Utvecklingsmiljï¿½ och "komma igï¿½ng" (Java EE):*
-  *  [ Anvisningar_Utvecklingsmiljo ]  ( Anvisningar_Utvecklingsmiljo )  - Beskriver hur man praktiskt sï¿½tter upp sin utvecklingsmiljï¿½ fï¿½r att komma igï¿½ng med utveckling av RA-system och komponenter. 
+*Utvecklingsmiljö och "komma igång" (Java EE):*
+  *  [ Anvisningar_Utvecklingsmiljo ]  ( Anvisningar_Utvecklingsmiljo )  - Beskriver hur man praktiskt sätter upp sin utvecklingsmiljö för att komma igång med utveckling av RA-system och komponenter. 
 
-*Kï¿½llkodsstruktur:*
-  *  [ Anvisningar_Kallkodstruktur ]  ( Anvisningar_Kallkodstruktur )  - Beskriver kï¿½llkodsstrukturen och dess koppling till referensarkitekturen. 
+*Källkodsstruktur:*
+  *  [ Anvisningar_Kallkodstruktur ]  ( Anvisningar_Kallkodstruktur )  - Beskriver källkodsstrukturen och dess koppling till referensarkitekturen. 
   *  [ Anvisningar_Beroenden_Mellan_Komponenter ]  ( Anvisningar_Beroenden_Mellan_Komponenter )  - Beskriver hur beroenden inom och mellan verksamhetskomponenter fungerar. 
 
-*Anvisningar fï¿½r utveckling av system och verksamhetskomponenter (Java EE):*
-  * [Anvisningar_Anslutningsskikt_Webb.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc ) - Beskriver hur man utvecklar anslutningsskiktet som en webbapplikation, inkl den valda teknikstacken fï¿½r Java EE-webblagret. 
-  *  [ Anvisningar_Anslutningsskikt_formularhantering_XForms ]  ( Anvisningar_Anslutningsskikt_formularhantering_XForms )  - Beskriver hur man utvecklar formulï¿½r mha standarden XForms. 
+*Anvisningar för utveckling av system och verksamhetskomponenter (Java EE):*
+  * [Anvisningar_Anslutningsskikt_Webb.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Webb.doc ) - Beskriver hur man utvecklar anslutningsskiktet som en webbapplikation, inkl den valda teknikstacken för Java EE-webblagret. 
+  *  [ Anvisningar_Anslutningsskikt_formularhantering_XForms ]  ( Anvisningar_Anslutningsskikt_formularhantering_XForms )  - Beskriver hur man utvecklar formulär mha standarden XForms. 
   * [Anvisningar_Anslutningsskikt_Portlet.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Anslutningsskikt_Portlet.doc ) - Beskriver hur man utvecklar sitt anslutningsskikt mha portlets. 
- *  [ Anvisningar_Anslutningsskikt_WebServices ]  ( Anvisningar_Anslutningsskikt_WebServices )  - Beskriver hur man utvecklar sitt anslutningsskikt mha webservices i Java,  gï¿½ller bï¿½de fï¿½r integrationstjï¿½nster och komponenttjï¿½nster (i de fall komponenttjï¿½nsterna ï¿½r implementerade som web services). 
+ *  [ Anvisningar_Anslutningsskikt_WebServices ]  ( Anvisningar_Anslutningsskikt_WebServices )  - Beskriver hur man utvecklar sitt anslutningsskikt mha webservices i Java,  gäller både för integrationstjänster och komponenttjänster (i de fall komponenttjänsterna är implementerade som web services). 
  *  [ Anvisningar_Verksamhetsskikt ]  ( Anvisningar_Verksamhetsskikt )  - Beskriver hur man utvecklar sitt verksamhetsskikt i Java.
  *  [ Anvisningar_Resursskikt ]  ( Anvisningar_Resursskikt )  Beskriver hur man utvecklar sitt resursskikt i Java.
 
@@ -114,67 +114,67 @@ Den tekniska arkitekturen definierar detaljerade anvisningar inom en rad omrï¿½d
   * [  Anvisningar_Verktyg_Subversion.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/Generellt/Konfigurationshantering/Anvisningar_Verktyg_Subversion.doc ) - Anvisningar om verktyget subversion.
 
 *Kontinuerlig integration:*
-  * [  Anvisningar_Kontinuerlig_Integration.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Kontinuerlig_Integration.doc ) - Beskriver hur man sï¿½tter upp kontinuerlig integration fï¿½r projekt med hjï¿½lp av verktyget Continuum. OBS: Informationen ï¿½r inaktuell och behï¿½ver uppdateras efter open sourcening. 
+  * [  Anvisningar_Kontinuerlig_Integration.doc](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Teknisk_arkitektur/Systemutveckling/JavaEE/Anvisningar_Kontinuerlig_Integration.doc ) - Beskriver hur man sätter upp kontinuerlig integration för projekt med hjälp av verktyget Continuum. OBS: Informationen är inaktuell och behöver uppdateras efter open sourcening. 
 
 *Web Services:*
-  *  [ Anvisningar_WSDL_design ]  ( Anvisningar_WSDL_design )  - Detaljerade anvisningar fï¿½r wsdl-design. Versionshanteringsstrategin fï¿½rtydligas ytterligare genom ett PoC. 
-  *  [ Anvisningar_Versionering_XMLSchema ]  ( Anvisningar_Versionering_XMLSchema )  - Detaljerade anvisningar fï¿½r versionering av XML-scheman. Versionshanteringsstrategin fï¿½rtydligas ytterligare genom ett PoC. 
-  *  [ Anvisningar_Anslutningsskikt_WebServices ]  ( Anvisningar_Anslutningsskikt_WebServices )  - Beskriver hur man skall implementerar webservices i Java, gï¿½ller bï¿½de fï¿½r integrationstjï¿½nster och komponenttjï¿½nster (i de fall komponenttjï¿½nsterna ï¿½r implementerade som web services). 
+  *  [ Anvisningar_WSDL_design ]  ( Anvisningar_WSDL_design )  - Detaljerade anvisningar för wsdl-design. Versionshanteringsstrategin förtydligas ytterligare genom ett PoC. 
+  *  [ Anvisningar_Versionering_XMLSchema ]  ( Anvisningar_Versionering_XMLSchema )  - Detaljerade anvisningar för versionering av XML-scheman. Versionshanteringsstrategin förtydligas ytterligare genom ett PoC. 
+  *  [ Anvisningar_Anslutningsskikt_WebServices ]  ( Anvisningar_Anslutningsskikt_WebServices )  - Beskriver hur man skall implementerar webservices i Java, gäller både för integrationstjänster och komponenttjänster (i de fall komponenttjänsterna är implementerade som web services). 
 
 
 
 # Exempelapplikationer och Proofs of Concept 
 ## Exempelapplikationer  
 
-Exempelapplikationernas syfte ï¿½r att visa olika aspekter av referensarkitekturen. I dagslï¿½get finns en exempelapplikation, _addressbook_.  
+Exempelapplikationernas syfte är att visa olika aspekter av referensarkitekturen. I dagsläget finns en exempelapplikation, _addressbook_.  
 
 ### Addressbook  
 
-"Addressbook" ï¿½r ett system med fï¿½ljande verksamhetskomponenter: 
+"Addressbook" är ett system med följande verksamhetskomponenter: 
 
-  * "address" ï¿½r en entitetskomponent som innehï¿½ller funktionalitet fï¿½r att hantera adress-information. Verksamhetskomponenten innehï¿½ller bï¿½de en webbapp (som visar hur ramverken Facelets och Spring Webflow ska anvï¿½ndas) och en integrationstjï¿½nst, som visar hur man implementerar system-till-system-integration. 
-  * "address-wsclient" ï¿½r ett exempel pï¿½ en processkomponent som implemnenterar en webservice-klient. Det ï¿½r ett litet exempel med fokus pï¿½ att visa hur man implementerar klient-delen av en webservice. 
+  * "address" är en entitetskomponent som innehåller funktionalitet för att hantera adress-information. Verksamhetskomponenten innehåller både en webbapp (som visar hur ramverken Facelets och Spring Webflow ska användas) och en integrationstjänst, som visar hur man implementerar system-till-system-integration. 
+  * "address-wsclient" är ett exempel på en processkomponent som implemnenterar en webservice-klient. Det är ett litet exempel med fokus på att visa hur man implementerar klient-delen av en webservice. 
 
 ## Proofs of Concept  
 
-Proof of Concept (PoC)-projekten ska inte bestraktas som exempel/instansieringar av referensarkitekturen. De utgï¿½r istï¿½llet "bevis" pï¿½ olika tekniska aspekter av referensarkitekturen - och kan anvï¿½ndas som exempel pï¿½ dessa specifika aspekter. 
+Proof of Concept (PoC)-projekten ska inte bestraktas som exempel/instansieringar av referensarkitekturen. De utgör istället "bevis" på olika tekniska aspekter av referensarkitekturen - och kan användas som exempel på dessa specifika aspekter. 
 
-I dagslï¿½get finns det ett PoC som bevisar versioneringsstrategin av webservices (WSDL-filer och XML-scheman).
+I dagsläget finns det ett PoC som bevisar versioneringsstrategin av webservices (WSDL-filer och XML-scheman).
 
 ### Schema-versioning  
-Detta PoC syftar till att bevisa versioneringsstrategin fï¿½r web services och xml scheman  som ï¿½terfinns i   [ Anvisningar_WSDL_design ]  ( Anvisningar_WSDL_design )  och  [ Anvisningar_Versionering_XMLSchema ]  ( Anvisningar_Versionering_XMLSchema )  och utgï¿½r exempel pï¿½ hur man konkret gï¿½r till vï¿½ga nï¿½r man versionerar sina webservices.  Exemplet ï¿½r fï¿½rï¿½ndrat/fï¿½renklat i nï¿½gra avseenden gentemot en "riktig" implementation:
+Detta PoC syftar till att bevisa versioneringsstrategin för web services och xml scheman  som återfinns i   [ Anvisningar_WSDL_design ]  ( Anvisningar_WSDL_design )  och  [ Anvisningar_Versionering_XMLSchema ]  ( Anvisningar_Versionering_XMLSchema )  och utgör exempel på hur man konkret går till väga när man versionerar sina webservices.  Exemplet är förändrat/förenklat i några avseenden gentemot en "riktig" implementation:
 
-  * Webservicarna (dvs endpoint-projekten) ï¿½r gjorda fï¿½r att kunna kï¿½ras standalone (men de gï¿½r ï¿½ven att deploya till Tomcat). I ett normalt scenario skulle webservice implementationen deployas till en applikationsserver.
-  * Klienterna ï¿½r vanliga java-appliationer.
-  * Fï¿½r att exemplet skall bli tydligt ï¿½r WSDL- och Schema-filer ï¿½r namngivna med fullstï¿½ndig version. I ett verkligt scenario skall filerna namnges enligt de regler som finns beskrivna i dokumenten ovan.
+  * Webservicarna (dvs endpoint-projekten) är gjorda för att kunna köras standalone (men de går även att deploya till Tomcat). I ett normalt scenario skulle webservice implementationen deployas till en applikationsserver.
+  * Klienterna är vanliga java-appliationer.
+  * För att exemplet skall bli tydligt är WSDL- och Schema-filer är namngivna med fullständig version. I ett verkligt scenario skall filerna namnges enligt de regler som finns beskrivna i dokumenten ovan.
 
-PoC't bestï¿½r av en web service i 3 olika (minor) versioner, 1.0, 1.1 samt 1.2 med tillhï¿½rande server-implementationer och klienter. WSDL och Schema-filer ï¿½r definierade i projekten:
+PoC't består av en web service i 3 olika (minor) versioner, 1.0, 1.1 samt 1.2 med tillhörande server-implementationer och klienter. WSDL och Schema-filer är definierade i projekten:
 
   * schema-v1.0
   * schema-v1.1
   * schema-v1.2
 
-I ovanstï¿½ende projekt ï¿½terfinns ï¿½ven genererad server- och klientkod fï¿½r respektive version av tjï¿½nsten.
+I ovanstående projekt återfinns även genererad server- och klientkod för respektive version av tjänsten.
 
-I schema-filerna har xsd:any anvï¿½nts fï¿½r att uppnï¿½ framï¿½t- och bakï¿½tkompatibilitet, se mer i  [ Anvisningar_Versionering_XMLSchema ]  ( Anvisningar_Versionering_XMLSchema ) .
+I schema-filerna har xsd:any använts för att uppnå framåt- och bakåtkompatibilitet, se mer i  [ Anvisningar_Versionering_XMLSchema ]  ( Anvisningar_Versionering_XMLSchema ) .
 
-I endpoint-modulerna finns en dummy-implementation av respektive version av tjï¿½nsten:
+I endpoint-modulerna finns en dummy-implementation av respektive version av tjänsten:
 
   * endpoint-v1.0
   * endpoint-v1.1
   * endpoint-v1.2
 
-Motsvarande klienter ï¿½terfinns i:
+Motsvarande klienter återfinns i:
 
   * client-v1.0
   * client-v1.1
   * client-v1.2
 
-Bï¿½de endpoints och klienter har beroenden (maven-dependencies) till schema-projekten (respektive version ï¿½r mappad mot samma schema-version, dvs endpoint-v1.2 och client-v1.2 ï¿½r beroende av schema-v1.2 osv).
+Både endpoints och klienter har beroenden (maven-dependencies) till schema-projekten (respektive version är mappad mot samma schema-version, dvs endpoint-v1.2 och client-v1.2 är beroende av schema-v1.2 osv).
 
-Utï¿½ver dessa projekt finns ett projekt, common, som innehï¿½ller viss gemensam kod fï¿½r att att kï¿½ra web services och klienter. Notera att denna kod inte ï¿½r tï¿½nkt fï¿½r skarpa webservices, utan bara visar pï¿½ versioneringsstrategin.
+Utöver dessa projekt finns ett projekt, common, som innehåller viss gemensam kod för att att köra web services och klienter. Notera att denna kod inte är tänkt för skarpa webservices, utan bara visar på versioneringsstrategin.
 
-Alla versioner av klienten skall gï¿½ att kï¿½ra mot alla versioner av endpointen, dvs exemplet visar att strategin uppfyller bï¿½de framï¿½t- och bakï¿½tkompatibilitet.  
+Alla versioner av klienten skall gå att köra mot alla versioner av endpointen, dvs exemplet visar att strategin uppfyller både framåt- och bakåtkompatibilitet.  
 
 
 

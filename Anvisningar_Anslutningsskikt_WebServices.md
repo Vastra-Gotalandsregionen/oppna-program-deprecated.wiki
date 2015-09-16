@@ -3,10 +3,10 @@
 
 
 
-# Innehï¿½ll  
+# Innehåll  
 
 
-* Innehï¿½ll 
+* Innehåll 
 * Introduktion 
 * Implementation av webservices 
  * Ramverk 
@@ -19,30 +19,30 @@
 
 # Introduktion 
 
-Hï¿½r beskrivs hur man implementerar integrationstjï¿½nster och komponenttjï¿½nster i form av webservices i Java enligt de mer generella riktlinjer som ï¿½terfinns i  [ Anvisningar_WSDL_design ]  ( Anvisningar_WSDL_design )  och  [ Anvisningar_Versionering_XMLSchema ]  ( Anvisningar_Versionering_XMLSchema ) .
+Här beskrivs hur man implementerar integrationstjänster och komponenttjänster i form av webservices i Java enligt de mer generella riktlinjer som återfinns i  [ Anvisningar_WSDL_design ]  ( Anvisningar_WSDL_design )  och  [ Anvisningar_Versionering_XMLSchema ]  ( Anvisningar_Versionering_XMLSchema ) .
 
-Fï¿½r integrationstjï¿½nster gï¿½ller att XML-scheman kï¿½llkodsmï¿½ssigt skall placeras i projektet _schema_ och sjï¿½lva webservice-implementationen inkl wsdl-fil etc placeras i _intsvc_ - se  [ Anvisningar_Kallkodstruktur ]  ( Anvisningar_Kallkodstruktur )  fï¿½r ytterligare information. 
+För integrationstjänster gäller att XML-scheman källkodsmässigt skall placeras i projektet _schema_ och själva webservice-implementationen inkl wsdl-fil etc placeras i _intsvc_ - se  [ Anvisningar_Kallkodstruktur ]  ( Anvisningar_Kallkodstruktur )  för ytterligare information. 
 
-TODO: I dagslï¿½get ï¿½r det inte utrett var ev extra kï¿½llkod fï¿½r komponenttjï¿½nster skall ligga (utï¿½ver implementationen under _svc_), se  [ RA_Todo ]  ( RA_Todo ) . Nuvarande fï¿½rslag ï¿½r att, i de fall en komponenttjï¿½nst skall exponeras som en webservice (t ex fï¿½r att gï¿½ras tillgï¿½nglig frï¿½n en portlet, en annan verksamhetskomponent eller en rik klient) skapa ett nytt projekt under modules dï¿½r wsdl-fil, XML schema, (ev) kï¿½llkod och Apache CXF-konfiguration fï¿½r ligga. Not: Till skillnad frï¿½n integrationstjï¿½nsterna sï¿½ ï¿½gs en komponenttjï¿½nsts wsdl-fil och XML schema lokalt, inte av PTI. 
+TODO: I dagsläget är det inte utrett var ev extra källkod för komponenttjänster skall ligga (utöver implementationen under _svc_), se  [ RA_Todo ]  ( RA_Todo ) . Nuvarande förslag är att, i de fall en komponenttjänst skall exponeras som en webservice (t ex för att göras tillgänglig från en portlet, en annan verksamhetskomponent eller en rik klient) skapa ett nytt projekt under modules där wsdl-fil, XML schema, (ev) källkod och Apache CXF-konfiguration får ligga. Not: Till skillnad från integrationstjänsterna så ägs en komponenttjänsts wsdl-fil och XML schema lokalt, inte av PTI. 
 
 # Implementation av webservices  
 
 ## Ramverk 
 
-Fï¿½r att implementera webservices i Java anvï¿½nds ramverket [Apache CXF](http://cxf.apache.org/ ). 
+För att implementera webservices i Java används ramverket [Apache CXF](http://cxf.apache.org/ ). 
 
 ## Exempel  
 
-I referensapplikationen _addressbook_ finns ett exempel pï¿½ en implementation av en integrationstjï¿½nst mha Apache CXF. De projekt som ï¿½r av intresse ï¿½r frï¿½mst _schema_ och _intsvc_. 
+I referensapplikationen _addressbook_ finns ett exempel på en implementation av en integrationstjänst mha Apache CXF. De projekt som är av intresse är främst _schema_ och _intsvc_. 
 
 ### schema 
 
-WSDL-fil och XML scheman fï¿½r webservicen finns under `src/main/wsdl` i schema-projektet (i ett verkligt scenario har de kopierats hit frï¿½n ett centralt repository som ï¿½gs av PTI). 
+WSDL-fil och XML scheman för webservicen finns under `src/main/wsdl` i schema-projektet (i ett verkligt scenario har de kopierats hit från ett centralt repository som ägs av PTI). 
 
-I maven-filen `pom.xml` finns exempel pï¿½ hur man genererar upp bindningsfiler frï¿½n ovanstï¿½ende WSDL och XML Schema mha jax-ws.
+I maven-filen `pom.xml` finns exempel på hur man genererar upp bindningsfiler från ovanstående WSDL och XML Schema mha jax-ws.
 
 ### intsvc  
-Sjï¿½lva implementationen av webservicen ï¿½terfinns under `intsvc`. I `web.xml` under WEB-INF finns Apache CXFs servlet konfigurerad: 
+Själva implementationen av webservicen återfinns under `intsvc`. I `web.xml` under WEB-INF finns Apache CXFs servlet konfigurerad: 
 
     <servlet>
     	<servlet-name>CXFServlet</servlet-name>
@@ -58,7 +58,7 @@ Sjï¿½lva implementationen av webservicen ï¿½terfinns under `intsvc`. I `web.xml`
     </servlet-mapping>
     
 
-Apache CXF ï¿½r integrerat i Spring och konfigureras mha Spring. Filen spring-cxf-config.xml (ocksï¿½ under WEB-INF) innehï¿½ller konfiguration av webbservicen _!AddressService_: 
+Apache CXF är integrerat i Spring och konfigureras mha Spring. Filen spring-cxf-config.xml (också under WEB-INF) innehåller konfiguration av webbservicen _!AddressService_: 
 
     <jaxws:endpoint id="Address.AddressEntryIntServiceSEI"
         implementor="#Address.AddressEntryIntService"
@@ -66,7 +66,7 @@ Apache CXF ï¿½r integrerat i Spring och konfigureras mha Spring. Filen spring-cx
     
 
 
-I denna konfiguration har vi angett att tjï¿½nsten implementeras av `#Address.AddressEntryIntService`. Konfiguration av denna service finns i den vanliga `service-config.xml`-filen under `src/main/resources`: 
+I denna konfiguration har vi angett att tjänsten implementeras av `#Address.AddressEntryIntService`. Konfiguration av denna service finns i den vanliga `service-config.xml`-filen under `src/main/resources`: 
 
     <bean id="Address.AddressEntryIntService"   
          class="se.vgr.javg.refsystems.addressbook.address.intsvc.AddressEntryIntServiceImpl">
@@ -76,20 +76,20 @@ I denna konfiguration har vi angett att tjï¿½nsten implementeras av `#Address.Ad
     
     
 
-Denna konfiguration injektar en `Address.AddressService` frï¿½n `svc`-projektet i `Address.AddressEntryIntService`. Denna anvï¿½nds i implementationen av webservicen.
+Denna konfiguration injektar en `Address.AddressService` från `svc`-projektet i `Address.AddressEntryIntService`. Denna används i implementationen av webservicen.
 
 # Konsumtion av webservices  
 
 ## Ramverk 
 
-Precis som vid exponering av webservices anvï¿½nds ramverket [Apache CXF](http://cxf.apache.org/ ) fï¿½r konsumtion av webservices i Java. 
+Precis som vid exponering av webservices används ramverket [Apache CXF](http://cxf.apache.org/ ) för konsumtion av webservices i Java. 
 
 ## Exempel  
 
 I referenssystemet `addressbook` finns en verksamhetskomponent `address-wsclient` som visar hur man konsumerar en webservice. 
 
-Kompositen `main` innehï¿½ller en stand-alone Javaapplikation (packas ihop som en kï¿½rbar jar-fil i applikationen `address-wsclient`) som har som enda syfte att anropa en webservice. Detta gï¿½rs i klassen `se.vgr.javg.refsystems.addressbook.addresswsclient.AddressBookIntSvcClient`. Webservicen injektas mha Spring, se `services-config.xml` under `src/main/resources` fï¿½r detaljer. Notera att adressen till webservicen anges som en del av Spring-konfigurationen. 
+Kompositen `main` innehåller en stand-alone Javaapplikation (packas ihop som en körbar jar-fil i applikationen `address-wsclient`) som har som enda syfte att anropa en webservice. Detta görs i klassen `se.vgr.javg.refsystems.addressbook.addresswsclient.AddressBookIntSvcClient`. Webservicen injektas mha Spring, se `services-config.xml` under `src/main/resources` för detaljer. Notera att adressen till webservicen anges som en del av Spring-konfigurationen. 
 
-I exemplet bootstrappas Spring manuellt i klassens main-metod, detta ï¿½r endast fï¿½r att hï¿½lla exemplet sï¿½ litet som mï¿½jligt. Ett mer typiskt anvï¿½ndande vore i en webbapplikation dï¿½r Spring's !ContextLoaderListener skulle ha konfigurerats pï¿½ vanligt vis, i `web.xml`.
+I exemplet bootstrappas Spring manuellt i klassens main-metod, detta är endast för att hålla exemplet så litet som möjligt. Ett mer typiskt användande vore i en webbapplikation där Spring's !ContextLoaderListener skulle ha konfigurerats på vanligt vis, i `web.xml`.
 
  

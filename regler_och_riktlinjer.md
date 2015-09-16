@@ -9,10 +9,10 @@
  * Introduction 
  * Guidelines for introducing new frameworks or technologies 
  * Document Templates 
- * Grï¿½nssnittsutveckling 
+ * Gränssnittsutveckling 
   * Generellt 
   * HTML, CSS och !JavaScript 
-  * Tillgï¿½nglighet 
+  * Tillgänglighet 
   * Metadata 
   * RSS/XML 
   * Mobilwebb och mobila applikationer 
@@ -29,7 +29,7 @@
 
 ## Introduction 
 This pages serves as a "list of contents" for the oppna program wikis. 
-Itï¿½s focus is to outline which rules, recomendations and guidelines to follow when running projects on this site and within VGR. Most of the documents are in Swedish.
+It´s focus is to outline which rules, recomendations and guidelines to follow when running projects on this site and within VGR. Most of the documents are in Swedish.
 
 ## Guidelines for introducing new frameworks or technologies 
   * [Technology Guidelines](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Governance#Guidelines )
@@ -41,38 +41,38 @@ These teamplates are used during a project lifecycle
   * [Mall_Arkitekturella_beslut_VGR_1.0.docx](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/Mall_Arkitekturella_beslut_VGR_1.0.docx )
 
 
-## Grï¿½nssnittsutveckling 
-Fï¿½r att sï¿½kerstï¿½lla att den grï¿½nssnittskod som anvï¿½nds ï¿½r plattformsoberoende, framtidssï¿½ker och tillgï¿½nglig, samt fï¿½r att underlï¿½tta underhï¿½ll och utveckling i projekt dï¿½r olika utvecklare deltar, har alla projekt inom ï¿½ppna program ett antal riktlinjer att fï¿½rhï¿½lla sig till.
+## Gränssnittsutveckling 
+För att säkerställa att den gränssnittskod som används är plattformsoberoende, framtidssäker och tillgänglig, samt för att underlätta underhåll och utveckling i projekt där olika utvecklare deltar, har alla projekt inom Öppna program ett antal riktlinjer att förhålla sig till.
 
 ### Generellt 
-  * [Introduktion till grï¿½nsnittsriktlinjer](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Introduktion_till_gransnittsriktlinjer )
-  * [Krav pï¿½ webblï¿½sare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare )
-  * [Mall fï¿½r rapport av webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/RapportWebboptimering ) *nytt!*
+  * [Introduktion till gränsnittsriktlinjer](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Introduktion_till_gransnittsriktlinjer )
+  * [Krav på webbläsare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare )
+  * [Mall för rapport av webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/RapportWebboptimering ) *nytt!*
 
 ### HTML, CSS och !JavaScript 
-  * [Riktlinjer fï¿½r HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML )
-  * [Riktlinjer fï¿½r CSS](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS )
-  * [Riktlinjer fï¿½r JavaScript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript )
-  * [Checklista fï¿½r kvalitetskontroll av grï¿½nssnittskod](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Checklista_for_kvalitetskontroll_av_granssnittskod )
+  * [Riktlinjer för HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML )
+  * [Riktlinjer för CSS](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS )
+  * [Riktlinjer för JavaScript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript )
+  * [Checklista för kvalitetskontroll av gränssnittskod](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Checklista_for_kvalitetskontroll_av_granssnittskod )
 
-### Tillgï¿½nglighet 
-  * [Utvï¿½rdering av teknisk tillgï¿½nglighet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet )
+### Tillgänglighet 
+  * [Utvärdering av teknisk tillgänglighet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet )
 
 ### Metadata 
   * [Kvalitetssakring av metadatainfogning](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning )
 
 ### RSS/XML 
-  * [Riktlinjer fï¿½r validering av nyhetsflï¿½den](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden )  
+  * [Riktlinjer för validering av nyhetsflöden](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden )  
 
 ### Mobilwebb och mobila applikationer 
-  * [Riktlinjer fï¿½r mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser )
-  * [Rekommendation fï¿½r apputveckling via webbteknik](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik ) (utkast) *nytt!*
+  * [Riktlinjer för mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser )
+  * [Rekommendation för apputveckling via webbteknik](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik ) (utkast) *nytt!*
 
 ### Prestanda 
-  * [Bakgrundsmaterial fï¿½r webboptimeringen](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_webboptimering ) *nytt!*
-  * [Riktlinjer och vï¿½gledning fï¿½r webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering ) *nytt!*
-  * [Checklista fï¿½r att verifiera webboptimeringen av utdata](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Checklista_for_webb ) *nytt!*
-  * [Mall fï¿½r att utvï¿½rdera flertalet kvalitetsfaktorer pï¿½ en webbplats](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/RapportWebboptimering ) *nytt!*
+  * [Bakgrundsmaterial för webboptimeringen](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_webboptimering ) *nytt!*
+  * [Riktlinjer och vägledning för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering ) *nytt!*
+  * [Checklista för att verifiera webboptimeringen av utdata](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Checklista_for_webb ) *nytt!*
+  * [Mall för att utvärdera flertalet kvalitetsfaktorer på en webbplats](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/RapportWebboptimering ) *nytt!*
 
 
 # Development environment  
@@ -97,10 +97,10 @@ Fï¿½r att sï¿½kerstï¿½lla att den grï¿½nssnittskod som anvï¿½nds ï¿½r plattforms
   * [Bygganvisningar_Oppna_Program](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Bygganvisningar_Oppna_Program )
  
   # .Net Development and Maintenance - UNDER OMARBETNING!  
-  * [Riktlinjer fï¿½r utveckling och fï¿½rvaltning baserad pï¿½ .Net](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_dotnet_utveckling ) *under omarbetning!*
+  * [Riktlinjer för utveckling och förvaltning baserad på .Net](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_dotnet_utveckling ) *under omarbetning!*
 
   # `SharePoint` development  
-  * [Utveckling baserad pï¿½ `SharePoint`](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/regler_och_riktlinjer )
+  * [Utveckling baserad på `SharePoint`](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/regler_och_riktlinjer )
 
   # Integration  
   * [Anvisningar_Anslutningsskikt_WebServices](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Anslutningsskikt_WebServices )
@@ -123,4 +123,4 @@ Fï¿½r att sï¿½kerstï¿½lla att den grï¿½nssnittskod som anvï¿½nds ï¿½r plattforms
 
 
 # XForms 
-  * [Anvisningar_Anslutningsskikt_formularhantering_XForms](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Anslutningsskikt_formularhantering_XForms ) (hï¿½r denna hemma under grï¿½nssnitt eller passar den bï¿½ttre nï¿½gon annanstans?)
+  * [Anvisningar_Anslutningsskikt_formularhantering_XForms](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Anslutningsskikt_formularhantering_XForms ) (hör denna hemma under gränssnitt eller passar den bättre någon annanstans?)

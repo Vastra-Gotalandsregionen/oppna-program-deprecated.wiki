@@ -3,8 +3,8 @@
 
 # Introduction 
 
-JRebel ï¿½r ett verktyg som fï¿½rbï¿½ttrar mï¿½jligheten att hotswappa kod och Jsp filer utan att behï¿½va starta om servern.
-JRebel ï¿½r ett propreritï¿½rt verktyg, men nï¿½r man jobbar med ï¿½ppenkï¿½llkods projekt gï¿½r det att ansï¿½ka om en tidsbegrï¿½nsad license. 
+JRebel är ett verktyg som förbättrar möjligheten att hotswappa kod och Jsp filer utan att behöva starta om servern.
+JRebel är ett propreritärt verktyg, men när man jobbar med öppenkällkods projekt går det att ansöka om en tidsbegränsad license. 
 
 # Liferay-Tomcat 
 
@@ -16,7 +16,7 @@ WINDOWS:
 
 # Maven 
 
-Lï¿½gg till JRebel's maven plugin i de projekt som skall hotswap'as, tex. portlet och webapp -modulerna
+Lägg till JRebel's maven plugin i de projekt som skall hotswap'as, tex. portlet och webapp -modulerna
 
       <build>
         ...
@@ -40,35 +40,35 @@ Lï¿½gg till JRebel's maven plugin i de projekt som skall hotswap'as, tex. portle
       </build>
      
     
-Zeroturnarounds repo behï¿½ver anges ocksï¿½ sï¿½ att Maven hittar plugin'en.
+Zeroturnarounds repo behöver anges också så att Maven hittar plugin'en.
 
 # JRebel 
 
-  * Ladda ner och installera JRebel och fï¿½lj konfigurations instruktionerna.
-  * Det finns plugin's till bï¿½de IntelliJ och Eclipse - det ï¿½r bara att fï¿½lja instruktionerna fï¿½r hur miljï¿½n skall modifieras (det ï¿½r inte mycket som behï¿½ver ï¿½ndras)
+  * Ladda ner och installera JRebel och följ konfigurations instruktionerna.
+  * Det finns plugin's till både IntelliJ och Eclipse - det är bara att följa instruktionerna för hur miljön skall modifieras (det är inte mycket som behöver ändras)
 
 # IntelliJ 
 
 Skapa en remote server konfiguration som kopplar mot Lifray-Tomcat servern:
   * Tomcat Server/Remote
-  * Lï¿½gg till en Applications server - peka ut din lokala Liferay-Tomcat katalog
-  * Under Startup/Connection pekas jrebel.jar ut (detta gï¿½rs automatiskt av JRebel-IntelliJ plugin'en) 
+  * Lägg till en Applications server - peka ut din lokala Liferay-Tomcat katalog
+  * Under Startup/Connection pekas jrebel.jar ut (detta görs automatiskt av JRebel-IntelliJ plugin'en) 
   * och peka ut samma debugport som Liferay servern startas med.
 
 # Eclipse 
 
-TBD. (Nï¿½n som kï¿½r Eclipse fï¿½r skriva detta)
+TBD. (Nån som kör Eclipse får skriva detta)
 
-# Kï¿½ra 
+# Köra 
 
-  * Nu ï¿½r Liferay konfigurerad att kï¿½ra i debug lï¿½ge och lyssnar pï¿½ en port.
-  * Maven bygget skapar en konfigurationsfil som hjï¿½lper JRebel med vad som skall hotswapas.
-  * Utvecklings miljï¿½n har en kï¿½rbar remote konfig som kan koppla upp sig mot debugporten.
+  * Nu är Liferay konfigurerad att köra i debug läge och lyssnar på en port.
+  * Maven bygget skapar en konfigurationsfil som hjälper JRebel med vad som skall hotswapas.
+  * Utvecklings miljön har en körbar remote konfig som kan koppla upp sig mot debugporten.
 
-Sï¿½:
+Så:
   * Starta servern
-  * Koppla upp mot debug porten (IntelliJ: Kï¿½r "Debug with JRebel")
-  * Nï¿½r java kod ï¿½ndras - bygg om kod filen
-  * Nï¿½r Jsp filer ï¿½ndras rï¿½cker det att spara
+  * Koppla upp mot debug porten (IntelliJ: Kör "Debug with JRebel")
+  * När java kod ändras - bygg om kod filen
+  * När Jsp filer ändras räcker det att spara
 
-Fï¿½rsta gï¿½ngen deployas projektet som vanligt - packa war fil och droppa i deploy katalogen.
+Första gången deployas projektet som vanligt - packa war fil och droppa i deploy katalogen.

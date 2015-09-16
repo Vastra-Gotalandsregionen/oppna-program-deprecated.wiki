@@ -3,18 +3,18 @@
 
 
 # Introduktion 
-Hï¿½r beskrivs hur WSDL (Web Services Description Language) ska designas fï¿½r att uppnï¿½ interoperabilitet enligt WS-I Basic Profile samt en strategi fï¿½r versionering av tjï¿½nster.
+Här beskrivs hur WSDL (Web Services Description Language) ska designas för att uppnå interoperabilitet enligt WS-I Basic Profile samt en strategi för versionering av tjänster.
 
-Not: versionering av WSDL ï¿½r nï¿½ra fï¿½rknippat med versionering av XML-scheman, vilket beskrivs  [ hï¿½r ]  ( hï¿½r ) (Anvisningar_Versionering_XMLSchema).
+Not: versionering av WSDL är nära förknippat med versionering av XML-scheman, vilket beskrivs  [ här ]  ( här ) (Anvisningar_Versionering_XMLSchema).
 
-Hï¿½r ï¿½r en kort ï¿½versikt ï¿½ver de designregler som ska fï¿½ljas fï¿½r WSDL. Mer detaljer fï¿½ljer i senare stycken.
+Här är en kort översikt över de designregler som ska följas för WSDL. Mer detaljer följer i senare stycken.
 
-  * WS-I Basic Profile ska fï¿½ljas fï¿½r att sï¿½kra interoperabilitet. _Not 1: nuvarande version av Basic Profile: 1.1. Not 2: WSDL-mallen i Eclipse 3.4 fï¿½ljer BP 1.1 - dock kan egna tillï¿½gg bryta mot BP 1.1 utan att valideringen upptï¿½cker det._
-  * Alla Web Services skall utvecklas enligt "contract-first"-principen, dvs man skall utgï¿½ ifrï¿½n en WSDL-fil och ett eller flera XML-scheman och generera kod utifrï¿½n dessa istï¿½llet fï¿½r tvï¿½rtom. 
-  * Meddelandetyper samt element ska deklareras i fristï¿½ende XML-scheman och importeras till en WSDL i types-sektionen. 
-  * Versionering av en WSDL ska fï¿½lja principen om "kompatibel evolution" vilket i korthet innebï¿½r att existerande klienter inte ska pï¿½verkas av mindre ï¿½ndringar som ï¿½r bï¿½de bakï¿½t- och framï¿½tkompatibla. Icke-kompatibla ï¿½ndringar resulterar i en ny WSDL och en ny service-endpoint.
+  * WS-I Basic Profile ska följas för att säkra interoperabilitet. _Not 1: nuvarande version av Basic Profile: 1.1. Not 2: WSDL-mallen i Eclipse 3.4 följer BP 1.1 - dock kan egna tillägg bryta mot BP 1.1 utan att valideringen upptäcker det._
+  * Alla Web Services skall utvecklas enligt "contract-first"-principen, dvs man skall utgå ifrån en WSDL-fil och ett eller flera XML-scheman och generera kod utifrån dessa istället för tvärtom. 
+  * Meddelandetyper samt element ska deklareras i fristående XML-scheman och importeras till en WSDL i types-sektionen. 
+  * Versionering av en WSDL ska följa principen om "kompatibel evolution" vilket i korthet innebär att existerande klienter inte ska påverkas av mindre ändringar som är både bakåt- och framåtkompatibla. Icke-kompatibla ändringar resulterar i en ny WSDL och en ny service-endpoint.
 
-Se PoC _schema-versioning_ fï¿½r konkreta exempel pï¿½ hur versionshanteringen av web services och XML Scheman ser ut i praktiken. ï¿½vriga regler syns ï¿½ven i referensapplikationen _addressbook_.
+Se PoC _schema-versioning_ för konkreta exempel på hur versionshanteringen av web services och XML Scheman ser ut i praktiken. Övriga regler syns även i referensapplikationen _addressbook_.
 
 # Referenser 
 ## Normativa 
@@ -34,22 +34,22 @@ Best Practices for WSDL Versioning: http://blogs.iona.com/sos/2007/04/design_for
 WSDL interoperabilitet med "document-literal-wrapped": http://pzf.fremantle.org/2007/05/handlign.html
 
 # Versionering av WSDL 
-En versionsstrategi ï¿½r vï¿½sentlig fï¿½r att kunna ha en effektiv evolution av Webservices. Mindre ï¿½ndringar mï¿½ste inte nï¿½dvï¿½ndigtvis innebï¿½ra att alla befintliga klienter till en webservice mï¿½ste uppgraderas. Skulle ï¿½ndringar innebï¿½ra att klienter behï¿½ver uppgraderas behï¿½vs det ï¿½ndï¿½ en strategi fï¿½r att gradvis fasa ï¿½ver klienter till en ny versionen av en webservice. 
+En versionsstrategi är väsentlig för att kunna ha en effektiv evolution av Webservices. Mindre ändringar måste inte nödvändigtvis innebära att alla befintliga klienter till en webservice måste uppgraderas. Skulle ändringar innebära att klienter behöver uppgraderas behövs det ändå en strategi för att gradvis fasa över klienter till en ny versionen av en webservice. 
  ## Versionsnummer 
 
-Versionsmï¿½nstret som ska anvï¿½ndas ï¿½r *major.minor*. Exempel: 1.0
+Versionsmönstret som ska användas är *major.minor*. Exempel: 1.0
 
-Detta versioneringsmï¿½nster gï¿½ller fï¿½r bï¿½de WSDL och importerade XML-scheman (se dock mer om scheman  [ hï¿½r ]  ( hï¿½r ) (Anvisningar_Versionering_XMLSchema)). Semantiken fï¿½r versionssiffrorna ï¿½r:
-  * Uppgradering av minor-versionen innebï¿½r kompatibla fï¿½rï¿½ndringar, dvs att existerande webservice-klienter inte behï¿½ver uppdateras. Det finns i praktiken endast tvï¿½ typer av fï¿½rï¿½ndringar som faller inom denna kategori: 
-    * En ny operation pï¿½ WSDLen.
-    * Ett nytt, icke-obligatoriskt element nï¿½gonstans i meddelandet. 
-  * Uppgradering av major-versionen innebï¿½r icke-kompatibla fï¿½rï¿½ndringar. Detta innebï¿½r driftsï¿½ttning av en ny webservice-endpoint fï¿½r nya klienter. ï¿½tminstone under en ï¿½vergï¿½ngsperiod kommer detta innebï¿½ra att flera versioner av samma tjï¿½nst ï¿½r driftsatt. Om existerande klienter ska gï¿½ mot den nya webservice-endpointen mï¿½ste de uppdateras. Ur ett konfigurationshanteringsperspektiv innebï¿½r detta att en underhï¿½llsbranch behï¿½ver skapas i kï¿½llkodshanteringssystemet (exempelvis Subversion) fï¿½r den tidigare major-versionen av tjï¿½nsten.
-  * Om en WSDL importerar ett XML-schema dï¿½r en major-uppgradering gjorts innebï¿½r det att ï¿½ven WSDL:ens major-version mï¿½ste stegas upp.
-  * Major-versionen ska vara del av targetNamespace fï¿½r WSDL:en: `urn:AddressServices.wsdl.core.vgr.se:v1`
-  * Fullstï¿½ndigt versionsnumret ska anges i en documentation-tag direkt efter rot-elementet: `<wsdl:documentation>Version: 1.1</wsdl:documentation>`
-  * Importerade XML-scheman ska ha egna targetNamespace's, skilda frï¿½n WSDL:ens targetNamespace (fï¿½r att tillï¿½ta separat versionering).
-  * Filnamnet fï¿½r en WSDL-fil ska inte innehï¿½lla nï¿½gon versionssiffra. Bakgrunden ï¿½r att bara en version ï¿½r aktuell fï¿½r en utvecklingsbranch i kï¿½llkodshanteringssystemet. Detta innebï¿½r ï¿½ven att WSDL-filens namn inte behï¿½ver ï¿½ndras i byggsystemet vid uppversionering. Fï¿½r XML-scheman ï¿½r detta annorlunda, dï¿½r mï¿½ste versionssiffran ingï¿½ i filnamnet pga versionsstrategin.
-  * I adressen till web servicen skall major-versionen ingï¿½, sï¿½ att man kan deploya en ny major-version pï¿½ en annan adress. Ex: 'http://localhost:8080/addressbook-address-module-intsvc/services/AddressServiceV1'
+Detta versioneringsmönster gäller för både WSDL och importerade XML-scheman (se dock mer om scheman  [ här ]  ( här ) (Anvisningar_Versionering_XMLSchema)). Semantiken för versionssiffrorna är:
+  * Uppgradering av minor-versionen innebär kompatibla förändringar, dvs att existerande webservice-klienter inte behöver uppdateras. Det finns i praktiken endast två typer av förändringar som faller inom denna kategori: 
+    * En ny operation på WSDLen.
+    * Ett nytt, icke-obligatoriskt element någonstans i meddelandet. 
+  * Uppgradering av major-versionen innebär icke-kompatibla förändringar. Detta innebär driftsättning av en ny webservice-endpoint för nya klienter. Åtminstone under en övergångsperiod kommer detta innebära att flera versioner av samma tjänst är driftsatt. Om existerande klienter ska gå mot den nya webservice-endpointen måste de uppdateras. Ur ett konfigurationshanteringsperspektiv innebär detta att en underhållsbranch behöver skapas i källkodshanteringssystemet (exempelvis Subversion) för den tidigare major-versionen av tjänsten.
+  * Om en WSDL importerar ett XML-schema där en major-uppgradering gjorts innebär det att även WSDL:ens major-version måste stegas upp.
+  * Major-versionen ska vara del av targetNamespace för WSDL:en: `urn:AddressServices.wsdl.core.vgr.se:v1`
+  * Fullständigt versionsnumret ska anges i en documentation-tag direkt efter rot-elementet: `<wsdl:documentation>Version: 1.1</wsdl:documentation>`
+  * Importerade XML-scheman ska ha egna targetNamespace's, skilda från WSDL:ens targetNamespace (för att tillåta separat versionering).
+  * Filnamnet för en WSDL-fil ska inte innehålla någon versionssiffra. Bakgrunden är att bara en version är aktuell för en utvecklingsbranch i källkodshanteringssystemet. Detta innebär även att WSDL-filens namn inte behöver ändras i byggsystemet vid uppversionering. För XML-scheman är detta annorlunda, där måste versionssiffran ingå i filnamnet pga versionsstrategin.
+  * I adressen till web servicen skall major-versionen ingå, så att man kan deploya en ny major-version på en annan adress. Ex: 'http://localhost:8080/addressbook-address-module-intsvc/services/AddressServiceV1'
 
 ## Exempel 
 Med dessa filer:
@@ -62,11 +62,11 @@ ser WSDL:en _!AddressServices_ ut som:
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Anvisningar_WSDL_design_WSDL.png)
 
- # Anpassningar fï¿½r interoperabilitet  
-Hï¿½r beskrivs mï¿½nster som ska anvï¿½ndas fï¿½r att uppfylla Basic Profile samt maximera interoperabilitet.
-Not: gï¿½ller Basic Profile 1.1
-##  Interoperabilitet fï¿½r "wrapped-mode" av document-literal 
-Rot-elementet i ett operation-input-message ska ha samma namn som operationen det anvï¿½nds i och eventuellt output-message ska namnges som operationen fï¿½ljt av _Response_. Varje message skall ha en enda wsdl:part som heter _parameters_.
-Rot-elementet ska definieras i ett importerat sï¿½ kallat grï¿½nssnittsschema och referera en komplex-typ frï¿½n samma eller ett annat schema.
+ # Anpassningar för interoperabilitet  
+Här beskrivs mönster som ska användas för att uppfylla Basic Profile samt maximera interoperabilitet.
+Not: gäller Basic Profile 1.1
+##  Interoperabilitet för "wrapped-mode" av document-literal 
+Rot-elementet i ett operation-input-message ska ha samma namn som operationen det används i och eventuellt output-message ska namnges som operationen följt av _Response_. Varje message skall ha en enda wsdl:part som heter _parameters_.
+Rot-elementet ska definieras i ett importerat så kallat gränssnittsschema och referera en komplex-typ från samma eller ett annat schema.
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/RA/Anvisningar_WSDL_design_WSDL_Wrapped.png)

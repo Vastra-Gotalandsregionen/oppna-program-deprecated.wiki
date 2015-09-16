@@ -2,13 +2,13 @@
 
 
 
-# Anpassningar Eclipse fï¿½r VGRs utvecklingsmiljï¿½ 
+# Anpassningar Eclipse för VGRs utvecklingsmiljö 
 
 ## Anpassningar av eclipse.ini 
 
-  * -showLocation - Anvï¿½nds fï¿½r att visa namnet pï¿½ ditt workspace i headern pï¿½ eclipse
-  * -Duser.name=<Change to your name in eclipse.ini> - Anvï¿½nds fï¿½r att kunna bestï¿½mma utvecklarens namn i @author i javadoc
-  * -Xms128m och -Xmx512m - Anvï¿½nds fï¿½r att ï¿½ka eclipse tillgï¿½nliga minne.
+  * -showLocation - Används för att visa namnet på ditt workspace i headern på eclipse
+  * -Duser.name=<Change to your name in eclipse.ini> - Används för att kunna bestämma utvecklarens namn i @author i javadoc
+  * -Xms128m och -Xmx512m - Används för att öka eclipse tillgänliga minne.
 
 ## Installerade pluginer i eclipse 
 
@@ -20,7 +20,7 @@
 
 ## Anpassningar i workspacet 
 
-Alla fï¿½ljande ï¿½ndringar ï¿½r gjorda under menyn Windows --> Preferences inne i Eclipse.
+Alla följande ändringar är gjorda under menyn Windows --> Preferences inne i Eclipse.
 
 ### Kodformatering 
 
@@ -29,13 +29,13 @@ Alla fï¿½ljande ï¿½ndringar ï¿½r gjorda under menyn Windows --> Preferences inne
     * Java --> Properties File Editor Text Font --> Consolas 14
     * !JavaScript --> !JavaScript Editor Text Font --> Consolas 14
     * Structured Text Editors --> Structured Text Editor Text Font --> Consolas 14
-  * Java --> Code Style --> Formatter (Anpassning av Eclipse Style - du mï¿½ste skapa en ny profil med New baserad pï¿½ Eclipse Style)
+  * Java --> Code Style --> Formatter (Anpassning av Eclipse Style - du måste skapa en ny profil med New baserad på Eclipse Style)
     * Indentation --> General Settings --> Tab policy --> Use spaces
     * Indentation --> Indent --> Declarations within class body --> on
     * Indentation --> Indent --> Statements within 'switch' body --> on
     * Line wrapping --> General Settings --> Maximum line width --> 115
     * Comments --> Line width --> Maximum line width for comments --> 115
-  * Java --> Code Style --> Clean Up (Anpassning av Eclipse Style - du mï¿½ste skapa en ny profil med New baserad pï¿½ Eclipse Style)
+  * Java --> Code Style --> Clean Up (Anpassning av Eclipse Style - du måste skapa en ny profil med New baserad på Eclipse Style)
     * Code Organizing --> Formatter --> Format source code --> on
     * Code Organizing --> Formatter --> Remove trailing whitespace --> on
     * Code Organizing --> Formatter --> Correct indentation --> on
@@ -49,15 +49,15 @@ Alla fï¿½ljande ï¿½ndringar ï¿½r gjorda under menyn Windows --> Preferences inne
     * Code Organizing --> Formatter --> Remove trailing whitespace --> on
     * Code Organizing --> Formatter --> Correct indentation --> on
     * Code Style --> Control statements --> Use blocks in if/while/for/do statements --> on
-    * Code Style --> Variable declarations --> Use modifier ï¿½finalï¿½ where possible --> off
+    * Code Style --> Variable declarations --> Use modifier ‘final’ where possible --> off
     * Unnecessary Code --> Unused code --> Remove unused imports --> on
-    * Unnecessary Code --> Unnecessary code --> Remove unnecessary ï¿½$NON-NLS$ï¿½ --> on
-  * !JavaScript --> Code Style --> Formatter (Anpassning av Eclipse Style - du mï¿½ste skapa en ny profil med New baserad pï¿½ Eclipse Style)
+    * Unnecessary Code --> Unnecessary code --> Remove unnecessary ‘$NON-NLS$’ --> on
+  * !JavaScript --> Code Style --> Formatter (Anpassning av Eclipse Style - du måste skapa en ny profil med New baserad på Eclipse Style)
     * Indentation --> General Settings --> Tab policy --> Use spaces only
     * Indentation --> Indent --> Statements within 'switch' body --> on
     * Line wrapping --> Line width and indentation levels --> Maximum line width --> 115
     * Comments --> Line width --> Maximum line width for comments --> 115
-  * !JavaScript --> Code Style --> Clean Up (Anpassning av Eclipse Style - du mï¿½ste skapa en ny profil med New baserad pï¿½ Eclipse Style)
+  * !JavaScript --> Code Style --> Clean Up (Anpassning av Eclipse Style - du måste skapa en ny profil med New baserad på Eclipse Style)
     * Code Style --> Control Statement --> Use blocks in if/while/for/do statements --> on
     * Code Organizing --> Formatter --> Format source code --> on
     * Code Organizing --> Formatter --> Remove trailing whitespace --> on
@@ -108,10 +108,10 @@ Alla fï¿½ljande ï¿½ndringar ï¿½r gjorda under menyn Windows --> Preferences inne
     
 
     * Comments --> Files
-	Clicka pï¿½ Edit och ta bort innehï¿½llet och tryck ok
+	Clicka på Edit och ta bort innehållet och tryck ok
 	
     * Comments --> Types
-	Se till att checkboxen "Automatically add comments...." ï¿½r selekterad och tryck ok
+	Se till att checkboxen "Automatically add comments...." är selekterad och tryck ok
 
     * Code --> New Java files -->
 
@@ -138,12 +138,12 @@ Alla fï¿½ljande ï¿½ndringar ï¿½r gjorda under menyn Windows --> Preferences inne
     
   * Java --> Editor --> Templates
     * Skapa ny template: logger
-    * Anvï¿½nd fï¿½ljande pattern:
+    * Använd följande pattern:
 
     private static final Log LOG = LogFactory.getLog(${enclosing_type}.class);
     
     * Skapa ny template: loglevel
-    * Anvï¿½nd fï¿½ljande pattern:
+    * Använd följande pattern:
 
     ${logger:var(org.apache.commons.logging.Log)}.${level}(${});
     
@@ -151,7 +151,7 @@ Alla fï¿½ljande ï¿½ndringar ï¿½r gjorda under menyn Windows --> Preferences inne
     
 o  Skapa ny template: test
 
-o  Anvï¿½nd fï¿½ljande pattern:
+o  Använd följande pattern:
 
     @${testType:newType(org.junit.Test)}
     
@@ -168,7 +168,7 @@ o  Anvï¿½nd fï¿½ljande pattern:
   * Checkstyle
     * General Settings --> Include rule names in violation message --> on
     * General Settings --> Include module id (if available) in violation message --> on
-    * Global Check Configuration --> Create newï¿½
+    * Global Check Configuration --> Create new…
       * Typ --> Remote Configuration
 	  * Name (skriv ett valfritt namn)
       * Location --> https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/dev-environment/checkstyle/sun_checks_vgr.xml

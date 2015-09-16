@@ -2,16 +2,16 @@
 
 
 
-#Checklista fï¿½r kvalitetskontroll av grï¿½nssnittskod
+#Checklista för kvalitetskontroll av gränssnittskod
 
-Anvï¿½nd denna lista som ett stï¿½d vid granskning av grï¿½nssnittskod. I de fall en kontrollpunkt inte ï¿½r godkï¿½nd ska en kommentar som fï¿½rklarar varfï¿½r finnas. Observera att det finns betydligt fler kvalitetsaspekter ï¿½n det som finns med i denna _enkla_ checklista.
+Använd denna lista som ett stöd vid granskning av gränssnittskod. I de fall en kontrollpunkt inte är godkänd ska en kommentar som förklarar varför finnas. Observera att det finns betydligt fler kvalitetsaspekter än det som finns med i denna _enkla_ checklista.
 
-Utfï¿½rligare beskrivning av varje kontrollpunkt finns i tillhï¿½rande riktlinjedokument.
+Utförligare beskrivning av varje kontrollpunkt finns i tillhörande riktlinjedokument.
 
 <table width="100%">
 	<thead>
 		<tr align#"left" valign"top">
-			<th colspan="3">[Uppmï¿½rkningskod (HTML/XHTML)](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML )</th>
+			<th colspan="3">[Uppmärkningskod (HTML/XHTML)](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML )</th>
 		</tr>
 	</thead>
 	<tbody valign="top">
@@ -71,7 +71,7 @@ Utfï¿½rligare beskrivning av varje kontrollpunkt finns i tillhï¿½rande riktlinje
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Funktionstest i webblï¿½sare</td>
+			<td>Funktionstest i webbläsare</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
@@ -86,7 +86,7 @@ Utfï¿½rligare beskrivning av varje kontrollpunkt finns i tillhï¿½rande riktlinje
 <table width="100%">
 	<thead>
 		<tr align#"left" valign"top">
-			<th colspan="3">[Nyhetsflï¿½den (RSS/XML)](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden )</th>
+			<th colspan="3">[Nyhetsflöden (RSS/XML)](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden )</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -116,7 +116,7 @@ Utfï¿½rligare beskrivning av varje kontrollpunkt finns i tillhï¿½rande riktlinje
 			<th>Kommentar</th>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Validering av anvï¿½nda metadataelement</td>
+			<td>Validering av använda metadataelement</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
@@ -126,7 +126,7 @@ Utfï¿½rligare beskrivning av varje kontrollpunkt finns i tillhï¿½rande riktlinje
 <table width="100%">
 	<thead>
 		<tr align#"left" valign"top">
-			<th colspan="3">[Teknisk tillgï¿½nglighet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet )</th>
+			<th colspan="3">[Teknisk tillgänglighet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet )</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -136,72 +136,72 @@ Utfï¿½rligare beskrivning av varje kontrollpunkt finns i tillhï¿½rande riktlinje
 			<th>Kommentar</th>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Inga ramar anvï¿½nds</td>
+			<td>Inga ramar används</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Alternativtext anvï¿½nds pï¿½ rï¿½tt sï¿½tt</td>
+			<td>Alternativtext används på rätt sätt</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Titletext anvï¿½nds pï¿½ rï¿½tt sï¿½tt</td>
+			<td>Titletext används på rätt sätt</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Webbplatsen eller webbapplikationen ï¿½r inte beroende av !JavaScript</td>
+			<td>Webbplatsen eller webbapplikationen är inte beroende av !JavaScript</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Tabeller anvï¿½nds inte fï¿½r layout</td>
+			<td>Tabeller används inte för layout</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Text gï¿½r att fï¿½rstora i alla webblï¿½sare</td>
+			<td>Text går att förstora i alla webbläsare</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Text gï¿½r att fï¿½rstora till 200% utan att innehï¿½ll fï¿½rsvinner eller blir olï¿½sligt</td>
+			<td>Text går att förstora till 200% utan att innehåll försvinner eller blir oläsligt</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Rubriker anvï¿½nds och anvï¿½nds pï¿½ rï¿½tt sï¿½tt</td>
+			<td>Rubriker används och används på rätt sätt</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Lï¿½sningen gï¿½r att anvï¿½nda ï¿½ven utan CSS</td>
+			<td>Lösningen går att använda även utan CSS</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Kontrasten mellan text och bakgrund ï¿½r tillrï¿½cklig enligt WCAG 2.0 Level AA</td>
+			<td>Kontrasten mellan text och bakgrund är tillräcklig enligt WCAG 2.0 Level AA</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Lï¿½sningen gï¿½r att anvï¿½nda utan mus</td>
+			<td>Lösningen går att använda utan mus</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Tabeller anvï¿½nds fï¿½r att strukturera tabulï¿½r data pï¿½ korrekt sï¿½tt</td>
+			<td>Tabeller används för att strukturera tabulär data på korrekt sätt</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Formulï¿½r ï¿½r korrekt uppbyggda</td>
+			<td>Formulär är korrekt uppbyggda</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>
 		<tr align#"left" valign"top">
-			<td>Inga insticksprogram krï¿½vs</td>
+			<td>Inga insticksprogram krävs</td>
 			<td> [   ]  (   ) </td>
 			<td></td>
 		</tr>

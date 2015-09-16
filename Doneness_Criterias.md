@@ -4,16 +4,16 @@
 
 #Doneness-kriterier, (DoD Definition of Done)
   1.  Dokumentation av projekt/user story:
-    * Fullstï¿½ndig dokumentation av det publika grï¿½nssnittet (Kommentarer sï¿½ger [varfï¿½r](http://jsolutions.se/?p=929 ). Koden sï¿½ger hur.)
-    * ï¿½vergripande systemdokumentation i wiki-form pï¿½ ï¿½ppna program. 
-  1.  Implementationen skall fï¿½lja dessa riktlinjer:
+    * Fullständig dokumentation av det publika gränssnittet (Kommentarer säger [varför](http://jsolutions.se/?p=929 ). Koden säger hur.)
+    * Övergripande systemdokumentation i wiki-form på Öppna program. 
+  1.  Implementationen skall följa dessa riktlinjer:
     * Parprogrammerad och/eller kodgranskad av annan part.
     * Implementera  [ RA ]  ( RA ) (Introduktion_till_RA)
-    * Koden skall fï¿½lja gï¿½llande kodstandard som verifieras av bl.a. [checkstyle-mallen](https://github.com/Vastra-Gotalandsregionen//oppna-program/source/browse/dev-environment/checkstyle/sun_checks_vgr.xml ) och [findbugs](http://findbugs.sourceforge.net/ ).
-    * Grï¿½nssnittet skall uppfylla de [Riktlinjer fï¿½r grï¿½nssnittsprogrammering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_granssnittsprogrammering ). Ta gï¿½rna hjï¿½lp av [checklistan](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Checklista_for_kvalitetskontroll_av_granssnittskod ).
+    * Koden skall följa gällande kodstandard som verifieras av bl.a. [checkstyle-mallen](https://github.com/Vastra-Gotalandsregionen//oppna-program/source/browse/dev-environment/checkstyle/sun_checks_vgr.xml ) och [findbugs](http://findbugs.sourceforge.net/ ).
+    * Gränssnittet skall uppfylla de [Riktlinjer för gränssnittsprogrammering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_granssnittsprogrammering ). Ta gärna hjälp av [checklistan](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Checklista_for_kvalitetskontroll_av_granssnittskod ).
   1.  Tester
-    * Enhetstester skall finnas och riktmï¿½rket ï¿½r att 75% av koden skall tï¿½ckas.
-    * [Systemtester](http://en.wikipedia.org/wiki/System_testing ) med hjï¿½lp av [Selenium](http://seleniumhq.org/ ) eller liknande programvara dï¿½r det ï¿½r tillï¿½mpligt.
-    * Integrationstester om tillï¿½mpligt
-  1.  Om tillï¿½mpbart - gï¿½r en release av projektet.
-  1.  Uppdatera status pï¿½ user story. T.ex. Pivotaltracker.
+    * Enhetstester skall finnas och riktmärket är att 75% av koden skall täckas.
+    * [Systemtester](http://en.wikipedia.org/wiki/System_testing ) med hjälp av [Selenium](http://seleniumhq.org/ ) eller liknande programvara där det är tillämpligt.
+    * Integrationstester om tillämpligt
+  1.  Om tillämpbart - gör en release av projektet.
+  1.  Uppdatera status på user story. T.ex. Pivotaltracker.

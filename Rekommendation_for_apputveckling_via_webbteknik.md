@@ -3,46 +3,46 @@
 
 
 # Introduktion 
-I och med trenden att bygga mobila appar (sï¿½ kallade "native appar") med hjï¿½lp av webbteknik pï¿½bï¿½rjar vi denna rekommendation.
-Detta ï¿½r att betrakta som ett utkast ï¿½n sï¿½ lï¿½nge.
+I och med trenden att bygga mobila appar (så kallade "native appar") med hjälp av webbteknik påbörjar vi denna rekommendation.
+Detta är att betrakta som ett utkast än så länge.
 
-# Rekommendation fï¿½r apputveckling 
-## Utveckla appen med hjï¿½lp av Apache Cordova - inte en "native app" per plattform 
-Detta innebï¿½r att man gï¿½r en mobil webbapplikation som med relativt enkla medel kan konverteras till vanliga mobilappar fï¿½r Iphone, Ipad, Android, Windows Phone mfl.
+# Rekommendation för apputveckling 
+## Utveckla appen med hjälp av Apache Cordova - inte en "native app" per plattform 
+Detta innebär att man gör en mobil webbapplikation som med relativt enkla medel kan konverteras till vanliga mobilappar för Iphone, Ipad, Android, Windows Phone mfl.
 
-Pï¿½ detta sï¿½tt kan man ï¿½ven ha en vï¿½lfungerande mobil webbplats som komplement fï¿½r de som inte vill eller orkar ladda hem appen.
-Sï¿½ lï¿½nge man inte gï¿½r nï¿½got avancerat ser inte anvï¿½ndaren nï¿½gon direkt skillnad, dock ï¿½r det strategiskt och praktiskt att ha en gemensam grund fï¿½r de 2-3 stï¿½rsta mobilplattformarna.
+På detta sätt kan man även ha en välfungerande mobil webbplats som komplement för de som inte vill eller orkar ladda hem appen.
+Så länge man inte gör något avancerat ser inte användaren någon direkt skillnad, dock är det strategiskt och praktiskt att ha en gemensam grund för de 2-3 största mobilplattformarna.
 
 Cordova: [apache.org/cordova/](http://incubator.apache.org/cordova/ )
 
-## Anvï¿½nd jQuery Mobile fï¿½r funktionalitet, formgivning och designtema 
-[VGR:s designrekommendationer ordar fï¿½r jQuery fï¿½r utï¿½kad funktionalitet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) pï¿½ webben. [jQuery Mobile](http://jquerymobile.com/ ) ï¿½r baserat pï¿½ jQuery och bidrar med ett mobil- och touchvï¿½nligt grï¿½nssnitt och funktion.
+## Använd jQuery Mobile för funktionalitet, formgivning och designtema 
+[VGR:s designrekommendationer ordar för jQuery för utökad funktionalitet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) på webben. [jQuery Mobile](http://jquerymobile.com/ ) är baserat på jQuery och bidrar med ett mobil- och touchvänligt gränssnitt och funktion.
 
-## Lï¿½gg inte in information direkt i appen, hï¿½mta och synkronisera frï¿½n extern tjï¿½nst 
-Om det med regelbundenhet tillkommer information/artiklar ska denna hï¿½mtas dynamiskt. Fï¿½r att man inte ska vara tvungen att ladda ner en ny version av appen ï¿½r det att fï¿½redra att telefonen kollar om den har aktuell information nï¿½r appen startas. Om ny information finns laddas den hem.
+## Lägg inte in information direkt i appen, hämta och synkronisera från extern tjänst 
+Om det med regelbundenhet tillkommer information/artiklar ska denna hämtas dynamiskt. För att man inte ska vara tvungen att ladda ner en ny version av appen är det att föredra att telefonen kollar om den har aktuell information när appen startas. Om ny information finns laddas den hem.
 
-Denna tjï¿½nst bï¿½r inte ha en direktkoppling till nï¿½got verksamhetssystem sï¿½ att stï¿½rningar hos oss kan ske.
-Nï¿½gon form av mellanlagring ï¿½r att rekommendera.
+Denna tjänst bör inte ha en direktkoppling till något verksamhetssystem så att störningar hos oss kan ske.
+Någon form av mellanlagring är att rekommendera.
 
-Hï¿½r ï¿½r det viktigt att jobba med komprimering av textbaserad information och att bilder ï¿½r optimerade fï¿½r den aktuella skï¿½rmstorleken, annars kan det bli onï¿½dig kostnad och vï¿½ntan fï¿½r anvï¿½ndaren.
+Här är det viktigt att jobba med komprimering av textbaserad information och att bilder är optimerade för den aktuella skärmstorleken, annars kan det bli onödig kostnad och väntan för användaren.
 
-[Riktlinjen fï¿½r prestandaoptimering har en del tips](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering ).
+[Riktlinjen för prestandaoptimering har en del tips](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering ).
 
-[Se exempel pï¿½ sï¿½dan tjï¿½nst](https://github.com/Vastra-Gotalandsregionen/oppna-program-account-activation/wiki/OverviewService )
+[Se exempel på sådan tjänst](https://github.com/Vastra-Gotalandsregionen/oppna-program-account-activation/wiki/OverviewService )
 
-## Publicera apparna via de VGR-gemensamma profilerna vi har pï¿½ IT-strategiska hos Apples App Store, Android Market etc. 
-VGR har redan konto pï¿½ Apples App Store och kommer skaffa pï¿½ de andra. Om er app ska vara publikt tillgï¿½nglig bï¿½r ni lansera den under det gemensamma kontot sï¿½ att nï¿½gon mer ï¿½n verksamheten sjï¿½lvt som ï¿½r medveten om att den finns.
+## Publicera apparna via de VGR-gemensamma profilerna vi har på IT-strategiska hos Apples App Store, Android Market etc. 
+VGR har redan konto på Apples App Store och kommer skaffa på de andra. Om er app ska vara publikt tillgänglig bör ni lansera den under det gemensamma kontot så att någon mer än verksamheten självt som är medveten om att den finns.
 
-Detta tar ï¿½ven bort eventuell administration och extra kostnader fï¿½r egna konton. IT-strategiska enheten har en sï¿½ kallad provisioning-fil till utvecklarna nï¿½r det ï¿½r dags fï¿½r leverans.
+Detta tar även bort eventuell administration och extra kostnader för egna konton. IT-strategiska enheten har en så kallad provisioning-fil till utvecklarna när det är dags för leverans.
 
-## Allt som utvecklats ska publiceras ï¿½ppet pï¿½ nï¿½tet 
-Dï¿½ vi ï¿½r skattefinansierade ï¿½r det enda rï¿½tta att dela med oss av det vi anvï¿½nder skattepengarna till. Dï¿½rfï¿½r bï¿½r all kï¿½llkod och annan dokumentation publiceras under sï¿½ fri licens som mï¿½jligt pï¿½ [ï¿½ppna Program](https://github.com/Vastra-Gotalandsregionen//oppna-program/ ).
+## Allt som utvecklats ska publiceras öppet på nätet 
+Då vi är skattefinansierade är det enda rätta att dela med oss av det vi använder skattepengarna till. Därför bör all källkod och annan dokumentation publiceras under så fri licens som möjligt på [Öppna Program](https://github.com/Vastra-Gotalandsregionen//oppna-program/ ).
 
-Fï¿½r att fï¿½ eget projekt dï¿½r kan man kontakta Hans Gyllensten (073-026 52 77) pï¿½ VGR IT.
+För att få eget projekt där kan man kontakta Hans Gyllensten (073-026 52 77) på VGR IT.
 
-## ï¿½vrigt 
-Se till att om mï¿½jligt bygga vidare och ï¿½teranvï¿½nda den kod vi redan har. Kodexempel kommer under tidiga vï¿½ren 2012 att finnas exempelvis pï¿½ nedan projekt:
+## Övrigt 
+Se till att om möjligt bygga vidare och återanvända den kod vi redan har. Kodexempel kommer under tidiga våren 2012 att finnas exempelvis på nedan projekt:
 ![](https://github.com/Vastra-Gotalandsregionen//oppna-program-hsatools-html5app/)
 
-## Externa kï¿½llor
-  * [ReadWriteWeb om att hybrid-utveckling ï¿½r kostnadseffektivare ï¿½n native-appar](http://www.readwriteweb.com/mobile/2012/01/hybrid-html5-apps-are-more-les.php )
+## Externa källor
+  * [ReadWriteWeb om att hybrid-utveckling är kostnadseffektivare än native-appar](http://www.readwriteweb.com/mobile/2012/01/hybrid-html5-apps-are-more-les.php )

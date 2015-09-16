@@ -3,138 +3,138 @@
 
 
 #Introduktion till webboptimering
-Detta dokument vï¿½gleder informatï¿½rer och utvecklare fï¿½r hur webbplatser, vanliga och mobila, ska prestera och utvï¿½rderas fï¿½r att hï¿½lla en acceptabel teknisk kvalitet gentemot besï¿½karen.
+Detta dokument vägleder informatörer och utvecklare för hur webbplatser, vanliga och mobila, ska prestera och utvärderas för att hålla en acceptabel teknisk kvalitet gentemot besökaren.
 
 ##Anledningar att optimera en webbplats
 ###Allt fler ansluter via mobil uppkoppling
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/analytics-anslutningshastighet.png)
  
-I och med mobilt bredband, smarta telefoner och surfplattor har den mobila trafiken till webbplatser ï¿½kat. Ovan ser du utvecklingen fï¿½r mobila anvï¿½ndare pï¿½ [vard.vgregion.se](http://vard.vgregion.se ) frï¿½n 1:a januari 2010 till 31:a juli 2011.
-*1 900* mobila besï¿½kare i januari 2010 vï¿½xte till *12 500* mobila besï¿½kare pï¿½ ett och ett halvt ï¿½r. Vissa av dessa ansluter troligen via Wifi som ofta ï¿½r snabbare ï¿½n en vanlig mobil uppkoppling. Dock har Google Analytics ï¿½ven en vy de kallar fï¿½r mobile carriers.
-En mobil uppkoppling skiljer sig pï¿½ flera sï¿½tt jï¿½mfï¿½rt med de internet-uppkopplingar mï¿½nga av oss har hemma och pï¿½ jobbet. Dels ï¿½r de mycket lï¿½ngsammare och har dessutom stï¿½rre problem med mï¿½nga samtidiga nerladdningar av filer. Exempelvis ï¿½r det vanligt att det tar en bra stund innan besï¿½karen ser designen pï¿½ en webbplats om det ï¿½r mï¿½nga bildfiler som ska hï¿½mtas.
-Det ï¿½r inte ovanligt med 0,2 sekunders latens, alltsï¿½ fï¿½rdrï¿½jning innan faktisk information kan skickas, eller mer pï¿½ ett mobilt bredband. 
-Enligt [www.bredbandskollen.se](http://www.bredbandskollen.se ) har svenska folket under augusti 2011 en latens pï¿½ mellan 0,13 till 0,65 sekunder beroende pï¿½ leverantï¿½r och abonnemang.
+I och med mobilt bredband, smarta telefoner och surfplattor har den mobila trafiken till webbplatser ökat. Ovan ser du utvecklingen för mobila användare på [vard.vgregion.se](http://vard.vgregion.se ) från 1:a januari 2010 till 31:a juli 2011.
+*1 900* mobila besökare i januari 2010 växte till *12 500* mobila besökare på ett och ett halvt år. Vissa av dessa ansluter troligen via Wifi som ofta är snabbare än en vanlig mobil uppkoppling. Dock har Google Analytics även en vy de kallar för mobile carriers.
+En mobil uppkoppling skiljer sig på flera sätt jämfört med de internet-uppkopplingar många av oss har hemma och på jobbet. Dels är de mycket långsammare och har dessutom större problem med många samtidiga nerladdningar av filer. Exempelvis är det vanligt att det tar en bra stund innan besökaren ser designen på en webbplats om det är många bildfiler som ska hämtas.
+Det är inte ovanligt med 0,2 sekunders latens, alltså fördröjning innan faktisk information kan skickas, eller mer på ett mobilt bredband. 
+Enligt [www.bredbandskollen.se](http://www.bredbandskollen.se ) har svenska folket under augusti 2011 en latens på mellan 0,13 till 0,65 sekunder beroende på leverantör och abonnemang.
 
-Beroende pï¿½ vilken webblï¿½sare som anvï¿½nds har man varierande antal samtidiga anslutningar till en webbplats fï¿½r att hï¿½mta filer.
-Som ett fï¿½renklat rï¿½kneexempel kan vi ta [www.vgregion.se](http://www.vgregion.se ) som har 18 bilder, 3 stilmallar, 10 javascript och HTML-koden fï¿½r startsidan ï¿½ 32 filer allt som allt. Lï¿½t sï¿½ga att latensen ï¿½r 0,2 sekunder i genomsnitt och att webblï¿½saren kan hantera 3 samtidiga anslutningar.
+Beroende på vilken webbläsare som används har man varierande antal samtidiga anslutningar till en webbplats för att hämta filer.
+Som ett förenklat räkneexempel kan vi ta [www.vgregion.se](http://www.vgregion.se ) som har 18 bilder, 3 stilmallar, 10 javascript och HTML-koden för startsidan – 32 filer allt som allt. Låt säga att latensen är 0,2 sekunder i genomsnitt och att webbläsaren kan hantera 3 samtidiga anslutningar.
 
- Formel: _(antal filer multiplicerat med latens) / antal samtidiga anslutningar = vï¿½ntetid i sekunder utan informationsï¿½verfï¿½ring_
+ Formel: _(antal filer multiplicerat med latens) / antal samtidiga anslutningar = väntetid i sekunder utan informationsöverföring_
 
  Exempel: (32 multiplicerat med 0,2 ) / 3 = 2,1 sekunder
 
-Sï¿½g att man dï¿½ slï¿½r ihop stilmallarna till en enda, lyckas sammanfoga nï¿½gra bilder till att bli 10 och kombinerar javascript till 3 filer, dï¿½ blir det istï¿½llet 1 sekund i vï¿½ntetid pï¿½ alla filer som ska fï¿½ras ï¿½ver.
-Fï¿½rutom vï¿½ntetiden mï¿½ste man lï¿½gga till tiden det tar att fï¿½ra ï¿½ver filerna.
-Som skrï¿½ckexempel kan Telenors ï¿½ldre 3G-abonnemangs prestanda under augusti nï¿½mnas. Fï¿½r dessa kunder ï¿½r det 7 sekunder i vï¿½ntetid utan ï¿½verfï¿½rda filer. Samma kunder skulle ha 3,3 sekunder i vï¿½ntetid om [www.vgregion.se](http://www.vgregion.se ) kunde optimera startsidan till att bara skicka 15 filer totalt.
+Säg att man då slår ihop stilmallarna till en enda, lyckas sammanfoga några bilder till att bli 10 och kombinerar javascript till 3 filer, då blir det istället 1 sekund i väntetid på alla filer som ska föras över.
+Förutom väntetiden måste man lägga till tiden det tar att föra över filerna.
+Som skräckexempel kan Telenors äldre 3G-abonnemangs prestanda under augusti nämnas. För dessa kunder är det 7 sekunder i väntetid utan överförda filer. Samma kunder skulle ha 3,3 sekunder i väntetid om [www.vgregion.se](http://www.vgregion.se ) kunde optimera startsidan till att bara skicka 15 filer totalt.
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/slowcop-timeline.png)
 
-Pï¿½ bilden ovan finns en tidslinje till hï¿½ger som visar i vilken ordning filer laddas ner frï¿½n en webbplats. Kan man optimera en webbplats till att anvï¿½nda fï¿½rre filer kommer kï¿½n med filer bli kortare och man sparar in tid fï¿½r att visa webbplatsen i sin helhet fï¿½r en besï¿½kare.
-Med andra ord behï¿½ver webbplatsï¿½gare se till att de allt fler mobila besï¿½karna fï¿½r en snabb upplevelse av webbplatser de besï¿½ker, ett arbete som ï¿½ven gynnar de med snabb uppkoppling. 
-Detta gï¿½ller fï¿½rstï¿½s ï¿½ven fï¿½r intranï¿½t sï¿½ medarbetarna fï¿½r ett effektivt stï¿½d.
+På bilden ovan finns en tidslinje till höger som visar i vilken ordning filer laddas ner från en webbplats. Kan man optimera en webbplats till att använda färre filer kommer kön med filer bli kortare och man sparar in tid för att visa webbplatsen i sin helhet för en besökare.
+Med andra ord behöver webbplatsägare se till att de allt fler mobila besökarna får en snabb upplevelse av webbplatser de besöker, ett arbete som även gynnar de med snabb uppkoppling. 
+Detta gäller förstås även för intranät så medarbetarna får ett effektivt stöd.
 
-##Snabbare sidladdning ger nï¿½jdare besï¿½kare
+##Snabbare sidladdning ger nöjdare besökare
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/vgregion.se-smushit.png)
 
-Att webbsidan laddas in sï¿½ snabbt som mï¿½jligt ï¿½r viktigt ï¿½ven om man inte upplever nï¿½gra problem i dagslï¿½get. Servermiljï¿½n kan stï¿½ta pï¿½ prestandaproblem, det kan uppstï¿½ en krissituation som ger lï¿½ngsam anslutning i hela landet och om dï¿½ en besï¿½kare ansluter via en mobiltelefon kommer det garanterat inte bli en snabb upplevelse.
-Optimerar man pï¿½ fï¿½rhand kan det bli lindrigare nï¿½r olyckan vï¿½l ï¿½r framme.
+Att webbsidan laddas in så snabbt som möjligt är viktigt även om man inte upplever några problem i dagsläget. Servermiljön kan stöta på prestandaproblem, det kan uppstå en krissituation som ger långsam anslutning i hela landet och om då en besökare ansluter via en mobiltelefon kommer det garanterat inte bli en snabb upplevelse.
+Optimerar man på förhand kan det bli lindrigare när olyckan väl är framme.
 ###Bilder
-Bilden ovan visar optimeringspotentialen fï¿½r bilderna som visas pï¿½ [www.vgregion.se](http://www.vgregion.se ), nï¿½stan 34 % kan skï¿½ras bort utan att bilderna fï¿½r nï¿½mnvï¿½rt sï¿½mre bildkvalitet.
+Bilden ovan visar optimeringspotentialen för bilderna som visas på [www.vgregion.se](http://www.vgregion.se ), nästan 34 % kan skäras bort utan att bilderna får nämnvärt sämre bildkvalitet.
 
 ###Stilmallar och javascript
-Ofta kan trafik sparas pï¿½ stilmallar och javascript genom sï¿½ kallad minifiering. Minifiering innebï¿½r att alla onï¿½diga mellanrum, tomma rader med mera tas bort frï¿½n filer som ska skickas till besï¿½karna.
-Dessutom sï¿½ anvï¿½nds mï¿½nga javascript- och CSS-filer vilket skapar en onï¿½dig trafikstockning pï¿½ vï¿½g till besï¿½karen. Oftast rï¿½cker det med en stilmall och ett fï¿½tal javascript-filer.
+Ofta kan trafik sparas på stilmallar och javascript genom så kallad minifiering. Minifiering innebär att alla onödiga mellanrum, tomma rader med mera tas bort från filer som ska skickas till besökarna.
+Dessutom så används många javascript- och CSS-filer vilket skapar en onödig trafikstockning på väg till besökaren. Oftast räcker det med en stilmall och ett fåtal javascript-filer.
 
-###Slï¿½ samman bilder till CSS sprites
-En annan sak att ï¿½vervï¿½ga ï¿½r att slï¿½ samman flera bildfiler till en genom en teknik kallad CSS sprites. Att skicka en stï¿½rre fil gï¿½r oftast fortare ï¿½n att skicka massor med smï¿½. Sprites anvï¿½nds frekvent fï¿½r formgivningsbilder som knappar, smï¿½ ikoner och bakgrundsbilder.
-En webblï¿½sare har begrï¿½nsat med samtidiga nerladdningar av filer och dï¿½ ï¿½r det att fï¿½redra att det inte blir en lï¿½ng kï¿½ med designbilder nï¿½r de gemensamt kan laddas ner parallellt med annat material.
+###Slå samman bilder till CSS sprites
+En annan sak att överväga är att slå samman flera bildfiler till en genom en teknik kallad CSS sprites. Att skicka en större fil går oftast fortare än att skicka massor med små. Sprites används frekvent för formgivningsbilder som knappar, små ikoner och bakgrundsbilder.
+En webbläsare har begränsat med samtidiga nerladdningar av filer och då är det att föredra att det inte blir en lång kö med designbilder när de gemensamt kan laddas ner parallellt med annat material.
 
-##Sparad bandbredd ï¿½r sparade pengar
-De flesta filerna pï¿½ en webbplats uppdateras inte speciellt ofta, om ens nï¿½gonsin, efter att de vï¿½l publicerats. Exempelvis bilder, stilmallar och javascript uppdateras vï¿½ldigt sï¿½llan.
-Genom att lï¿½ta webbplatsen instruera webblï¿½saren om dessa filers bï¿½st fï¿½re-datum behï¿½ver inte alla filer skickas med vid varje ny anslutning till webbplatsen ï¿½ detta har potential att spara mycket trafik fï¿½r servern och ge snabbare sidladdning fï¿½r besï¿½karen.
-Om webbservern dessutom komprimerar filerna innan de skickas ï¿½ver till besï¿½karen sï¿½ sparas ï¿½nnu mer tid och bandbredd. Ofta kan stilmallarna och javascripten pï¿½ en webbplats komprimeras med tiotals procent och i vissa fall med 95%. 
+##Sparad bandbredd är sparade pengar
+De flesta filerna på en webbplats uppdateras inte speciellt ofta, om ens någonsin, efter att de väl publicerats. Exempelvis bilder, stilmallar och javascript uppdateras väldigt sällan.
+Genom att låta webbplatsen instruera webbläsaren om dessa filers bäst före-datum behöver inte alla filer skickas med vid varje ny anslutning till webbplatsen – detta har potential att spara mycket trafik för servern och ge snabbare sidladdning för besökaren.
+Om webbservern dessutom komprimerar filerna innan de skickas över till besökaren så sparas ännu mer tid och bandbredd. Ofta kan stilmallarna och javascripten på en webbplats komprimeras med tiotals procent och i vissa fall med 95%. 
 
-##Snabba webbplatser ï¿½r en fï¿½rdel inom sï¿½kmotoroptimering
+##Snabba webbplatser är en fördel inom sökmotoroptimering
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/analytics-anslutningshastighet.png)
  
-Google har sedan 2009 fokuserat pï¿½ prestanda genom en vy ï¿½ver prestanda i Googles Verktyg fï¿½r Webbansvariga. I nya versionen av Google Analytics finns ett ï¿½nnu bï¿½ttre stï¿½d (se bild ovan) fï¿½r att utvï¿½rdera webbplatsers prestanda sett frï¿½n faktiska besï¿½kares upplevelse.
-Utï¿½ver detta jobbar de pï¿½ att webbutvecklare ska optimera webbplatser genom att kontrollera webbplatser via Google Page Speed sï¿½ inga onï¿½diga misstag drabbar besï¿½karna.
-Google har fï¿½r vana att inte sï¿½ga speciellt mycket om vad som gï¿½r att en sida kommer hï¿½gt i sï¿½kresultatsidorna, mer ï¿½n att det ska lï¿½na sig att ha en hï¿½g kvalitet. Det ï¿½r ingen vild gissning att en hï¿½gpresterande webbplats har en klar fï¿½rdel.
+Google har sedan 2009 fokuserat på prestanda genom en vy över prestanda i Googles Verktyg för Webbansvariga. I nya versionen av Google Analytics finns ett ännu bättre stöd (se bild ovan) för att utvärdera webbplatsers prestanda sett från faktiska besökares upplevelse.
+Utöver detta jobbar de på att webbutvecklare ska optimera webbplatser genom att kontrollera webbplatser via Google Page Speed så inga onödiga misstag drabbar besökarna.
+Google har för vana att inte säga speciellt mycket om vad som gör att en sida kommer högt i sökresultatsidorna, mer än att det ska löna sig att ha en hög kvalitet. Det är ingen vild gissning att en högpresterande webbplats har en klar fördel.
 
-##Beskriv informationen korrekt och hjï¿½lp besï¿½karen mer
+##Beskriv informationen korrekt och hjälp besökaren mer
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/microformat.png)
 
-Det finns mï¿½nga nyttor med att semantiskt beskriva informationen pï¿½ en webbplats. Ett exempel finns i bilden ovan dï¿½r besï¿½karen vid en Google-sï¿½kning fï¿½r utï¿½kad vï¿½gledning frï¿½n sidorna som listas bland sï¿½ktrï¿½ffarna.
-En annan nytta med samma lï¿½sning ï¿½r att besï¿½karen vï¿½l inne pï¿½ nï¿½gon av dessa sidor kan importera respektive evenemang till sin egen kalender i datorn.
-Dessa instruktioner till sï¿½kmotorerna och webblï¿½sarna behï¿½ver inte pï¿½verka en webbsidas utseende.
+Det finns många nyttor med att semantiskt beskriva informationen på en webbplats. Ett exempel finns i bilden ovan där besökaren vid en Google-sökning får utökad vägledning från sidorna som listas bland sökträffarna.
+En annan nytta med samma lösning är att besökaren väl inne på någon av dessa sidor kan importera respektive evenemang till sin egen kalender i datorn.
+Dessa instruktioner till sökmotorerna och webbläsarna behöver inte påverka en webbsidas utseende.
 Det finns ett flertal typer av information som kan beskrivas, exempelvis:
- * Kalenderhï¿½ndelser
+ * Kalenderhändelser
  * Kontaktinformation
  * Geografisk plats
  * Recensioner
 
-Flertalet av de stï¿½rsta sï¿½kmotorerna har gï¿½tt samman om [www.schema.org](http://www.schema.org ) som en standard fï¿½r att beskriva den data som publiceras och hjï¿½lpa webbplatsï¿½gare att gï¿½ra rï¿½tt.
+Flertalet av de största sökmotorerna har gått samman om [www.schema.org](http://www.schema.org ) som en standard för att beskriva den data som publiceras och hjälpa webbplatsägare att göra rätt.
  
-##Verktyg fï¿½r utvï¿½rdering
-Nedan finner du exempel pï¿½ verktyg fï¿½r att fï¿½ en bild ï¿½ver fï¿½rbï¿½ttringspotential under utvecklingsfasen eller optimering av en befintlig webbplats.
+##Verktyg för utvärdering
+Nedan finner du exempel på verktyg för att få en bild över förbättringspotential under utvecklingsfasen eller optimering av en befintlig webbplats.
 ###Google Webmaster Tools
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/webmaster-tools-prestanda.png)
  
- ï¿½nskvï¿½rt referensvï¿½rde: 1,5 sekunder eller mindre.
+ Önskvärt referensvärde: 1,5 sekunder eller mindre.
 
-Google Webmaster Tools har en vy fï¿½r en webbplats prestanda och en ï¿½versikt fï¿½r utvecklingen ï¿½ver tid av tiden det tar att ladda in sidor. I somliga fall kompletteras grafen med en lista med sidor och hur lï¿½ng tid de tar att ladda in.
+Google Webmaster Tools har en vy för en webbplats prestanda och en översikt för utvecklingen över tid av tiden det tar att ladda in sidor. I somliga fall kompletteras grafen med en lista med sidor och hur lång tid de tar att ladda in.
 
 ###Google Analytics
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/google-page-speed.png)
 
- ï¿½nskvï¿½rt referensvï¿½rde: 1,5 sekunder eller mindre.
+ Önskvärt referensvärde: 1,5 sekunder eller mindre.
 
-Den nya versionen av Google Analytics har en vy fï¿½r anslutningshastighet. Dï¿½r kan man dels se utveckling ï¿½ver tid och ï¿½ven sortera fram en lista med de lï¿½ngsammaste sidorna. Vï¿½rt att tï¿½nka pï¿½ ï¿½r att sidor kan av naturlig anledning ha olika tyngd och dï¿½rmed ta olika tid att ladda hem.
-Som alltid med Google Analytics ï¿½r det frï¿½mst trenden som ï¿½r intressant och till viss del att fï¿½ fram en lista pï¿½ sidor som i detta fallet kanske kan optimeras.
+Den nya versionen av Google Analytics har en vy för anslutningshastighet. Där kan man dels se utveckling över tid och även sortera fram en lista med de långsammaste sidorna. Värt att tänka på är att sidor kan av naturlig anledning ha olika tyngd och därmed ta olika tid att ladda hem.
+Som alltid med Google Analytics är det främst trenden som är intressant och till viss del att få fram en lista på sidor som i detta fallet kanske kan optimeras.
 
 ###Google Page Speed
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/google-page-speed.png)
 
-Kï¿½rs lï¿½mpligen i Google Chrome men finns ï¿½ven som webblï¿½sartillï¿½gg fï¿½r Firefox.
+Körs lämpligen i Google Chrome men finns även som webbläsartillägg för Firefox.
 
- ï¿½nskvï¿½rt referensvï¿½rde: 90/100 eller mer (med tillï¿½ggets standardinstï¿½llningar).
+ Önskvärt referensvärde: 90/100 eller mer (med tilläggets standardinställningar).
 
-Detta tillï¿½gg tittar pï¿½ ett flertal faktorer fï¿½r att snabba upp en webbsida. Klickar man pï¿½ respektive rubrik fï¿½r man listor pï¿½ problem och vad som fï¿½reslï¿½s som lï¿½sning.
+Detta tillägg tittar på ett flertal faktorer för att snabba upp en webbsida. Klickar man på respektive rubrik får man listor på problem och vad som föreslås som lösning.
 
-###YSlow frï¿½n Yahoo!
+###YSlow från Yahoo!
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/yslow.png)
 
-Tillï¿½gg fï¿½r Firefox.
+Tillägg för Firefox.
 
- ï¿½nskvï¿½rt referensvï¿½rde: Grade B, eller minst 85/100.
+ Önskvärt referensvärde: Grade B, eller minst 85/100.
 
-YSlow ger betyg mellan A till F pï¿½ ett flertal olika bedï¿½mningsgrunder och ett ï¿½vergripande betyg. Fï¿½rutom att lista vilka resurser som anvï¿½nds, statistik om cache-hantering sï¿½ finns ocksï¿½ en del verktyg fï¿½r att utvï¿½rdera om bilder kan optimeras eller om det gï¿½r att minifiera stilmallar och javascript. 
+YSlow ger betyg mellan A till F på ett flertal olika bedömningsgrunder och ett övergripande betyg. Förutom att lista vilka resurser som används, statistik om cache-hantering så finns också en del verktyg för att utvärdera om bilder kan optimeras eller om det går att minifiera stilmallar och javascript. 
 
 ###Slowcop.com
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/slowcop.png)
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/slowcop-timeline.png)
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/slowcop-issues.png)
 
-Slowcop ger en sammanstï¿½llning ï¿½ver potentiella prestandaproblem och ett betyg, 78/100 i exemplet till hï¿½ger.
+Slowcop ger en sammanställning över potentiella prestandaproblem och ett betyg, 78/100 i exemplet till höger.
 
- ï¿½nskvï¿½rt referensvï¿½rde: 95/100 eller mer.
+ Önskvärt referensvärde: 95/100 eller mer.
 
-Hï¿½r fï¿½r man reda pï¿½ antalet filer som laddas hem, total storlek pï¿½ nerladdning och tiden det tar att ladda hem allt material fï¿½r Slowcop.
-Strax under visas en tidslinje upp ï¿½ver den kï¿½ av filer som behï¿½ver laddas hem fï¿½r att visa webbsidan. 
-Denna kï¿½ ska fï¿½rstï¿½s vara sï¿½ kort som mï¿½jligt.
-Det ï¿½r ï¿½ven vï¿½rt att kontrollera andelen av lila fï¿½rg stapeln dï¿½ det kan indikera servertekniska problem att fï¿½ ivï¿½g informationen till besï¿½karen.
-Dï¿½refter kommer en lista med problem upp sorterat efter hur allvarligt problemet ï¿½r. Respektive rubrik kan man klicka pï¿½ fï¿½r mer detaljer om ï¿½nskvï¿½rda ï¿½tgï¿½rder.
+Här får man reda på antalet filer som laddas hem, total storlek på nerladdning och tiden det tar att ladda hem allt material för Slowcop.
+Strax under visas en tidslinje upp över den kö av filer som behöver laddas hem för att visa webbsidan. 
+Denna kö ska förstås vara så kort som möjligt.
+Det är även värt att kontrollera andelen av lila färg stapeln då det kan indikera servertekniska problem att få iväg informationen till besökaren.
+Därefter kommer en lista med problem upp sorterat efter hur allvarligt problemet är. Respektive rubrik kan man klicka på för mer detaljer om önskvärda åtgärder.
  
 ###lori (Life-of-request info)
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/UI/lori.png)
 
-Lori ï¿½r ett tillï¿½gg fï¿½r Firefox fï¿½r att se laddningstid pï¿½ en webbplats. Den lï¿½mpar sig bï¿½de fï¿½r utvecklare och nï¿½r bestï¿½llaren verifierar en levererad webbapplikation. 
+Lori är ett tillägg för Firefox för att se laddningstid på en webbplats. Den lämpar sig både för utvecklare och när beställaren verifierar en levererad webbapplikation. 
 
- ï¿½nskvï¿½rt referensvï¿½rde: 0.2 s, 2.0 s och 800KB eller mindre.
+ Önskvärt referensvärde: 0.2 s, 2.0 s och 800KB eller mindre.
 
-Fï¿½r varje sidvisning visar den informationen markerad med orange i ovan bild, nï¿½mligen frï¿½n vï¿½nster:
- * Tiden innan den fï¿½rsta datan tas emot frï¿½n webbservern. Det indikerar tiden fï¿½r nï¿½r webblï¿½saren ges chansen att bï¿½rja presentera nï¿½got fï¿½r besï¿½karen.
- * Tid det tog innan sidan var presenterad fullstï¿½ndigt, alltsï¿½ sidladdningstid.
- * Storleken pï¿½ allt material som behï¿½vs fï¿½r att presentera sidan.
- * Antalet fï¿½rfrï¿½gningar till filer. Detta vï¿½rde fï¿½r gï¿½rna vara lï¿½gt, men har dock visat sig lite otillfï¿½rlitligt och inte lï¿½ngre sï¿½rskilt relevant.
+För varje sidvisning visar den informationen markerad med orange i ovan bild, nämligen från vänster:
+ * Tiden innan den första datan tas emot från webbservern. Det indikerar tiden för när webbläsaren ges chansen att börja presentera något för besökaren.
+ * Tid det tog innan sidan var presenterad fullständigt, alltså sidladdningstid.
+ * Storleken på allt material som behövs för att presentera sidan.
+ * Antalet förfrågningar till filer. Detta värde får gärna vara lågt, men har dock visat sig lite otillförlitligt och inte längre särskilt relevant.
 
-Tï¿½nk pï¿½ att vï¿½rdena avspeglar hur din webblï¿½sare ï¿½r konfigurerar. Bland annat hï¿½nder det att det fï¿½rsta vï¿½rdet ï¿½r noll dï¿½ sidan hï¿½mtades frï¿½n den lokala cachen.
+Tänk på att värdena avspeglar hur din webbläsare är konfigurerar. Bland annat händer det att det första värdet är noll då sidan hämtades från den lokala cachen.

@@ -1,17 +1,17 @@
 
-1. Konfiguration sï¿½ att Liferay anvï¿½nder en JNDI resurs i Tomcat.
+1. Konfiguration så att Liferay använder en JNDI resurs i Tomcat.
 
-_-- OBS - enbart information, ej rekomenderat fï¿½rfaringssï¿½tt -- _
+_-- OBS - enbart information, ej rekomenderat förfaringssätt -- _
 
 # Inledning 
 
-Det gï¿½r ï¿½ven att konfigurera Liferays databas pooler som en JNDI resurs i Tomcat. 
+Det går även att konfigurera Liferays databas pooler som en JNDI resurs i Tomcat. 
 
-Detta kan gï¿½ras pï¿½ tvï¿½ sï¿½tt, antingen som en lokal resurs direkt i ROOT.xml eller som en global resurs i server.xml. Sï¿½tter man upp det som en global resurs sï¿½ kan fristï¿½ende portlets anvï¿½nda denna resurs.
+Detta kan göras på två sätt, antingen som en lokal resurs direkt i ROOT.xml eller som en global resurs i server.xml. Sätter man upp det som en global resurs så kan fristående portlets använda denna resurs.
 
-Det ï¿½r det andra fallet med en global jndi resurs som beskrivs nedan.
+Det är det andra fallet med en global jndi resurs som beskrivs nedan.
 
-# Steg fï¿½r steg instruktion 
+# Steg för steg instruktion 
 
 *1. Skapa en global JNDI resurs i Tomcat.*
 
@@ -38,7 +38,7 @@ Det ï¿½r det andra fallet med en global jndi resurs som beskrivs nedan.
     ...
     
 
-*2. Tillgï¿½ngliggï¿½r resursen fï¿½r Liferay*
+*2. Tillgängliggör resursen för Liferay*
 
 
     <TOMCAT_HOME>/conf/Catalina/localhost/ROOT.xml
@@ -51,7 +51,7 @@ Det ï¿½r det andra fallet med en global jndi resurs som beskrivs nedan.
     </Context>
     
 
-*3. Configurera Liferay att anvï¿½nda db-poolen*
+*3. Configurera Liferay att använda db-poolen*
 
 
     <LIFERAY_HOME>/portal-ext.properties
@@ -64,11 +64,11 @@ Det ï¿½r det andra fallet med en global jndi resurs som beskrivs nedan.
 
 ----
 
-Nï¿½r detta ï¿½r gjort ï¿½r det mï¿½jligt att lï¿½ta dina egna portlets koppla upp sig mot denna globala JNDI resurs ocksï¿½. 
+När detta är gjort är det möjligt att låta dina egna portlets koppla upp sig mot denna globala JNDI resurs också. 
 
-Fï¿½rfaringssï¿½ttet ï¿½r precis samma som nï¿½r man satt upp en separat global JNDI dbpool, fast hï¿½r kopplar man mot JDNI namnet som Liferay anvï¿½nder. 
+Förfaringssättet är precis samma som när man satt upp en separat global JNDI dbpool, fast här kopplar man mot JDNI namnet som Liferay använder. 
 
-*4. Tillgï¿½ngliggï¿½r resursen fï¿½r dina portlets*
+*4. Tillgängliggör resursen för dina portlets*
 
 
     <TOMCAT_HOME>/conf/context.xml

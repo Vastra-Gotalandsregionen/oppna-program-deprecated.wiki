@@ -2,43 +2,43 @@
 
 
 
-#Krav pï¿½ webblï¿½sare
+#Krav på webbläsare
 
 ##Sammanfattning
-_Detta dokument innehï¿½ller riktlinjer fï¿½r vilka krav som stï¿½lls pï¿½ webblï¿½sare fï¿½r att de ska erhï¿½lla full funktionalitet och presentationskvalitet nï¿½r de anvï¿½nds med webblï¿½sningar inom ï¿½ppna program. Dokumentet innehï¿½ller ï¿½ven exempel pï¿½ aktuella webblï¿½sare som lever upp till dessa krav och som man dï¿½rfï¿½r ska basera funktionstest i webblï¿½sare pï¿½._
+_Detta dokument innehåller riktlinjer för vilka krav som ställs på webbläsare för att de ska erhålla full funktionalitet och presentationskvalitet när de används med webblösningar inom Öppna program. Dokumentet innehåller även exempel på aktuella webbläsare som lever upp till dessa krav och som man därför ska basera funktionstest i webbläsare på._
 
-_Dokumentets mï¿½lgrupp bestï¿½r i fï¿½rsta hand av bestï¿½llare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratï¿½rer som vill kontrollera att det de levererar hï¿½ller ï¿½nskad kvalitet. Relativt goda kunskaper om grï¿½nssnittsprogrammering fï¿½rutsï¿½tts._
+_Dokumentets målgrupp består i första hand av beställare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratörer som vill kontrollera att det de levererar håller önskad kvalitet. Relativt goda kunskaper om gränssnittsprogrammering förutsätts._
 
 ##Inledning
-Utvecklingen av webblï¿½sare gï¿½r allt mer mot bï¿½ttre stï¿½d fï¿½r de ï¿½ppna standarder som ingï¿½r i [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform ), ï¿½ven kallade webbstandarder. Dï¿½rfï¿½r ska ï¿½ven all grï¿½nssnittsrelaterad kod anvï¿½nda sig av webbstandarder och undvika proprietï¿½ra eller icke standardiserade element, attribut eller egenskaper.
+Utvecklingen av webbläsare går allt mer mot bättre stöd för de öppna standarder som ingår i [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform ), även kallade webbstandarder. Därför ska även all gränssnittsrelaterad kod använda sig av webbstandarder och undvika proprietära eller icke standardiserade element, attribut eller egenskaper.
 
-Genom att separera all grï¿½nssnittskod i tre lager ï¿½ struktur och innehï¿½ll, presentation samt beteende ï¿½ blir det mï¿½jligt att bibehï¿½lla en anvï¿½ndbar och tillgï¿½nglig grundfunktionalitet ï¿½ven utan presentations- och/eller beteendelagren.
+Genom att separera all gränssnittskod i tre lager – struktur och innehåll, presentation samt beteende – blir det möjligt att bibehålla en användbar och tillgänglig grundfunktionalitet även utan presentations- och/eller beteendelagren.
 
-Fï¿½r att uppnï¿½ full funktionalitet behï¿½ver en webblï¿½sare ha fullgott stï¿½d fï¿½r fï¿½ljande:
+För att uppnå full funktionalitet behöver en webbläsare ha fullgott stöd för följande:
 
-  * *Struktur och innehï¿½ll:* [HTML 4.01](http://www.w3.org/TR/html4/ ) eller senare
+  * *Struktur och innehåll:* [HTML 4.01](http://www.w3.org/TR/html4/ ) eller senare
   * *Presentation:* [CSS 2.1](http://www.w3.org/TR/CSS21/ ) eller senare
   * *Beteende:* [DOM Level 2](http://www.w3.org/DOM/DOMTR#dom2 ) eller senare
 
-Dock ska stï¿½d fï¿½r HTML 4.01 (vilket i praktiken ï¿½ven innebï¿½r ï¿½ven [XHTML 1.0](http://www.w3.org/TR/xhtml1/ )) vara tillrï¿½ckligt fï¿½r att kunna ta del av informationen och anvï¿½nda webblï¿½sningar pï¿½ en _grundlï¿½ggande_ nivï¿½. Det finns alltsï¿½ i det fallet inga krav pï¿½ bibehï¿½llen presentation (CSS) eller kompletterande grï¿½nssnittsfunktionalitet (!JavaScript) ï¿½ det behï¿½ver inte se likadant ut eller fungera pï¿½ precis samma sï¿½tt.
+Dock ska stöd för HTML 4.01 (vilket i praktiken även innebär även [XHTML 1.0](http://www.w3.org/TR/xhtml1/ )) vara tillräckligt för att kunna ta del av informationen och använda webblösningar på en _grundläggande_ nivå. Det finns alltså i det fallet inga krav på bibehållen presentation (CSS) eller kompletterande gränssnittsfunktionalitet (!JavaScript) – det behöver inte se likadant ut eller fungera på precis samma sätt.
 
-Ingen befintlig webblï¿½sare har hundraprocentigt och helt felfritt stï¿½d fï¿½r nï¿½gon av de angivna rekommendationerna. Dï¿½rfï¿½r mï¿½ste vissa avvikelser accepteras och hanteras. Exempel pï¿½ sï¿½dana avvikelser ï¿½r det ofullstï¿½ndiga stï¿½det fï¿½r CSS 2.1 i Internet Explorer 7 och ï¿½ldre samt avsaknad av stï¿½d fï¿½r HTML5 och CSS 3 i Internet Explorer 8 och ï¿½ldre.
+Ingen befintlig webbläsare har hundraprocentigt och helt felfritt stöd för någon av de angivna rekommendationerna. Därför måste vissa avvikelser accepteras och hanteras. Exempel på sådana avvikelser är det ofullständiga stödet för CSS 2.1 i Internet Explorer 7 och äldre samt avsaknad av stöd för HTML5 och CSS 3 i Internet Explorer 8 och äldre.
 
-*Det ï¿½r viktigt att fï¿½rstï¿½ och acceptera att webblï¿½sningar inte nï¿½dvï¿½ndigtvis ser exakt likadana ut i olika webblï¿½sare. Vissa skillnader i presentation ï¿½r ofrï¿½nkomliga och helt i linje med webbens heterogenitet.*
+*Det är viktigt att förstå och acceptera att webblösningar inte nödvändigtvis ser exakt likadana ut i olika webbläsare. Vissa skillnader i presentation är ofrånkomliga och helt i linje med webbens heterogenitet.*
 
-##Aktuella webblï¿½sare
-Att namnge specifika webblï¿½sare och versioner av dem ï¿½r vanskligt eftersom utvecklingen gï¿½r snabbt. De allmï¿½nna kraven pï¿½ vad webblï¿½sare ska stï¿½dja samt en professionell bedï¿½mning kommer att behï¿½va anvï¿½ndas frï¿½n fall till fall.
+##Aktuella webbläsare
+Att namnge specifika webbläsare och versioner av dem är vanskligt eftersom utvecklingen går snabbt. De allmänna kraven på vad webbläsare ska stödja samt en professionell bedömning kommer att behöva användas från fall till fall.
 
-Det som kan sï¿½gas ï¿½r vilka webblï¿½sare som i nulï¿½get (vid detta dokuments senaste uppdatering) anses ha tillrï¿½ckligt bra stï¿½d fï¿½r webbstandarder fï¿½r att uppnï¿½ full funktionalitet och fullgod presentation.
+Det som kan sägas är vilka webbläsare som i nuläget (vid detta dokuments senaste uppdatering) anses ha tillräckligt bra stöd för webbstandarder för att uppnå full funktionalitet och fullgod presentation.
 
-Man kan dela in webblï¿½sare i olika familjer beroende pï¿½ vilken renderingsmotor de anvï¿½nder. Fï¿½ljande familjer, med exempel pï¿½ webblï¿½sare, ï¿½r tillrï¿½ckligt spridda och moderna fï¿½r att de ska vara relevanta att testa i:
+Man kan dela in webbläsare i olika familjer beroende på vilken renderingsmotor de använder. Följande familjer, med exempel på webbläsare, är tillräckligt spridda och moderna för att de ska vara relevanta att testa i:
 
   * [Gecko](http://en.wikipedia.org/wiki/Gecko_%28layout_engine%29 ) (Firefox)
   * [WebKit](http://en.wikipedia.org/wiki/WebKit ) (Chrome, Safari)
   * [Presto](http://en.wikipedia.org/wiki/Presto_%28layout_engine%29 ) (Opera)
-  * [Trident](http://en.wikipedia.org/wiki/Trident_%28layout_engine%29 ) (Internet Explorer fï¿½r Windows)
+  * [Trident](http://en.wikipedia.org/wiki/Trident_%28layout_engine%29 ) (Internet Explorer för Windows)
 
-I dagslï¿½get gï¿½ller fï¿½ljande "basversioner" av olika webblï¿½sare som ingï¿½r i dessa familjer:
+I dagsläget gäller följande "basversioner" av olika webbläsare som ingår i dessa familjer:
 
   * Firefox 4
   * Chrome 14
@@ -46,44 +46,44 @@ I dagslï¿½get gï¿½ller fï¿½ljande "basversioner" av olika webblï¿½sare som ingï¿
   * Opera 11
   * Internet Explorer 7 (se dock separat avsnitt om Internet Explorer-versioner)
 
-I dessa versioner och senare bï¿½r sï¿½vï¿½l presentation som funktionalitet vara fullgod, med undantag fï¿½r Internet Explorer (se nedan). Nyare versioner, eller helt nya webblï¿½sare som inte nï¿½mns hï¿½r, bï¿½r inte framkalla problem sï¿½vida inte deras stï¿½d fï¿½r webbstandarder fï¿½rsï¿½mras, vilket fï¿½r anses som mindre troligt.
+I dessa versioner och senare bör såväl presentation som funktionalitet vara fullgod, med undantag för Internet Explorer (se nedan). Nyare versioner, eller helt nya webbläsare som inte nämns här, bör inte framkalla problem såvida inte deras stöd för webbstandarder försämras, vilket får anses som mindre troligt.
 
 ## Internet Explorer-versioner 
-Det ï¿½r inte fï¿½rrï¿½n i version 9 som IE har fï¿½tt acceptabelt stï¿½d fï¿½r [HTML5](http://www.w3.org/TR/html5/ ) och [CSS 3](http://www.w3.org/Style/CSS/current-work ). Uppgraderingstakten fï¿½r IE ï¿½r dessutom betydligt lï¿½ngsammare ï¿½n fï¿½r ï¿½vriga webblï¿½sare, vilket gï¿½r att ï¿½ldre versioner fortfarande anvï¿½nds av relativt mï¿½nga, beroende pï¿½ vilken mï¿½lgrupp man har. Det innebï¿½r att ï¿½ldre versioner av IE blir specialfall som man kan hantera pï¿½ olika sï¿½tt.
+Det är inte förrän i version 9 som IE har fått acceptabelt stöd för [HTML5](http://www.w3.org/TR/html5/ ) och [CSS 3](http://www.w3.org/Style/CSS/current-work ). Uppgraderingstakten för IE är dessutom betydligt långsammare än för övriga webbläsare, vilket gör att äldre versioner fortfarande används av relativt många, beroende på vilken målgrupp man har. Det innebär att äldre versioner av IE blir specialfall som man kan hantera på olika sätt.
 
-  1.  Godta skï¿½nhetsfel och avsaknad av visuella "finesser" som rundade hï¿½rn, fallskuggor, toningar med mera
-  1.  Anvï¿½nd lï¿½sningar som [CSS3 PIE](http://css3pie.com/ ) fï¿½r att emulera vissa delar av CSS 3
-  1.  Implementera rundade hï¿½rn och andra visuella effekter som bygger pï¿½ CSS 3 pï¿½ gammaldags sï¿½tt med extra HTML-element och bilder
+  1.  Godta skönhetsfel och avsaknad av visuella "finesser" som rundade hörn, fallskuggor, toningar med mera
+  1.  Använd lösningar som [CSS3 PIE](http://css3pie.com/ ) för att emulera vissa delar av CSS 3
+  1.  Implementera rundade hörn och andra visuella effekter som bygger på CSS 3 på gammaldags sätt med extra HTML-element och bilder
 
-Vilken strategi man vï¿½ljer beror pï¿½ mï¿½lgrupp och hur viktigt det ï¿½r att den visuella formen bibehï¿½lls. En generell rekommendation ï¿½r ï¿½ndï¿½ att sï¿½ lï¿½ngt det ï¿½r mï¿½jligt acceptera att webblï¿½sningar inte kommer att se lika bra ut i ï¿½ldre webblï¿½sare. Det sparar tid vid utvecklingen och snabbar upp webblï¿½sningen fï¿½r besï¿½karen eftersom man inte behï¿½ver implementera hack och skriptberoende lï¿½sningar som tar tid att ladda ned och rendera.
+Vilken strategi man väljer beror på målgrupp och hur viktigt det är att den visuella formen bibehålls. En generell rekommendation är ändå att så långt det är möjligt acceptera att webblösningar inte kommer att se lika bra ut i äldre webbläsare. Det sparar tid vid utvecklingen och snabbar upp webblösningen för besökaren eftersom man inte behöver implementera hack och skriptberoende lösningar som tar tid att ladda ned och rendera.
 
-## ï¿½ldre webblï¿½sare 
-Fï¿½r ï¿½ldre webblï¿½sare gï¿½ller generellt att de antingen visar grï¿½nssnittet med vissa skï¿½nhetsfel eller att de visar grï¿½nssnittet helt utan extern form, det vill sï¿½ga enbart baserat pï¿½ sina egna fï¿½rdefinierade stilmallar. ï¿½ldre versioner av Firefox, Chrome, Safari och Opera ï¿½n de som anges som basversioner ger i mï¿½nga fall acceptabel funktionalitet och presentation.
+## Äldre webbläsare 
+För äldre webbläsare gäller generellt att de antingen visar gränssnittet med vissa skönhetsfel eller att de visar gränssnittet helt utan extern form, det vill säga enbart baserat på sina egna fördefinierade stilmallar. Äldre versioner av Firefox, Chrome, Safari och Opera än de som anges som basversioner ger i många fall acceptabel funktionalitet och presentation.
 
-Nedlagda webblï¿½sare som Netscape 4 och Internet Explorer fï¿½r Mac OS nï¿½r inte upp till den nivï¿½ som krï¿½vs fï¿½r full funktionalitet och fullgod presentation. Dï¿½rfï¿½r blir deras funktionalitet begrï¿½nsad till den som uppnï¿½s med enbart HTML-lagret.
+Nedlagda webbläsare som Netscape 4 och Internet Explorer för Mac OS når inte upp till den nivå som krävs för full funktionalitet och fullgod presentation. Därför blir deras funktionalitet begränsad till den som uppnås med enbart HTML-lagret.
 
-Internet Explorer 6 har inte heller det stï¿½d fï¿½r webbstandarder som krï¿½vs av en modern webblï¿½sare, men den anvï¿½nds av tillrï¿½ckligt mï¿½nga fï¿½r att det ï¿½r vï¿½rt att kontrollera att grï¿½nssnittet ï¿½tminstone fungerar hjï¿½lpligt i den. Skï¿½nhetsfel ï¿½r godtagbara.
+Internet Explorer 6 har inte heller det stöd för webbstandarder som krävs av en modern webbläsare, men den används av tillräckligt många får att det är värt att kontrollera att gränssnittet åtminstone fungerar hjälpligt i den. Skönhetsfel är godtagbara.
 
-Mer information om denna typ av strategi fï¿½r webblï¿½sarstï¿½d finns i [Graded Browser Support](http://yuilibrary.com/yui/docs/tutorials/gbs/ ) pï¿½ Yahoo! Developer Network.
+Mer information om denna typ av strategi för webbläsarstöd finns i [Graded Browser Support](http://yuilibrary.com/yui/docs/tutorials/gbs/ ) på Yahoo! Developer Network.
 
-Inga versioner av nï¿½gon webblï¿½sare ska medvetet utestï¿½ngas.
+Inga versioner av någon webbläsare ska medvetet utestängas.
 
 ##Tolkning av resultaten
-Eventuella problem som uppstï¿½r vid testning i webblï¿½sare kan delas in i tvï¿½ grupper ï¿½ skï¿½nhetsfel och funktionsfel ï¿½ dï¿½r funktionsfel ï¿½r betydligt allvarligare ï¿½n skï¿½nhetsfel.
+Eventuella problem som uppstår vid testning i webbläsare kan delas in i två grupper – skönhetsfel och funktionsfel – där funktionsfel är betydligt allvarligare än skönhetsfel.
 
 ###Funktionsfel
-Med funktionsfel avses problem som leder till att den som anvï¿½nder den aktuella webblï¿½saren inte pï¿½ ett tillfredsstï¿½llande sï¿½tt kan ta del av den information eller utfï¿½ra de uppgifter som webblï¿½sningen tillhandahï¿½ller.
+Med funktionsfel avses problem som leder till att den som använder den aktuella webbläsaren inte på ett tillfredsställande sätt kan ta del av den information eller utföra de uppgifter som webblösningen tillhandahåller.
 
-###Skï¿½nhetsfel
-Med skï¿½nhetsfel avses problem som leder till att webblï¿½sningens visuella presentation i den aktuella webblï¿½saren inte ï¿½r optimal. Observera att smï¿½rre skillnader i presentation, sï¿½rskilt nï¿½r det gï¿½ller textuppritning, ï¿½r oundvikliga nï¿½r man jï¿½mfï¿½r olika webblï¿½sare pï¿½ olika plattformar.
+###Skönhetsfel
+Med skönhetsfel avses problem som leder till att webblösningens visuella presentation i den aktuella webbläsaren inte är optimal. Observera att smärre skillnader i presentation, särskilt när det gäller textuppritning, är oundvikliga när man jämför olika webbläsare på olika plattformar.
 
-##ï¿½tgï¿½rdande av fel
+##Åtgärdande av fel
 
 ###Funktionsfel
-Funktionsfel skall ï¿½tgï¿½rdas.
+Funktionsfel skall åtgärdas.
 
-###Skï¿½nhetsfel
-Skï¿½nhetsfel som innebï¿½r fï¿½rsï¿½mrad lï¿½sbarhet eller tillgï¿½nglighet *skall* ï¿½tgï¿½rdas. ï¿½vriga skï¿½nhetsfel _bï¿½r_ ï¿½tgï¿½rdas.
+###Skönhetsfel
+Skönhetsfel som innebär försämrad läsbarhet eller tillgänglighet *skall* åtgärdas. Övriga skönhetsfel _bör_ åtgärdas.
 
 ##Referenser
   1.  HTML 4.01: http://www.w3.org/TR/html4/

@@ -2,28 +2,28 @@
 # Databas konfiguration med JNDI i Liferay-Tomcat 
 
 # Inledning 
-*OBS:* Nedanstï¿½ende beskrivning ï¿½r endast tillï¿½mplig om man har portlets som behï¿½ver en databaskoppling. Annars kan man hoppa ï¿½ver denna beskrivning.
+*OBS:* Nedanstående beskrivning är endast tillämplig om man har portlets som behöver en databaskoppling. Annars kan man hoppa över denna beskrivning.
 
-Liferay anvï¿½nder sig av tvï¿½ poolade kopplingar till databasen. Dessa konfigureras i portal-ext.properties och skapas internt vid uppstart av servern.
+Liferay använder sig av två poolade kopplingar till databasen. Dessa konfigureras i portal-ext.properties och skapas internt vid uppstart av servern.
 
-Den fï¿½rsta poolen anvï¿½nds fï¿½r snabba frï¿½gor, (enbart counter servicen, som hï¿½mtar id nï¿½r ett nya objekt skall skapas), medan den andra anvï¿½nds fï¿½r allting annat.
+Den första poolen används för snabba frågor, (enbart counter servicen, som hämtar id när ett nya objekt skall skapas), medan den andra används för allting annat.
 
-Denna uppdelning gï¿½rs fï¿½r att en lï¿½ngsam lï¿½sning inte skall stoppa upp en snabb skrivning. Man har ï¿½ven mï¿½jlighet att konfigurera dessa pooler olika fï¿½r att trimma installationen efter hur den anvï¿½nds.
+Denna uppdelning görs för att en långsam läsning inte skall stoppa upp en snabb skrivning. Man har även möjlighet att konfigurera dessa pooler olika för att trimma installationen efter hur den används.
 
-Portlets som skapats med Liferays servicebuilder kommer automatiskt att kopplas mot dessa pooler, sï¿½ dï¿½ fungerar detta direkt. Men om portleten tagits fram fristï¿½ende frï¿½n Liferay sï¿½ behï¿½ver miljï¿½n konfigureras sï¿½ att ï¿½ven dessa kan anvï¿½nda en gemensam poolad koppling till databasen.
+Portlets som skapats med Liferays servicebuilder kommer automatiskt att kopplas mot dessa pooler, så då fungerar detta direkt. Men om portleten tagits fram fristående från Liferay så behöver miljön konfigureras så att även dessa kan använda en gemensam poolad koppling till databasen.
 
-I RegionPortalen har vi valt att lï¿½gga in en gemensam databas pool fï¿½r egna portlet separerad frï¿½n Liferays pooler fï¿½r att pï¿½ ett tydligt sï¿½tt kunna separera ansvar och konfiguration.
+I RegionPortalen har vi valt att lägga in en gemensam databas pool för egna portlet separerad från Liferays pooler för att på ett tydligt sätt kunna separera ansvar och konfiguration.
 
 
-# Uppsï¿½ttning av databas pool fï¿½r Portlets 
+# Uppsättning av databas pool för Portlets 
 
-Steg 1 - 3 utfï¿½rs av Portal administratï¿½ren.
+Steg 1 - 3 utförs av Portal administratören.
 
-Steg 4 - 5 utfï¿½rs av Portlet utvecklaren.
+Steg 4 - 5 utförs av Portlet utvecklaren.
 
-*OBS:* Om du sï¿½tter upp detta lokalt fï¿½r utveckling och anvï¿½nder *eclipse* sï¿½ kan det vara nï¿½dvï¿½ndigt att 'server.xml' och 'context.xml' som omnï¿½mns nedan mï¿½ste vara de som finns under den lokala 'workspace' foldern/Servers/'eclipse namn pï¿½ servern'. Om du fï¿½r problem med att du inte kan starta servern p.g.a. out-of-synch sï¿½ ï¿½ppna Project Explorer och markera servern dï¿½r och gï¿½r refresh.
+*OBS:* Om du sätter upp detta lokalt för utveckling och använder *eclipse* så kan det vara nödvändigt att 'server.xml' och 'context.xml' som omnämns nedan måste vara de som finns under den lokala 'workspace' foldern/Servers/'eclipse namn på servern'. Om du får problem med att du inte kan starta servern p.g.a. out-of-synch så öppna Project Explorer och markera servern där och gör refresh.
 
-*1. Gï¿½r pool hanteraren (c3p0) tillgï¿½nglig fï¿½r Tomcat*
+*1. Gör pool hanteraren (c3p0) tillgänglig för Tomcat*
 
 
     cp <TOMCAT_HOME>/webapps/ROOT/WEB-INF/lib/c3p0.jar <TOMCAT_HOME>/lib/ext/
@@ -54,9 +54,9 @@ Steg 4 - 5 utfï¿½rs av Portlet utvecklaren.
     </GlobalNamingResources>
     
 
-OBS! Fyll i vï¿½rden fï¿½r ' username, password, host, port, database '
+OBS! Fyll i värden för ' username, password, host, port, database '
 
-*3. Tillgï¿½ngliggï¿½r denna resurs fï¿½r portlets*
+*3. Tillgängliggör denna resurs för portlets*
 
 
     <TOMCAT_HOME>/conf/context.xml
@@ -92,7 +92,7 @@ OBS! Fyll i vï¿½rden fï¿½r ' username, password, host, port, database '
 
     .../resources/local-jpa-infrastructure-configuration.xml
      
-eller i nï¿½gon fil som lï¿½ses upp under Springs context initialisering.
+eller i någon fil som läses upp under Springs context initialisering.
 
     ...
     <bean id="dataSource"
@@ -104,4 +104,4 @@ eller i nï¿½gon fil som lï¿½ses upp under Springs context initialisering.
 
 ----
 
- [ Tomcat ]  ( Tomcat ) (i)(pool)(databas)(Liferayï¿½s)(av)(Konfiguration)(JNDI_Liferay)
+ [ Tomcat ]  ( Tomcat ) (i)(pool)(databas)(Liferay’s)(av)(Konfiguration)(JNDI_Liferay)
