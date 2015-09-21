@@ -34,16 +34,17 @@
 
 ## Förkortningar och termer  
 
-|| *Förkortning* || *Betydelse* ||
-|| VGR || Västra Götalandsregionen ||
-|| SSL || Stockholms Läns Landsting ||
-|| 3R || Samarbete mellan tre regioner; VGR, Region Skåne och SLL ||
-|| RIV || Regelverk för interoperabilitet i vården ||
-|| BIF || Bastjänster för informationsförsörjning ||
-|| MIM || Meddelandeinformationsmodell, begrepp från RIV ||
-|| OSOA || Open Service Oriented Architecture - Organisationen bakom bland annat SCA ||
-|| SCA || Service Component Architecture ||
-|| SKL || Sveriges Kommuner och Landsting ||
+| *Förkortning* | *Betydelse* |
+| --- | --- |
+| VGR | Västra Götalandsregionen |
+| SSL | Stockholms Läns Landsting |
+| 3R | Samarbete mellan tre regioner; VGR, Region Skåne och SLL |
+| RIV | Regelverk för interoperabilitet i vården |
+| BIF | Bastjänster för informationsförsörjning |
+| MIM | Meddelandeinformationsmodell, begrepp från RIV |
+| OSOA | Open Service Oriented Architecture - Organisationen bakom bland annat SCA |
+| SCA | Service Component Architecture |
+| SKL | Sveriges Kommuner och Landsting |
 
 
 ## Bakgrund 
@@ -61,18 +62,21 @@ Se även  [ Introduktion_till_RA ]  ( Introduktion_till_RA )  för övergripande sy
 
 ## Referenser 
 ### Allmänt 
-|| *Organisation* || *Dokument* || *Beskrivning* ||
-|| 3R || [Modell_Referensarkitektur_oppna_program.EAP](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Logisk_arkitektur/Modell_Referensarkitektur_oppna_program.EAP ) || Modell för referensarkitektur. Formatet är specifikt för produkten Enterprise Architect. Produktsida: http://www.sparxsystems.com.au/products/. Gratis "Viewer" kan laddas ner här: http://www.sparxsystems.com.au/bin/EALite.exe ||
+| *Organisation* | *Dokument* | *Beskrivning* |
+| --- | --- | --- |
+| 3R | [Modell_Referensarkitektur_oppna_program.EAP](https://github.com/Vastra-Gotalandsregionen/oppna-program/raw/gh-pages/reference-architecture/trunk/docs/Logisk_arkitektur/Modell_Referensarkitektur_oppna_program.EAP ) | Modell för referensarkitektur. Formatet är specifikt för produkten Enterprise Architect. Produktsida: http://www.sparxsystems.com.au/products/. Gratis "Viewer" kan laddas ner här: http://www.sparxsystems.com.au/bin/EALite.exe |
 
 ### Yttre arkitektur 
 
-|| *Organisation* || *Dokument* || *Beskrivning* ||
-|| Carelink || [ VIT-bokens tekniska arkitektur](http://www.carelink.se/utvecklingsarbete/sakerhet/nationell_arkitektur/vit-bokens_tekniska_arkit/ ) || VIT-bokens tekniska arkitektur (T-boken) är en övergripande teknisk anvisning framtagen av sjukvårdsrådgivningen/Carelink på uppdrag av SKLs arkitekturledning. T-boken är i sin tur en del i en övergripande arkitektur som täcker perspektiven Verksamhet, Information och Teknik - den s.k. VIT-boken. T-boken innehåller bl a en referensarkitektur som den yttre arkitekturen är baserad på. ||
+| *Organisation* | *Dokument* | *Beskrivning* |
+| --- | --- | --- |
+| Carelink | [ VIT-bokens tekniska arkitektur](http://www.carelink.se/utvecklingsarbete/sakerhet/nationell_arkitektur/vit-bokens_tekniska_arkit/ ) | VIT-bokens tekniska arkitektur (T-boken) är en övergripande teknisk anvisning framtagen av sjukvårdsrådgivningen/Carelink på uppdrag av SKLs arkitekturledning. T-boken är i sin tur en del i en övergripande arkitektur som täcker perspektiven Verksamhet, Information och Teknik - den s.k. VIT-boken. T-boken innehåller bl a en referensarkitektur som den yttre arkitekturen är baserad på. |
 
 ### Inre arkitektur 
 
-|| *Organisation* || *Dokument* || *Beskrivning* ||
-|| OSOA || [SCA](http://www.osoa.org/display/Main/Service+Component+Architecture+Home ) || Innehåller ett antal specifikationer kring SCA. ||
+| *Organisation* | *Dokument* | *Beskrivning* |
+| --- | --- | --- |
+| OSOA | [SCA](http://www.osoa.org/display/Main/Service+Component+Architecture+Home ) | Innehåller ett antal specifikationer kring SCA. |
 
 Se  [ Introduktion_till_RA ]  ( Introduktion_till_RA )  för länkar till övriga dokument inom referensarktekturen.
 

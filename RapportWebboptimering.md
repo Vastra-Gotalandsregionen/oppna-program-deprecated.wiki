@@ -10,8 +10,9 @@ undersidor om respektive bedömning kräver det.
 
 Ikoner används för att indikera om värdet är bra nog eller behöver 
 förbättras. 
-||X|| betyder att det är bra nog eller inte värt att ta tag i. ||
-||Y|| betyder att man bör fundera på att förbättra det mätvärdet.||
+|X| betyder att det är bra nog eller inte värt att ta tag i. |
+| --- | --- |
+|Y| betyder att man bör fundera på att förbättra det mätvärdet.|
 
 ## Mätvärden YYYY-MM-DD 
  * SEO Doctor: xx / 100.   

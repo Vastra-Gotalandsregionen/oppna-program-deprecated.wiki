@@ -17,10 +17,11 @@ Att en webbplats laddas in snabbt är viktigt för besökarens upplevelse, men anvä
 Förutom överföringshastigheten skiljer sig även anslutningstiden mellan en fast och en mobil internetuppkoppling.
 För en aktuell jämförelse av hur svenska folkets internetuppkopplingar beter sig kan man besöka www.bredbandskollen.se och gå in på statistik.
 Nedan är data från 2011 för olika typer av uppkopplingar baserat på de tio största leverantörerna inom respektive typ. Hastigheten är ett genomsnitt för att ladda ner små och stora filer, svarstiden är hur lång tid det tar innan någon data börjar skickas.
-|| *Typ av uppkoppling* || *Nedladdningshastighet* || *Svarstid (latens)* ||
-|| 6-8 Mbit/s ADSL || 4,4-5,3 Mbit/s || 0,04-0,07 sekunder ||
-|| 384 Kbit/s 3G || 0,07-0,31 Mbit/s || 0,2-0,9 sekunder ||
-|| Upp till 3 Mbit/s 3G || 0,67-2,1 Mbit/s || 0,14-0,3 sekunder ||
+| *Typ av uppkoppling* | *Nedladdningshastighet* | *Svarstid (latens)* |
+| --- | --- | --- |
+| 6-8 Mbit/s ADSL | 4,4-5,3 Mbit/s | 0,04-0,07 sekunder |
+| 384 Kbit/s 3G | 0,07-0,31 Mbit/s | 0,2-0,9 sekunder |
+| Upp till 3 Mbit/s 3G | 0,67-2,1 Mbit/s | 0,14-0,3 sekunder |
 
 Till detta måste man också tänka på att webbservern kommer att fördröja uppkopplingen. Tabellen ovan innebär att det för en besökare med första generationen av 3G-uppkoppling tar nästan en sekund innan den kan ta emot en fil. Är det då många filer finns det både begränsningar på hur många anslutningar som kan återanvändas och vad överföringshastigheten mäktar med.
 Det kan med andra ord ta flera minuter att ladda in en sida som använder några javascript-bibliotek, flertalet CSS-filer, några bilder och mycket text om sidan inte optimerats.

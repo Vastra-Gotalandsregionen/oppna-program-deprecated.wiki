@@ -6,8 +6,9 @@ Denna utvärdering utgår från webbplatsens startsida. Stickprov tas på undersidor
 
 Ikoner används för att indikera om värdet är bra nog eller behöver förbättras.
 
-||X|| betyder att det är bra nog eller inte värt att ta tag i. ||
-||Y|| betyder att man bör fundera på att förbättra det mätvärdet.||
+|X| betyder att det är bra nog eller inte värt att ta tag i. |
+| --- | --- |
+|Y| betyder att man bör fundera på att förbättra det mätvärdet.|
 
 ## Mätvärden 2012-05-21 
  * SEO Doctor: 85 / 100. *Y*
