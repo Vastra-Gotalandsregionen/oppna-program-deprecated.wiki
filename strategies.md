@@ -21,3 +21,7 @@
 <hr>  
 ## Säkerhet  
   * [VGR IT-Säkerhetsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-sakerhetsstrategi.pdf )
+  
+<hr>  
+## Medicinteknik  
+  * [VGR Medicinsk Bild](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-strategi-medicinsk-bild.pdf )
