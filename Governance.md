@@ -43,7 +43,7 @@ The Governance Council consists of the following members: `Hans.Gyllensten, karl
 <br>
 
 ## Create a Request For Change 
-  * Create a new Issue through clicking on the "New Issue button" on the [issues page](https://github.com/Vastra-Gotalandsregionen//oppna-program/issues/list?can#1&q&colspec#Project+ID+Type+Status+Priority+Target+Owner+Summary&cellstiles )
+  * Create a new Issue through clicking on the "New Issue button" on the [issues page](https://github.com/Vastra-Gotalandsregionen/oppna-program/issues)
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/bilder/governance/oppna_program_governance_request_for_change.gif)
 The picture above displays the form how to create an Request For Change (RFC)
