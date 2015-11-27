@@ -1,15 +1,15 @@
 # Oppna-Program Rules, Recomendations and Guidelines 
 
 ## Introduction 
-This pages serves as a "list of contents" for the oppna program wikis. 
-It´s focus is to outline which rules, recomendations and guidelines to follow when running projects on this site and within VGR. Most of the documents are in Swedish.
+Denna sida tjänar som en innehållsförteckning över Öppna Programs wiki-sidor.
+Dess syfte är att presentera regler, riktlinjer och rekomendationer som skall följas för projekt som hostas inom Öppna Program för VGR. De flesta dokument är på svenska.
 
-## Guidelines for introducing new frameworks or technologies 
+## Riktlinjer för introduktion av nya ramverk och teknologier
   * [Technology Guidelines](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Governance#Guidelines )
 
 
-## Document Templates 
-These teamplates are used during a project lifecycle
+## Dokumentmallar
+Dessa mallar används under ett projekts livscykel
   * [Mall_SAD_VGR_1.0.docx (System Architecture Description)](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/Mall_SAD_VGR_1.0.docx )
   * [Mall_Arkitekturella_beslut_VGR_1.0.docx](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/Mall_Arkitekturella_beslut_VGR_1.0.docx )
 
