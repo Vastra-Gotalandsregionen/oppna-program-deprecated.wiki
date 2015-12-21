@@ -1,59 +1,59 @@
-#Introduktion till Gränssnittsriktlinjer
+#Introduktion till Gr√§nssnittsriktlinjer
 
 ##Sammanfattning
-_Detta dokument ger en Introduktion till de dokument som beskriver de krav som ställs på gränssnittskod (HTML/XHTML, CSS, JavaScript, RSS/XML) för webblösningar._
+_Detta dokument ger en Introduktion till de dokument som beskriver de krav som st√§lls p√• gr√§nssnittskod (HTML/XHTML, CSS, JavaScript, RSS/XML) f√∂r webbl√∂sningar._
 
-_Dokumentets målgrupp är i första hand beställare som vill kvalitetskontrollera leveranser samt utvecklare och leverantörer som vill kontrollera att det de levererar håller önskad kvalitet. Relativt goda kunskaper om gränssnittsprogrammering förutsätts._
+_Dokumentets m√•lgrupp √§r i f√∂rsta hand best√§llare som vill kvalitetskontrollera leveranser samt utvecklare och leverant√∂rer som vill kontrollera att det de levererar h√•ller √∂nskad kvalitet. Relativt goda kunskaper om gr√§nssnittsprogrammering f√∂ruts√§tts._
 
 ##Inledning
-Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod som används för webblösningar är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed. Därför finns ett antal dokument som beskriver vilka specifikationer som är aktuella, ger råd om hur man skriver gränssnittskod som fungerar på så många plattformar och för så många användare som möjligt, samt visar hur man kan kvalitetstesta sin kod.
+Ett mycket viktigt led i kvalitetss√§kringen av all gr√§nssnittsrelaterad kod som anv√§nds f√∂r webbl√∂sningar √§r att s√§kerst√§lla att den √§r korrekt skriven, det vill s√§ga f√∂ljer de specifikationer som finns och √§r skriven enligt god programmeringssed. D√§rf√∂r finns ett antal dokument som beskriver vilka specifikationer som √§r aktuella, ger r√•d om hur man skriver gr√§nssnittskod som fungerar p√• s√• m√•nga plattformar och f√∂r s√• m√•nga anv√§ndare som m√∂jligt, samt visar hur man kan kvalitetstesta sin kod.
 
 ##Riktlinjernas syfte
-Riktlinjerna har följande huvudsyften:
+Riktlinjerna har f√∂ljande huvudsyften:
 
-  * Att säkerställa kvaliteten på den kod som når slutanvändarens webbläsare med avseende på allmän kodkvalitet, plattformsoberoende och teknisk tillgänglighet.
-  * Att underlätta underhåll och snabba upp utveckling i projekt där olika utvecklare deltar krävs att man har en gemensam grund för den kod man skriver.
+  * Att s√§kerst√§lla kvaliteten p√• den kod som n√•r slutanv√§ndarens webbl√§sare med avseende p√• allm√§n kodkvalitet, plattformsoberoende och teknisk tillg√§nglighet.
+  * Att underl√§tta underh√•ll och snabba upp utveckling i projekt d√§r olika utvecklare deltar kr√§vs att man har en gemensam grund f√∂r den kod man skriver.
 
-##Översikt av riktlinjedokument
+##√ñversikt av riktlinjedokument
 
-Det som tas upp av gränssnittsriktlinjer inom öppna program berör öppna standarder, det som ofta kallas för [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform ). För att nå så många som möjligt ska alla webbgränssnitt baseras på dessa standarder ñ HTML, CSS, JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte användas.*
+Det som tas upp av gr√§nssnittsriktlinjer inom √∂ppna program ber√∂r √∂ppna standarder, det som ofta kallas f√∂r [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform ). F√∂r att n√• s√• m√•nga som m√∂jligt ska alla webbgr√§nssnitt baseras p√• dessa standarder √± HTML, CSS, JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte anv√§ndas.*
 
 ###HTML
-[Riktlinjer för HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML.md) innehåller riktlinjer för den uppmärkningskod (HTML eller XHTML) som används för att strukturera dokument och ge innehåll betydelse.
+[Riktlinjer f√∂r HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML.md) inneh√•ller riktlinjer f√∂r den uppm√§rkningskod (HTML eller XHTML) som anv√§nds f√∂r att strukturera dokument och ge inneh√•ll betydelse.
 
-På publika webbplatser bör HTML-koden följa [VGRs stilguides designmönster](http://vastra-gotalandsregionen.github.io/vgr-styleguide/components/) och de kodexempel som ges.
+P√• publika webbplatser b√∂r HTML-koden f√∂lja [VGRs stilguides designm√∂nster](http://vastra-gotalandsregionen.github.io/vgr-styleguide/components/) och de kodexempel som ges.
 
 ###CSS
-[Riktlinjer för CSS](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS.md) innehåller riktlinjer för den stilmallskod (CSS) som används för att styra hur dokument presenteras.
+[Riktlinjer f√∂r CSS](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS.md) inneh√•ller riktlinjer f√∂r den stilmallskod (CSS) som anv√§nds f√∂r att styra hur dokument presenteras.
 
-På publika webbplatser bör CSS-koden följa [VGRs stilguides designmönster](http://vastra-gotalandsregionen.github.io/vgr-styleguide/components/) och de kodexempel som ges. Man _skall_ följa de [typografiska riktlinjerna i stilguiden](http://vastra-gotalandsregionen.github.io/vgr-styleguide/base/typography/).
+P√• publika webbplatser b√∂r CSS-koden f√∂lja [VGRs stilguides designm√∂nster](http://vastra-gotalandsregionen.github.io/vgr-styleguide/components/) och de kodexempel som ges. Man _skall_ f√∂lja de [typografiska riktlinjerna i stilguiden](http://vastra-gotalandsregionen.github.io/vgr-styleguide/base/typography/).
 
 ###JavaScript
-[Riktlinjer för JavaScript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) innehåller riktlinjer för den skriptkod (JavaScript) som används för att ge webblösningar utökad funktionalitet.
+[Riktlinjer f√∂r JavaScript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) inneh√•ller riktlinjer f√∂r den skriptkod (JavaScript) som anv√§nds f√∂r att ge webbl√∂sningar ut√∂kad funktionalitet.
 
 ###RSS/XML
-[Validering av nyhetsflöden](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden ) beskriver hur man validerar den kod (RSS i XML-format) som används för att tillhandahålla nyhetsflöden.
+[Validering av nyhetsfl√∂den](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden ) beskriver hur man validerar den kod (RSS i XML-format) som anv√§nds f√∂r att tillhandah√•lla nyhetsfl√∂den.
 
-RSS-källor som riktar sig till vanliga användare av webbplatsen ska märkas upp genom '[autodiscovery](http://www.rssboard.org/rss-autodiscovery)', det vill säga de ska läggas med i sidans head-element så de kan upptäckas automatiskt.
+RSS-k√§llor som riktar sig till vanliga anv√§ndare av webbplatsen ska m√§rkas upp genom '[autodiscovery](http://www.rssboard.org/rss-autodiscovery)', det vill s√§ga de ska l√§ggas med i sidans head-element s√• de kan uppt√§ckas automatiskt.
 
 ###Metadatainfogning (HTML/XHTML, RDFa samt RSS/XML)
-[Kvalitetssäkring av metadatainfogning](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning ) innehåller riktlinjer för infogning av metadata och mikrodata i HTML/XHTML-dokument samt i nyhetsflöden.
+[Kvalitetss√§kring av metadatainfogning](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning ) inneh√•ller riktlinjer f√∂r infogning av metadata och mikrodata i HTML/XHTML-dokument samt i nyhetsfl√∂den.
 
-###Teknisk tillgänglighet
-All gränssnittskod som används i webblösningar ska följa gällande riktlinjer för tillgänglighet enligt [WCAG 2.0](http://www.w3.org/TR/WCAG20/ ). Se även [Vägledning för webbutveckling (webbriktlinjer.se)](http://www.webbriktlinjer.se/ ). När det gäller externa webbplatser är det som lägst WCAG 2.0 nivå AA som gäller enligt den [regionala beslutade prestandabudgeten](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/).
+###Teknisk tillg√§nglighet
+All gr√§nssnittskod som anv√§nds i webbl√∂sningar ska f√∂lja g√§llande riktlinjer f√∂r tillg√§nglighet enligt [WCAG 2.0](http://www.w3.org/TR/WCAG20/ ). Se √§ven [V√§gledning f√∂r webbutveckling (webbriktlinjer.se)](http://www.webbriktlinjer.se/ ). N√§r det g√§ller externa webbplatser √§r det som l√§gst WCAG 2.0 niv√• AA som g√§ller enligt den [regionala beslutade prestandabudgeten](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/).
 
-Hur man kan kontrollera hur väl en webblösning följer delar av dessa riktlinjer beskrivs närmare i [Utvärdering av teknisk tillgänglighet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet ).
+Hur man kan kontrollera hur v√§l en webbl√∂sning f√∂ljer delar av dessa riktlinjer beskrivs n√§rmare i [Utv√§rdering av teknisk tillg√§nglighet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet ).
 
 ### Mobilwebb 
-Tidigare har en rekommendation funnits för att bygga mobila webbplatser. Dessa är nu arkiverade. Istället hänvisar vi till att följa designprincipen [responsiv webbdesign](https://sv.wikipedia.org/wiki/Responsiv_webbdesign) som allra lägst, och för publika webbplatser ska man dessutom följa mobile first (det vill säga designa från mobilanvändarens behov först).
+Tidigare har en rekommendation funnits f√∂r att bygga mobila webbplatser. Dessa √§r nu arkiverade. Ist√§llet h√§nvisar vi till att f√∂lja designprincipen [responsiv webbdesign](https://sv.wikipedia.org/wiki/Responsiv_webbdesign) som allra l√§gst, och f√∂r publika webbplatser ska man dessutom f√∂lja mobile first (det vill s√§ga designa fr√•n mobilanv√§ndarens behov f√∂rst).
 
-### Krav på webbläsare 
-[Krav på webbläsare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare ) beskriver vilka krav som ställs på webbläsare för att de ska erhålla full funktionalitet och presentationskvalitet, samt exempel på aktuella webbläsare som lever upp till dessa krav.
+### Krav p√• webbl√§sare 
+[Krav p√• webbl√§sare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare ) beskriver vilka krav som st√§lls p√• webbl√§sare f√∂r att de ska erh√•lla full funktionalitet och presentationskvalitet, samt exempel p√• aktuella webbl√§sare som lever upp till dessa krav.
 
 ### Prestanda 
-Tidigare fanns specifika dokument om webbprestanda. De har nu ersatts av en så kallad prestandabudget (en del av VGRs stilguide). [Prestandabudgeten ska ses som riktlinje för de publika/externa webbplatser som inte har en egen prestandabudget dokumenterad](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/). Den tar upp krav på tillgänglighet, prestanda och gränssnittskvalitet i bred bemärkelse.
+Tidigare fanns specifika dokument om webbprestanda. De har nu ersatts av en s√• kallad prestandabudget (en del av VGRs stilguide). [Prestandabudgeten ska ses som riktlinje f√∂r de publika/externa webbplatser som inte har en egen prestandabudget dokumenterad](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/). Den tar upp krav p√• tillg√§nglighet, prestanda och gr√§nssnittskvalitet i bred bem√§rkelse.
 
 #### Deprecated om prestanda
   * [Introduktion till  webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Introduktion_till_webboptimering )
-  * [Gränssnitt Riktlinjer för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Riktlinjer_for_webboptimering )
-  * [Gränssnitt_checklista för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Checklista_for_webb )
+  * [Gr√§nssnitt Riktlinjer f√∂r webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Riktlinjer_for_webboptimering )
+  * [Gr√§nssnitt_checklista f√∂r webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Checklista_for_webb )
