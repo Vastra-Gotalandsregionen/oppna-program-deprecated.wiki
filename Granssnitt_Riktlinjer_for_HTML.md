@@ -1,72 +1,76 @@
-#Riktlinjer för HTML
-
-##Innehåll
 
 
-*Riktlinjer för HTML
- *Innehåll
+
+
+#Riktlinjer f√∂r HTML
+
+##Inneh√•ll
+
+
+*Riktlinjer f√∂r HTML
+ *Inneh√•ll
  *Sammanfattning
  *Inledning
  * HTML-versioner 
- *Allmänna riktlinjer
-  *Ange dokumentets språk
-  *Överspecificera inte
+ *Allm√§nna riktlinjer
+  *Ange dokumentets spr√•k
+  *√ñverspecificera inte
 *"#" class
 *"#" class
 *"#" class
-   *Använd enhetlig namngivning för klasser och id
+   *Anv√§nd enhetlig namngivning f√∂r klasser och id
   *Undvik inline-CSS
   *Undvik event handlers i HTML-kod
  *Validering
-  *W3C:s tjänst för validering av uppmärkningskod
-  *Tillägg till webbläsare
+  *W3C:s tj√§nst f√∂r validering av uppm√§rkningskod
+  *Till√§gg till webbl√§sare
    *Web Developer Extension (Firefox)
    *HTML Validator Extension (Firefox)
    *Internet Explorer Developer Toolbar
   *Tolkning av resultaten
-  *≈tgärdande av fel
+  *‚âàtg√§rdande av fel
  *Referenser
 
 ##Sammanfattning
-_Detta dokument innehåller riktlinjer för hur man skriver och kvalitetssäkrar HTML-kod som ska användas i ÷ppna program-lösningar. Med HTML avses här både HTML 4.01, HTML5 och XHTML._
+_Detta dokument inneh√•ller riktlinjer f√∂r hur man skriver och kvalitetss√§krar HTML-kod som ska anv√§ndas i √∑ppna program-l√∂sningar. Med HTML avses h√§r b√•de HTML 4.01, HTML5 och XHTML._
 
-_Dokumentets målgrupp är dels gränssnitts- och systemutvecklare som ska leverera webblösningar, dels beställare som vill kvalitetskontrollera leveranser. Goda kunskaper om gränssnittsprogrammering förutsätts._
+_Dokumentets m√•lgrupp √§r dels gr√§nssnitts- och systemutvecklare som ska leverera webbl√∂sningar, dels best√§llare som vill kvalitetskontrollera leveranser. Goda kunskaper om gr√§nssnittsprogrammering f√∂ruts√§tts._
 
 ##Inledning
-Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod som används för webblösningar är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed.
+Ett mycket viktigt led i kvalitetss√§kringen av all gr√§nssnittsrelaterad kod som anv√§nds f√∂r webbl√∂sningar √§r att s√§kerst√§lla att den √§r korrekt skriven, det vill s√§ga f√∂ljer de specifikationer som finns och √§r skriven enligt god programmeringssed.
 
-Men att skriva bra HTML-kod handlar om mer än att se till att den validerar. Det finns en mängd andra saker man behöver ta hänsyn till för att slutresultatet ska bli tillgängligt, interoperabelt och enkelt att underhålla. Här beskrivs en del av de mest grundläggande sakerna man bör tänka på.
+Men att skriva bra HTML-kod handlar om mer √§n att se till att den validerar. Det finns en m√§ngd andra saker man beh√∂ver ta h√§nsyn till f√∂r att slutresultatet ska bli tillg√§ngligt, interoperabelt och enkelt att underh√•lla. H√§r beskrivs en del av de mest grundl√§ggande sakerna man b√∂r t√§nka p√•.
 
 ## HTML-versioner 
-För uppmärkning av webbdokument finns flera olika varianter av HTML och XHTML som kan användas. Tidigare har [XHTML 1.0 Strict](http://www.w3.org/TR/xhtml1/ ) rekommenderats som förstahandsval. Nu (i slutet av 2011) har dock [HTML5](http://www.w3.org/TR/html5/ ) blivit såpass stabilt och webbläsarstödet blivit så bra att så länge det inte finns några speciella skäl att välja HTML 4.01 eller XHTML 1.0 bör nystartade projekt använda sig av HTML5.
+F√∂r uppm√§rkning av webbdokument finns flera olika varianter av HTML och XHTML som kan anv√§ndas. Tidigare har [XHTML 1.0 Strict](http://www.w3.org/TR/xhtml1/ ) rekommenderats som f√∂rstahandsval. Nu (i slutet av 2011) har dock [HTML5](http://www.w3.org/TR/html5/ ) blivit s√•pass stabilt och webbl√§sarst√∂det blivit s√• bra att s√• l√§nge det inte finns n√•gra speciella sk√§l att v√§lja HTML 4.01 eller XHTML 1.0 b√∂r nystartade projekt anv√§nda sig av HTML5.
 
-HTML5 har mindre strikta syntaxkrav än XHTML, men för att underlätta samarbete mellan utvecklare och göra HTML-kod enklare att läsa bör XHTML-lik syntax användas.
+HTML5 har mindre strikta syntaxkrav √§n XHTML, men f√∂r att underl√§tta samarbete mellan utvecklare och g√∂ra HTML-kod enklare att l√§sa b√∂r XHTML-lik syntax anv√§ndas.
 
-Det vill säga:
+Det vill s√§ga:
 
   * Skriv alla tagg- och attributnamn med gemener
-  * Omge alla attributvärden med citationstecken
-  * Avsluta alla icke-tomma element explicit (HTML5 tillåter att man utelämnar vissa avslutande taggar, som `</p>` och `</li>`, men det försämrar kodens läsbarhet och är inte kompatibelt med XHTML)
-  * Avsluta tomma element explicit (`<br />` i stället för `<br>`)
+  * Omge alla attributv√§rden med citationstecken
+  * Avsluta alla icke-tomma element explicit (HTML5 till√•ter att man utel√§mnar vissa avslutande taggar, som `</p>` och `</li>`, men det f√∂rs√§mrar kodens l√§sbarhet och √§r inte kompatibelt med XHTML)
+  * Avsluta tomma element explicit (`<br />` i st√§llet f√∂r `<br>`)
 
-När man använder HTML5 måste man också göra det på ett sätt som inte ställer till med problem i äldre webbläsare. Dit hör i första hand Internet Explorer 8 och tidigare, som inte kan applicera CSS på de nya elementen i HTML5. Som vid all gränssnittutveckling gäller det att ha [Progressive Enhancement](http://en.wikipedia.org/wiki/Progressive_enhancement ) som en ledstjärna och hela tiden vara medveten om hur äldre webbläsare hanterar nya element och attribut.
+N√§r man anv√§nder HTML5 m√•ste man ocks√• g√∂ra det p√• ett s√§tt som inte st√§ller till med problem i √§ldre webbl√§sare. Dit h√∂r i f√∂rsta hand Internet Explorer 8 och tidigare, som inte kan applicera CSS p√• de nya elementen i HTML5. Som vid all gr√§nssnittutveckling g√§ller det att ha [Progressive Enhancement](http://en.wikipedia.org/wiki/Progressive_enhancement ) som en ledstj√§rna och hela tiden vara medveten om hur √§ldre webbl√§sare hanterar nya element och attribut.
 
-##Allmänna riktlinjer
-Här följer ett antal allmänna riktlinjer för HTML som dels underlättar underhåll, dels gör det enklare att uppnå ett fullgott resultat.
+##Allm√§nna riktlinjer
+H√§r f√∂ljer ett antal allm√§nna riktlinjer f√∂r HTML som dels underl√§ttar underh√•ll, dels g√∂r det enklare att uppn√• ett fullgott resultat.
 
-###Ange dokumentets språk
-För att program, främst talsynteser och sökmotorer, ska kunna vara säkra på vilket talat språk dokumentets innehåll är på ska detta anges med hjälp av attributet `lang` på den öppnande `html`-taggen. För ett dokument vars innehåll är på svenska ser det ut så här:
+###Ange dokumentets spr√•k
+F√∂r att program, fr√§mst talsynteser och s√∂kmotorer, ska kunna vara s√§kra p√• vilket talat spr√•k dokumentets inneh√•ll √§r p√• ska detta anges med hj√§lp av attributet `lang` p√• den √∂ppnande `html`-taggen. F√∂r ett dokument vars inneh√•ll √§r p√• svenska ser det ut s√• h√§r:
 
 
     <html lang="sv">
     
 
-Språket anges med en kod enligt rekommendationerna i W3C:s dokument [Language tags in HTML and XML](http://www.w3.org/International/articles/language-tags/ ).
+Spr√•ket anges med en kod enligt rekommendationerna i W3C:s dokument [Language tags in HTML and XML](http://www.w3.org/International/articles/language-tags/ ).
 
-###÷verspecificera inte
-Ett vanligt misstag är att använda onödigt många klasser i HTML-koden. När till exempel en lista ska märkas upp är det nästan aldrig nödvändigt att ge varje listelement ett `class`-attribut. Både CSS och !JavaScript kan komma åt de enskilda listelementen ändå genom att utgå från själva listelementet.
+###√∑verspecificera inte
+Ett vanligt misstag √§r att anv√§nda on√∂digt m√•nga klasser i HTML-koden. N√§r till exempel en lista ska m√§rkas upp √§r det n√§stan aldrig n√∂dv√§ndigt att ge varje listelement ett `class`-attribut. B√•de CSS och !JavaScript kan komma √•t de enskilda listelementen √§nd√• genom att utg√• fr√•n sj√§lva listelementet.
 
-Undvik att skriva så här:
+Undvik att skriva s√• h√§r:
 
 
     <ul class="news-list">
@@ -82,7 +86,7 @@ Undvik att skriva så här:
     </ul>
     
 
-Det är nästan alltid fullt tillräckligt, och därmed bättre, att skriva så här:
+Det √§r n√§stan alltid fullt tillr√§ckligt, och d√§rmed b√§ttre, att skriva s√• h√§r:
 
 
     <ul class="news-list">
@@ -98,20 +102,20 @@ Det är nästan alltid fullt tillräckligt, och därmed bättre, att skriva så här:
     </ul>
     
 
-Motsvarande CSS skulle i det första fallet kunna se ut så här:
+Motsvarande CSS skulle i det f√∂rsta fallet kunna se ut s√• h√§r:
 
 
     .news-list .news-list-item .news-list-link { }
     
 
-Men detta är fullt tillräckligt och mycket enklare att läsa:
+Men detta √§r fullt tillr√§ckligt och mycket enklare att l√§sa:
 
 
     .news-list a { }
     
 
-####Använd enhetlig namngivning för klasser och id
-Ytterligare en stilfråga som underlättar samarbetet mellan olika utvecklare är att använda samma skrivregler för id och klassnamn. En tumregel är att använda enbart gemener och separera klasser eller id som består av flera ord med bindestreck. Exempel:
+####Anv√§nd enhetlig namngivning f√∂r klasser och id
+Ytterligare en stilfr√•ga som underl√§ttar samarbetet mellan olika utvecklare √§r att anv√§nda samma skrivregler f√∂r id och klassnamn. En tumregel √§r att anv√§nda enbart gemener och separera klasser eller id som best√•r av flera ord med bindestreck. Exempel:
 
 
     <div id="login-status"> </div>
@@ -120,54 +124,54 @@ Ytterligare en stilfråga som underlättar samarbetet mellan olika utvecklare är a
     
 
 ###Undvik inline-CSS
-Undvik att ange CSS med hjälp av `style`-attribut. Det försvårar underhåll, saknar stöd för media-specifik CSS och gör att webbläsare inte kan cacha CSS-koden. All CSS bör i första hand specificeras i externa filer och endast i undantagsfall i `style`-element i `head`-elementet eller i sista hand i `style`-attribut.
+Undvik att ange CSS med hj√§lp av `style`-attribut. Det f√∂rsv√•rar underh√•ll, saknar st√∂d f√∂r media-specifik CSS och g√∂r att webbl√§sare inte kan cacha CSS-koden. All CSS b√∂r i f√∂rsta hand specificeras i externa filer och endast i undantagsfall i `style`-element i `head`-elementet eller i sista hand i `style`-attribut.
 
 ###Undvik event handlers i HTML-kod
-Skriv inga event handlers som `onload` eller `onclick` för !JavaScript direkt i HTML-koden. Använd alltid externt laddad !JavaScript och applicera event handlers med hjälp av det JavaScriptramverk som används i projektet (normalt YUI eller jQuery).
+Skriv inga event handlers som `onload` eller `onclick` f√∂r !JavaScript direkt i HTML-koden. Anv√§nd alltid externt laddad !JavaScript och applicera event handlers med hj√§lp av det JavaScriptramverk som anv√§nds i projektet (normalt YUI eller jQuery).
 
 ##Validering
-Ta för vana att validera all HTML regelbundet, och särskilt före leverans. Validering är en utmärkt hjälp för att kontrollera att inga misstag har slunkit in i koden, och korrekt skriven HTML är en grundförutsättning för interoperabilitet, tillgänglighet och framtidssäkring.
+Ta f√∂r vana att validera all HTML regelbundet, och s√§rskilt f√∂re leverans. Validering √§r en utm√§rkt hj√§lp f√∂r att kontrollera att inga misstag har slunkit in i koden, och korrekt skriven HTML √§r en grundf√∂ruts√§ttning f√∂r interoperabilitet, tillg√§nglighet och framtidss√§kring.
 
-Det finns flera olika kostnadsfria verktyg som hjälper till med validering av HTML.
+Det finns flera olika kostnadsfria verktyg som hj√§lper till med validering av HTML.
 
-###W3C:s tjänst för validering av uppmärkningskod
-HTML valideras säkrast med hjälp av W3C:s tjänst för validering av uppmärkningskod (hädanefter kallad HTML-valideraren), en gratistjänst som finns på http://validator.w3.org/.
+###W3C:s tj√§nst f√∂r validering av uppm√§rkningskod
+HTML valideras s√§krast med hj√§lp av W3C:s tj√§nst f√∂r validering av uppm√§rkningskod (h√§danefter kallad HTML-valideraren), en gratistj√§nst som finns p√• http://validator.w3.org/.
 
-I HTML-validerarens webbaserade gränssnitt kan man ange vilken kod som ska valideras genom att:
+I HTML-validerarens webbaserade gr√§nssnitt kan man ange vilken kod som ska valideras genom att:
 
   * ange en URL
   * ladda upp en fil
-  * klistra in sidans kod i ett textfält
+  * klistra in sidans kod i ett textf√§lt
 
-Avancerade inställningar kan göras vid behov.
+Avancerade inst√§llningar kan g√∂ras vid behov.
 
-###Tillägg till webbläsare
-För att underlätta valideringsarbetet kan man använda diverse tillägg till webbläsare för att slippa mata in sidans URL manuellt. Vissa webbläsare har sådana verktyg inbyggda.
+###Till√§gg till webbl√§sare
+F√∂r att underl√§tta valideringsarbetet kan man anv√§nda diverse till√§gg till webbl√§sare f√∂r att slippa mata in sidans URL manuellt. Vissa webbl√§sare har s√•dana verktyg inbyggda.
 
 ####Web Developer Extension (Firefox)
-För [Firefox](http://www.mozilla.com/firefox/ ) finns tillägget [Web Developer Extension](http://chrispederick.com/work/webdeveloper/ ) som har funktioner för att automatiskt ladda upp kod till HTML-valideraren. För att validera ett dokument laddar man det i webbläsaren och väljer "Tools/Validate HTML". Detta förutsätter att dokumentet finns publikt åtkomligt, det vill säga att det inte är skyddat av till exempel inloggning.
+F√∂r [Firefox](http://www.mozilla.com/firefox/ ) finns till√§gget [Web Developer Extension](http://chrispederick.com/work/webdeveloper/ ) som har funktioner f√∂r att automatiskt ladda upp kod till HTML-valideraren. F√∂r att validera ett dokument laddar man det i webbl√§saren och v√§ljer "Tools/Validate HTML". Detta f√∂ruts√§tter att dokumentet finns publikt √•tkomligt, det vill s√§ga att det inte √§r skyddat av till exempel inloggning.
 
-För att validera dokument som inte är publikt åtkomliga kan man i stället välja "Tools/Validate Local HTML", varvid koden, inte sidans URL, skickas till HTML-valideraren.
+F√∂r att validera dokument som inte √§r publikt √•tkomliga kan man i st√§llet v√§lja "Tools/Validate Local HTML", varvid koden, inte sidans URL, skickas till HTML-valideraren.
 
 ####HTML Validator Extension (Firefox)
-Ett annat tillägg för Firefox är [HTML Validator Extension](http://users.skynet.be/mgueury/mozilla/ ). Tillägget kan ställas in så att det använder samma algoritm som W3C:s HTML-validerare, vilket gör det mycket pålitligt. Det kompletterar dessutom kodvalideringen med Tidy, ett verktyg som förutom kodsyntax kan varna för möjliga tillgänglighetsproblem.
+Ett annat till√§gg f√∂r Firefox √§r [HTML Validator Extension](http://users.skynet.be/mgueury/mozilla/ ). Till√§gget kan st√§llas in s√• att det anv√§nder samma algoritm som W3C:s HTML-validerare, vilket g√∂r det mycket p√•litligt. Det kompletterar dessutom kodvalideringen med Tidy, ett verktyg som f√∂rutom kodsyntax kan varna f√∂r m√∂jliga tillg√§nglighetsproblem.
 
-Den rekommenderade inställningen för HTML Validator Extension är "Serial", vilket innebär att koden först kontrolleras med SGML-algoritmen (den som HTML-valideraren använder) och sedan med Tidy. Denna kombination hjälper till att hitta många fel och potentiella orsaker till kompatibilitetsproblem.
+Den rekommenderade inst√§llningen f√∂r HTML Validator Extension √§r "Serial", vilket inneb√§r att koden f√∂rst kontrolleras med SGML-algoritmen (den som HTML-valideraren anv√§nder) och sedan med Tidy. Denna kombination hj√§lper till att hitta m√•nga fel och potentiella orsaker till kompatibilitetsproblem.
 
-HTML Validator Extension validerar automatiskt alla sidor man öppnar i webbläsaren, och den gör det lokalt utan att skicka någon kod till en annan server. Det gör verktyget mycket lämpligt för miljöer som är inloggningsskyddade eller under utveckling, och att det alltid är aktivt gör att det är mycket enkelt att kontrollera att man använder korrekt HTML-syntax.
+HTML Validator Extension validerar automatiskt alla sidor man √∂ppnar i webbl√§saren, och den g√∂r det lokalt utan att skicka n√•gon kod till en annan server. Det g√∂r verktyget mycket l√§mpligt f√∂r milj√∂er som √§r inloggningsskyddade eller under utveckling, och att det alltid √§r aktivt g√∂r att det √§r mycket enkelt att kontrollera att man anv√§nder korrekt HTML-syntax.
 
-Notera dock att HTML Validator Extension tyvärr inte har inbyggt stöd för HTML5. Det innebär att tillägget inte kan validera HTML5 utan att skicka koden till W3C:s valideringstjänst.
+Notera dock att HTML Validator Extension tyv√§rr inte har inbyggt st√∂d f√∂r HTML5. Det inneb√§r att till√§gget inte kan validera HTML5 utan att skicka koden till W3C:s valideringstj√§nst.
 
 ####Internet Explorer Developer Toolbar
-I Internet Explorer 8 och senare finns ett inbyggt utvecklingsverktyg som precis som Web Developer Extension automatiskt laddar upp den aktuella sidans kod till W3C:s valideringstjänst.
+I Internet Explorer 8 och senare finns ett inbyggt utvecklingsverktyg som precis som Web Developer Extension automatiskt laddar upp den aktuella sidans kod till W3C:s valideringstj√§nst.
 
 ###Tolkning av resultaten
-För godkänt resultat krävs att inga valideringsfel rapporteras. Undantag kan göras om felen beror på element eller attribut som är avsedda att förbättra webblösningens tillgänglighet. Ett exempel på det är de fel som genereras av `role`-attribut och andra [WAI-ARIA](http://www.w3.org/TR/wai-aria/ )-relaterade attribut om man använder dem med HTML 4.01 eller XHTML 1.0.
+F√∂r godk√§nt resultat kr√§vs att inga valideringsfel rapporteras. Undantag kan g√∂ras om felen beror p√• element eller attribut som √§r avsedda att f√∂rb√§ttra webbl√∂sningens tillg√§nglighet. Ett exempel p√• det √§r de fel som genereras av `role`-attribut och andra [WAI-ARIA](http://www.w3.org/TR/wai-aria/ )-relaterade attribut om man anv√§nder dem med HTML 4.01 eller XHTML 1.0.
 
-Om fel upptäcks, se avsnittet "≈tgärdande av fel". ƒven varningar bör åtgärdas (förutom varningar om att man använder HTML5-validering).
+Om fel uppt√§cks, se avsnittet "‚âàtg√§rdande av fel". ∆íven varningar b√∂r √•tg√§rdas (f√∂rutom varningar om att man anv√§nder HTML5-validering).
 
-###≈tgärdande av fel
-Om HTML-valideraren hittar problem i koden som valideras listas de på resultatsidan som fel och/eller varningar. För varje fel visas vilken rad det finns på samt möjliga orsaker till felet. Eftersom vissa typer av fel leder till flera följdfel är det mest effektiva tillvägagångssättet vid åtgärdande av valideringsfel att börja med det första rapporterade felet och därefter validera igen.
+###‚âàtg√§rdande av fel
+Om HTML-valideraren hittar problem i koden som valideras listas de p√• resultatsidan som fel och/eller varningar. F√∂r varje fel visas vilken rad det finns p√• samt m√∂jliga orsaker till felet. Eftersom vissa typer av fel leder till flera f√∂ljdfel √§r det mest effektiva tillv√§gag√•ngss√§ttet vid √•tg√§rdande av valideringsfel att b√∂rja med det f√∂rsta rapporterade felet och d√§refter validera igen.
 
 ##Referenser
   1.  XHTML 1.0 Strict: http://www.w3.org/TR/xhtml1/
