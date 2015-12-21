@@ -1,4 +1,4 @@
-
+# Rekommendation för apputveckling via webbteknik (utkast 2012)
 
 
 
@@ -26,7 +26,7 @@ Någon form av mellanlagring är att rekommendera.
 
 Här är det viktigt att jobba med komprimering av textbaserad information och att bilder är optimerade för den aktuella skärmstorleken, annars kan det bli onödig kostnad och väntan för användaren.
 
-[Riktlinjen för prestandaoptimering har en del tips](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering ).
+[Riktlinjen för prestandaoptimering har en del tips](https://github.com/Vastra-Gotalandsregionen/oppna-program/blob/gh-pages/deprecated/Riktlinjer_for_webboptimering.md ).
 
 [Se exempel på sådan tjänst](https://github.com/Vastra-Gotalandsregionen/oppna-program-account-activation/wiki/OverviewService )
 

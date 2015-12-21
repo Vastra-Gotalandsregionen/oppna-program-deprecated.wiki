@@ -37,13 +37,13 @@ För att säkerställa att den gränssnittskod som används är plattformsoberoe
   * [Riktlinjer för validering av nyhetsflöden](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden )  
 
 ### Mobilwebb och mobila applikationer 
-  * DEPRECATED: [Riktlinjer för mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Granssnitt_Riktlinjer_For_Mobila_Webbplatser )
+  * DEPRECATED: [Riktlinjer för mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/blob/gh-pages/deprecated/Granssnitt_Riktlinjer_For_Mobila_Webbplatser.md )
   * [Rekommendation för apputveckling via webbteknik](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik ) (utkast från 2012)
 
 ### Prestanda 
 Mycket material har utgått, nu hänvisas till stilguiden och primärt [prestandabudgeten](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/).
 
-Deprecated-dokument finns dock kvar  på [github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/)
+Deprecated-dokument finns dock kvar  på [github.com/Vastra-Gotalandsregionen/oppna-program/deprecated/](https://github.com/Vastra-Gotalandsregionen/oppna-program.wiki/deprecated/)
 
 # Development environment  
   * [Anpassningar_av_VGRs_utvecklingsmiljo](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anpassningar_av_VGRs_utvecklingsmiljo )
@@ -94,5 +94,5 @@ Deprecated-dokument finns dock kvar  på [github.com/Vastra-Gotalandsregionen/op
 # Deprecated
 Här finns arkiverade delar i väntan på gallring.
 
-  * [Mall för rapport av webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/RapportWebboptimering )
-  * [Alla deprecated-dokument](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/)
+  * [Mall för rapport av webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/blob/gh-pages/deprecated/RapportWebboptimering.md )
+  * [Alla deprecated-dokument](https://github.com/Vastra-Gotalandsregionen/oppna-program/tree/gh-pages/deprecated)

@@ -10,7 +10,7 @@
     * Parprogrammerad och/eller kodgranskad av annan part.
     * Implementera  [ RA ]  ( RA ) (Introduktion_till_RA)
     * Koden skall följa gällande kodstandard som verifieras av bl.a. [checkstyle-mallen](https://github.com/Vastra-Gotalandsregionen//oppna-program/source/browse/dev-environment/checkstyle/sun_checks_vgr.xml ) och [findbugs](http://findbugs.sourceforge.net/ ).
-    * Gränssnittet skall uppfylla de [Riktlinjer för gränssnittsprogrammering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_granssnittsprogrammering ). Ta gärna hjälp av [checklistan](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Checklista_for_kvalitetskontroll_av_granssnittskod ).
+    * Gränssnittet skall uppfylla den [prestandabudget](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/ ).
   1.  Tester
     * Enhetstester skall finnas och riktmärket är att 75% av koden skall täckas.
     * [Systemtester](http://en.wikipedia.org/wiki/System_testing ) med hjälp av [Selenium](http://seleniumhq.org/ ) eller liknande programvara där det är tillämpligt.

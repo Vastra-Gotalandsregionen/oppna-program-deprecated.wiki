@@ -48,9 +48,9 @@
   * [Rekommendation för Mobil apputveckling](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik )
 </wiki:comment>
   * [Riktlinjer för utveckling baserad på SharePoint](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_sharepointutveckling )
-  * [Riktlinjer för mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser )
-  * [Introduktion till webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_webboptimering )
-  * [Riktlinjer för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering )
+  * DEPRECATED: [Riktlinjer för mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/blob/gh-pages/deprecated/Granssnitt_Riktlinjer_For_Mobila_Webbplatser.md )
+  * DEPRECATED: [Introduktion till webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/blob/gh-pages/deprecated/Introduktion_till_webboptimering.md )
+  * DEPRECATED: [Riktlinjer för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/blob/gh-pages/deprecated/Riktlinjer_for_webboptimering.md )
 
 <hr>
 ## Övrigt 
