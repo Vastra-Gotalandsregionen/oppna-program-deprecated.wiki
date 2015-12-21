@@ -19,12 +19,12 @@ Riktlinjerna har följande huvudsyften:
 Det som tas upp av gränssnittsriktlinjer inom öppna program berör öppna standarder, det som ofta kallas för [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform ). För att nå så många som möjligt ska alla webbgränssnitt baseras på dessa standarder ñ HTML, CSS, JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte användas.*
 
 ###HTML
-[Riktlinjer för HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML.md) innehåller riktlinjer för den uppmärkningskod (HTML eller XHTML) som används för att strukturera dokument och ge innehåll betydelse.
+[Riktlinjer för HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML ) innehåller riktlinjer för den uppmärkningskod (HTML eller XHTML) som används för att strukturera dokument och ge innehåll betydelse.
 
 På publika webbplatser bör HTML-koden följa [VGRs stilguides designmönster](http://vastra-gotalandsregionen.github.io/vgr-styleguide/components/) och de kodexempel som ges.
 
 ###CSS
-[Riktlinjer för CSS](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS.md) innehåller riktlinjer för den stilmallskod (CSS) som används för att styra hur dokument presenteras.
+[Riktlinjer för CSS](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS ) innehåller riktlinjer för den stilmallskod (CSS) som används för att styra hur dokument presenteras.
 
 På publika webbplatser bör CSS-koden följa [VGRs stilguides designmönster](http://vastra-gotalandsregionen.github.io/vgr-styleguide/components/) och de kodexempel som ges. Man _skall_ följa de [typografiska riktlinjerna i stilguiden](http://vastra-gotalandsregionen.github.io/vgr-styleguide/base/typography/).
 
