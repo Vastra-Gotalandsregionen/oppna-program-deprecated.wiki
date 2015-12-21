@@ -8,6 +8,12 @@
   * [VGR Integrationsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program-icc/wiki/dokument/Integrationsstrategi.pdf )
   * [Checklista för VGR integrationsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program-icc/wiki/dokument/Integrationsstrategi_checklista.pdf )
 
+<hr>
+## Sökförvaltningen
+ 
+ * [Sökstrategi](https://github.com/Vastra-Gotalandsregionen/Enterprise-Search/blob/master/sokstrategi.md)
+ * [Aktivitetslista för sökstrategin](https://github.com/Vastra-Gotalandsregionen/Enterprise-Search/blob/master/aktivitetsplan-for-vgr.md)
+
 <hr>  
 ## Information  
   * [VGR Digital Dokumenthanteringsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-dokumenthanteringsstrategi.pdf )

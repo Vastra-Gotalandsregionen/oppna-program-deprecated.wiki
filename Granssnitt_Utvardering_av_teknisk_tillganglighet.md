@@ -1,81 +1,81 @@
 
-#UtvŠrdering av teknisk tillgŠnglighet
+#Utvärdering av teknisk tillgänglighet
 
 ##Sammanfattning
-_Detta dokument innehŒller riktlinjer fšr utvŠrdering av en webblšsnings tekniska tillgŠnglighet._
+_Detta dokument innehåller riktlinjer för utvärdering av en webblösnings tekniska tillgänglighet._
 
-_Med tillgŠnglighet avses i detta sammanhang att grŠnssnittskoden ska fungera fšr alla, oavsett om man har nŒgot funktionshinder och oavsett vilken webblŠsare eller vilket operativsystem man anvŠnder._
+_Med tillgänglighet avses i detta sammanhang att gränssnittskoden ska fungera för alla, oavsett om man har något funktionshinder och oavsett vilken webbläsare eller vilket operativsystem man använder._
 
-_Dokumentets mŒlgrupp Šr dels grŠnssnitts- och systemutvecklare som ska leverera webblšsningar, dels bestŠllare som vill kvalitetskontrollera leveranser. Relativt goda kunskaper om webbutveckling, sŠrskilt grŠnssnittsprogrammering, fšrutsŠtts._
+_Dokumentets målgrupp är dels gränssnitts- och systemutvecklare som ska leverera webblösningar, dels beställare som vill kvalitetskontrollera leveranser. Relativt goda kunskaper om webbutveckling, särskilt gränssnittsprogrammering, förutsätts._
 
 ##Inledning
-Ett mycket viktigt led i kvalitetssŠkringen av all grŠnssnittsrelaterad kod Šr att sŠkerstŠlla att den Šr korrekt skriven, det vill sŠga fšljer de specifikationer som finns och Šr skriven enligt god programmeringssed.
+Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed.
 
-En del i detta Šr att sŠkerstŠlla att alla webblšsningar Šr tillgŠngligt konstruerade och dŠrmed fungerar med alternativa webblŠsare och hjŠlpmedel fšr funktionshindrade.
+En del i detta är att säkerställa att alla webblösningar är tillgängligt konstruerade och därmed fungerar med alternativa webbläsare och hjälpmedel för funktionshindrade.
 
-Exempel pŒ alternativa webblŠsare Šr sŒdana som anvŠnds i mobiltelefoner, i handdatorer, eller pŒ persondatorer som anvŠnder mindre vanliga operativsystem.
+Exempel på alternativa webbläsare är sådana som används i mobiltelefoner, i handdatorer, eller på persondatorer som använder mindre vanliga operativsystem.
 
-HjŠlpmedel fšr funktionshindrade kan vara skŠrmlŠsarprogram eller brailleterminaler, men Šven funktioner som textfšrstoring och tangentbordsnavigering, som tillhandahŒlls av de allra flesta webblŠsare, mŒste gŒ att anvŠnda.
+Hjälpmedel för funktionshindrade kan vara skärmläsarprogram eller brailleterminaler, men även funktioner som textförstoring och tangentbordsnavigering, som tillhandahålls av de allra flesta webbläsare, måste gå att använda.
 
-I detta dokument beskrivs hur kontroll av teknisk tillgŠnglighet gŒr till. Kontrollen beršr endast i begrŠnsad omfattning hur tillgŠngligt skrivet eller presenterat sjŠlva innehŒllet Šr. Det Šr i huvudsak en frŒga fšr interaktionsdesigners, grafiska formgivare och redaktšrer.
+I detta dokument beskrivs hur kontroll av teknisk tillgänglighet går till. Kontrollen berör endast i begränsad omfattning hur tillgängligt skrivet eller presenterat själva innehållet är. Det är i huvudsak en fråga för interaktionsdesigners, grafiska formgivare och redaktörer.
 
 ## Riktlinjer 
-Generellt gŠller att de riktlinjer som beskrivs i W3C:s [WCAG 2.0](http://www.w3.org/TR/WCAG20/ ) Šr de som ska fšljas. Om inga sŠrskilda skŠl finns bšr webblšsningar uppnŒ [nivŒ AA](http://www.w3.org/TR/WCAG20/#conformance-reqs ) samt applicerbara nivŒ AAA-riktlinjer.
+Generellt gäller att de riktlinjer som beskrivs i W3C:s [WCAG 2.0](http://www.w3.org/TR/WCAG20/ ) är de som ska följas. Om inga särskilda skäl finns bör webblösningar uppnå [nivå AA](http://www.w3.org/TR/WCAG20/#conformance-reqs ) samt applicerbara nivå AAA-riktlinjer.
 
-Se Šven den svenska motsvarigheten pŒ [VŠgledning fšr webbutveckling](http://www.webbriktlinjer.se/ ) (fšr nŠrvarande under utveckling pŒ [Betaversion av vŠgledning fšr webbutveckling](http://beta.webbriktlinjer.se/ )).
+Se även den svenska motsvarigheten på [Vägledning för webbutveckling](http://www.webbriktlinjer.se/ ) (för närvarande under utveckling på [Betaversion av vägledning för webbutveckling](http://beta.webbriktlinjer.se/ )).
 
-##BegrŠnsningar med automatisk kontroll av tillgŠnglighet
-Det Šr mycket viktigt att vara medveten om att det inte gŒr att gšra nŒgon fullstŠndig kontroll av tillgŠnglighet med hjŠlp av automatiserade verktyg. Anledningen Šr att tillgŠnglighet handlar om hur anvŠndbart ett dokument eller en webbplats Šr fšr mŠnniskor. I dagslŠget (och inom šverskŒdlig framtid) Šr det inte mšjligt att pŒ ett tillfredsstŠllande sŠtt utfšra sŒdana kontroller utan medverkan av mŠnsklig expertis.
+##Begränsningar med automatisk kontroll av tillgänglighet
+Det är mycket viktigt att vara medveten om att det inte går att göra någon fullständig kontroll av tillgänglighet med hjälp av automatiserade verktyg. Anledningen är att tillgänglighet handlar om hur användbart ett dokument eller en webbplats är för människor. I dagsläget (och inom överskådlig framtid) är det inte möjligt att på ett tillfredsställande sätt utföra sådana kontroller utan medverkan av mänsklig expertis.
 
-Dock finns tjŠnster som kan fungera som stšd vid utvŠrderingen. Vissa kontrollpunkter kan ocksŒ verifieras pŒ ett pŒlitligt sŠtt med hjŠlp av automatiserade verktyg.
+Dock finns tjänster som kan fungera som stöd vid utvärderingen. Vissa kontrollpunkter kan också verifieras på ett pålitligt sätt med hjälp av automatiserade verktyg.
 
-##OnlinetjŠnster fšr utvŠrdering av tillgŠnglighet
-Fšrutom de tjŠnster som beskrivs i kravdokumenten fšr validering av uppmŠrkningskod och stilmallar finns ett antal onlinetjŠnster som kan anvŠndas som ett stšd vid utvŠrderingen av ett dokuments tekniska tillgŠnglighet. 
+##Onlinetjänster för utvärdering av tillgänglighet
+Förutom de tjänster som beskrivs i kravdokumenten för validering av uppmärkningskod och stilmallar finns ett antal onlinetjänster som kan användas som ett stöd vid utvärderingen av ett dokuments tekniska tillgänglighet. 
 
   * [WAVE](http://wave.webaim.org/ )
   * [TAW](http://www.tawdis.net/taw3/cms/en )
-  * [Tenon.io](http://www.tenon.io/) finns bŒde som online-tjŠnst och API
+  * [Tenon.io](http://www.tenon.io/) finns både som online-tjänst och API
 
-Att anvŠnda dessa verktyg krŠver inga avancerade fšrkunskaper, men fšr att utvŠrdera resultaten pŒ ett korrekt sŠtt krŠvs expertkunskaper inom tillgŠnglighet.
+Att använda dessa verktyg kräver inga avancerade förkunskaper, men för att utvärdera resultaten på ett korrekt sätt krävs expertkunskaper inom tillgänglighet.
 
-##TillŠgg till webblŠsare
-Vissa verktyg finns ocksŒ som tillŠgg till webblŠsare. HŠr fšljer nŒgra exempel.
+##Tillägg till webbläsare
+Vissa verktyg finns också som tillägg till webbläsare. Här följer några exempel.
 
 ###Firefox
 
   * [WAVE Toolbar](http://wave.webaim.org/toolbar )
   * [Web Developer Extension](http://chrispederick.com/work/webdeveloper/ )
-  * [http://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/ WCAG Contrast checker](https)
+  * [WCAG Contrast Checker](http://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/)
 
 ###Internet Explorer
 
   * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat-ie-about.html )
 
-##Granskningsfšrfarande
-HŠr fšljer en steg-fšr-steg-beskrivning av hur kontrollen av teknisk tillgŠnglighet ska utfšras. Granskningen omfattar sŒvŠl manuella som automatiska kontroller.
+##Granskningsförfarande
+Här följer en steg-för-steg-beskrivning av hur kontrollen av teknisk tillgänglighet ska utföras. Granskningen omfattar såväl manuella som automatiska kontroller.
 
-*Notera att detta inte pŒ nŒgot sŠtt Šr en uttšmmande granskning.* TillgŠnglighetsproblem kan finnas Šven om inga problem noteras, men de problem som orsakar stšrst olŠgenhet bšr fŒngas upp.
+*Notera att detta inte på något sätt är en uttömmande granskning.* Tillgänglighetsproblem kan finnas även om inga problem noteras, men de problem som orsakar störst olägenhet bör fångas upp.
 
-  1.  *Validera HTML* med hjŠlp av W3C:s tjŠnst fšr validering av uppmŠrkningskod, en gratistjŠnst som finns pŒ http://validator.w3.org/.
-  1.  *Validera CSS* med hjŠlp av W3C:s tjŠnst fšr validering av stilmallskod, en gratistjŠnst som finns pŒ http://jigsaw.w3.org/css-validator/.
-  1.  Kontrollera hur *alternativtext* fšr bilder anvŠnds. Fšr dekorativa bilder ska `alt`-attributet innehŒlla en tom strŠng (`alt=""`). Om bilden innehŒller text ska `alt`-attributet innehŒlla motsvarande text. Om bilden Šr lŠnkad ska `alt`-attributet beskriva vart lŠnken leder. Web Developer Toolbar erbjuder ett enkelt sŠtt att kontrollera detta: "Images/Replace Images With Alt Attributes".
-  1.  Kontrollera att *inga tabeller anvŠnds fšr layout*. HTML-tabeller ska endast anvŠndas fšr att presentera information i tabellformat. Det enklaste sŠttet att kontrollera om layouttabeller anvŠnds Šr att anvŠnda Web Developer Extension och vŠlja "Outline/Outline Table Cells". Om omrŒden som inte Šr datatabeller blir inramade anvŠnder webbplatsen eller funktionen tabeller fšr layout.
-  1.  *Datatabeller* ska vara korrekt kodade. Fšr att data presenterat med HTML-tabeller ska bli tillgŠngligt krŠvs att tabellerna Šr kodade pŒ rŠtt sŠtt och anvŠnder de tillgŠnglighetsrelaterade element och attribut som finns i HTML.
-  1.  StŠng av !JavaScript och kontrollera att webbplatsen eller funktionen fortfarande gŒr att anvŠnda (om Šn inte pŒ exakt samma sŠtt eller lika smidigt). Detta gšrs enklast genom att anvŠnda Web Developer Extension och vŠlja "Disable/Disable !JavaScript".
-  1.  *Öka textstorleken* i webblŠsaren. Dels ska textstorleken faktiskt gŒ att Šndra (gŠller Internet Explorer fšr Windows), dels ska inget innehŒll fšrsvinna eller bli olŠsligt nŠr textstorleken har škats inom rimliga grŠnser (200% enligt WCAG 2.0). Observera att denna punkt handlar om enbart škad textstorlek, inte den funktion som škar storleken pŒ allt innehŒll.
-  1.  Kontrollera att *rubriker anvŠnds* och anvŠnds pŒ rŠtt sŠtt. Detta gšrs enklast genom att anvŠnda Web Developer Extension och vŠlja "Information/View Document Outline".
-  1.  *StŠng av CSS* och kontrollera att webbplatsen eller funktionen fortfarande gŒr att anvŠnda. Detta gšrs enklast genom att anvŠnda Web Developer Extension och vŠlja "CSS/Disable Styles/All Styles".
-  1.  *Kontrollera fŠrgkontraster* fšr text. Bra verktyg fšr detta Šr [Contrast Analyser](http://www.paciellogroup.com/resources/contrast-analyser.html ) och [://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/ WCAG Contrast checker](https).
-  1.  *LŠgg undan musen* och kontrollera att det gŒr att navigera pŒ webblšsningen samt anvŠnda den eller de funktioner som tillhandahŒlls enbart med hjŠlp av tangentbordet. 
-  1.  *FormulŠr* ska vara uppbyggda pŒ rŠtt sŠtt. Till exempel ska alla inmatningsfŠlt ha en fšrklarande fŠltetikett, och den ska vara explicit ihopkopplad med fŠltet. "Forms/View Form Information" i Web Developer Extension underlŠttar vid denna kontroll. I tabellen "Elements" listas de inmatningsfŠlt som finns i respektive formulŠr, och i kolumnen "Label" visas respektive fŠlts etikett.
-  1.  *Inga insticksprogram* ska krŠvas. Exempel pŒ insticksprogram Šr Silverlight och Flash. Lšsningar ska i stŠllet fšrlita sig pŒ och anpassa sig efter webblŠsarnas stšd fšr webbstandarder.
-  1.  Kontrollera om *ramar* (`frame`- eller `iframe`-element) anvŠnds. Detta kan man antingen gšra genom att kontrollera koden manuellt, eller genom att anvŠnda ett verktyg som Web Accessibility Toolbar fšr att synliggšra eventuella ramar: "Structure/Show Frames". Om ramar anvŠnds (vilket bšr undvikas) ska de namnges med `title`-attribut som fšrtydligar deras innehŒll eller syfte.
+  1.  *Validera HTML* med hjälp av W3C:s tjänst för validering av uppmärkningskod, en gratistjänst som finns på http://validator.w3.org/.
+  1.  *Validera CSS* med hjälp av W3C:s tjänst för validering av stilmallskod, en gratistjänst som finns på http://jigsaw.w3.org/css-validator/.
+  1.  Kontrollera hur *alternativtext* för bilder används. För dekorativa bilder ska `alt`-attributet innehålla en tom sträng (`alt=""`). Om bilden innehåller text ska `alt`-attributet innehålla motsvarande text. Om bilden är länkad ska `alt`-attributet beskriva vart länken leder. Web Developer Toolbar erbjuder ett enkelt sätt att kontrollera detta: "Images/Replace Images With Alt Attributes".
+  1.  Kontrollera att *inga tabeller används för layout*. HTML-tabeller ska endast användas för att presentera information i tabellformat. Det enklaste sättet att kontrollera om layouttabeller används är att använda Web Developer Extension och välja "Outline/Outline Table Cells". Om områden som inte är datatabeller blir inramade använder webbplatsen eller funktionen tabeller för layout.
+  1.  *Datatabeller* ska vara korrekt kodade. För att data presenterat med HTML-tabeller ska bli tillgängligt krävs att tabellerna är kodade på rätt sätt och använder de tillgänglighetsrelaterade element och attribut som finns i HTML.
+  1.  Stäng av !JavaScript och kontrollera att webbplatsen eller funktionen fortfarande går att använda (om än inte på exakt samma sätt eller lika smidigt). Detta görs enklast genom att använda Web Developer Extension och välja "Disable/Disable !JavaScript".
+  1.  *Öka textstorleken* i webbläsaren. Dels ska textstorleken faktiskt gå att ändra (gäller Internet Explorer för Windows), dels ska inget innehåll försvinna eller bli oläsligt när textstorleken har ökats inom rimliga gränser (200% enligt WCAG 2.0). Observera att denna punkt handlar om enbart ökad textstorlek, inte den funktion som ökar storleken på allt innehåll.
+  1.  Kontrollera att *rubriker används* och används på rätt sätt. Detta görs enklast genom att använda Web Developer Extension och välja "Information/View Document Outline".
+  1.  *Stäng av CSS* och kontrollera att webbplatsen eller funktionen fortfarande går att använda. Detta görs enklast genom att använda Web Developer Extension och välja "CSS/Disable Styles/All Styles".
+  1.  *Kontrollera färgkontraster* för text. Bra verktyg för detta är [Contrast Analyser](http://www.paciellogroup.com/resources/contrast-analyser.html ) och [://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/ WCAG Contrast checker](https).
+  1.  *Lägg undan musen* och kontrollera att det går att navigera på webblösningen samt använda den eller de funktioner som tillhandahålls enbart med hjälp av tangentbordet. 
+  1.  *Formulär* ska vara uppbyggda på rätt sätt. Till exempel ska alla inmatningsfält ha en förklarande fältetikett, och den ska vara explicit ihopkopplad med fältet. "Forms/View Form Information" i Web Developer Extension underlättar vid denna kontroll. I tabellen "Elements" listas de inmatningsfält som finns i respektive formulär, och i kolumnen "Label" visas respektive fälts etikett.
+  1.  *Inga insticksprogram* ska krävas. Exempel på insticksprogram är Silverlight och Flash. Lösningar ska i stället förlita sig på och anpassa sig efter webbläsarnas stöd för webbstandarder.
+  1.  Kontrollera om *ramar* (`frame`- eller `iframe`-element) används. Detta kan man antingen göra genom att kontrollera koden manuellt, eller genom att använda ett verktyg som Web Accessibility Toolbar för att synliggöra eventuella ramar: "Structure/Show Frames". Om ramar används (vilket bör undvikas) ska de namnges med `title`-attribut som förtydligar deras innehåll eller syfte.
 
 ##Tolkning av resultaten
-Fšr godkŠnt resultat krŠvs att inga fel eller problem identifieras vid granskningen. Expertkunskap inom tillgŠnglighet krŠvs fšr att kunna tolka resultaten av vissa granskningspunkter. 
+För godkänt resultat krävs att inga fel eller problem identifieras vid granskningen. Expertkunskap inom tillgänglighet krävs för att kunna tolka resultaten av vissa granskningspunkter. 
 
-##tgŠrdande av fel
-TillgŠnglighetsproblem beror oftast antingen pŒ felaktigheter i de sidmallar som webblšsningen anvŠnder eller pŒ att innehŒll har matats in pŒ ett felaktigt sŠtt. Det kan dŠrfšr vara systemfšrvaltaren, redaktšren, eller en kombination av dessa som Šr ansvariga fšr att korrigera upptŠckta problem. Om fel inte kan ŒtgŠrdas ska de dokumenteras.
+##Åtgärdande av fel
+Tillgänglighetsproblem beror oftast antingen på felaktigheter i de sidmallar som webblösningen använder eller på att innehåll har matats in på ett felaktigt sätt. Det kan därför vara systemförvaltaren, redaktören, eller en kombination av dessa som är ansvariga för att korrigera upptäckta problem. Om fel inte kan åtgärdas ska de dokumenteras.
 
 ##Referenser
   1.  WAVE: http://wave.webaim.org/
