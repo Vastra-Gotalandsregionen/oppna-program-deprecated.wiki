@@ -2,7 +2,7 @@
 
 
 
-#Riktlinjer för webboptimering
+#DEPRECATED: Riktlinjer för webboptimering
 
 ##Introduktion
 Detta dokument vägleder informatörer och utvecklare för hur webbplatser, vanliga och mobila, ska prestera för att hålla en acceptabel teknisk kvalitet gentemot besökaren.

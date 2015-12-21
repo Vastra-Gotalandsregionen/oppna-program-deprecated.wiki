@@ -2,9 +2,9 @@
 
 
 
-[Word-mall för rapport finns här](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/Mall_utvardering_av_webbplats.doc ) och [exempel på rapport med vgregion.se som testobjekt finns här](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Webboptimering_vgregionse )
+[Word-mall för rapport finns här](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Mall_utvardering_av_webbplats.doc ) och [exempel på rapport med vgregion.se som testobjekt finns här](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Webboptimering_vgregionse )
 
-# Utvärdering av exempelsajt.se 
+# DEPRECATED: UtvŠrdering av exempelsajt.se 
 Denna utvärdering utgår från webbplatsens startsida. Stickprov tas på 
 undersidor om respektive bedömning kräver det. 
 

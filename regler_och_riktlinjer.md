@@ -1,4 +1,4 @@
-# Oppna-Program Rules, Recomendations and Guidelines 
+# Oppna-Program Rules, Recommendations and Guidelines 
 
 ## Introduction 
 Denna sida tjänar som en innehållsförteckning över Öppna Programs wiki-sidor.
@@ -7,12 +7,10 @@ Dess syfte är att presentera regler, riktlinjer och rekomendationer som skall f
 ## Riktlinjer för introduktion av nya ramverk och teknologier
   * [Technology Guidelines](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Governance#Guidelines )
 
-
 ## Dokumentmallar
 Dessa mallar används under ett projekts livscykel
   * [Mall_SAD_VGR_1.0.docx (System Architecture Description)](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/Mall_SAD_VGR_1.0.docx )
   * [Mall_Arkitekturella_beslut_VGR_1.0.docx](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/Mall_Arkitekturella_beslut_VGR_1.0.docx )
-
 
 ## Gränssnittsutveckling 
 För att säkerställa att den gränssnittskod som används är plattformsoberoende, framtidssäker och tillgänglig, samt för att underlätta underhåll och utveckling i projekt där olika utvecklare deltar, har alla projekt inom Öppna program ett antal riktlinjer att förhålla sig till.
@@ -20,13 +18,14 @@ För att säkerställa att den gränssnittskod som används är plattformsoberoe
 ### Generellt 
   * [Introduktion till gränsnittsriktlinjer](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Introduktion_till_gransnittsriktlinjer )
   * [Krav på webbläsare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare )
-  * [Mall för rapport av webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/RapportWebboptimering ) *nytt!*
+  * [Web Standards & Styleguide for Västra Götalands­regionen](http://vastra-gotalandsregionen.github.io/vgr-styleguide/) - designriktlinjer, återanvändbara komponenter, typografi, etc - *nytt*
+  * [Prestandabudget](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/) - lägstanivå för publika webbplatser, angående tillgänglighet, prestanda och gränssnittskvalitet - *nytt*
 
-### HTML, CSS och !JavaScript 
+### HTML, CSS och JavaScript 
   * [Riktlinjer för HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML )
   * [Riktlinjer för CSS](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS )
   * [Riktlinjer för JavaScript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript )
-  * [Checklista för kvalitetskontroll av gränssnittskod](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Checklista_for_kvalitetskontroll_av_granssnittskod )
+  * [Prestandabudgetens krav på gränssnittskod](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/)
 
 ### Tillgänglighet 
   * [Utvärdering av teknisk tillgänglighet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet )
@@ -38,15 +37,13 @@ För att säkerställa att den gränssnittskod som används är plattformsoberoe
   * [Riktlinjer för validering av nyhetsflöden](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden )  
 
 ### Mobilwebb och mobila applikationer 
-  * [Riktlinjer för mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser )
-  * [Rekommendation för apputveckling via webbteknik](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik ) (utkast) *nytt!*
+  * DEPRECATED: [Riktlinjer för mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Granssnitt_Riktlinjer_For_Mobila_Webbplatser )
+  * [Rekommendation för apputveckling via webbteknik](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik ) (utkast från 2012)
 
 ### Prestanda 
-  * [Bakgrundsmaterial för webboptimeringen](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_webboptimering ) *nytt!*
-  * [Riktlinjer och vägledning för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering ) *nytt!*
-  * [Checklista för att verifiera webboptimeringen av utdata](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Checklista_for_webb ) *nytt!*
-  * [Mall för att utvärdera flertalet kvalitetsfaktorer på en webbplats](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/RapportWebboptimering ) *nytt!*
+Mycket material har utgått, nu hänvisas till stilguiden och primärt [prestandabudgeten](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/).
 
+Deprecated-dokument finns dock kvar  på [github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/)
 
 # Development environment  
   * [Anpassningar_av_VGRs_utvecklingsmiljo](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anpassningar_av_VGRs_utvecklingsmiljo )
@@ -57,11 +54,9 @@ För att säkerställa att den gränssnittskod som används är plattformsoberoe
   * [JNDI_Liferay](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/JNDI_Liferay )    
   * [Merge_branch_to_trunk](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Merge_branch_to_trunk )    
 
-
   # Governance  
   * [Governance](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Governance )
   * [Software list](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Strukturerad_Forteckning )
-
 
   # Development process - Project guidelines  
   * [Doneness_Criterias (DoD Definition of Done)](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Doneness_Criterias )
@@ -80,7 +75,6 @@ För att säkerställa att den gränssnittskod som används är plattformsoberoe
   * [Anvisningar_Versionering_XMLSchema](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Versionering_XMLSchema )
   * [Anvisningar_WSDL_design](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_WSDL_design )
 
-
   # Reference architecture  
   * [Introduktion_till_RA](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_RA )
   * [Introduktion_for_RA_committers](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_for_RA_committers )
@@ -94,6 +88,11 @@ För att säkerställa att den gränssnittskod som används är plattformsoberoe
   * [CorporatePom](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/CorporatePom )
   * [Todo_RA](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Todo_RA )
 
-
 # XForms 
   * [Anvisningar_Anslutningsskikt_formularhantering_XForms](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Anslutningsskikt_formularhantering_XForms ) (hör denna hemma under gränssnitt eller passar den bättre någon annanstans?)
+
+# Deprecated
+Här finns arkiverade delar i väntan på gallring.
+
+  * [Mall för rapport av webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/RapportWebboptimering )
+  * [Alla deprecated-dokument](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/)

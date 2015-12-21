@@ -2,7 +2,7 @@
 
 
 
-#Checklista för kvalitetskontroll av gränssnittskod
+#DEPRECATED: Checklista för kvalitetskontroll av gränssnittskod
 
 Använd denna lista som ett stöd vid granskning av gränssnittskod. I de fall en kontrollpunkt inte är godkänd ska en kommentar som förklarar varför finnas. Observera att det finns betydligt fler kvalitetsaspekter än det som finns med i denna _enkla_ checklista.
 

@@ -2,7 +2,7 @@
 
 
 
-#Riktlinjer för mobila webbplatser
+#DEPRECATED: Riktlinjer för mobila webbplatser
 
 ##Sammanfattning
 _Riktlinjer för utveckling av webblösningar som är anpassade för användning på mobiltelefoner och andra enheter med liten skärm eller pekskärm._

@@ -1,56 +1,59 @@
-
-
-
-
-#Introduktion till Gränssnittsriktlinjer
+#Introduktion till GrŠnssnittsriktlinjer
 
 ##Sammanfattning
-_Detta dokument ger en Introduktion till de dokument som beskriver de krav som ställs på gränssnittskod (HTML/XHTML, CSS, !JavaScript, RSS/XML) för webblösningar._
+_Detta dokument ger en Introduktion till de dokument som beskriver de krav som stŠlls pŒ grŠnssnittskod (HTML/XHTML, CSS, JavaScript, RSS/XML) fšr webblšsningar._
 
-_Dokumentets målgrupp är i första hand beställare som vill kvalitetskontrollera leveranser samt utvecklare och systemadministratörer som vill kontrollera att det de levererar håller önskad kvalitet. Relativt goda kunskaper om gränssnittsprogrammering förutsätts._
+_Dokumentets mŒlgrupp Šr i fšrsta hand bestŠllare som vill kvalitetskontrollera leveranser samt utvecklare och leverantšrer som vill kontrollera att det de levererar hŒller šnskad kvalitet. Relativt goda kunskaper om grŠnssnittsprogrammering fšrutsŠtts._
 
 ##Inledning
-Ett mycket viktigt led i kvalitetssäkringen av all gränssnittsrelaterad kod som används för webblösningar är att säkerställa att den är korrekt skriven, det vill säga följer de specifikationer som finns och är skriven enligt god programmeringssed. Därför finns ett antal dokument som beskriver vilka specifikationer som är aktuella, ger råd om hur man skriver gränssnittskod som fungerar på så många plattformar och för så många användare som möjligt, samt visar hur man kan kvalitetstesta sin kod.
+Ett mycket viktigt led i kvalitetssŠkringen av all grŠnssnittsrelaterad kod som anvŠnds fšr webblšsningar Šr att sŠkerstŠlla att den Šr korrekt skriven, det vill sŠga fšljer de specifikationer som finns och Šr skriven enligt god programmeringssed. DŠrfšr finns ett antal dokument som beskriver vilka specifikationer som Šr aktuella, ger rŒd om hur man skriver grŠnssnittskod som fungerar pŒ sŒ mŒnga plattformar och fšr sŒ mŒnga anvŠndare som mšjligt, samt visar hur man kan kvalitetstesta sin kod.
 
 ##Riktlinjernas syfte
-Riktlinjerna har följande huvudsyften:
+Riktlinjerna har fšljande huvudsyften:
 
-  * Att säkerställa kvaliteten på den kod som når slutanvändarens webbläsare med avseende på allmän kodkvalitet, plattformsoberoende och teknisk tillgänglighet.
-  * Att underlätta underhåll och snabba upp utveckling i projekt där olika utvecklare deltar krävs att man har en gemensam grund för den kod man skriver.
+  * Att sŠkerstŠlla kvaliteten pŒ den kod som nŒr slutanvŠndarens webblŠsare med avseende pŒ allmŠn kodkvalitet, plattformsoberoende och teknisk tillgŠnglighet.
+  * Att underlŠtta underhŒll och snabba upp utveckling i projekt dŠr olika utvecklare deltar krŠvs att man har en gemensam grund fšr den kod man skriver.
 
-##Översikt av riktlinjedokument
+##…versikt av riktlinjedokument
 
-Det som tas upp av gränssnittsriktlinjer inom Öppna program berör öppna standarder, det som ofta kallas för [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform ). För att nå så många som möjligt ska alla webbgränssnitt baseras på dessa standarder – HTML, CSS, !JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte användas.*
+Det som tas upp av grŠnssnittsriktlinjer inom šppna program beršr šppna standarder, det som ofta kallas fšr [Open Web Platform](http://en.wikipedia.org/wiki/Open_Web_Platform ). Fšr att nŒ sŒ mŒnga som mšjligt ska alla webbgrŠnssnitt baseras pŒ dessa standarder – HTML, CSS, JavaScript, SVG, XML, med flera. *Insticksprogram som till exempel Silverlight eller Flash ska inte anvŠndas.*
 
 ###HTML
-[Riktlinjer för HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML ) innehåller riktlinjer för den uppmärkningskod (HTML eller XHTML) som används för att strukturera dokument och ge innehåll betydelse.
+[Riktlinjer fšr HTML](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_HTML.md) innehŒller riktlinjer fšr den uppmŠrkningskod (HTML eller XHTML) som anvŠnds fšr att strukturera dokument och ge innehŒll betydelse.
+
+PŒ publika webbplatser bšr HTML-koden fšlja [VGRs stilguides designmšnster](http://vastra-gotalandsregionen.github.io/vgr-styleguide/components/) och de kodexempel som ges.
 
 ###CSS
-[Riktlinjer för CSS](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS ) innehåller riktlinjer för den stilmallskod (CSS) som används för att styra hur dokument presenteras.
+[Riktlinjer fšr CSS](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_CSS.md) innehŒller riktlinjer fšr den stilmallskod (CSS) som anvŠnds fšr att styra hur dokument presenteras.
 
-###!JavaScript
-[Riktlinjer för JavaScript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) innehåller riktlinjer för den skriptkod (!JavaScript) som används för att ge webblösningar utökad funktionalitet.
+PŒ publika webbplatser bšr CSS-koden fšlja [VGRs stilguides designmšnster](http://vastra-gotalandsregionen.github.io/vgr-styleguide/components/) och de kodexempel som ges. Man _skall_ fšlja de [typografiska riktlinjerna i stilguiden](http://vastra-gotalandsregionen.github.io/vgr-styleguide/base/typography/).
+
+###JavaScript
+[Riktlinjer fšr JavaScript](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_JavaScript ) innehŒller riktlinjer fšr den skriptkod (JavaScript) som anvŠnds fšr att ge webblšsningar utškad funktionalitet.
 
 ###RSS/XML
-[Validering av nyhetsflöden](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden ) beskriver hur man validerar den kod (RSS i XML-format) som används för att tillhandahålla nyhetsflöden.
+[Validering av nyhetsflšden](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_for_validering_av_nyhetsfloden ) beskriver hur man validerar den kod (RSS i XML-format) som anvŠnds fšr att tillhandahŒlla nyhetsflšden.
 
-###Metadatainfogning (HTML/XHTML samt RSS/XML)
-[Kvalitetssäkring av metadatainfogning](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning ) innehåller riktlinjer för infogning av metadata i HTML/XHTML-dokument samt i nyhetsflöden.
+RSS-kŠllor som riktar sig till vanliga anvŠndare av webbplatsen ska mŠrkas upp genom '[autodiscovery](http://www.rssboard.org/rss-autodiscovery)', det vill sŠga de ska lŠggas med i sidans head-element sŒ de kan upptŠckas automatiskt.
 
-###Teknisk tillgänglighet
-All gränssnittskod som används i webblösningar ska följa gällande riktlinjer för tillgänglighet enligt [WCAG 2.0](http://www.w3.org/TR/WCAG20/ ). Se även [Vägledning för webbutveckling](http://www.webbriktlinjer.se/ ), för närvarande under utveckling på [Betaversion av vägledning för webbutveckling](http://beta.webbriktlinjer.se/ ).
+###Metadatainfogning (HTML/XHTML, RDFa samt RSS/XML)
+[KvalitetssŠkring av metadatainfogning](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Kvalitetssakring_av_metadatainfogning ) innehŒller riktlinjer fšr infogning av metadata och mikrodata i HTML/XHTML-dokument samt i nyhetsflšden.
 
-Hur man kan kontrollera hur väl en webblösning följer delar av dessa riktlinjer beskrivs närmare i [Utvärdering av teknisk tillgänglighet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet ).
+###Teknisk tillgŠnglighet
+All grŠnssnittskod som anvŠnds i webblšsningar ska fšlja gŠllande riktlinjer fšr tillgŠnglighet enligt [WCAG 2.0](http://www.w3.org/TR/WCAG20/ ). Se Šven [VŠgledning fšr webbutveckling (webbriktlinjer.se)](http://www.webbriktlinjer.se/ ). NŠr det gŠller externa webbplatser Šr det som lŠgst WCAG 2.0 nivŒ AA som gŠller enligt den [regionala beslutade prestandabudgeten](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/).
+
+Hur man kan kontrollera hur vŠl en webblšsning fšljer delar av dessa riktlinjer beskrivs nŠrmare i [UtvŠrdering av teknisk tillgŠnglighet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Utvardering_av_teknisk_tillganglighet ).
 
 ### Mobilwebb 
-[Riktlinjer för mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Riktlinjer_For_Mobila_Webbplatser ) innehåller riktlinjer för utveckling av webblösningar som är anpassade för användning på mobiltelefoner och andra enheter med liten skärm eller pekskärm.
+Tidigare har en rekommendation funnits fšr att bygga mobila webbplatser. Dessa Šr nu arkiverade. IstŠllet hŠnvisar vi till att fšlja designprincipen [responsiv webbdesign](https://sv.wikipedia.org/wiki/Responsiv_webbdesign) som allra lŠgst, och fšr publika webbplatser ska man dessutom fšlja mobile first (det vill sŠga designa frŒn mobilanvŠndarens behov fšrst).
 
-### Krav på webbläsare 
-[Krav på webbläsare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare ) beskriver vilka krav som ställs på webbläsare för att de ska erhålla full funktionalitet och presentationskvalitet, samt exempel på aktuella webbläsare som lever upp till dessa krav.
+### Krav pŒ webblŠsare 
+[Krav pŒ webblŠsare](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Granssnitt_Krav_pa_webblasare ) beskriver vilka krav som stŠlls pŒ webblŠsare fšr att de ska erhŒlla full funktionalitet och presentationskvalitet, samt exempel pŒ aktuella webblŠsare som lever upp till dessa krav.
 
 ### Prestanda 
-Riktlinjer som syftar till att optimera webblösningars gränssnittsprestanda.
+Tidigare fanns specifika dokument om webbprestanda. De har nu ersatts av en sŒ kallad prestandabudget (en del av VGRs stilguide). [Prestandabudgeten ska ses som riktlinje fšr de publika/externa webbplatser som inte har en egen prestandabudget dokumenterad](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/). Den tar upp krav pŒ tillgŠnglighet, prestanda och grŠnssnittskvalitet i bred bemŠrkelse.
 
-  * [Introduktion till  webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_webboptimering )
-  * [Gränssnitt Riktlinjer för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering )
-  * [Gränssnitt_checklista för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Checklista_for_webb )
+#### Deprecated om prestanda
+  * [Introduktion till  webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Introduktion_till_webboptimering )
+  * [GrŠnssnitt Riktlinjer fšr webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Riktlinjer_for_webboptimering )
+  * [GrŠnssnitt_checklista fšr webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Checklista_for_webb )

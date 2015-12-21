@@ -2,7 +2,7 @@
 
 
 
-#Introduktion till webboptimering
+#DEPRECATED: Introduktion till webboptimering
 Detta dokument vägleder informatörer och utvecklare för hur webbplatser, vanliga och mobila, ska prestera och utvärderas för att hålla en acceptabel teknisk kvalitet gentemot besökaren.
 
 ##Anledningar att optimera en webbplats

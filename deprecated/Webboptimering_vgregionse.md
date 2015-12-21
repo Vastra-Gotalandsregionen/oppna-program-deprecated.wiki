@@ -1,7 +1,7 @@
 
 
 
-# Utvärdering av vgregion.se 
+# DEPRECATED: Utvärdering av vgregion.se 
 Denna utvärdering utgår från webbplatsens startsida. Stickprov tas på undersidor om respektive bedömning kräver det. 
 
 Ikoner används för att indikera om värdet är bra nog eller behöver förbättras.
