@@ -54,6 +54,6 @@ Tidigare har en rekommendation funnits för att bygga mobila webbplatser. Dessa 
 Tidigare fanns specifika dokument om webbprestanda. De har nu ersatts av en så kallad prestandabudget (en del av VGRs stilguide). [Prestandabudgeten ska ses som riktlinje för de publika/externa webbplatser som inte har en egen prestandabudget dokumenterad](http://vastra-gotalandsregionen.github.io/vgr-styleguide/guidelines/prestandabudget/). Den tar upp krav på tillgänglighet, prestanda och gränssnittskvalitet i bred bemärkelse.
 
 #### Deprecated om prestanda
-  * [Introduktion till  webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Introduktion_till_webboptimering )
-  * [Gränssnitt Riktlinjer för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Riktlinjer_for_webboptimering )
-  * [Gränssnitt_checklista för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/deprecated/Checklista_for_webb )
+  * [Introduktion till  webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_webboptimering )
+  * [Gränssnitt Riktlinjer för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_webboptimering )
+  * [Gränssnitt_checklista för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Checklista_for_webb )
