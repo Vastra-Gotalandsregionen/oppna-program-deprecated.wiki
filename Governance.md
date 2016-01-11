@@ -3,20 +3,6 @@
 
 # Oppna-Program Governance 
 
-
-*Content*
-
-* Oppna-Program Governance 
-* Mission 
-* Featuring 
-* Governanace Process 
- * Request For Change state model 
- * Create a Request For Change 
-*1&q
-*Project+ID+Type+Status+Priority+Target+Owner+Summary&cells
-* Guidelines 
-* List of technologies and frameworks 
-
 # Mission 
   * Outlining and visualizing the governance process for the oppna-program projects
   * Ensuring long term cost efficiency for development and maintenance
