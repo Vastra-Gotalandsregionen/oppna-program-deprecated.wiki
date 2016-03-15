@@ -2,10 +2,10 @@
 
 
 
-# Sammanfattning för Leverantörer 
-*Innehåll*
+# Sammanfattning fÃ¶r LeverantÃ¶rer 
+*InnehÃ¥ll*
 
-* Sammanfattning för Leverantörer 
+* Sammanfattning fÃ¶r LeverantÃ¶rer 
  * Upphandlingsmall 
  * Presentationer 
  * Strategier  
@@ -13,14 +13,14 @@
  * Governance 
  * Referensarkitektur / Teknikstack 
  * Webbutveckling & Mobilitet 
- * Övrigt 
+ * Ã–vrigt 
 
 ## Upphandlingsmall 
   * [exempel-IT-krav-upphandling-VGR.xlsx](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/upphandling/exempel-IT-krav-upphandling-VGR.xlsx )
 
 <hr>
 ## Presentationer 
-  * [Samtliga presentationer leverantörsseminarium 2014-10-10](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/presentationer/levarentorsdragningar-samlat-2014-10-10.pdf )
+  * [Samtliga presentationer leverantÃ¶rsseminarium 2014-10-10](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/presentationer/levarentorsdragningar-samlat-2014-10-10.pdf )
 
 <hr>
 ## Strategier  
@@ -45,14 +45,14 @@
 <hr>
 ## Webbutveckling & Mobilitet 
 <wiki:comment>
-  * [Rekommendation för Mobil apputveckling](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik )
+  * [Rekommendation fÃ¶r Mobil apputveckling](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Rekommendation_for_apputveckling_via_webbteknik )
 </wiki:comment>
-  * [Riktlinjer för utveckling baserad på SharePoint](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_sharepointutveckling )
-  * DEPRECATED: [Riktlinjer för mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/blob/gh-pages/deprecated/Granssnitt_Riktlinjer_For_Mobila_Webbplatser.md )
+  * [Riktlinjer fÃ¶r utveckling baserad pÃ¥ SharePoint](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_for_sharepointutveckling )
+  * DEPRECATED: [Riktlinjer fÃ¶r mobila webbplatser](https://github.com/Vastra-Gotalandsregionen/oppna-program/blob/gh-pages/deprecated/Granssnitt_Riktlinjer_For_Mobila_Webbplatser.md )
   * DEPRECATED: [Introduktion till webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/blob/gh-pages/deprecated/Introduktion_till_webboptimering.md )
-  * DEPRECATED: [Riktlinjer för webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/blob/gh-pages/deprecated/Riktlinjer_for_webboptimering.md )
+  * DEPRECATED: [Riktlinjer fÃ¶r webboptimering](https://github.com/Vastra-Gotalandsregionen/oppna-program/blob/gh-pages/deprecated/Riktlinjer_for_webboptimering.md )
 
 <hr>
-## Övrigt 
-  * [Integration Competence Center - ICC](https://github.com/Vastra-Gotalandsregionen//oppna-program-icc/ )
-  * [Lista med Öppna Programs wiki sidor](https://github.com/Vastra-Gotalandsregionen//oppna-program/w/list )
+## Ã–vrigt 
+  * [Integration Competence Center - ICC](http://vastra-gotalandsregionen.github.io/oppna-program-icc/ )
+  * [Lista med Ã–ppna Programs wiki sidor](https://github.com/Vastra-Gotalandsregionen//oppna-program/w/list )
