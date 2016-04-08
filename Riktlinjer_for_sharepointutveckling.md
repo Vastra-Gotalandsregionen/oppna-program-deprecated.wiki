@@ -1,35 +1,143 @@
+#Riktlinjer för SharePointutveckling
+
+##Introduktion
+###Målgrupp
+
+Dessa riktlinjer riktar sig primärt till utvecklare, arkitekter och projektledare som arbetar med etablering av IT-lösningar baserade på SharePoint där utvecklings- drifts- och/eller förvaltningsansvar kommer att tas av VGR.
+
+###Uppdatering av dessa riktlinjer
+
+De riktlinjer och principer som beskrivs på denna sida är under ständig utvärdering och utveckling, och kommer att uppdateras löpande om och när behov finns.
+
+###Avsteg från dessa riktlinjer
+
+Eventuella avsteg från nedanstående riktlinjer skall godkännas av VGR arkitekturledning (kontaktpersoner: [Staffan Dahlin](staffan.dahlin@vgregion.se), [Hans Gyllensten](hans.gyllensten@vgregion.se)).
 
 
+##Tekniska Riktlinjer
+###Övergripande Principer
 
-#Riktlinjer f�r `SharePoint`utveckling
-Oavsett om en `SharePoint`installation skall vare "`SharePoint` on premise" eller "`SharePoint` online" s� skall nedanst�ende riktlinjer f�ljas f�r att p� b�sta s�tt 
-f�lja Micosofts strategi f�r `SharePoint` som �r v�ldigt tydlig: "Cloud First".<br> All utveckling f�r VGR som �r baserad p� `SharePoint` skall utf�ras p� ett s�dant s�tt att 
-den �r "Cloud Ready". Detta betyder bland annat att all utveckling p� och anpassning av `Sharepoint` skall ske p� ett s�dant s�tt att installationen enkelt skall kunna flyttas till en `SharePoint` Online hosting om s� �nskas.
+De övergripande styrande principer som gäller som utgångspunkt för alla SharePoint-baserade lösningar som tas fram för eller inom VGR är som följer:
 
-* Avsteg fr�n nedanst�ende riktlinjer skall godk�nnas av VGR arkitekturledning* (kontaktpersoner: `staffan.dahlin@vgregion.se, hans.gyllensten@vgregion.se`)
+####1. Cloud First
 
-  1. 	Anv�nd: Utveckling skall ske i enlighet med [App Model for SharePoint](http://msdn.microsoft.com/en-us/library/office/fp179930(v=office.15).aspx ) och CSOM (Client Side Object Model) 
-  1. 	Undvik: Custom Master Pages 
-    * Anv�nd teman och custom CSS f�r anpassning och branding 
-  1. 	Anv�nd inte: Full Trust Code (FTC aka Farm Solutions) 
-    * Ej supportat i `SharePoint` Online eller PLA (Product Line Architecture) 
-  1. 	Anv�nd inte: Sandbox Solutions inneh�llande kod 
-    * Detta �r inte rekommenderat i `SharePoint` Online eller PLA
-  1. 	Undvik: Sandbox solutions inneh�llande deklarativa element 
-    * �verv�g CAM (Cloud App Model) f�r att provisionera artefakter.
-  1. 	Anv�nd inte: Web templates 
-    * Web templates kan ha sidoeffekter vid uppgradering av standardmallarna i `SharePoint`. 
-  1. 	Anv�nd inte: Site Definitions 
-    * Site Definitions st�ds inte i `SharePoint` Online eller PLA
-  1. 	Anv�nd inte: Egenutvecklade `WebParts` med server side kod 
-    * Det �r inte m�jligt att installera egenutvecklade Web Parts med server side programkod i `SharePoint` online eller PLA
-    * Det �r dock m�jligt att anv�nda och konfigurera de Web Parts som kommer bundlade med `SharePoint`
-    * Ett alternativ �r att anv�nda App parts eller Java script p� klienten som anropar en server side tj�nst.
-  1. 	Anv�nd: Designm�nster och komponenter utvecklade inom Office Dev Patterns and Practices (http://aka.ms/officedevpnp) 
-    * Dessa �r granskade och godk�nda av produktgruppen inom Microsoft
-	
-<br>Relaterade l�nkar:
-    * [://channel9.msdn.com/Events/TechEd/Europe/2014/DEV-B308 TechEd 2014 Transforming your `SharePoint` Full Trust Code to the `SharePoint` App Model](https)
-	
-	
+* **Princip:**  
+All utveckling på SharePoint-plattformen för VGR skall utföras på ett sådant sätt att den är ”Cloud Ready” oavsett om  lösningen skall etableras på SharePoint on premises eller på Office 365/SharePoint Online.
 
+* **Anledning:**  
+Molnkompatibla lösningar är enkla att installera, förvalta och vid behov flytta mellan olika typer av SharePoint-installationer, och är inte lika känsliga för uppgraderingar av SharePoint-plattformen.
+
+* **Innebörd:**  
+All utveckling av applikationer för och anpassning av SharePoint skall ske på ett sådant sätt att lösningen vid behov kan flyttas till SharePoint Online. 
+
+####2. Baseline mot SharePoint Online och PLA
+
+* **Princip:**  
+VGRs riktlinjer är framtagna med SharePoint Online och Microsofts PLA ([Product Line Architecture](http://blogs.technet.com/b/pla/archive/2013/04/09/introducing-the-microsoft-product-line-architecture.aspx)) som baseline.
+
+* **Anledning:**  
+SharePoint Online är optimerad stabil drift och maximal portabilitet och återanvändbarhet hos applikationer som utvecklas för plattformen.  Microsoft PLA är ett arkitekturellt ramverk för att skapa en konsekvent, återanvändningsbar och förvaltningsbar driftsmiljö.  Genom att utveckla mot dessa målarkitekturer, säkerställs att den utvecklade applikationen kan fungera i sådana miljöer.
+
+* **Innebörd:**  
+SharePoint-baserade applikationer och lösningar skall utformas på ett sådant sätt att lösningen vid behov kan flyttas till SharePoint Online. En bra fråga att ställa sig är ”skulle detta fungera på SharePoint Online?”.  Är svaret ”nej” så behöver man med största sannolikhet ett avsteg från riktlinjerna vilket i sin tur kräver godkönnande av VGRs arkitekturledning (se ovan).
+
+####3. Senaste stabila version
+
+* **Priincip:**  
+Alla nya SharePoint-instanser som etableras on premises baseras uteslutande på den senaste stabila versionen av SharePoint Server (idag SharePoint 2013) medan befintliga instanser uppgraderas löpande. 
+
+* **Anledning:**  
+Progressiv uppgradering av plattformen ger en harmoniserad och mer effektiv drifts- och supportmiljö samt tillåter att plattformen hålls uppdaterad med de senaste säkerhets- och buggfixarna. 
+
+* **Innebörd:**  
+Applikationer utvecklade för plattformen skall utformas så att de är versionsagnostiska och påverkas minimalt eller inte alls av en plattformsuppgradering.  Detta görs på bästa sätt genom att använda utvecklingsmodellen Apps for SharePoint.
+
+####4. Minimal Anpassning
+
+* **Princip:**  
+Anpassningar av SharePoint skall hållas till ett minimum och begränsas till vad som kan göras via plattformens eget konfigurationsgränssnitt eller genom app-komponenter som baseras på Apps for SharePoint-modellen.
+
+* **Anledning:**  
+En SharePoint-instans som inte anpassats genom egen kod eller avvikande serverkonfiguration ger enklare drift och förvaltning, och kan uppgaderas utan större påverkan på de applikationer och lösningar som använder den.
+
+* **Innebörd:**  
+SharePoint-baserade applikationer och lösningar ska använda utvecklingsmodellen Apps for SharePoint för egenutvecklade applikationskomponenter.
+
+### Riktlinjer för Utveckling
+
+####Använd:
+
+1. **Apps för SharePoint**  
+Utveckling skall ske i enlighet med App Model för SharePoint och CSOM (Client Side Object Model).
+För mer information, se ”Overview of apps for SharePoint”:
+https://msdn.microsoft.com/en-us/library/office/fp179930.aspx 
+
+1. **Designmönster från Office Dev Patterns and Practices**  
+Använd designmönster och komponenter utvecklade inom Office Dev Patterns and Practices.
+För mer information, se ”Office Dev Center – Patterns and Practices”:
+http://dev.office.com/patterns-and-practices
+
+####Använd INTE:
+
+1. **Full trust code (FTC) / Farm solutions**  
+Detta stöds inte av SharePoint Online eller i PLA (Product Line Architecture).
+
+1. **Sandbox Solutions innehållande kod**  
+Denna modell rekommenderas inte för anpassningar i SharePoint Online eller i PLA (Product Line Architecture).
+
+1. **Web Templates**  
+Web templates kan ha sidoeffekter vid uppgradering av standardmallarna i SharePoint.
+
+1. **Site Definitions**  
+Site definitions stöds inte av SharePoint Online eller i PLA (Product Line Architecture).
+
+1. **Egenutvecklade WebParts med server-side kod**  
+Det är inte möjligt att installera egenutvecklade WebParts med server-side programkod i SharePoint Online eller i PLA (Product Line Architecture). Det är dock möjligt att använda och konfigurera de Web Parts som kommer bundlade med SharePoint.  
+Ett alternativ är att använda App Parts eller JavaScript på klienten som anropar en server-side tjänst.  
+
+####Undvik:
+
+1. **Sandbox Solutions innehållande deklarativa element**  
+Överväg istället Cloud App Model (CAM) för att provisionera artefakter.
+
+1. **Custom Master Pages**  
+Använd istället teman och custom CSS för branding och anpassning av användargränssnittet.
+
+##Typ av SharePoint-instanser
+
+SharePoint-baserade lösningar för vilka VGR IT ansvarar för den tekniska förvaltningen (d.v.s. provisionering, driftsättning, löpande övervakning, underhåll och support) är baserade på SharePoint 2013 eller nyare och kan grovt delas in i följande kategorier:
+
+1. **Foundation OnPrem**
+  + Plattform: _SharePoint Foundation 2013 eller senare._
+  + Utvecklingsmodell: _"Legacy"_
+  + Provisionering: _Långsam (veckor)_
+  + Kostnad: _Hög_
+
+1. **Dedicerad OnPrem (egen farm)**
+  + Plattform: _SharePoint Server 2013 (iii) eller senare._
+  + Utvecklingsmodell: _Apps for SharePoint & "Legacy"_
+  + Provisionering: _Långsam (veckor)_
+  + Kostnad: _Hög_
+
+1. **Delad OnPrem (delad farm/hotell)**
+  + Plattform: _SharePoint Server 2013 eller senare._
+  + Utvecklingsmodell: _Apps for SharePoint_
+  + Provisionering: _Snabb (dagar)_
+  + Kostnad: _Låg_
+
+1. **Online**  
+_SharePoint Online har ännu inte gjorts tillgänglig för användning eller beställning inom VGR IT. Förslag till lösningar baserade på denna typ av instans ska tas upp och diskuteras med VGRs arkitekturledning innan driftsform bestäms._
+>  + Plattform: _Office 365/SharePoint Online._
+>  + Utvecklingsmodell: _Apps for SharePoint_
+>  + Provisionering: _Snabbast (timmar)_
+>  + Kostnad: _Lägst_
+
+**Notiser:**  
+  1. _"Legacy" innebär strategiskt deprecerade modeller för utveckling av applikationer på SharePoint-plattformen d.v.s. alla modeller där egenutvecklad eller tredjepartskod måste installeras på SharePoint-servern._
+
+  1. _Provisionering och kostnad inkluderas för att illustrera en viktig dimension. Dock måste många andra parametrar beaktas för att avgöra vilken instanstyp som är bäst lämpad för en given lösning._
+
+  1. _Nya SharePoint-instanser etableras på den senaste versionen av SharePoint on premises som certifierats av VGR IT för drift. Befintliga instanser uppdateras till senaste version i samråd med lösningens förvaltare._
+
+###Relaterade länkar:
+[Transforming your SharePoint Full Trust Code to the SharePoint App Model](http://channel9.msdn.com/Events/TechEd/Europe/2014/DEV-B308)  
