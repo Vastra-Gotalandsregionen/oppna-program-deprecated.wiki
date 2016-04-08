@@ -33,7 +33,8 @@ All utveckling av applikationer för och anpassning av SharePoint skall ske på 
 ####2. Baseline mot SharePoint Online och PLA
 
 * **Princip:**  
-VGRs riktlinjer är framtagna med SharePoint Online och Microsofts PLA ([Product Line Architecture](http://blogs.technet.com/b/pla/archive/2013/04/09/introducing-the-microsoft-product-line-architecture.aspx)) som baseline.
+VGRs riktlinjer är framtagna med SharePoint Online och Microsofts PLA som baseline.  
+För mer information, se [Product Line Architecture](http://blogs.technet.com/b/pla/archive/2013/04/09/introducing-the-microsoft-product-line-architecture.aspx).
 
 * **Anledning:**  
 SharePoint Online är optimerad stabil drift och maximal portabilitet och återanvändbarhet hos applikationer som utvecklas för plattformen.  Microsoft PLA är ett arkitekturellt ramverk för att skapa en konsekvent, återanvändningsbar och förvaltningsbar driftsmiljö.  Genom att utveckla mot dessa målarkitekturer, säkerställs att den utvecklade applikationen kan fungera i sådana miljöer.
@@ -68,14 +69,12 @@ SharePoint-baserade applikationer och lösningar ska använda utvecklingsmodelle
 ####Använd:
 
 1. **Apps för SharePoint**  
-Utveckling skall ske i enlighet med App Model för SharePoint och CSOM (Client Side Object Model).
-För mer information, se ”Overview of apps for SharePoint”:
-https://msdn.microsoft.com/en-us/library/office/fp179930.aspx 
+Utveckling skall ske i enlighet med App Model för SharePoint och CSOM (Client Side Object Model).  
+För mer information, se [Overview of apps for SharePoint](https://msdn.microsoft.com/en-us/library/office/fp179930.aspx). 
 
 1. **Designmönster från Office Dev Patterns and Practices**  
-Använd designmönster och komponenter utvecklade inom Office Dev Patterns and Practices.
-För mer information, se ”Office Dev Center – Patterns and Practices”:
-http://dev.office.com/patterns-and-practices
+Använd designmönster och komponenter utvecklade inom Office Dev Patterns and Practices.  
+För mer information, se [Office Dev Center – Patterns and Practices](http://dev.office.com/patterns-and-practices).
 
 ####Använd INTE:
 
@@ -141,3 +140,9 @@ _SharePoint Online har ännu inte gjorts tillgänglig för användning eller bes
 
 ###Relaterade länkar:
 [Transforming your SharePoint Full Trust Code to the SharePoint App Model](http://channel9.msdn.com/Events/TechEd/Europe/2014/DEV-B308)  
+
+[Overview of apps for SharePoint](https://msdn.microsoft.com/en-us/library/office/fp179930.aspx)  
+
+[Office Dev Center – Patterns and Practices](http://dev.office.com/patterns-and-practices)  
+
+[Microsoft Product Line Architecture](http://blogs.technet.com/b/pla/archive/2013/04/09/introducing-the-microsoft-product-line-architecture.aspx)  
