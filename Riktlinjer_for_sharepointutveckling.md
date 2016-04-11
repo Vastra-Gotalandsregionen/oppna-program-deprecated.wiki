@@ -53,7 +53,7 @@ SharePoint-baserade applikationer och lösningar skall utformas på ett sådant 
 ####3. Senaste stabila version
 
 * **Priincip:**  
-Alla nya SharePoint-instanser som etableras on premises baseras uteslutande på den senaste stabila versionen av SharePoint Server (idag SharePoint 2013) medan befintliga instanser uppgraderas löpande. 
+Alla nya SharePoint-instanser som etableras on premises baseras uteslutande på den senaste stabila versionen av SharePoint Server medan befintliga instanser uppgraderas löpande. 
 
 * **Anledning:**  
 Progressiv uppgradering av plattformen ger en harmoniserad och mer effektiv drifts- och supportmiljö samt tillåter att plattformen hålls uppdaterad med de senaste säkerhets- och buggfixarna. 
@@ -112,7 +112,7 @@ Använd istället teman och custom CSS för branding och anpassning av användar
 
 ##Typ av SharePoint-instanser
 
-SharePoint-baserade lösningar för vilka VGR IT ansvarar för den tekniska förvaltningen (d.v.s. provisionering, driftsättning, löpande övervakning, underhåll och support) är baserade på SharePoint 2013 eller nyare och kan grovt delas in i följande kategorier:
+SharePoint-baserade lösningar för vilka VGR IT ansvarar för den tekniska förvaltningen (d.v.s. provisionering, driftsättning, löpande övervakning, underhåll och support) kan grovt delas in i följande kategorier:
 
 1. **Foundation OnPrem**
   + Plattform: _SharePoint Foundation 2013 eller senare._
