@@ -114,7 +114,11 @@ Ett alternativ är att använda App Parts eller JavaScript på klienten som anro
 Överväg istället Cloud App Model (CAM) för att provisionera artefakter.
 
 1. **Custom Master Pages**  
-Använd istället teman och custom CSS för branding och anpassning av användargränssnittet.
+Använd istället teman och custom CSS för branding och anpassning av användargränssnittet.  
+För mer information, se:  
+[Thoughts on use of custom master pages](http://www.sharepointnutsandbolts.com/2015/01/custom-master-pages-and-web-templates-in-office-365--thoughts.html)  
+[Adding Custom Branding to SharePoint Online and Office 365](https://www.degdigital.com/insights/dos-and-donts-for-creating-custom-sharepoint-online-designs/)  
+[To Brand or Not To Brand, that is the SharePoint Online question.](http://blog.sharepointexperience.com/2015/01/to-brand-or-not-to-brand/)  
 
 ##Typ av SharePoint-instanser
 
@@ -163,3 +167,9 @@ _SharePoint Foundation 2013 är sannolikt den sista gratis-/foundation-versionen
 [Office 365 Dev Patterns & Practicies (PnP)](http://dev.office.com/patterns-and-practices)  
 
 [Microsoft Product Line Architecture](http://blogs.technet.com/b/pla/archive/2013/04/09/introducing-the-microsoft-product-line-architecture.aspx)  
+
+[Thoughts on use of custom master pages](http://www.sharepointnutsandbolts.com/2015/01/custom-master-pages-and-web-templates-in-office-365--thoughts.html)  
+
+[Adding Custom Branding to SharePoint Online and Office 365](https://www.degdigital.com/insights/dos-and-donts-for-creating-custom-sharepoint-online-designs/)  
+
+[To Brand or Not To Brand, that is the SharePoint Online question.](http://blog.sharepointexperience.com/2015/01/to-brand-or-not-to-brand/)  
