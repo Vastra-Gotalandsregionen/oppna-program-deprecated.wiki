@@ -76,9 +76,9 @@ SharePoint-baserade applikationer och lösningar ska använda utvecklingsmodelle
 
 ####Använd:
 
-1. **Apps för SharePoint**  
+1. **SharePoint Add-ins (tidigare Apps for SharePoint)**  
 Utveckling skall ske i enlighet med App Model för SharePoint och CSOM (Client Side Object Model).  
-För mer information, se [Overview of apps for SharePoint](https://msdn.microsoft.com/en-us/library/office/fp179930.aspx). 
+För mer information, se [Overview of SharePoint Add-ins](https://msdn.microsoft.com/en-us/library/office/fp179930.aspx). 
 
 1. **Designmönster från Office Dev Patterns and Practices**  
 Använd designmönster och komponenter utvecklade inom Office Dev Patterns and Practices.  
