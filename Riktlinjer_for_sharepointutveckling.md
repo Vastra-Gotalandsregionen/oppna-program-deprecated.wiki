@@ -77,11 +77,17 @@ SharePoint-baserade applikationer och lösningar ska använda utvecklingsmodelle
 ####Använd:
 
 1. **SharePoint Add-ins (tidigare Apps for SharePoint)**  
-Utveckling skall ske i enlighet med App Model för SharePoint och CSOM (Client Side Object Model).  
-För mer information, se [Overview of SharePoint Add-ins](https://msdn.microsoft.com/en-us/library/office/fp179930.aspx). 
+Utveckling skall ske i enlighet med SharePoints Add-in modell och CSOM (Client Side Object Model).  
+För mer information, se:  
+[Overview of SharePoint Add-ins](https://msdn.microsoft.com/en-us/library/office/fp179930.aspx).  
+[Package and publish High trust Add-ins](https://msdn.microsoft.com/en-us/library/office/jj860570.aspx).  
+>Notera att följande begränsningar finns i den delade OnPrem-miljön:  
+> - Miljön stöder enbart Provider-hosted Add-ins (PHA). 
+> - Miljön stöder inte server-side CSOM APIer hos externa PHA backends.
+> - Miljön tillåter enbart "high trust" add-ins i produktionsmiljön.  
 
-1. **Designmönster från Office Dev Patterns and Practices**  
-Använd designmönster och komponenter utvecklade inom Office Dev Patterns and Practices.  
+1. **Designmönster från Office Dev Patterns and Practices (PnP)**  
+Använd designmönster och komponenter baserade på exempel från Office 365 Dev Patterns and Practices (PnP).  
 För mer information, se [Office Dev Center – Patterns and Practices](http://dev.office.com/patterns-and-practices).
 
 ####Använd INTE:
@@ -114,12 +120,6 @@ Använd istället teman och custom CSS för branding och anpassning av användar
 
 SharePoint-baserade lösningar för vilka VGR IT ansvarar för den tekniska förvaltningen (d.v.s. provisionering, driftsättning, löpande övervakning, underhåll och support) kan grovt delas in i följande kategorier:
 
-1. **Foundation OnPrem**
-  + Plattform: _SharePoint Foundation 2013 eller senare._
-  + Utvecklingsmodell: _"Legacy"_
-  + Provisionering: _Långsam (veckor)_
-  + Kostnad: _Hög_
-
 1. **Dedicerad OnPrem (egen farm)**
   + Plattform: _SharePoint Server 2013 (iii) eller senare._
   + Utvecklingsmodell: _Apps for SharePoint & "Legacy"_
@@ -128,7 +128,7 @@ SharePoint-baserade lösningar för vilka VGR IT ansvarar för den tekniska för
 
 1. **Delad OnPrem (delad farm/hotell)**
   + Plattform: _SharePoint Server 2013 eller senare._
-  + Utvecklingsmodell: _Apps for SharePoint_
+  + Utvecklingsmodell: _Apps for SharePoint (se notering i riktlinjer ovan)_
   + Provisionering: _Snabb (dagar)_
   + Kostnad: _Låg_
 
@@ -137,7 +137,14 @@ _SharePoint Online har ännu inte gjorts tillgänglig för användning eller bes
 >  + Plattform: _Office 365/SharePoint Online._
 >  + Utvecklingsmodell: _Apps for SharePoint_
 >  + Provisionering: _Snabbast (timmar)_
->  + Kostnad: _Lägst_
+>  + Kostnad: _Låg_
+
+1. **Foundation OnPrem**
+_SharePoint Foundation 2013 är sannolikt den sista gratis-/foundation-versionen av SharePoint och tillåts enbart om den ingår som del i specifik applikation. Förslag till lösningar baserade på denna typ av instans ska tas upp och diskuteras med VGRs arkitekturledning._
+>  + Plattform: _SharePoint Foundation 2013._
+>  + Utvecklingsmodell: _"Legacy"_
+>  + Provisionering: _Långsam (veckor)_
+>  + Kostnad: _Medel_
 
 **Notiser:**  
   1. _"Legacy" innebär strategiskt deprecerade modeller för utveckling av applikationer på SharePoint-plattformen d.v.s. alla modeller där egenutvecklad eller tredjepartskod måste installeras på SharePoint-servern._
@@ -149,8 +156,10 @@ _SharePoint Online har ännu inte gjorts tillgänglig för användning eller bes
 ###Relaterade länkar:
 [Transforming your SharePoint Full Trust Code to the SharePoint App Model](http://channel9.msdn.com/Events/TechEd/Europe/2014/DEV-B308)  
 
-[Overview of apps for SharePoint](https://msdn.microsoft.com/en-us/library/office/fp179930.aspx)  
+[SharePoint Add-ins](https://msdn.microsoft.com/en-us/library/office/fp179930.aspx)  
 
-[Office Dev Center – Patterns and Practices](http://dev.office.com/patterns-and-practices)  
+[Package and publish High trust Add-ins](https://msdn.microsoft.com/en-us/library/office/jj860570.aspx).  
+
+[Office 365 Dev Patterns & Practicies (PnP)](http://dev.office.com/patterns-and-practices)  
 
 [Microsoft Product Line Architecture](http://blogs.technet.com/b/pla/archive/2013/04/09/introducing-the-microsoft-product-line-architecture.aspx)  
