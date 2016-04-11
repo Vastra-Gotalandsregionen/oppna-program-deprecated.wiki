@@ -14,10 +14,10 @@ De riktlinjer och principer som beskrivs på denna sida är under ständig utvä
 Eventuella avsteg från nedanstående riktlinjer skall godkännas av VGR arkitekturledning, kontaktpersoner:
 <ul>
         <li>
-		Staffan Dahlin<a href="mailto:staffan.dahlin@vgregion.se">staffan.dahlin@vgregion.se</a>
+		Staffan Dahlin <a href="mailto:staffan.dahlin@vgregion.se">staffan.dahlin@vgregion.se</a>
         </li>
         <li>
-  		Hans Gyllensten<a href="mailto:hans.gyllensten@vgregion.se">hans.gyllensten@vgregion.se</a>
+  		Hans Gyllensten <a href="mailto:hans.gyllensten@vgregion.se">hans.gyllensten@vgregion.se</a>
         </li>
 </ul>
 
