@@ -130,7 +130,13 @@ SharePoint-baserade lösningar för vilka VGR IT ansvarar för den tekniska för
   + Provisionering: _Långsam (veckor)_
   + Kostnad: _Hög_
 
-1. **Delad OnPrem (delad farm/hotell)**
+1. **Delad OnPrem (autentisering med SAML)**
+  + Plattform: _SharePoint Server 2013 eller senare._
+  + Utvecklingsmodell: _Apps for SharePoint (se notering i riktlinjer ovan)_
+  + Provisionering: _Snabb (dagar)_
+  + Kostnad: _Låg_
+
+1. **Delad OnPrem (autentisering med Kerberos/Windows Authentication)**
   + Plattform: _SharePoint Server 2013 eller senare._
   + Utvecklingsmodell: _Apps for SharePoint (se notering i riktlinjer ovan)_
   + Provisionering: _Snabb (dagar)_
@@ -144,8 +150,8 @@ _SharePoint Online har ännu inte gjorts tillgänglig för användning eller bes
 >  + Kostnad: _Låg_
 
 1. **Foundation OnPrem**
-_SharePoint Foundation 2013 är sannolikt den sista gratis-/foundation-versionen av SharePoint och tillåts enbart om den ingår som del i specifik applikation. Förslag till lösningar baserade på denna typ av instans ska tas upp och diskuteras med VGRs arkitekturledning._
->  + Plattform: _SharePoint Foundation 2013._
+_SharePoint Foundation 2013 är sannolikt den sista gratis-/foundation-versionen av SharePoint och tillåts enbart om den ingår som del i specifik applikation. Förslag till lösningar baserade på denna typ av instans måste även inkludera en road map/livscykelhantering för SharePoint-komponenten samt tas upp i och diskuteras med VGRs arkitekturledning._
+>  + Plattform: _SharePoint Foundation 2013 SP1._
 >  + Utvecklingsmodell: _"Legacy"_
 >  + Provisionering: _Långsam (veckor)_
 >  + Kostnad: _Medel_
