@@ -42,8 +42,8 @@
 ## Webbutveckling & Mobilitet
   * [Rekommendation för Mobil apputveckling][11]
   * [Riktlinjer för utveckling baserad på SharePoint][12]
-  - [Riktlinjer för grafisk form på webben (stilguide)][13]
-* [Riktlinjer för webboptimering (prestandabudget)][14]
+  * [Riktlinjer för grafisk form på webben (stilguide)][13]
+  * [Riktlinjer för webboptimering (prestandabudget)][14]
 
 <hr>
 ## Övrigt
