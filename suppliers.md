@@ -56,7 +56,7 @@
 [4]:	https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/Mall_SAD_VGR_1.0.docx
 [5]:	https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Governance#Oppna-Program_Governance
 [6]:	https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Governance#Guidelines
-[7]:	https://github.com/Vastra-Gotalandsregionen/oppna-program/issues/list
+[7]:	https://github.com/Vastra-Gotalandsregionen/oppna-program/issues
 [8]:	https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Riktlinjer_dotnet_utveckling
 [9]:	https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_RA
 [10]:	https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Strukturerad_Forteckning
