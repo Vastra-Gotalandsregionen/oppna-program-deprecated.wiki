@@ -11,7 +11,7 @@
 <hr>  
 ## Information  
   * [VGR Digital Dokumenthanteringsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-dokumenthanteringsstrategi.pdf )
-  * [VGR Riktlinjer för Informationsäkerhet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-riktlinjer-for-informationssakerhet.pdf )
+  * [VGR Riktlinjer för Informationssäkerhet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-riktlinjer-for-informationssakerhet.pdf )
 
 <hr>  
 ## Infrastruktur  
