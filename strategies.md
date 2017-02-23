@@ -11,14 +11,13 @@
 <hr>  
 ## Information  
   * [VGR Digital Dokumenthanteringsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-dokumenthanteringsstrategi.pdf )
-  * [VGR Riktlinjer för Informationssäkerhet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-riktlinjer-for-informationssakerhet.pdf )
 
 <hr>  
 ## Infrastruktur  
   * [VGR Datahallsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/datahall-strategi.pdf )
   * [VGR Lagringsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-lagringsstrategi.pdf )
   * [VGR Datakommunikationsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-datakomstrategi.pdf )
-  * [VGR Livscykelplan eKlient 1.5](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-livscykelplaner-eklient.pdf )
+  * [VGR Livscykelplan eKlient 1.6](http://www.inera.se/Documents/TJANSTER_PROJEKT/eKlient/livscykelplaner_eKlient.pdf )
 
 <hr>  
 ## Medicinteknik  
@@ -32,10 +31,10 @@
 ## Säkerhet  
   * [VGR IT-Säkerhetsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-sakerhetsstrategi.pdf )
   * [VGR Säkerhetspolicy](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-sakerhetspolicy.pdf )
+  * [VGR Riktlinjer för Informationssäkerhet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-riktlinjer-for-informationssakerhet.pdf )
   
 <hr>
-## Sökförvaltningen
- 
+## Sökförvaltningen 
  * [Sökstrategi](https://github.com/Vastra-Gotalandsregionen/Enterprise-Search/blob/master/sokstrategi.md)
  * [Aktivitetslista för sökstrategin](https://github.com/Vastra-Gotalandsregionen/Enterprise-Search/blob/master/aktivitetsplan-for-vgr.md)
 
