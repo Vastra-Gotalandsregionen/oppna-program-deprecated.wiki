@@ -18,6 +18,7 @@
   * [VGR Lagringsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-lagringsstrategi.pdf )
   * [VGR Datakommunikationsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-datakomstrategi.pdf )
   * [VGR Livscykelplan eKlient 1.6](http://www.inera.se/Documents/TJANSTER_PROJEKT/eKlient/livscykelplaner_eKlient.pdf )
+  * [VGR Pakteringspolicy eKlient 2.6](http://eklient.it/wp-content/uploads/2016/03/Paketeringspolicy-eKlient-ver-2-6-beslutad-161104.docx )
 
 <hr>  
 ## Medicinteknik  
