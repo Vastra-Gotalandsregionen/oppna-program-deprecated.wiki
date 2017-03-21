@@ -14,38 +14,31 @@
 ## Upphandlingsmall
   * [exempel-IT-krav-upphandling-VGR.xlsx][1]
 
-<hr>
 ## Presentationer
   * [Samtliga presentationer leverantörsseminarium 2014-10-10][2]
 
-<hr>
 ## Strategier  
   * [Samling VGR Strategier][3]
 
-<hr>
 ## Dokumentmallar  
   \* [SAD (Systemarkitekturbeskrivning)][4]
 
-<hr>
 ## Governance
   * [Governance process][5]
   * [Styrande principer och guidelines vid teknikval][6]
   * [RFC request for change][7]
 
-<hr>
 ## Referensarkitektur / Teknikstack
   * [.Net Referensaarkitektur][8]
   * [.Java Referensaarkitektur introduktion][9]
   * [.Java software list][10]
 
-<hr>
 ## Webbutveckling & Mobilitet
   * [Rekommendation för Mobil apputveckling][11]
   * [Riktlinjer för utveckling baserad på SharePoint][12]
   * [Riktlinjer för grafisk form på webben (stilguide)][13]
   * [Riktlinjer för webboptimering (prestandabudget)][14]
 
-<hr>
 ## Övrigt
   * [Integration Competence Center - ICC][15]
   * [Lista med Öppna Programs wiki sidor][16]
