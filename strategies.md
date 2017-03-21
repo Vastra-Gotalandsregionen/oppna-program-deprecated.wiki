@@ -8,11 +8,11 @@
   * [VGR Integrationsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program-icc/wiki/dokument/Integrationsstrategi.pdf )
   * [Checklista för VGR integrationsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program-icc/wiki/dokument/Integrationsstrategi_checklista.pdf )
 
-<hr>  
+<hr></hr>  
 ## Information  
   * [VGR Digital Dokumenthanteringsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-dokumenthanteringsstrategi.pdf )
 
-<hr>  
+<hr></hr> 
 ## Infrastruktur  
   * [VGR Datahallsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/datahall-strategi.pdf )
   * [VGR Lagringsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-lagringsstrategi.pdf )
@@ -20,25 +20,25 @@
   * [VGR Livscykelplan eKlient 1.6](http://www.inera.se/Documents/TJANSTER_PROJEKT/eKlient/livscykelplaner_eKlient.pdf )
   * [VGR Pakteringspolicy eKlient 2.6](http://eklient.it/wp-content/uploads/2016/03/Paketeringspolicy-eKlient-ver-2-6-beslutad-161104.docx )
 
-<hr>  
+<hr></hr>
 ## Medicinteknik  
   * [VGR Medicinsk Bild](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-strategi-medicinsk-bild.pdf )
 
-<hr>  
+<hr></hr>  
 ## Mobilitet
   * [VGR Mobilitetsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-mobilitetsstrategi.pdf )
 
-<hr>  
+<hr></hr>
 ## Säkerhet  
   * [VGR IT-Säkerhetsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-sakerhetsstrategi.pdf )
   * [VGR Säkerhetspolicy](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-sakerhetspolicy.pdf )
   * [VGR Riktlinjer för Informationssäkerhet](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-riktlinjer-for-informationssakerhet.pdf )
   
-<hr>
+<hr></hr>
 ## Sökförvaltningen 
  * [Sökstrategi](https://github.com/Vastra-Gotalandsregionen/Enterprise-Search/blob/master/sokstrategi.md)
  * [Aktivitetslista för sökstrategin](https://github.com/Vastra-Gotalandsregionen/Enterprise-Search/blob/master/aktivitetsplan-for-vgr.md)
 
-<hr>  
+<hr></hr> 
 ## Åtkomst  
   * [VGR IT-Identitet Åtkomst Behörighetsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-identitet-atkomst-behorighetsstrategi.pdf )
