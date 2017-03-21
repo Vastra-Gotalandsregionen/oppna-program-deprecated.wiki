@@ -20,7 +20,7 @@
 
 <hr>
 ## Strategier  
-  \* [Samling VGR Strategier][3]
+  * [Samling VGR Strategier][3]
 
 <hr>
 ## Dokumentmallar  
