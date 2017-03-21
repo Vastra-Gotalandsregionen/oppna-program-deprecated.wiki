@@ -21,7 +21,7 @@
   * [Samling VGR Strategier][3]
 
 ## Dokumentmallar  
-  \* [SAD (Systemarkitekturbeskrivning)][4]
+  * [SAD (Systemarkitekturbeskrivning)][4]
 
 ## Governance
   * [Governance process][5]
