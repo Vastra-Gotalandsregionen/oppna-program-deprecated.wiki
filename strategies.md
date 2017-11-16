@@ -19,6 +19,7 @@
 
 ## Medicinteknik  
   * [VGR Medicinsk Bild](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-strategi-medicinsk-bild.pdf )
+  * [VGR Laboratorieinformatik](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-laboratorieinformatik-1.0.pdf )
 
 ## Mobilitet
   * [VGR Mobilitetsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-mobilitetsstrategi.pdf )
