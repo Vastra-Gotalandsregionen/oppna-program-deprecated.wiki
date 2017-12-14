@@ -1,7 +1,7 @@
 # IT-strategier & IT-Livscykelplaner för VGR 
 
 ## Övergripande IS- IT-strategi  
-  * [VGR IS-IT-strategi 2014-2016](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-is-it-strategi-2014-2016.pdf )
+  * [Verksamhetsstrategi VGR IT 2018-2021](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/dokument/strategi/vgr-verksamhetsstrategi-VGR-IT-2018-2021-dokument.pdf )
 
 ## [Integration](http://vastra-gotalandsregionen.github.io/oppna-program-icc/ )  
   * [VGR Integrationsstrategi](https://github.com/Vastra-Gotalandsregionen/oppna-program-icc/wiki/dokument/Integrationsstrategi.pdf )
